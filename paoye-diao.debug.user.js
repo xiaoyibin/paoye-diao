@@ -2,7 +2,7 @@
 // @name         跑爷的Diao
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.1.0
+// @version      3.1.1
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @description  PokeCatch 全能辅助 V3.1 稳定收敛版（零误差战斗核 · 地下双轨精准求解 · 全站状态网关 · 双端适配）
@@ -953,9 +953,164 @@
   var _isoBootPromise = null;
   var _friendsLastRefresh = 0;
   var _pendingFromWant = /* @__PURE__ */ new Map();
+  var _filledBayExpect = /* @__PURE__ */ new Map();
   var _ugFromObserver = null;
+  var _ugGuardInstalled = false;
   function isBayFromPending(bay) {
     return _pendingFromWant.has(Number(bay));
+  }
+  function readSavedUgFrom(bayIdx) {
+    try {
+      const raw = localStorage.getItem("pc-ug-from");
+      if (!raw) return 1;
+      const obj = JSON.parse(raw);
+      if (obj && typeof obj === "object" && !Array.isArray(obj)) {
+        const v = Number(obj[String(bayIdx)]);
+        if (Number.isFinite(v) && v >= 1) return v;
+      }
+    } catch {
+    }
+    return 1;
+  }
+  function setNativeSelectValue(sel, valStr) {
+    const pw = getPageWindow();
+    try {
+      const proto = pw?.HTMLSelectElement?.prototype || HTMLSelectElement.prototype;
+      const desc = Object.getOwnPropertyDescriptor(proto, "value");
+      if (desc && typeof desc.set === "function") {
+        desc.set.call(sel, valStr);
+        return;
+      }
+    } catch {
+    }
+    sel.value = valStr;
+  }
+  function dispatchNativeChange(sel) {
+    const pw = getPageWindow();
+    try {
+      const EvCtor = pw && typeof pw.Event === "function" ? pw.Event : Event;
+      sel.dispatchEvent(new EvCtor("change", { bubbles: true, cancelable: true }));
+      return;
+    } catch {
+    }
+    try {
+      sel.dispatchEvent(new Event("change", { bubbles: true, cancelable: true }));
+    } catch {
+    }
+  }
+  function applyNativeSelectFloor(sel, bayIdx, startFloor) {
+    if (!sel) return false;
+    const want = Math.max(1, Number(startFloor) || 1);
+    const wantStr = String(want);
+    const hasOpt = Array.from(sel.options || []).some((o) => Number(o.value) === want);
+    if (!hasOpt && sel.options && sel.options.length) return false;
+    const savedBefore = readSavedUgFrom(bayIdx);
+    if (String(sel.value) === wantStr && savedBefore !== want) {
+      const fallbackOpt = Array.from(sel.options || []).find((o) => Number(o.value) !== want);
+      if (fallbackOpt) {
+        setNativeSelectValue(sel, String(fallbackOpt.value));
+        dispatchNativeChange(sel);
+      }
+    }
+    if (String(sel.value) !== wantStr || readSavedUgFrom(bayIdx) !== want) {
+      setNativeSelectValue(sel, wantStr);
+      dispatchNativeChange(sel);
+    }
+    return String(sel.value) === wantStr && readSavedUgFrom(bayIdx) === want;
+  }
+  function showGuardNotice(msg, isError = false) {
+    try {
+      if (typeof document === "undefined" || !document.body) return;
+      let el = document.getElementById("pd-ug-guard-toast");
+      if (!el) {
+        el = document.createElement("div");
+        el.id = "pd-ug-guard-toast";
+        el.className = "pd-nw-toast";
+        document.body.appendChild(el);
+      }
+      el.style.borderColor = isError ? "#ef4444" : "#22c55e";
+      el.textContent = msg;
+      el.style.display = "flex";
+      clearTimeout(el._t);
+      el._t = setTimeout(() => {
+        el.style.display = "none";
+      }, isError ? 5200 : 2800);
+    } catch {
+    }
+  }
+  function installUgLaunchGuard() {
+    if (_ugGuardInstalled || typeof document === "undefined") return;
+    _ugGuardInstalled = true;
+    document.addEventListener("change", (e) => {
+      try {
+        if (!e.isTrusted) return;
+        const sel = e.target && typeof e.target.closest === "function" ? e.target.closest("select[data-ug-from]") : null;
+        if (!sel) return;
+        const bayIdx = Number(sel.dataset.ugFrom);
+        const val = Math.max(1, Number(sel.value) || 1);
+        if (Number.isFinite(bayIdx)) {
+          _filledBayExpect.set(bayIdx, { start: val, at: Date.now() });
+          _pendingFromWant.delete(bayIdx);
+        }
+      } catch {
+      }
+    }, true);
+    document.addEventListener("click", (e) => {
+      try {
+        if (e.__pdUgGuardBypass) return;
+        const target = e.target && typeof e.target.closest === "function" ? e.target : null;
+        if (!target) return;
+        const cardGo = target.closest("#ug-root [data-ug-go]");
+        const modalGo = !cardGo ? target.closest("#evt-pick.open #evt-go .mp-go") : null;
+        const goBtn = cardGo || modalGo;
+        if (!goBtn || goBtn.disabled) return;
+        let bayIdx = NaN;
+        let sel = null;
+        if (cardGo) {
+          bayIdx = Number(cardGo.dataset.ugGo);
+          sel = document.querySelector(`#ug-root ${OFFICIAL_DOM.ugFromSelect(bayIdx)}`);
+        } else if (modalGo) {
+          sel = document.querySelector("#evt-pick.open #evt-go select[data-ug-from]");
+          if (sel) bayIdx = Number(sel.dataset.ugFrom);
+        }
+        if (!Number.isFinite(bayIdx)) return;
+        const exp = _filledBayExpect.get(bayIdx);
+        const expFresh = exp && Date.now() - exp.at < 30 * 60 * 1e3 ? exp.start : 0;
+        const domVal = sel ? Number(sel.value) || 1 : 1;
+        const savedVal = readSavedUgFrom(bayIdx);
+        const wantFloor = Math.max(domVal, expFresh || 1);
+        if (wantFloor > 1 && savedVal !== wantFloor) {
+          e.preventDefault();
+          e.stopImmediatePropagation();
+          e.stopPropagation();
+          let fixed = sel ? applyNativeSelectFloor(sel, bayIdx, wantFloor) : false;
+          if (!fixed) {
+            const mainSel = document.querySelector(`#ug-root ${OFFICIAL_DOM.ugFromSelect(bayIdx)}`);
+            if (mainSel && mainSel !== sel) fixed = applyNativeSelectFloor(mainSel, bayIdx, wantFloor);
+          }
+          if (fixed && readSavedUgFrom(bayIdx) === wantFloor) {
+            _pendingFromWant.delete(bayIdx);
+            showGuardNotice(`\u2713 \u5DF2\u81EA\u52A8\u6821\u51C6\u69FD${bayIdx + 1}\u8D77\u8DF3\u5C42\u81F3 ${wantFloor}F \u5E76\u5B89\u5168\u51FA\u53D1`, false);
+            setTimeout(() => {
+              try {
+                const liveBtn = cardGo ? document.querySelector(`#ug-root [data-ug-go="${bayIdx}"]`) : document.querySelector("#evt-pick.open #evt-go .mp-go");
+                if (liveBtn && !liveBtn.disabled) {
+                  const pw = getPageWindow();
+                  const MouseCtor = pw && typeof pw.MouseEvent === "function" ? pw.MouseEvent : MouseEvent;
+                  const ev = new MouseCtor("click", { bubbles: true, cancelable: true });
+                  ev.__pdUgGuardBypass = true;
+                  liveBtn.dispatchEvent(ev);
+                }
+              } catch {
+              }
+            }, 60);
+          } else {
+            showGuardNotice(`\u26A0 \u5DF2\u62E6\u622A 1F \u8BEF\u53D1\uFF01\u69FD${bayIdx + 1}\u76EE\u6807 ${wantFloor}F \u5C1A\u672A\u540C\u6B65\u5230\u6E38\u620F\u5185\u5B58\uFF0C\u8BF7\u624B\u52A8\u70B9\u4E00\u4E0B\u8D77\u8DF3\u5C42\u4E0B\u62C9\u6846\u540E\u518D\u70B9\u51FA\u53D1`, true);
+          }
+        }
+      } catch {
+      }
+    }, true);
   }
   function isValidApi(o) {
     return !!(o && typeof o === "object" && o.Adventure && o.Game && o.POKEDEX && o.CONFIG);
@@ -2291,14 +2446,13 @@
       for (const [bayIdx, startFloor] of Array.from(_pendingFromWant.entries())) {
         const sel = ugRoot.querySelector(OFFICIAL_DOM.ugFromSelect(bayIdx));
         if (!sel) continue;
-        const hasOpt = Array.from(sel.options || []).some((o) => Number(o.value) === Number(startFloor));
-        if (!hasOpt && sel.options && sel.options.length) continue;
-        if (String(sel.value) !== String(startFloor)) {
-          sel.value = String(startFloor);
-          sel.dispatchEvent(new Event("change", { bubbles: true }));
-        }
-        if (String(sel.value) === String(startFloor)) {
+        const ok = applyNativeSelectFloor(sel, bayIdx, startFloor);
+        const liveSel = ugRoot.querySelector(OFFICIAL_DOM.ugFromSelect(bayIdx)) || sel;
+        const domOk = String(liveSel.value) === String(startFloor);
+        const savedOk = readSavedUgFrom(bayIdx) === Number(startFloor);
+        if (ok || domOk && savedOk) {
           _pendingFromWant.delete(bayIdx);
+          _filledBayExpect.set(bayIdx, { start: Math.max(1, Number(startFloor) || 1), at: Date.now() });
           synced++;
         }
         const bayEl = ugRoot.querySelector(OFFICIAL_DOM.ugBay(bayIdx));
@@ -2319,14 +2473,19 @@
     return { synced, remaining: _pendingFromWant.size };
   }
   function armUgFromSync(items) {
+    const now = Date.now();
     for (const it of items) {
-      _pendingFromWant.set(Number(it.bay) || 0, Math.max(1, Number(it.start) || 1));
+      const bayIdx = Number(it.bay) || 0;
+      const startFloor = Math.max(1, Number(it.start) || 1);
+      _pendingFromWant.set(bayIdx, startFloor);
+      _filledBayExpect.set(bayIdx, { start: startFloor, at: now });
     }
     syncPendingUgFroms();
     if (_pendingFromWant.size && typeof document !== "undefined") {
       setTimeout(() => syncPendingUgFroms(), 50);
       setTimeout(() => syncPendingUgFroms(), 180);
       setTimeout(() => syncPendingUgFroms(), 450);
+      setTimeout(() => syncPendingUgFroms(), 950);
       if (!_ugFromObserver && typeof MutationObserver === "function") {
         try {
           const root = document.querySelector("#ug-root, #screen-underground") || document.body;
@@ -2371,22 +2530,9 @@
         armUgFromSync(list);
         await domSleep(80);
         let filledBays = 0;
-        let syncedFroms = 0;
         for (const it of list) {
           const bayIdx = Number(it.bay) || 0;
           const startFloor = Math.max(1, Number(it.start) || 1);
-          const sel = document.querySelector(`#ug-root ${OFFICIAL_DOM.ugFromSelect(bayIdx)}`);
-          if (sel) {
-            if (String(sel.value) !== String(startFloor)) {
-              sel.value = String(startFloor);
-              sel.dispatchEvent(new Event("change", { bubbles: true }));
-              await domSleep(60);
-            }
-            if (String(sel.value) === String(startFloor)) {
-              _pendingFromWant.delete(bayIdx);
-              syncedFroms++;
-            }
-          }
           const slotBtn = document.querySelector(`${OFFICIAL_DOM.ugSlotBtn(bayIdx)}, [data-ug-slot="${bayIdx}.0"], [data-ug-slot^="${bayIdx}."]`);
           if (!slotBtn) continue;
           slotBtn.click();
@@ -2394,23 +2540,25 @@
           if (!modal) continue;
           await domSleep(80);
           const modalSel = modal.querySelector("select[data-ug-from]");
-          if (modalSel && String(modalSel.value) !== String(startFloor)) {
-            modalSel.value = String(startFloor);
-            modalSel.dispatchEvent(new Event("change", { bubbles: true }));
-            await domSleep(40);
+          if (modalSel) {
+            applyNativeSelectFloor(modalSel, bayIdx, startFloor);
+            await domSleep(45);
           }
           const r = await domFillEventPicker(T, it.teamUids, 3);
           if (r.ok) filledBays++;
           await domCloseEventPicker();
           await domSleep(130);
         }
+        armUgFromSync(list);
+        await domSleep(80);
         syncPendingUgFroms();
+        const verifiedFroms = list.filter((it) => readSavedUgFrom(Number(it.bay) || 0) === Math.max(1, Number(it.start) || 1)).length;
         setTimeout(() => refreshIsolatedSaveIfNeeded(true), 250);
         return {
           ok: filledBays > 0,
           isolated: true,
-          syncedFroms,
-          msg: filledBays > 0 ? `\u2713 \u624B\u673A\u771F DOM \u5DF2\u586B\u5165 ${filledBays}/${list.length} \u5751\u9635\u5BB9\u4E0E\u8D77\u8DF3\u5C42\uFF08\u5DF2\u540C\u6B65 ${syncedFroms}/${list.length}\uFF09\uFF0C\u6838\u5BF9\u540E\u8BF7\u70B9\u6E38\u620F\u5185\u300C\u51FA\u53D1\u300D` : "\u5DF2\u5207\u81F3\u5730\u4E0B\u63A2\u9669\u5E76\u540C\u6B65\u51FA\u53D1\u5C42\uFF0C\u8BF7\u8F7B\u70B9\u7A7A\u95F2\u5751\u4F4D\u540E\u518D\u70B9\u586B\u5165\u786E\u8BA4"
+          syncedFroms: verifiedFroms,
+          msg: filledBays > 0 ? verifiedFroms === list.length ? `\u2713 \u624B\u673A\u771F DOM \u5DF2\u586B\u5165 ${filledBays}/${list.length} \u5751\u5E76\u6838\u9A8C\u8D77\u8DF3\u5C42\u843D\u76D8\uFF0C\u6838\u5BF9\u540E\u8BF7\u70B9\u6E38\u620F\u5185\u300C\u51FA\u53D1\u300D` : `\u26A0 \u5DF2\u586B\u5165 ${filledBays}/${list.length} \u5751\uFF0C\u4F46\u6709 ${list.length - verifiedFroms} \u69FD\u8D77\u8DF3\u5C42\u672A\u843D\u76D8\u6E38\u620F\u5185\u5B58\uFF0C\u8BF7\u6838\u5BF9\u5956\u52B1\u500D\u7387\u5FBD\u7AE0\u6216\u8F7B\u70B9\u4E0B\u62C9\u6846\u540E\u518D\u51FA\u53D1` : "\u5DF2\u5207\u81F3\u5730\u4E0B\u63A2\u9669\u5E76\u540C\u6B65\u51FA\u53D1\u5C42\uFF0C\u8BF7\u8F7B\u70B9\u7A7A\u95F2\u5751\u4F4D\u540E\u518D\u70B9\u586B\u5165\u786E\u8BA4"
         };
       } catch (e) {
         return { ok: false, isolated: true, msg: e?.message || "\u624B\u673A\u7AEF\u586B\u5165\u5931\u8D25" };
@@ -2456,14 +2604,22 @@
       if (typeof T.App?.show === "function") T.App.show("underground");
       if (typeof T.App?.refresh === "function") T.App.refresh();
       armUgFromSync(list);
-      await domSleep(80);
+      await domSleep(90);
       const syncRes = syncPendingUgFroms();
+      const unverified = list.filter((it) => readSavedUgFrom(Number(it.bay) || 0) !== Math.max(1, Number(it.start) || 1));
       const bayDesc = list.length === 1 ? `\u69FD${(Number(list[0].bay) || 0) + 1}\uFF08${list[0].start}F\uFF09` : `${list.length} \u4E2A\u5751\u4F4D\uFF08${list.map((x) => `\u69FD${(Number(x.bay) || 0) + 1}:${x.start}F`).join("\u3001")}\uFF09`;
-      const warnSuffix = syncRes.remaining > 0 ? `\uFF08\u6709 ${syncRes.remaining} \u69FD\u8D77\u8DF3\u5C42\u7B49\u5F85\u5361\u7247\u5237\u65B0\u540C\u6B65\uFF09` : "";
+      if (unverified.length > 0) {
+        const badDesc = unverified.map((x) => `\u69FD${(Number(x.bay) || 0) + 1}(\u76EE\u6807${x.start}F)`).join("\u3001");
+        return {
+          ok: true,
+          pendingFromCount: Math.max(syncRes.remaining, unverified.length),
+          msg: `\u26A0 \u9635\u5BB9\u5DF2\u586B\u5165\uFF0C\u4F46 ${badDesc} \u8D77\u8DF3\u5C42\u672A\u540C\u6B65\u5230\u6E38\u620F\u5185\u5B58\uFF08\u70B9\u51FA\u53D1\u65F6\u5B88\u536B\u4F1A\u81EA\u52A8\u518D\u6821\u51C6\uFF0C\u6216\u8BF7\u624B\u52A8\u70B9\u4E00\u4E0B\u4E0B\u62C9\u6846\u786E\u8BA4\u51FA\u73B0\u300C\u5956\u52B1\xD7\u300D\u5FBD\u7AE0\uFF09`
+        };
+      }
       return {
         ok: true,
-        pendingFromCount: syncRes.remaining,
-        msg: `\u2713 \u5DF2\u5C06 ${bayDesc} \u9635\u5BB9\u4E0E\u8D77\u8DF3\u5C42\u586B\u5165\u6E38\u620F\u5361\u7247${warnSuffix}\uFF0C\u6838\u5BF9\u540E\u8BF7\u76F4\u63A5\u70B9\u6E38\u620F\u5185\u300C\u51FA\u53D1\u300D`
+        pendingFromCount: 0,
+        msg: `\u2713 \u5DF2\u5C06 ${bayDesc} \u9635\u5BB9\u4E0E\u8D77\u8DF3\u5C42\u540C\u6B65\u843D\u76D8\uFF0C\u6838\u5BF9\u540E\u8BF7\u76F4\u63A5\u70B9\u6E38\u620F\u5185\u300C\u51FA\u53D1\u300D`
       };
     } catch (e) {
       return { ok: false, msg: e?.message || "\u586B\u5165\u5931\u8D25" };
@@ -2716,7 +2872,7 @@
   var taskRunner = new TaskRunner();
 
   // src/core/net.js
-  var PLUGIN_VERSION = "3.1.0";
+  var PLUGIN_VERSION = "3.1.1";
   var UPDATE_MIRRORS = [
     "https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
     "https://cdn.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
@@ -6684,7 +6840,8 @@
       } catch {
       }
       const pendingSync = isBayFromPending(st.bay);
-      const startMatched = !pendingSync && (domStartVal != null ? domStartVal === Number(st.start) : Number(fromMap[String(st.bay)]) === Number(st.start));
+      const savedStartVal = Number(fromMap[String(st.bay)]) || 1;
+      const startMatched = !pendingSync && savedStartVal === Number(st.start) && (domStartVal == null || domStartVal === Number(st.start));
       pendingSteps.push(Object.assign({}, st, {
         isFilled: teamMatched && startMatched,
         startMismatch: teamMatched && !startMatched,
@@ -9589,6 +9746,272 @@
     };
   }
 
+  // src/engine/world-trade-predict.js
+  function pickVal(v, idx, def) {
+    if (Array.isArray(v)) return Number(v[idx] != null ? v[idx] : def);
+    return v != null ? Number(v) : Number(def);
+  }
+  function parisDayKey(ts) {
+    try {
+      return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(ts || Date.now()));
+    } catch {
+      const d = new Date(ts || Date.now());
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    }
+  }
+  function fmtClockHM(ts, steadyRef) {
+    const wall = steadyRef ? Date.now() + (ts - steadyRef) : ts;
+    const d = new Date(wall);
+    return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+  }
+  function fmtCdShort(ms) {
+    const s = Math.max(0, Math.floor(ms / 1e3));
+    const hh = Math.floor(s / 3600);
+    const mm = Math.floor(s % 3600 / 60);
+    const ss = s % 60;
+    return `${hh > 0 ? `${hh}\u65F6` : ""}${mm}\u5206${ss < 10 ? "0" : ""}${ss}\u79D2`;
+  }
+  function estimateTradeFee(T, c) {
+    try {
+      if (c && Number(c.paid) > 0) return Number(c.paid);
+      const G = T && T.Game;
+      const C = T && T.CONFIG;
+      const fees = Array.isArray(C?.ONLINE_TRADE?.FEE) ? C.ONLINE_TRADE.FEE : [3e4, 12e4, 45e4];
+      let ti = G?.tierIndex && c?.mon ? Number(G.tierIndex(c.mon.id)) : 0;
+      if (ti < 0 || ti > 2) ti = 0;
+      const base = Number(fees[ti]) || 3e4;
+      return c?.mon?.shiny ? base * 5 : base;
+    } catch {
+      return 0;
+    }
+  }
+  function calcPreTradeOdds(T, dem, startMs) {
+    const C = T && T.CONFIG && T.CONFIG.WORLD_TRADE || {};
+    const WT = T && T.WorldTrade;
+    if (!WT) return null;
+    const sa = Math.max(0, Math.min(3, Number(dem) || 0));
+    const tx = pickVal(C.SHINY_TICK || [0, 20, 8, 12], sa, 0);
+    if (!tx) {
+      return { prob: 0, sure: false, firstMin: 0, p25: 0, p50: 0, p75: 0, dem: sa };
+    }
+    const tp = pickVal(C.SHINY_TICK_P || [0, 9e-3, 9e-3, 0.12], sa, 0);
+    const tf = pickVal(C.SHINY_TICK_FIRST || [0, 0.06, 0.13, 0.8], sa, tp);
+    const tr = C.SHINY_TICK_DECAY != null ? Number(C.SHINY_TICK_DECAY) : 0.82;
+    const sure = !!pickVal(C.SHINY_SURE || [0, 0, 0, 1], sa, 0);
+    const tt = pickVal(C.SHINY_TARGET || [180, 180, 90, 120], sa, 0);
+    const ta = C.SHINY_AFTER != null ? Number(C.SHINY_AFTER) : 0.25;
+    const lifeMin = Number(C.SHINY_LIFE) || 180;
+    const minT0 = pickVal(C.SHINY_MIN || [3, 3, 3, 12], sa, 3);
+    const t0Min = Math.max(minT0, tx);
+    const endCut = startMs + (lifeMin - 5) * 6e4;
+    const targetAt = tt ? startMs + tt * 6e4 : Infinity;
+    let surv = 1;
+    let m = startMs;
+    let firstMin = 0;
+    const pts = [];
+    for (let j = 0; j < 200; j++) {
+      let spd = 1;
+      try {
+        spd = Number(WT.speed(m)) || 1;
+      } catch {
+        spd = 1;
+      }
+      m += (j === 0 ? t0Min : tx) * 6e4 / spd;
+      if (j === 0) firstMin = Math.max(1, Math.round((m - startMs) / 6e4));
+      if (sure && m > Math.min(targetAt, endCut)) {
+        const capMin = Math.max(1, Math.round((Math.min(targetAt, endCut) - startMs) / 6e4));
+        pts.push({ min: capMin, cdf: 1 });
+        surv = 0;
+        break;
+      }
+      if (m > endCut) break;
+      let pj = Math.max(tp, tf * Math.pow(tr, j)) * (m > targetAt ? ta : 1);
+      pj = Math.max(0, Math.min(1, pj));
+      surv *= 1 - pj;
+      pts.push({ min: Math.max(1, Math.round((m - startMs) / 6e4)), cdf: 1 - surv });
+    }
+    const totalP = 1 - surv;
+    const qMin = (q) => {
+      if (!(totalP > 0) || !pts.length) return 0;
+      const want = q * totalP;
+      for (const pt of pts) if (pt.cdf >= want) return pt.min;
+      return pts[pts.length - 1].min;
+    };
+    return {
+      dem: sa,
+      sure,
+      prob: totalP,
+      firstMin,
+      p25: qMin(0.25),
+      p50: qMin(0.5),
+      p75: qMin(0.75)
+    };
+  }
+  function mystPoolFor(T, mon) {
+    try {
+      const G = T && T.Game;
+      const S = G && G.S;
+      const EVOS = T && T.EVOLUTIONS || {};
+      if (!G || !G.DEX || !mon) return [];
+      const tIdx = G.tierIndex ? Number(G.tierIndex(mon.id)) : 0;
+      const prevMap = /* @__PURE__ */ Object.create(null);
+      for (const [fromId, edges] of Object.entries(EVOS)) {
+        for (const e of edges || []) if (e && e.to) prevMap[Number(e.to)] = Number(fromId);
+      }
+      const ownedSet = /* @__PURE__ */ Object.create(null);
+      for (const m of S?.mons || []) {
+        if (!m || !m.id || !!m.shiny !== !!mon.shiny) continue;
+        ownedSet[Number(m.id)] = 1;
+      }
+      const pool = [];
+      for (const [k, d] of Object.entries(G.DEX)) {
+        const id = Number(k);
+        if (!d || d.mega || d.legendary || d.mythical) continue;
+        if (prevMap[id]) continue;
+        if (G.tierIndex && Number(G.tierIndex(id)) !== tIdx) continue;
+        if (G.shinyTradeOk && mon.shiny && !G.shinyTradeOk(id)) continue;
+        if (ownedSet[id]) continue;
+        pool.push(id);
+      }
+      return pool;
+    } catch {
+      return [];
+    }
+  }
+  function predictActiveTradeExact(T, c) {
+    if (!c || !c.world) {
+      return { kind: "online", endAt: Number(c?.expires) || 0, expiresAt: Number(c?.expires) || 0 };
+    }
+    if (c.ready && !c.no) {
+      return { kind: "match", endAt: Number(c.ready), expiresAt: Number(c.expires) || 0, myst: !!c.myst };
+    }
+    if (c.no === true) {
+      return { kind: "expire", endAt: Number(c.expires) || 0, expiresAt: Number(c.expires) || 0 };
+    }
+    if (c.myst && T?.WorldTrade && typeof T.WorldTrade.mystTick === "function" && c.expires) {
+      try {
+        const x = Object.assign({}, c);
+        const pool = mystPoolFor(T, c.mon);
+        T.WorldTrade.mystTick(x, Number(c.expires), () => pool);
+        if (x.ready) return { kind: "match", endAt: Math.round(Number(x.ready)), expiresAt: Number(c.expires), myst: true };
+        return { kind: "expire", endAt: Number(c.expires), expiresAt: Number(c.expires), myst: true };
+      } catch {
+      }
+    }
+    if (c.tx && c.at && c.expires) {
+      const WT = T && T.WorldTrade;
+      const s = Number(c.expires) - 5 * 6e4;
+      let m = Number(c.at);
+      const fe = c.tt ? Number(c.at) + Number(c.tt) * 6e4 : Infinity;
+      for (let j = 0; j < 1e3; j++) {
+        let spd = 1;
+        try {
+          if (WT && WT.speed) spd = Number(WT.speed(m)) || 1;
+        } catch {
+          spd = 1;
+        }
+        m += (j === 0 && c.t0 ? Number(c.t0) : Number(c.tx)) * 6e4 / spd;
+        if (c.sure && m > Math.min(fe, s)) return { kind: "match", endAt: Math.round(Math.min(fe, s)), expiresAt: Number(c.expires) };
+        if (m > s) return { kind: "expire", endAt: Number(c.expires), expiresAt: Number(c.expires) };
+        const str = `${c.id}:${j}`;
+        let h = 2166136261;
+        for (let k = 0; k < str.length; k++) h = Math.imul(h ^ str.charCodeAt(k), 16777619);
+        h ^= h >>> 15;
+        h = Math.imul(h, 2246822507);
+        h ^= h >>> 13;
+        const roll = (h >>> 0) / 4294967296;
+        const p = Math.max(
+          Number(c.tp) || 0,
+          ((c.tf != null ? Number(c.tf) : Number(c.tp)) || 0) * Math.pow(Number(c.tr) || 0, j)
+        ) * (m > fe ? c.ta != null ? Number(c.ta) : 1 : 1);
+        if (roll < p) return { kind: "match", endAt: Math.round(m), expiresAt: Number(c.expires) };
+      }
+    }
+    return { kind: "expire", endAt: Number(c.expires) || 0, expiresAt: Number(c.expires) || 0 };
+  }
+  function predictWorldOutsMap(T, outs) {
+    const map = /* @__PURE__ */ Object.create(null);
+    if (!Array.isArray(outs) || !outs.length) return map;
+    const now = getClockNow(T);
+    const today = parisDayKey(now);
+    const G = T && T.Game;
+    const S = G && G.S;
+    const WT = T && T.WorldTrade;
+    let caps = [5, 2, 1];
+    try {
+      const wc = WT && WT.caps ? WT.caps() : null;
+      if (Array.isArray(wc) && wc.length >= 3) caps = [Number(wc[0]) || 5, Number(wc[1]) || 2, Number(wc[2]) || 1];
+    } catch {
+    }
+    let usedToday = [0, 0, 0];
+    try {
+      if (S?.worldReset1912 && S.worldDay && S.worldDay.d >= today && Array.isArray(S.worldDay.ns)) {
+        usedToday = [Number(S.worldDay.ns[0]) || 0, Number(S.worldDay.ns[1]) || 0, Number(S.worldDay.ns[2]) || 0];
+      } else if (WT && WT.day) {
+        const wd = WT.day();
+        if (wd && Array.isArray(wd.ns)) usedToday = [Number(wd.ns[0]) || 0, Number(wd.ns[1]) || 0, Number(wd.ns[2]) || 0];
+      }
+    } catch {
+    }
+    const list = outs.map((c, idx) => {
+      const key = String(c.id || `main_${idx}`);
+      const eta = predictActiveTradeExact(T, c);
+      map[key] = eta;
+      return { key, c, eta };
+    });
+    const byDayUsed = /* @__PURE__ */ Object.create(null);
+    byDayUsed[today] = usedToday.slice();
+    list.filter((x) => x.c?.world && x.c?.mon?.shiny && x.eta.kind === "match").sort((a, b) => (a.eta.endAt || 0) - (b.eta.endAt || 0)).forEach((x) => {
+      const dayK = parisDayKey(x.eta.endAt || now);
+      if (!byDayUsed[dayK]) byDayUsed[dayK] = [0, 0, 0];
+      const ti = G?.tierIndex ? Number(G.tierIndex(x.c.mon.id)) : 0;
+      if (ti < 0 || ti > 2) return;
+      if (byDayUsed[dayK][ti] >= caps[ti]) x.eta.capOut = true;
+      else byDayUsed[dayK][ti]++;
+    });
+    return map;
+  }
+  function getActiveTradeSummaries(T) {
+    const G = T && T.Game;
+    const S = G && G.S;
+    if (!S) return [];
+    const rawOuts = [];
+    if (S.tradeOut && S.tradeOut.mon) rawOuts.push(S.tradeOut);
+    if (Array.isArray(S.worldOuts)) {
+      for (const w of S.worldOuts) if (w && w.mon) rawOuts.push(w);
+    }
+    if (!rawOuts.length) return [];
+    const now = getClockNow(T);
+    const etaMap = predictWorldOutsMap(T, rawOuts);
+    return rawOuts.map((c, idx) => {
+      const tid = String(c.id || `main_${idx}`);
+      const eta = etaMap[tid] || predictActiveTradeExact(T, c);
+      const paid = estimateTradeFee(T, c);
+      const giveName = monName(T, c.mon.id) + (c.mon.shiny ? "\u2726" : "");
+      const wantId = c.want || c.anyId || 0;
+      const wantName = c.myst ? "\u795E\u79D8\u4EA4\u6362" : wantId ? monName(T, wantId) + (c.mon.shiny ? "\u2726" : "") : "\u4EFB\u610F\u7B49\u4EF7\u76EE\u6807";
+      const targetTs = eta.kind === "match" ? eta.endAt : eta.expiresAt;
+      const leftMs = Math.max(0, (Number(targetTs) || 0) - now);
+      return {
+        tid,
+        raw: c,
+        giveName,
+        wantName,
+        lv: Number(c.mon.level) || 1,
+        myst: !!c.myst,
+        world: !!c.world,
+        paid,
+        etaKind: eta.kind,
+        capOut: !!eta.capOut,
+        endAt: eta.endAt || 0,
+        expiresAt: eta.expiresAt || Number(c.expires) || 0,
+        leftMs,
+        cdTxt: leftMs <= 0 ? "\u5373\u5C06\u7ED3\u7B97" : fmtCdShort(leftMs),
+        clockHM: targetTs > now ? fmtClockHM(targetTs, now) : ""
+      };
+    });
+  }
+
   // src/engine/mega-and-trade.js
   var RARE_WEATHER_SET = /* @__PURE__ */ new Set(["rain", "storm", "fog", "sun", "snow", "blizzard", "sand", "sandstorm", "wind", "gale"]);
   var TRADE_CORE_LINES = [
@@ -9906,6 +10329,25 @@
       if (keys[0] === "charizardite-x") labelName = `${labelName}X`;
       else if (keys[0] === "charizardite-y") labelName = `${labelName}Y`;
       let pred = { nextNormal: null, nextShiny: null, forecastTxt: "" };
+      let spotCooldown = null;
+      let spotGap = null;
+      let spotWaiting = false;
+      let spotTeamNames = [];
+      if (catType === "spot") {
+        const tag = keys[0];
+        spotGap = Math.max(1, Number(M?.SPOT_GAP) || 15);
+        const curBattles = Math.max(0, Math.floor(Number(G.S?.stats?.battles) || 0));
+        const lastB = Number(G.S?.mega?.qb?.[tag]);
+        if (Number.isFinite(lastB) && curBattles >= lastB && curBattles - lastB < spotGap) {
+          spotCooldown = spotGap - (curBattles - lastB);
+        } else {
+          spotCooldown = 0;
+        }
+        spotWaiting = !!(G.S?.mega?.wait && Object.prototype.hasOwnProperty.call(G.S.mega.wait, tag));
+        if (Array.isArray(entry.team) && entry.team.length) {
+          spotTeamNames = entry.team.map((id) => monName(T, id));
+        }
+      }
       if (!fullyDone) {
         if (catType === "drop") {
           const tag = entry.tag || (origKeys ? origKeys[0] : keys[0]);
@@ -9918,12 +10360,12 @@
           pred = predictMegaDrops(tag, origKeys || keys, rate, fromPity, startN, dryInit, 0.2);
         } else if (catType === "spot") {
           const tag = keys[0];
-          const spotRate = Number(T.CONFIG?.MEGA?.SPOT_RATE) || 0.01;
+          const spotRate = Number(M?.SPOT_RATE) || Number(T.CONFIG?.MEGA?.SPOT_RATE) || 0.01;
           const spotPity = Number(T.CONFIG?.MEGA?.SPOT_PITY) || 35;
           const startQ = Number(G.S.mega?.q?.[tag] || 0);
           const qdRaw = G.S.mega?.qd?.[tag];
           const dryInit = qdRaw != null && Number.isFinite(Number(qdRaw)) ? Number(qdRaw) : ownedGems.has(tag) || ownedShiny.has(tag) ? 0 : startQ;
-          pred = predictMegaDrops(tag, keys, spotRate, spotPity, startQ, dryInit, 0.2, "spot:");
+          pred = predictMegaDrops(tag, keys, spotRate, spotPity, startQ, dryInit, Number(M?.SHINY_FIRST) || 0.1, "spot:");
         }
       }
       const item = {
@@ -9942,6 +10384,10 @@
         nextNormal: pred.nextNormal,
         nextShiny: pred.nextShiny,
         forecastTxt: pred.forecastTxt,
+        spotCooldown,
+        spotGap,
+        spotWaiting,
+        spotTeamNames,
         ch: homeCh,
         places: places.map((p) => {
           const nd = resolveNodeForPlace(p);
@@ -9966,9 +10412,56 @@
     }
     const spotRows = (M.SPOTS || []).map((s) => checkCondition(s, "spot"));
     const covered = new Set([...bossRows, ...dropRows, ...spotRows].flatMap((r) => r.keys));
-    const ugMegaSet = new Set(Array.isArray(T.CONFIG?.UNDERGROUND?.MEGA_STONES) ? T.CONFIG.UNDERGROUND.MEGA_STONES : ["aerodactylite", "steelixite", "sablenite"]);
-    const rankGemMap = M && typeof M.RANK_GEMS === "object" && M.RANK_GEMS ? M.RANK_GEMS : { gardevoirite: 1, salamencite: 1, garchompite: 1 };
-    const towerGemKey = M?.TOWER_GEM || "metagrossite";
+    const rawUgCfg = T.CONFIG?.UNDERGROUND?.MEGA_STONES;
+    const ugMegaKeys = Array.isArray(rawUgCfg) ? rawUgCfg : Array.isArray(rawUgCfg?.KEYS) ? rawUgCfg.KEYS : ["aerodactylite", "steelixite", "sablenite"];
+    const ugMegaSet = new Set(ugMegaKeys);
+    const ugRate = Number(rawUgCfg?.RATE) || 0.1;
+    const ugPityFrom = Number(rawUgCfg?.PITY?.FROM) || 10;
+    const ugPityStep = Number(rawUgCfg?.PITY?.STEP) || 0.025;
+    const rankGemMap = M && typeof M.RANK_GEMS === "object" && M.RANK_GEMS ? new Set(Object.values(M.RANK_GEMS)) : /* @__PURE__ */ new Set(["gardevoirite", "salamencite", "garchompite"]);
+    const towerGemKey = typeof M?.TOWER_GEM === "object" ? M.TOWER_GEM?.key || "metagrossite" : M?.TOWER_GEM || "metagrossite";
+    const towerNeedN = Number(M?.TOWER_GEM?.floor) || 165;
+    const towerNeedS = Number(M?.TOWER_GEM?.shiny) || 200;
+    const kalosDone = (() => {
+      try {
+        return typeof G.regionDone === "function" ? !!G.regionDone("kalos") : true;
+      } catch {
+        return true;
+      }
+    })();
+    const ugOpened4 = Math.max(0, Math.floor(Number(G.S?.under?.opened?.[4]) || 0));
+    const ugAnyFound = ugMegaKeys.some((k) => ownedGems.has(k) || ownedShiny.has(k));
+    const ugStoneDry = Number.isFinite(Number(G.S?.under?.stoneDry)) ? Math.max(0, Math.floor(Number(G.S.under.stoneDry))) : ugAnyFound ? 0 : Math.max(0, ugOpened4 - 1);
+    const ugCurProb = Math.min(1, ugRate + Math.max(0, ugStoneDry + 2 - ugPityFrom) * ugPityStep);
+    const ugGeodeNextByKey = /* @__PURE__ */ new Map();
+    if (kalosDone && typeof G.fixedRoll === "function") {
+      const simN = new Set(ownedGems);
+      const simS = new Set(ownedShiny);
+      let simDry = ugStoneDry;
+      const shinyFirst = Number(M?.SHINY_FIRST) || 0.1;
+      for (let step = 1; step <= 400; step++) {
+        const pool = ugMegaKeys.filter((k) => !(simN.has(k) && simS.has(k)));
+        if (!pool.length) break;
+        const idx = ugOpened4 + step - 1;
+        const chance = Math.min(1, ugRate + Math.max(0, simDry + 2 - ugPityFrom) * ugPityStep);
+        if (G.fixedRoll("geode4", idx, 20) >= chance) {
+          simDry++;
+          continue;
+        }
+        simDry = 0;
+        const picked = pool[Math.min(pool.length - 1, Math.floor(G.fixedRoll("geode4", idx, 21) * pool.length))];
+        const isSh = simN.has(picked) ? true : simS.has(picked) ? false : G.fixedRoll("geode4", idx, 22) < shinyFirst;
+        const rec = ugGeodeNextByKey.get(picked) || { nextN: null, nextS: null };
+        if (isSh) {
+          simS.add(picked);
+          if (rec.nextS == null) rec.nextS = step;
+        } else {
+          simN.add(picked);
+          if (rec.nextN == null) rec.nextN = step;
+        }
+        ugGeodeNextByKey.set(picked, rec);
+      }
+    }
     function describeSpecialMega(key, hasN, hasS) {
       const wantShiny = hasN && !hasS;
       let goal = null;
@@ -9977,56 +10470,66 @@
       } catch {
       }
       if (ugMegaSet.has(key)) {
-        const dry = Number(G.S?.under?.megaDry) || 0;
-        const prob = dry >= 10 ? Math.min(100, 10 + (dry - 9) * 2.5) : 10;
+        const probPct = (ugCurProb * 100).toFixed(1).replace(/\.0$/, "");
+        const predRec = ugGeodeNextByKey.get(key);
+        const predParts = [];
+        if (!hasN && predRec?.nextN != null) predParts.push(`\u518D\u7838${predRec.nextN}\u9897\u81F3\u5C0A\u51FA\u77F3`);
+        if (!hasS && predRec?.nextS != null) predParts.push(`\u518D\u7838${predRec.nextS}\u9897\u81F3\u5C0A\u51FA\u95EA`);
         return {
-          condLabel: "\u5730\u4E0B\u63A2\u9669\u968F\u673A\u6389\u843D",
-          detail: `\u7ED3\u7B97\u6389\u843D\uFF08\u57FA\u784010%\uFF0C\u8FDE\u7EED10\u8D9F\u672A\u51FA\u8D77\u6BCF\u8D9F+2.5%\uFF0C\u5F53\u524D\u7EA6${prob.toFixed(1).replace(/\.0$/, "")}%\uFF09`,
+          shortTag: "\u7838\u81F3\u5C0A\u6676\u6D1E",
+          condLabel: "\u5730\u4E0B\u7838\u5F00\u300C\u81F3\u5C0A\u6676\u6D1E\u300D\u6982\u7387\u989D\u5916\u6389\u843D\uFF08\u5316\u77F3\u7FFC\u9F99 / \u5927\u94A2\u86C7 / \u52FE\u9B42\u773C 3 \u77F3\u5171\u4EAB\u4FDD\u5E95\uFF09",
+          detail: !kalosDone ? "\u9700\u5148\u901A\u5173\u5361\u6D1B\u65AF\u5730\u533A\u540E\uFF0C\u5728\u5730\u4E0B\u300C\u6676\u6D1E\u300D\u9875\u7838\u5F00\u81F3\u5C0A\u6676\u6D1E\u624D\u4F1A\u89E6\u53D1\u6389\u843D" : `${predParts.length ? predParts.join(" \xB7 ") + " \xB7 " : ""}\u57FA\u784010%\uFF08\u8FDE\u7A7A10\u9897\u8D77+2.5%/\u9897\uFF0C\u5F53\u524D\u8FDE\u7A7A${ugStoneDry}\u9897\xB7\u51FA\u7387${probPct}%\uFF09`,
           specialJump: { screen: "underground", label: "\u53BB\u5730\u4E0B \u2197" }
         };
       }
-      if (key in rankGemMap || goal?.kind === "rank") {
+      if (rankGemMap.has(key) || goal?.kind === "rank") {
         const curN = Number(goal?.n) || 0;
-        const need = Number(goal?.need) || 5;
+        const need = Number(goal?.need) || Number(T.CONFIG?.UNDERGROUND?.RANK_MAX) || 5;
         return {
-          condLabel: wantShiny ? `\u5F02\u8272\u672C\u4F53\u5347\u81F3 R${need}` : `\u672C\u4F53\u5347\u81F3 R${need}\uFF08\u5F02\u8272R${need}\u5F97\u95EA\u77F3\uFF09`,
-          detail: `\u5F53\u524D\u6700\u9AD8 R${curN}/${need}`,
+          shortTag: `\u5347\u81F3R${need}`,
+          condLabel: wantShiny ? `\u5F02\u8272\u672C\u4F53\u5347\u81F3 R${need} \u81EA\u52A8\u89E3\u9501\u95EA\u77F3` : `\u672C\u4F53\u5347\u81F3 R${need} \u89E3\u9501\uFF08\u5F02\u8272 R${need} \u5F97\u95EA\u77F3\uFF09`,
+          detail: `\u5F53\u524D\u6700\u9AD8\u8FDB\u5EA6\uFF1AR${curN} / R${need}`,
           specialJump: { screen: "team", label: "\u53BB\u7CBE\u7075\u76D2 \u2197" }
         };
       }
       if (key === towerGemKey || goal?.kind === "tower") {
-        const curN = Number(goal?.n) || Number(G.S?.tower?.best?.floor) || 0;
-        const need = wantShiny ? 200 : 165;
+        const curN = Number(goal?.n) || Number(T.Tower?.top?.()) || Number(G.S?.tower?.best?.floor) || 0;
+        const need = wantShiny ? towerNeedS : towerNeedN;
         return {
-          condLabel: `\u5BF9\u6218\u5854\u8FBE ${need}F\uFF08165F\u666E\u901A / 200F\u95EA\u77F3\uFF09`,
-          detail: `\u5386\u53F2\u6700\u9AD8 ${curN}/${need}F`,
+          shortTag: `\u5BF9\u6218\u5854${need}F`,
+          condLabel: `\u5BF9\u6218\u5854\u5386\u53F2\u6700\u9AD8\u8FBE ${towerNeedN}F \u5F97\u666E\u901A\u77F3 / ${towerNeedS}F \u5F97\u95EA\u77F3`,
+          detail: `\u5386\u53F2\u6700\u9AD8\u8FDB\u5EA6\uFF1A${curN} / ${need}F`,
           specialJump: { screen: "tower", label: "\u53BB\u5BF9\u6218\u5854 \u2197" }
         };
       }
       if (key === "kangaskhanite") {
         return {
-          condLabel: wantShiny ? "\u57F9\u80B2\u5C4B\u5B75\u51FA\u5F02\u8272\u888B\u517D\u86CB" : "\u57F9\u80B2\u5C4B\u5B75\u51FA\u888B\u517D\u86CB\uFF08\u95EA\u86CB\u5F97\u95EA\u77F3\uFF09",
-          detail: "\u5728\u57F9\u80B2\u5C4B\u653E\u5165\u888B\u517D\u4EA7\u51FA\u5E76\u5B75\u5316\u86CB\u5373\u53EF\u89E3\u9501",
+          shortTag: "\u57F9\u80B2\u5C4B\u5B75\u86CB",
+          condLabel: wantShiny ? "\u57F9\u80B2\u5C4B\u5B75\u51FA\u5F02\u8272\u888B\u517D\u86CB\u89E3\u9501\u95EA\u77F3" : "\u57F9\u80B2\u5C4B\u5B75\u51FA\u888B\u517D\u86CB\u89E3\u9501\uFF08\u95EA\u86CB\u5F97\u95EA\u77F3\uFF09",
+          detail: "\u5728\u57F9\u80B2\u5C4B\u653E\u5165\u888B\u517D\u4EA7\u86CB\u5E76\u5B75\u5316\u5373\u53EF\u89E3\u9501\uFF08\u9700\u901A\u5173\u5361\u6D1B\u65AF\uFF09",
           specialJump: { screen: "pension", label: "\u53BB\u57F9\u80B2\u5C4B \u2197" }
         };
       }
       if (key === "audinite" || goal?.kind === "births") {
-        const curN = Number(goal?.n) || 0;
+        const curN = Number(goal?.n) || Number(G.S?.mega?.au?.[wantShiny ? 1 : 0]) || 0;
         const need = Number(goal?.need) || Number(M?.NURSE_EGGS) || 25;
         return {
-          condLabel: wantShiny ? `\u5F02\u8272\u5DEE\u4E0D\u591A\u5A03\u5A03\u52A9\u4EA7 ${need} \u86CB` : `\u5DEE\u4E0D\u591A\u5A03\u5A03\u5728\u57F9\u80B2\u5C4B\u52A9\u4EA7 ${need} \u86CB`,
-          detail: `\u966A\u4F34\u5176\u4ED6\u7CBE\u7075\u4EA7\u86CB\uFF08\u975E\u72EC\u5C45/\u975E\u4EC5\u914D\u767E\u53D8\u602A\uFF09\xB7 \u5F53\u524D ${curN}/${need} \u86CB`,
+          shortTag: `\u52A9\u4EA7${curN}/${need}`,
+          condLabel: wantShiny ? `\u5F02\u8272\u5DEE\u4E0D\u591A\u5A03\u5A03\u5728\u57F9\u80B2\u5C4B\u966A\u4F34\u5176\u4ED6\u7CBE\u7075\u4EA7\u86CB ${need} \u9897` : `\u5DEE\u4E0D\u591A\u5A03\u5A03\u5728\u57F9\u80B2\u5C4B\u966A\u4F34\u5176\u4ED6\u7CBE\u7075\u4EA7\u86CB ${need} \u9897\uFF08\u5F02\u8272\u5F97\u95EA\u77F3\uFF09`,
+          detail: `\u9700\u4E0E\u5176\u4ED6\u975E\u767E\u53D8\u602A\u7CBE\u7075\u540C\u4F4F\u57F9\u80B2\u5C4B\u52A9\u4EA7 \xB7 \u5F53\u524D\u8FDB\u5EA6 ${curN}/${need} \u86CB`,
           specialJump: { screen: "pension", label: "\u53BB\u57F9\u80B2\u5C4B \u2197" }
         };
       }
       if (key === "alakazite") {
         return {
-          condLabel: "\u6E38\u620F\u57CE\u63A8\u5E01\u673A\u4E2D\u95F4\u9876\u90E8\u69FD\u6389\u843D\u63A8\u4E0B",
-          detail: "\u4E2D\u95F4\u69FD\u5468\u671F\u6389\u843D\u81F3\u53F0\u9762\u540E\u63A8\u4E0B\u8FB9\u7F18\u83B7\u53D6\uFF08\u5148\u666E\u901A\u3001\u540E\u5F02\u8272\uFF09",
+          shortTag: "\u6E38\u620F\u57CE\u63A8\u5E01\u673A",
+          condLabel: "\u6E38\u620F\u57CE\u63A8\u5E01\u673A\u9876\u90E8\u4E2D\u95F4\u69FD\u6389\u843D\u81F3\u53F0\u9762\u540E\u63A8\u4E0B\u8FB9\u7F18\u83B7\u53D6",
+          detail: "\u5148\u83B7\u5F97\u666E\u901A\u80E1\u5730\u77F3\uFF0C\u518D\u83B7\u5F97\u5F02\u8272\u80E1\u5730\u77F3\uFF08\u9700\u901A\u5173\u5361\u6D1B\u65AF\uFF09",
           specialJump: { screen: "casino", label: "\u53BB\u6E38\u620F\u57CE \u2197" }
         };
       }
       return {
+        shortTag: "\u7279\u6B8A\u9014\u5F84",
         condLabel: "\u8FBE\u6210\u5BF9\u5E94\u91CC\u7A0B\u7891\u89E3\u9501",
         detail: "",
         specialJump: null
@@ -10046,6 +10549,7 @@
         gemName: itemName(T, key),
         catType: "special",
         when: null,
+        shortTag: spInfo.shortTag,
         condLabel: spInfo.condLabel,
         forecastTxt: spInfo.detail,
         specialJump: spInfo.specialJump,
@@ -10267,12 +10771,58 @@
       uncommon: dexMissingList.filter((x) => x.tierKey === "uncommon").slice(0, 12),
       common: dexMissingList.filter((x) => x.tierKey === "common").slice(0, 15)
     };
+    const nowTs = getClockNow(T);
     const busyUids = /* @__PURE__ */ new Set([...G.S.team || []]);
     for (const p of G.S.pension?.mons || []) if (p?.mon?.uid) busyUids.add(p.mon.uid);
     const shinyCounts = /* @__PURE__ */ new Map();
     for (const m of G.S.mons || []) {
       if (m && m.shiny && !m.lent) shinyCounts.set(m.id, (shinyCounts.get(m.id) || 0) + 1);
     }
+    const valueBandOf = (sc) => {
+      if (sc >= 2.2) return { label: "\u9AD8\u4EF7\u503C", tone: "good" };
+      if (sc >= 1.1) return { label: "\u4E2D\u9AD8", tone: "accent" };
+      if (sc >= 0.55) return { label: "\u4E2D\u7B49", tone: "muted" };
+      return { label: "\u504F\u4F4E", tone: "warn" };
+    };
+    const suggestTargetsForOffer = (monObj, tk) => {
+      const coreTargets = (wantByTier[tk] || []).map((x) => Object.assign({ isCore: true }, x));
+      const dexTargets = (dexWantByTier[tk] || []).map((x) => Object.assign({ isCore: false }, x));
+      const merged = [];
+      const seenT = /* @__PURE__ */ new Set();
+      for (const t of [...coreTargets, ...dexTargets]) {
+        if (!t || !t.askId || t.askId === Number(monObj.id) || seenT.has(t.askId)) continue;
+        seenT.add(t.askId);
+        merged.push(t);
+      }
+      const ranked = [];
+      for (const t of merged) {
+        let dem = 0;
+        try {
+          if (WT && typeof WT.shinyDemand === "function") dem = Number(WT.shinyDemand(monObj, t.askId)) || 0;
+        } catch {
+        }
+        if (dem <= 0) continue;
+        const odds = calcPreTradeOdds(T, dem, nowTs);
+        const probPct = odds?.sure ? 100 : Math.round((Number(odds?.prob) || 0) * 100);
+        if (probPct < 12) continue;
+        ranked.push({
+          askId: t.askId,
+          askName: t.askName,
+          finalName: t.finalName,
+          isPreEvo: !!t.isPreEvo,
+          isCore: !!t.isCore,
+          pri: Number(t.pri) || 0,
+          dem,
+          sure: !!odds?.sure,
+          probPct,
+          p50: Number(odds?.p50) || 0
+        });
+      }
+      ranked.sort(
+        (a, b) => (b.dem >= 2 ? 1 : 0) - (a.dem >= 2 ? 1 : 0) || (b.isCore ? 1 : 0) - (a.isCore ? 1 : 0) || b.dem - a.dem || b.probPct - a.probPct || b.pri - a.pri
+      );
+      return ranked.slice(0, 3);
+    };
     const offerable = [];
     for (const m of G.S.mons || []) {
       if (!m || !m.shiny || m.lent || busyUids.has(m.uid) || !canShinyTrade(m.id)) continue;
@@ -10284,16 +10834,35 @@
       const isCoreLine = chain.some((cid) => coreFinalSet.has(cid));
       if (cnt >= 2 || !isCoreLine && (Number(m.level) || 1) < 30) {
         const tk = tierKeyOf(m.id);
+        let shinyScore = 1;
+        try {
+          if (WT && typeof WT.shinyScore === "function") shinyScore = Number(WT.shinyScore(m.id)) || 1;
+        } catch {
+        }
+        const band = valueBandOf(shinyScore);
+        const suggestions = suggestTargetsForOffer(m, tk);
+        const bestProb = suggestions.length ? suggestions[0].probPct : 0;
+        const bestDem = suggestions.length ? suggestions[0].dem : 0;
         offerable.push({
           uid: m.uid,
           id: m.id,
           name: monName(T, m.id),
           lv: Number(m.level) || 1,
           tierKey: tk,
-          dupCount: cnt
+          dupCount: cnt,
+          shinyScore: Math.round(shinyScore * 100) / 100,
+          valueLabel: band.label,
+          valueTone: band.tone,
+          suggestions,
+          bestProb,
+          bestDem,
+          hardToTrade: suggestions.length === 0
         });
       }
     }
+    offerable.sort(
+      (a, b) => b.bestDem - a.bestDem || b.bestProb - a.bestProb || b.shinyScore - a.shinyScore || b.lv - a.lv
+    );
     const offerableByTier = {
       rare: offerable.filter((x) => x.tierKey === "rare").slice(0, 12),
       uncommon: offerable.filter((x) => x.tierKey === "uncommon").slice(0, 15),
@@ -10996,7 +11565,7 @@
     const remH = hr % 24;
     return `${day}\u5929${remH}\u65F6`;
   }
-  function fmtClockHM(ts) {
+  function fmtClockHM2(ts) {
     try {
       const d = new Date(Number(ts));
       return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
@@ -11112,7 +11681,7 @@
       try {
         const m = WT.mood(ts);
         if (m && (m.hot || /火爆|热|hot|boom|fièvre/i.test(String(m.label || m.key || "")))) {
-          return fmtClockHM(ts);
+          return fmtClockHM2(ts);
         }
       } catch {
       }
@@ -11143,7 +11712,7 @@
     let alertHtml = "";
     if (mega.readyNow.length || settings.megaForecast2h && mega.upcoming2h.length) {
       const topItems = mega.readyNow.slice(0, 4).map((m) => {
-        const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM(m.endsAt)}` : "";
+        const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM2(m.endsAt)}` : "";
         const needTxt = m.missingN ? "\u7F3A\u77F3" : "\u7F3A\u5F02\u8272";
         const badgeCls = m.isRareWeather || m.catType === "boss" ? "pd-badge-warn" : "pd-badge";
         return `<div class="pd-row">
@@ -11156,7 +11725,7 @@
         <button class="pd-btn pd-btn-sm" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="mega">\u53BB\u5237 \u2197</button>
       </div>`;
       }).join("");
-      const up2h = settings.megaForecast2h && mega.upcoming2h.length ? `<div class="pd-muted">\u672A\u6765 2 \u5C0F\u65F6\u7A00\u6709\u5929\u6C14\u9884\u544A\uFF1A${mega.upcoming2h.slice(0, 2).map((u) => `${escHtml(u.name)}(${escHtml(u.weatherLabel)} ${fmtClockHM(u.at)})`).join("\u3001")}</div>` : "";
+      const up2h = settings.megaForecast2h && mega.upcoming2h.length ? `<div class="pd-muted">\u672A\u6765 2 \u5C0F\u65F6\u7A00\u6709\u5929\u6C14\u9884\u544A\uFF1A${mega.upcoming2h.slice(0, 2).map((u) => `${escHtml(u.name)}(${escHtml(u.weatherLabel)} ${fmtClockHM2(u.at)})`).join("\u3001")}</div>` : "";
       alertHtml = `<div class="pd-card pd-card-warn">
       <div class="pd-card-title">
         <span>\u6761\u4EF6\u5DF2\u8FBE\u6210 \xB7 \u4F18\u5148\u53BB\u5237 Mega \u77F3 (${mega.readyNow.length})</span>
@@ -11317,12 +11886,12 @@
       </div>
     </div>
   </div>`;
-    const teamRows = data.rows.length ? `<div class="pd-card" style="gap:6px;padding:10px 12px">
+    const teamRows = data.rows.length ? `<div class="pd-card pd-train-card">
         <div class="pd-card-title">\u51FA\u6218\u961F\u4F0D\uFF08${data.rows.length} \u5BA0\uFF09</div>
         ${data.rows.map((r, idx) => {
       const name = escHtml(monName(T, r.id));
       if (r.maxed) {
-        return `<div class="pd-muted-row">
+        return `<div class="pd-muted-row pd-train-maxed">
               <span><b>${idx + 1}. ${name}</b>${r.shiny ? "\u2726" : ""}${r.isBuddy ? ' <span class="pd-badge pd-badge-warn">\u4F19\u4F34</span>' : ""} <span class="pd-muted pd-num">Lv.100${r.rk ? "\xB7R" + r.rk : ""}</span></span>
               <span class="pd-t-good">\u2713 \u6EE1\u7EA7</span>
             </div>`;
@@ -11330,25 +11899,25 @@
       const candyBrief = r.rareCount > 0 ? `Lv.${r.switchLv}\u5207\u795E\u5947\u7CD6\xD7${r.rareCount}\uFF08\u7701${fmtEta(r.savedMs)}\uFF09` : "\u7EE7\u7EED\u6302\u673A\u5347\u7EA7";
       return `<div class="pd-train-row">
             <div class="pd-row">
-              <div class="pd-row-wrap">
+              <div class="pd-row-wrap pd-train-head-left">
                 <b>${idx + 1}. ${name}${r.shiny ? "\u2726" : ""}</b>
                 <span class="pd-badge pd-num">Lv.${r.lv}${r.rk ? "\xB7R" + r.rk : ""}</span>
                 ${r.isBuddy ? '<span class="pd-badge pd-badge-warn">\u4F19\u4F34</span>' : ""}
               </div>
-              <div class="pd-row-wrap">
-                <span class="pd-t-accent pd-num" style="font-size:11px;font-weight:700">\u6EE1\u7EA7 ${escHtml(fmtEta(r.eta100Ms))}</span>
-                <button class="pd-btn pd-btn-sm" data-pd-act="open-candy" data-pd-uid="${escHtml(r.uid)}">\u5582\u7CD6</button>
+              <div class="pd-row-wrap pd-train-head-right">
+                <span class="pd-t-accent pd-num pd-train-eta">\u6EE1\u7EA7 ${escHtml(fmtEta(r.eta100Ms))}</span>
+                <button class="pd-btn pd-btn-sm pd-train-btn" data-pd-act="open-candy" data-pd-uid="${escHtml(r.uid)}">\u5582\u7CD6</button>
               </div>
             </div>
-            <div class="pd-bar" style="height:5px"><i style="width:${r.totalPct}%"></i></div>
-            <div class="pd-row pd-muted pd-num" style="font-size:11px;flex-wrap:wrap;row-gap:2px">
-              <span>\u603B\u8FDB\u5EA6 ${r.totalPct}% \xB7 ${r.lv >= 90 ? "90\u7EA7\u2713" : "90\u7EA7 " + fmtEta(r.eta90Ms)} \xB7 ${fmtNum(r.rate)}/h</span>
-              <span>${escHtml(candyBrief)}</span>
+            <div class="pd-bar pd-train-bar"><i style="width:${r.totalPct}%"></i></div>
+            <div class="pd-train-meta pd-muted pd-num">
+              <div class="pd-train-meta-line">\u603B\u8FDB\u5EA6 ${r.totalPct}% \xB7 ${r.lv >= 90 ? "90\u7EA7\u2713" : "90\u7EA7 " + fmtEta(r.eta90Ms)} \xB7 ${fmtNum(r.rate)}/h</div>
+              <div class="pd-train-meta-line">${escHtml(candyBrief)}</div>
             </div>
           </div>`;
     }).join("")}
       </div>` : '<div class="pd-empty">\u5F53\u524D\u51FA\u6218\u961F\u4F0D\u4E3A\u7A7A</div>';
-    const nurseryHtml = `<div class="pd-card" style="gap:6px;padding:10px 12px">
+    const nurseryHtml = `<div class="pd-card pd-train-card">
     <div class="pd-row">
       <span class="pd-card-title">\u57F9\u80B2\u5C4B\u7ECF\u9A8C\u6EE1\u7EA7\u8FDB\u5EA6\uFF08${nursery.length} \u5BA0\uFF09</span>
       <button class="pd-btn-link" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="nursery">\u770B\u95EA\u5149\u86CB\u9884\u6D4B \u2197</button>
@@ -11356,7 +11925,7 @@
     ${nursery.length ? nursery.map((x, idx) => {
       const name = escHtml(monName(T, x.id));
       if (x.maxed) {
-        return `<div class="pd-muted-row">
+        return `<div class="pd-muted-row pd-train-maxed">
           <span><b>${idx + 1}. ${name}</b>${x.shiny ? "\u2726" : ""} <span class="pd-muted pd-num">Lv.100${x.rk ? "\xB7R" + x.rk : ""}</span></span>
           <span class="pd-t-good">\u2713 \u5DF2\u6EE1\u7EA7\uFF08\u53EF\u9886\u51FA\uFF09</span>
         </div>`;
@@ -11364,20 +11933,20 @@
       const candyBrief = x.rareCount > 0 ? `Lv.${x.switchLv}\u5207\u795E\u5947\u7CD6\xD7${x.rareCount}\uFF08\u7701${fmtEta(x.savedMs)}\uFF09` : "\u5403\u57F9\u80B2\u5C4B\u7CD6\u81EA\u7136\u6EE1\u7EA7";
       return `<div class="pd-train-row">
         <div class="pd-row">
-          <div class="pd-row-wrap">
+          <div class="pd-row-wrap pd-train-head-left">
             <b>${idx + 1}. ${name}${x.shiny ? "\u2726" : ""}</b>
             <span class="pd-badge pd-num">Lv.${x.lv}${x.rk ? "\xB7R" + x.rk : ""}</span>
             <span class="pd-badge">\u540C\u5BB6\u65CF\xD7${x.sameFamCount}\u5206\u644A</span>
           </div>
-          <div class="pd-row-wrap">
-            <span class="pd-t-accent pd-num" style="font-size:11px;font-weight:700">\u6EE1\u7EA7 ${escHtml(fmtEta(x.etaMs))}</span>
-            <button class="pd-btn pd-btn-sm" data-pd-act="open-candy" data-pd-uid="${escHtml(x.uid)}">\u5582\u7CD6</button>
+          <div class="pd-row-wrap pd-train-head-right">
+            <span class="pd-t-accent pd-num pd-train-eta">\u6EE1\u7EA7 ${escHtml(fmtEta(x.etaMs))}</span>
+            <button class="pd-btn pd-btn-sm pd-train-btn" data-pd-act="open-candy" data-pd-uid="${escHtml(x.uid)}">\u5582\u7CD6</button>
           </div>
         </div>
-        <div class="pd-bar" style="height:5px"><i style="width:${x.totalPct}%"></i></div>
-        <div class="pd-row pd-muted pd-num" style="font-size:11px;flex-wrap:wrap;row-gap:2px">
-          <span>\u603B\u8FDB\u5EA6 ${x.totalPct}% \xB7 ${x.lv >= 90 ? "90\u7EA7\u2713" : "90\u7EA7 " + fmtEta(x.eta90Ms)} \xB7 \u5355\u7CD6 +${fmtNum(x.xpPerCandy)}</span>
-          <span>${escHtml(candyBrief)}</span>
+        <div class="pd-bar pd-train-bar"><i style="width:${x.totalPct}%"></i></div>
+        <div class="pd-train-meta pd-muted pd-num">
+          <div class="pd-train-meta-line">\u603B\u8FDB\u5EA6 ${x.totalPct}% \xB7 ${x.lv >= 90 ? "90\u7EA7\u2713" : "90\u7EA7 " + fmtEta(x.eta90Ms)} \xB7 \u5355\u7CD6 +${fmtNum(x.xpPerCandy)}</div>
+          <div class="pd-train-meta-line">${escHtml(candyBrief)}</div>
         </div>
       </div>`;
     }).join("") : '<div class="pd-muted">\u5F53\u524D\u57F9\u80B2\u5C4B\u672A\u5BC4\u517B\u5B9D\u53EF\u68A6</div>'}
@@ -11570,7 +12139,8 @@
     const claimable = occ.claimableSlots;
     const freeCount = occ.freeBayCount;
     const now = getClockNow(T);
-    const activeHtml = allSlots.length ? allSlots.map((sl) => {
+    const sortedSlots = allSlots.slice().sort((a, b) => (Number(a?.bay) || 0) - (Number(b?.bay) || 0));
+    const activeHtml = sortedSlots.length ? `<div class="pd-ug-live-list">${sortedSlots.map((sl) => {
       const done = isUnderSlotDone(T, sl);
       let prog = {};
       try {
@@ -11578,7 +12148,7 @@
       } catch {
       }
       const topFl = ugTopFloor(T, sl) || Number(prog.floor) || 0;
-      const sum = sl.res ? U.lootSum(sl, topFl) : { geodes: [0, 0, 0, 0, 0], money: 0, shards: 0, items: {}, plates: [], fossils: [] };
+      const sum = sl.res ? U.lootSum(sl, topFl) : { geodes: [0, 0, 0, 0, 0], money: 0, shards: 0 };
       const fbMult = 1 + (Number(sl.fb) || 0);
       const effMoney = Math.round((sum.money || 0) * fbMult);
       const effShards = Math.round((sum.shards || 0) * fbMult);
@@ -11589,31 +12159,18 @@
       const th = themeName(sl.theme);
       const nextThKey = under.next?.[sl.bay] || "";
       const nextTh = nextThKey ? `${THEME_ICON[nextThKey] || ""}${themeName(nextThKey)}` : "";
-      const extras = [];
-      for (const p of sum.plates || []) extras.push(itemName(T, p) || String(p));
-      for (const f of sum.fossils || []) extras.push(itemName(T, f) || String(f));
-      for (const [ik, ic] of Object.entries(sum.items || {})) {
-        if (Number(ic) > 0) extras.push(`${itemName(T, ik)}\xD7${ic}`);
-      }
-      const rawTeam = Array.isArray(sl.mons) && sl.mons.length ? sl.mons : sl.team || [];
-      const teamTags = rawTeam.map((u) => {
-        const m = typeof u === "object" ? u : G.getMon?.(u);
-        return m ? `<span class="pd-badge ${m.lent ? "pd-badge-accent" : ""}">${escHtml(monName(T, m.id))}${m.shiny ? "\u2726" : ""}${m.lent ? "\xB7\u501F" : ""}</span>` : "";
-      }).join("");
-      return `<div class="pd-card ${done ? "pd-card-good" : ""}">
+      return `<div class="pd-ug-live-item ${done ? "is-done" : ""}">
       <div class="pd-row">
-        <span><b>\u69FD${(Number(sl.bay) || 0) + 1} \xB7 ${thIcon}${escHtml(th)}</b> <span class="pd-t-accent pd-num">${startFl}F \u2192 ${topFl}F</span></span>
-        <span class="${done ? "pd-t-good" : "pd-t-warn"} pd-num">${done ? "\u2713 \u5DF2\u5B8C\u6210 \xB7 \u53EF\u9886\u53D6" : "\u5269 " + fmtEta(remMs)}</span>
+        <span class="pd-ug-live-title"><b>\u69FD${(Number(sl.bay) || 0) + 1} \xB7 ${thIcon}${escHtml(th)}</b> <span class="pd-t-accent pd-num">${startFl}F \u2192 ${topFl}F</span></span>
+        <span class="${done ? "pd-t-good" : "pd-t-warn"} pd-num pd-ug-live-eta">${done ? "\u2713 \u53EF\u9886\u53D6" : "\u5269 " + fmtEta(remMs)}</span>
       </div>
-      <div class="pd-row pd-muted pd-num">
+      <div class="pd-row pd-muted pd-num pd-ug-live-sub">
         <span>\u91D1\u5E01 ${fmtMoney(effMoney)} \xB7 \u788E\u7247 ${effShards}${fbMult > 1 ? ` (+${Math.round((fbMult - 1) * 100)}%)` : ""}</span>
         ${nextTh ? `<span>\u4E0B\u8F6E\uFF1A${escHtml(nextTh)}</span>` : ""}
       </div>
-      <div class="pd-row-wrap">${renderGeodeBadges(sum.geodes)}</div>
-      ${teamTags ? `<div class="pd-row-wrap">${teamTags}</div>` : ""}
-      ${extras.length ? `<details class="pd-details"><summary>\u5728\u9014\u77F3\u677F / \u5316\u77F3 / \u9053\u5177\uFF08${extras.length} \u9879\uFF09</summary><div class="pd-details-body pd-row-wrap">${extras.map((x) => `<span class="pd-badge">${escHtml(x)}</span>`).join("")}</div></details>` : ""}
+      <div class="pd-row-wrap pd-ug-live-geodes">${renderGeodeBadges(sum.geodes)}</div>
     </div>`;
-    }).join("") : '<div class="pd-muted">\u5F53\u524D\u65E0\u5728\u9014\u6316\u77FF\u961F\u4F0D</div>';
+    }).join("")}</div>` : '<div class="pd-muted">\u5F53\u524D\u65E0\u5728\u9014\u6316\u77FF\u961F\u4F0D</div>';
     const busy = !!state.ugRunning;
     const btnText = busy ? state.ugProgress || "\u6B63\u5728\u5168\u6D1E\u6478\u5E95\u4E0E\u5168\u5C40\u5BFB\u4F18\u2026" : leftToday <= 0 ? "\u8BA1\u7B97\u660E\u65E5\u9884\u6F14\u65B9\u6848\uFF08\u5168 4 \u5751\uFF09" : freeCount === 0 && running.length >= slotsMax ? "\u9884\u6F14\u4E0B\u8F6E\u56DE\u57CE\u6700\u4F18\u65B9\u6848" : "\u8BA1\u7B97\u5168\u5C40\u6700\u4F18\u65B9\u6848";
     const progPct = Math.max(4, Math.min(100, Math.round((Number(state.ugPct) || 0) * 100)));
@@ -11757,7 +12314,7 @@
     let readyCard = "";
     if (data.readyNow.length || settings.megaForecast2h && data.upcoming2h.length) {
       const rows = data.readyNow.map((m) => {
-        const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM(m.endsAt)}` : "";
+        const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM2(m.endsAt)}` : "";
         const need = m.missingN ? "\u7F3A\u77F3" : "\u7F3A\u95EA";
         const p0 = m.places[0];
         const targetCh = p0?.ch ?? m.ch;
@@ -11774,7 +12331,7 @@
         ${p0 ? `<div class="pd-muted" style="font-size:11px">${escHtml(p0.label)}</div>` : ""}
       </div>`;
       }).join("");
-      const up2h = settings.megaForecast2h && data.upcoming2h.length ? `<div class="pd-muted" style="font-size:11px">2h \u9884\u544A\uFF1A${data.upcoming2h.slice(0, 4).map((u) => `<b>${escHtml(u.name)}</b>(${escHtml(u.weatherLabel)} ${fmtClockHM(u.at)})`).join(" \xB7 ")}</div>` : "";
+      const up2h = settings.megaForecast2h && data.upcoming2h.length ? `<div class="pd-muted" style="font-size:11px">2h \u9884\u544A\uFF1A${data.upcoming2h.slice(0, 4).map((u) => `<b>${escHtml(u.name)}</b>(${escHtml(u.weatherLabel)} ${fmtClockHM2(u.at)})`).join(" \xB7 ")}</div>` : "";
       readyCard = `<div class="pd-card pd-card-warn">
       <div class="pd-card-title">
         <span>\u6B64\u523B\u6761\u4EF6\u5DF2\u8FBE\u6210 \xB7 \u7ACB\u5373\u53BB\u5237 (${data.readyNow.length})</span>
@@ -11793,19 +12350,49 @@
         const p0 = r.places[0];
         const targetCh = p0?.ch ?? r.ch;
         const placeTxt = r.places.length ? r.places.map((p) => p.label).join(" / ") : "";
-        return `<div class="pd-mega-compact ${!r.fullyDone && r.conditionMet && r.when ? "is-hot" : ""}">
-            <div class="pd-row">
-              <div class="pd-row-wrap">
+        const actionBtn = !r.fullyDone && r.specialJump ? `<button class="pd-btn pd-btn-sm" data-pd-act="go-screen" data-pd-screen="${escHtml(r.specialJump.screen)}">${escHtml(r.specialJump.label)}</button>` : targetCh != null && !r.fullyDone ? `<button class="pd-btn pd-btn-sm" data-pd-act="go-chapter" data-pd-ch="${targetCh}">\u524D\u5F80 \u2197</button>` : "";
+        if (r.catType === "special") {
+          return `<div class="pd-mega-compact pd-mega-special">
+              <div class="pd-mega-top">
+                <div class="pd-mega-top-left">
+                  <b>${escHtml(r.monName)}</b>
+                  ${r.shortTag ? `<span class="pd-badge pd-badge-accent pd-num">${escHtml(r.shortTag)}</span>` : ""}
+                </div>
+                <div class="pd-mega-top-right">
+                  <span class="${statusCls} pd-num pd-mega-status">${escHtml(statusTxt)}</span>
+                  ${actionBtn}
+                </div>
+              </div>
+              ${r.condLabel ? `<div class="pd-mega-desc">${escHtml(r.condLabel)}</div>` : ""}
+              ${r.forecastTxt ? `<div class="pd-mega-prog pd-num">${escHtml(r.forecastTxt)}</div>` : ""}
+            </div>`;
+        }
+        let spotBadgeHtml = "";
+        if (r.catType === "spot" && !r.fullyDone) {
+          if (r.spotWaiting) {
+            spotBadgeHtml = '<span class="pd-badge pd-badge-good">\u2728 \u5DF2\u51FA\u73B0\xB7\u5F85\u62FE\u53D6</span>';
+          } else if (Number(r.spotCooldown) > 0) {
+            spotBadgeHtml = `<span class="pd-badge pd-badge-warn pd-num">\u51B7\u5374\u5269${r.spotCooldown}\u573A</span>`;
+          } else {
+            spotBadgeHtml = '<span class="pd-badge pd-badge-good pd-num">\u51B7\u5374\u5C31\u7EEA</span>';
+          }
+        }
+        const teamReqTxt = r.catType === "spot" && Array.isArray(r.spotTeamNames) && r.spotTeamNames.length ? `\u643A ${r.spotTeamNames.join("+")}` : "";
+        const metaLine = [placeTxt, teamReqTxt].filter(Boolean).join(" \xB7 ");
+        return `<div class="pd-mega-compact ${!r.fullyDone && (r.conditionMet && r.when || r.spotWaiting) ? "is-hot" : ""}">
+            <div class="pd-mega-top">
+              <div class="pd-mega-top-left">
                 <b>${escHtml(r.monName)}</b>
                 ${r.condLabel ? `<span class="pd-badge ${r.isRareWeather || r.catType === "boss" ? "pd-badge-warn" : ""}">${escHtml(r.condLabel)}</span>` : ""}
+                ${spotBadgeHtml}
                 ${r.forecastTxt ? `<span class="pd-badge pd-badge-accent pd-num">${escHtml(r.forecastTxt)}</span>` : ""}
-                ${placeTxt ? `<span class="pd-muted" style="font-size:11px">${escHtml(placeTxt)}</span>` : ""}
               </div>
-              <div class="pd-row-wrap" style="flex-shrink:0">
-                <span class="${statusCls} pd-num" style="font-size:11px;font-weight:700">${escHtml(statusTxt)}</span>
-                ${!r.fullyDone && r.specialJump ? `<button class="pd-btn pd-btn-sm" data-pd-act="go-screen" data-pd-screen="${escHtml(r.specialJump.screen)}">${escHtml(r.specialJump.label)}</button>` : targetCh != null && !r.fullyDone ? `<button class="pd-btn pd-btn-sm" data-pd-act="go-chapter" data-pd-ch="${targetCh}">\u524D\u5F80 \u2197</button>` : ""}
+              <div class="pd-mega-top-right">
+                <span class="${statusCls} pd-num pd-mega-status">${escHtml(statusTxt)}</span>
+                ${actionBtn}
               </div>
             </div>
+            ${metaLine ? `<div class="pd-mega-desc">${escHtml(metaLine)}</div>` : ""}
           </div>`;
       }).join("") : '<div class="pd-muted" style="padding:4px 0">\u672C\u5206\u7C7B\u5DF2\u5168\u90E8\u53CC\u5168\uFF01</div>';
       return `<details class="pd-details" ${cat.id === "boss" || cat.id === "drop" && data.readyNow.length ? "open" : ""}>
@@ -12121,272 +12708,6 @@
   </div>`;
   }
 
-  // src/engine/world-trade-predict.js
-  function pickVal(v, idx, def) {
-    if (Array.isArray(v)) return Number(v[idx] != null ? v[idx] : def);
-    return v != null ? Number(v) : Number(def);
-  }
-  function parisDayKey(ts) {
-    try {
-      return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Paris" }).format(new Date(ts || Date.now()));
-    } catch {
-      const d = new Date(ts || Date.now());
-      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
-    }
-  }
-  function fmtClockHM2(ts, steadyRef) {
-    const wall = steadyRef ? Date.now() + (ts - steadyRef) : ts;
-    const d = new Date(wall);
-    return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
-  }
-  function fmtCdShort(ms) {
-    const s = Math.max(0, Math.floor(ms / 1e3));
-    const hh = Math.floor(s / 3600);
-    const mm = Math.floor(s % 3600 / 60);
-    const ss = s % 60;
-    return `${hh > 0 ? `${hh}\u65F6` : ""}${mm}\u5206${ss < 10 ? "0" : ""}${ss}\u79D2`;
-  }
-  function estimateTradeFee(T, c) {
-    try {
-      if (c && Number(c.paid) > 0) return Number(c.paid);
-      const G = T && T.Game;
-      const C = T && T.CONFIG;
-      const fees = Array.isArray(C?.ONLINE_TRADE?.FEE) ? C.ONLINE_TRADE.FEE : [3e4, 12e4, 45e4];
-      let ti = G?.tierIndex && c?.mon ? Number(G.tierIndex(c.mon.id)) : 0;
-      if (ti < 0 || ti > 2) ti = 0;
-      const base = Number(fees[ti]) || 3e4;
-      return c?.mon?.shiny ? base * 5 : base;
-    } catch {
-      return 0;
-    }
-  }
-  function calcPreTradeOdds(T, dem, startMs) {
-    const C = T && T.CONFIG && T.CONFIG.WORLD_TRADE || {};
-    const WT = T && T.WorldTrade;
-    if (!WT) return null;
-    const sa = Math.max(0, Math.min(3, Number(dem) || 0));
-    const tx = pickVal(C.SHINY_TICK || [0, 20, 8, 12], sa, 0);
-    if (!tx) {
-      return { prob: 0, sure: false, firstMin: 0, p25: 0, p50: 0, p75: 0, dem: sa };
-    }
-    const tp = pickVal(C.SHINY_TICK_P || [0, 9e-3, 9e-3, 0.12], sa, 0);
-    const tf = pickVal(C.SHINY_TICK_FIRST || [0, 0.06, 0.13, 0.8], sa, tp);
-    const tr = C.SHINY_TICK_DECAY != null ? Number(C.SHINY_TICK_DECAY) : 0.82;
-    const sure = !!pickVal(C.SHINY_SURE || [0, 0, 0, 1], sa, 0);
-    const tt = pickVal(C.SHINY_TARGET || [180, 180, 90, 120], sa, 0);
-    const ta = C.SHINY_AFTER != null ? Number(C.SHINY_AFTER) : 0.25;
-    const lifeMin = Number(C.SHINY_LIFE) || 180;
-    const minT0 = pickVal(C.SHINY_MIN || [3, 3, 3, 12], sa, 3);
-    const t0Min = Math.max(minT0, tx);
-    const endCut = startMs + (lifeMin - 5) * 6e4;
-    const targetAt = tt ? startMs + tt * 6e4 : Infinity;
-    let surv = 1;
-    let m = startMs;
-    let firstMin = 0;
-    const pts = [];
-    for (let j = 0; j < 200; j++) {
-      let spd = 1;
-      try {
-        spd = Number(WT.speed(m)) || 1;
-      } catch {
-        spd = 1;
-      }
-      m += (j === 0 ? t0Min : tx) * 6e4 / spd;
-      if (j === 0) firstMin = Math.max(1, Math.round((m - startMs) / 6e4));
-      if (sure && m > Math.min(targetAt, endCut)) {
-        const capMin = Math.max(1, Math.round((Math.min(targetAt, endCut) - startMs) / 6e4));
-        pts.push({ min: capMin, cdf: 1 });
-        surv = 0;
-        break;
-      }
-      if (m > endCut) break;
-      let pj = Math.max(tp, tf * Math.pow(tr, j)) * (m > targetAt ? ta : 1);
-      pj = Math.max(0, Math.min(1, pj));
-      surv *= 1 - pj;
-      pts.push({ min: Math.max(1, Math.round((m - startMs) / 6e4)), cdf: 1 - surv });
-    }
-    const totalP = 1 - surv;
-    const qMin = (q) => {
-      if (!(totalP > 0) || !pts.length) return 0;
-      const want = q * totalP;
-      for (const pt of pts) if (pt.cdf >= want) return pt.min;
-      return pts[pts.length - 1].min;
-    };
-    return {
-      dem: sa,
-      sure,
-      prob: totalP,
-      firstMin,
-      p25: qMin(0.25),
-      p50: qMin(0.5),
-      p75: qMin(0.75)
-    };
-  }
-  function mystPoolFor(T, mon) {
-    try {
-      const G = T && T.Game;
-      const S = G && G.S;
-      const EVOS = T && T.EVOLUTIONS || {};
-      if (!G || !G.DEX || !mon) return [];
-      const tIdx = G.tierIndex ? Number(G.tierIndex(mon.id)) : 0;
-      const prevMap = /* @__PURE__ */ Object.create(null);
-      for (const [fromId, edges] of Object.entries(EVOS)) {
-        for (const e of edges || []) if (e && e.to) prevMap[Number(e.to)] = Number(fromId);
-      }
-      const ownedSet = /* @__PURE__ */ Object.create(null);
-      for (const m of S?.mons || []) {
-        if (!m || !m.id || !!m.shiny !== !!mon.shiny) continue;
-        ownedSet[Number(m.id)] = 1;
-      }
-      const pool = [];
-      for (const [k, d] of Object.entries(G.DEX)) {
-        const id = Number(k);
-        if (!d || d.mega || d.legendary || d.mythical) continue;
-        if (prevMap[id]) continue;
-        if (G.tierIndex && Number(G.tierIndex(id)) !== tIdx) continue;
-        if (G.shinyTradeOk && mon.shiny && !G.shinyTradeOk(id)) continue;
-        if (ownedSet[id]) continue;
-        pool.push(id);
-      }
-      return pool;
-    } catch {
-      return [];
-    }
-  }
-  function predictActiveTradeExact(T, c) {
-    if (!c || !c.world) {
-      return { kind: "online", endAt: Number(c?.expires) || 0, expiresAt: Number(c?.expires) || 0 };
-    }
-    if (c.ready && !c.no) {
-      return { kind: "match", endAt: Number(c.ready), expiresAt: Number(c.expires) || 0, myst: !!c.myst };
-    }
-    if (c.no === true) {
-      return { kind: "expire", endAt: Number(c.expires) || 0, expiresAt: Number(c.expires) || 0 };
-    }
-    if (c.myst && T?.WorldTrade && typeof T.WorldTrade.mystTick === "function" && c.expires) {
-      try {
-        const x = Object.assign({}, c);
-        const pool = mystPoolFor(T, c.mon);
-        T.WorldTrade.mystTick(x, Number(c.expires), () => pool);
-        if (x.ready) return { kind: "match", endAt: Math.round(Number(x.ready)), expiresAt: Number(c.expires), myst: true };
-        return { kind: "expire", endAt: Number(c.expires), expiresAt: Number(c.expires), myst: true };
-      } catch {
-      }
-    }
-    if (c.tx && c.at && c.expires) {
-      const WT = T && T.WorldTrade;
-      const s = Number(c.expires) - 5 * 6e4;
-      let m = Number(c.at);
-      const fe = c.tt ? Number(c.at) + Number(c.tt) * 6e4 : Infinity;
-      for (let j = 0; j < 1e3; j++) {
-        let spd = 1;
-        try {
-          if (WT && WT.speed) spd = Number(WT.speed(m)) || 1;
-        } catch {
-          spd = 1;
-        }
-        m += (j === 0 && c.t0 ? Number(c.t0) : Number(c.tx)) * 6e4 / spd;
-        if (c.sure && m > Math.min(fe, s)) return { kind: "match", endAt: Math.round(Math.min(fe, s)), expiresAt: Number(c.expires) };
-        if (m > s) return { kind: "expire", endAt: Number(c.expires), expiresAt: Number(c.expires) };
-        const str = `${c.id}:${j}`;
-        let h = 2166136261;
-        for (let k = 0; k < str.length; k++) h = Math.imul(h ^ str.charCodeAt(k), 16777619);
-        h ^= h >>> 15;
-        h = Math.imul(h, 2246822507);
-        h ^= h >>> 13;
-        const roll = (h >>> 0) / 4294967296;
-        const p = Math.max(
-          Number(c.tp) || 0,
-          ((c.tf != null ? Number(c.tf) : Number(c.tp)) || 0) * Math.pow(Number(c.tr) || 0, j)
-        ) * (m > fe ? c.ta != null ? Number(c.ta) : 1 : 1);
-        if (roll < p) return { kind: "match", endAt: Math.round(m), expiresAt: Number(c.expires) };
-      }
-    }
-    return { kind: "expire", endAt: Number(c.expires) || 0, expiresAt: Number(c.expires) || 0 };
-  }
-  function predictWorldOutsMap(T, outs) {
-    const map = /* @__PURE__ */ Object.create(null);
-    if (!Array.isArray(outs) || !outs.length) return map;
-    const now = getClockNow(T);
-    const today = parisDayKey(now);
-    const G = T && T.Game;
-    const S = G && G.S;
-    const WT = T && T.WorldTrade;
-    let caps = [5, 2, 1];
-    try {
-      const wc = WT && WT.caps ? WT.caps() : null;
-      if (Array.isArray(wc) && wc.length >= 3) caps = [Number(wc[0]) || 5, Number(wc[1]) || 2, Number(wc[2]) || 1];
-    } catch {
-    }
-    let usedToday = [0, 0, 0];
-    try {
-      if (S?.worldReset1912 && S.worldDay && S.worldDay.d >= today && Array.isArray(S.worldDay.ns)) {
-        usedToday = [Number(S.worldDay.ns[0]) || 0, Number(S.worldDay.ns[1]) || 0, Number(S.worldDay.ns[2]) || 0];
-      } else if (WT && WT.day) {
-        const wd = WT.day();
-        if (wd && Array.isArray(wd.ns)) usedToday = [Number(wd.ns[0]) || 0, Number(wd.ns[1]) || 0, Number(wd.ns[2]) || 0];
-      }
-    } catch {
-    }
-    const list = outs.map((c, idx) => {
-      const key = String(c.id || `main_${idx}`);
-      const eta = predictActiveTradeExact(T, c);
-      map[key] = eta;
-      return { key, c, eta };
-    });
-    const byDayUsed = /* @__PURE__ */ Object.create(null);
-    byDayUsed[today] = usedToday.slice();
-    list.filter((x) => x.c?.world && x.c?.mon?.shiny && x.eta.kind === "match").sort((a, b) => (a.eta.endAt || 0) - (b.eta.endAt || 0)).forEach((x) => {
-      const dayK = parisDayKey(x.eta.endAt || now);
-      if (!byDayUsed[dayK]) byDayUsed[dayK] = [0, 0, 0];
-      const ti = G?.tierIndex ? Number(G.tierIndex(x.c.mon.id)) : 0;
-      if (ti < 0 || ti > 2) return;
-      if (byDayUsed[dayK][ti] >= caps[ti]) x.eta.capOut = true;
-      else byDayUsed[dayK][ti]++;
-    });
-    return map;
-  }
-  function getActiveTradeSummaries(T) {
-    const G = T && T.Game;
-    const S = G && G.S;
-    if (!S) return [];
-    const rawOuts = [];
-    if (S.tradeOut && S.tradeOut.mon) rawOuts.push(S.tradeOut);
-    if (Array.isArray(S.worldOuts)) {
-      for (const w of S.worldOuts) if (w && w.mon) rawOuts.push(w);
-    }
-    if (!rawOuts.length) return [];
-    const now = getClockNow(T);
-    const etaMap = predictWorldOutsMap(T, rawOuts);
-    return rawOuts.map((c, idx) => {
-      const tid = String(c.id || `main_${idx}`);
-      const eta = etaMap[tid] || predictActiveTradeExact(T, c);
-      const paid = estimateTradeFee(T, c);
-      const giveName = monName(T, c.mon.id) + (c.mon.shiny ? "\u2726" : "");
-      const wantId = c.want || c.anyId || 0;
-      const wantName = c.myst ? "\u795E\u79D8\u4EA4\u6362" : wantId ? monName(T, wantId) + (c.mon.shiny ? "\u2726" : "") : "\u4EFB\u610F\u7B49\u4EF7\u76EE\u6807";
-      const targetTs = eta.kind === "match" ? eta.endAt : eta.expiresAt;
-      const leftMs = Math.max(0, (Number(targetTs) || 0) - now);
-      return {
-        tid,
-        raw: c,
-        giveName,
-        wantName,
-        lv: Number(c.mon.level) || 1,
-        myst: !!c.myst,
-        world: !!c.world,
-        paid,
-        etaKind: eta.kind,
-        capOut: !!eta.capOut,
-        endAt: eta.endAt || 0,
-        expiresAt: eta.expiresAt || Number(c.expires) || 0,
-        leftMs,
-        cdTxt: leftMs <= 0 ? "\u5373\u5C06\u7ED3\u7B97" : fmtCdShort(leftMs),
-        clockHM: targetTs > now ? fmtClockHM2(targetTs, now) : ""
-      };
-    });
-  }
-
   // src/features/growth/views.js
   function renderCultView(T, state) {
     const busy = !!state.cultRunning;
@@ -12646,11 +12967,36 @@
       { title: "\u5C11\u89C1\u91CD\u590D\u95EA", cls: "pd-tier-2", list: ob.uncommon || [] },
       { title: "\u5E38\u89C1\u91CD\u590D\u95EA", cls: "pd-tier-0", list: ob.common || [] }
     ].filter((g) => g.list.length > 0);
+    const valBadgeCls = { good: "pd-badge-good", accent: "pd-badge-accent", warn: "pd-badge-warn", muted: "" };
+    const renderOfferCard = (o, groupCls) => {
+      const scoreTxt = Number.isFinite(Number(o.shinyScore)) ? Number(o.shinyScore).toFixed(2) : "1.00";
+      const valCls = valBadgeCls[o.valueTone] || "";
+      const sugList = Array.isArray(o.suggestions) ? o.suggestions : [];
+      const sugHtml = sugList.length ? `<div class="pd-offer-sugs">
+          <span class="pd-muted">\u5EFA\u8BAE\u6362\uFF1A</span>
+          ${sugList.map((s) => {
+        const oddsTag = s.sure ? `\u5FC5\u6210${s.p50 ? `\xB7\u7EA6${s.p50}m` : ""}` : `\u6210\u7387${s.probPct}%${s.p50 ? `\xB7${s.p50}m` : ""}`;
+        const nm = s.isPreEvo ? `${s.askName}\u2726\u2192${s.finalName}` : `${s.askName}\u2726`;
+        const bCls = s.sure || s.dem >= 3 ? "pd-badge-good" : s.dem >= 2 ? "pd-badge-accent" : "";
+        return `<span class="pd-badge ${bCls} pd-num">${escHtml(nm)} (${escHtml(oddsTag)})</span>`;
+      }).join("")}
+        </div>` : `<div class="pd-offer-low pd-t-warn">\u26A0 \u5F53\u524D\u4EA4\u6613\u4EF7\u503C\u504F\u4F4E\uFF08${scoreTxt}\uFF09\uFF0C\u540C\u6863\u5B9A\u5411\u6C42\u6362\u96BE\u6210\u4EA4\uFF0C\u5EFA\u8BAE\u6539\u8D70\u795E\u79D8\u4EA4\u6362\u6216\u7559\u4F5C\u5347\u9636</div>`;
+      return `<div class="pd-offer-row">
+      <div class="pd-row">
+        <div class="pd-row-wrap">
+          <span class="pd-badge ${groupCls}"><b>${escHtml(o.name)}\u2726</b> Lv.${o.lv}</span>
+          <span class="pd-badge ${valCls} pd-num">\u4EF7\u503C ${scoreTxt}\xB7${escHtml(o.valueLabel || "\u4E2D\u7B49")}</span>
+        </div>
+        <span class="${sugList.length ? "pd-t-good" : "pd-t-warn"} pd-num" style="font-size:11px;font-weight:700;flex-shrink:0">${sugList.length ? o.bestDem >= 3 ? "\u9AD8\u6982\u7387\u53EF\u6362" : o.bestDem >= 2 ? "\u8F83\u6613\u6362\u51FA" : "\u53EF\u5C1D\u8BD5\u6362" : "\u96BE\u76F4\u6362"}</span>
+      </div>
+      ${sugHtml}
+    </div>`;
+    };
     const offerHtml = `<div class="pd-card">
-    <div class="pd-card-title">\u5B89\u5168\u53EF\u51FA\u91CD\u590D\u95EA\uFF08\u6309\u7A00\u6709\u5EA6\u5206\u7EC4 \xB7 \u5168\u94FE\u5DF2\u5F00\u95EA\u4E14\u672A\u5347\u9636\uFF09</div>
-    ${offerGroups.length ? offerGroups.map((g) => `<div style="display:flex;flex-direction:column;gap:4px">
+    <div class="pd-card-title">\u5B89\u5168\u53EF\u51FA\u91CD\u590D\u95EA\uFF08\u542B\u5B98\u670D\u4EF7\u503C\u5206 \xB7 \u9AD8\u6210\u7387\u6C42\u6362\u5EFA\u8BAE\uFF09</div>
+    ${offerGroups.length ? offerGroups.map((g) => `<div style="display:flex;flex-direction:column;gap:5px">
           <div class="pd-muted"><b>${escHtml(g.title)}</b>\uFF08${g.list.length} \u53EA\uFF09</div>
-          <div class="pd-row-wrap">${g.list.map((o) => `<span class="pd-badge ${g.cls}">${escHtml(o.name)}\u2726 Lv.${o.lv}</span>`).join("")}</div>
+          ${g.list.map((o) => renderOfferCard(o, g.cls)).join("")}
         </div>`).join("") : '<div class="pd-muted">\u6682\u65E0\u591A\u4F59\u53EF\u5B89\u5168\u51FA\u624B\u7684\u91CD\u590D\u95EA\u5149\uFF08\u672A\u5F00\u9F50\u8FDB\u5316\u94FE\u6216\u5DF2\u5347\u9636\u6838\u5FC3\u5DF2\u81EA\u52A8\u4FDD\u62A4\uFF09</div>'}
   </div>`;
     return quotaHtml + activeHtml + todayShinyHtml + wantHtml + offerHtml;
@@ -12760,7 +13106,7 @@
   function renderSettingsView(state) {
     const cap = getNetCapability();
     const canNet = cap.canBypassCsp;
-    const lastSyncStr = settings.lastSyncAt ? `\u4E0A\u6B21\u540C\u6B65\uFF1A${fmtClockHM(settings.lastSyncAt)}` : "\u5C1A\u672A\u540C\u6B65";
+    const lastSyncStr = settings.lastSyncAt ? `\u4E0A\u6B21\u540C\u6B65\uFF1A${fmtClockHM2(settings.lastSyncAt)}` : "\u5C1A\u672A\u540C\u6B65";
     const appearCard = `<div class="pd-card">
     <div class="pd-card-title">\u754C\u9762\u4E0E\u63D0\u9192</div>
     <div class="pd-row">
@@ -14051,7 +14397,7 @@
               const clsP = probPct >= 60 ? "pwp-good" : probPct >= 30 ? "pwp-warn" : "pwp-bad";
               bodyHtml = `<div>\u52A8\u6001\u603B\u6210\u7387\uFF1A<span class="${clsP}">${probPct.toFixed(1)}%</span>\uFF08\u9996\u68C0\u7EA6 ${curO.firstMin} \u5206\u949F\uFF0C\u82E5\u6210\u4EA4\u591A\u5728 <b>${curO.p25}~${curO.p75} \u5206\u949F</b>\uFF09</div>`;
               if (bestWait) {
-                bodyHtml += `<div style="margin-top:2px">\u62E9\u65F6\u5EFA\u8BAE\uFF1A\u7B49 <b>${fmtClockHM2(bestWait.at, now)}</b> \u518D\u53D1\uFF0C\u603B\u6210\u7387\u53EF\u5347\u81F3 <span class="pwp-good">${(Math.round(bestWait.prob * 1e3) / 10).toFixed(1)}%</span></div>`;
+                bodyHtml += `<div style="margin-top:2px">\u62E9\u65F6\u5EFA\u8BAE\uFF1A\u7B49 <b>${fmtClockHM(bestWait.at, now)}</b> \u518D\u53D1\uFF0C\u603B\u6210\u7387\u53EF\u5347\u81F3 <span class="pwp-good">${(Math.round(bestWait.prob * 1e3) / 10).toFixed(1)}%</span></div>`;
               }
               bodyHtml += '<div class="pwp-note">\u6CE8\uFF1A\u53D1\u5E03\u540E\u5C06\u7ACB\u5373\u89E3\u9501 100% \u7CBE\u786E\u6210\u4EA4/\u6D41\u62CD\u65F6\u523B\u5012\u8BA1\u65F6\u3002</div>';
             }
@@ -14087,11 +14433,11 @@
         let nextTxt = "";
         if (eta.kind === "match" && eta.capOut) {
           nextCls = "pd-nw-root paoye-wt-badge fail";
-          nextTxt = `\u26A0 \u9884\u8BA1 ${fmtClockHM2(eta.endAt, now)} \u5339\u914D\uFF0C\u4F46\u4ECA\u65E5\u989D\u5EA6\u5DF2\u6EE1\uFF0C\u9884\u8BA1\u5230\u8FBE\u65F6\u9000\u56DE`;
+          nextTxt = `\u26A0 \u9884\u8BA1 ${fmtClockHM(eta.endAt, now)} \u5339\u914D\uFF0C\u4F46\u4ECA\u65E5\u989D\u5EA6\u5DF2\u6EE1\uFF0C\u9884\u8BA1\u5230\u8FBE\u65F6\u9000\u56DE`;
         } else if (eta.kind === "match") {
           const leftM = Math.max(0, eta.endAt - now);
           nextCls = "pd-nw-root paoye-wt-badge ok";
-          nextTxt = leftM <= 0 ? "\u2713 \u5373\u5C06\u6210\u4EA4\u7ED3\u7B97" : `\u2713 \u9884\u8BA1 ${fmtClockHM2(eta.endAt, now)} \u6210\u4EA4\uFF08\u5269 ${fmtCdShort(leftM)}${eta.myst ? " \xB7 \u795E\u79D8\u968F\u5F02\u8272\u6570\u53D8" : ""}\uFF09`;
+          nextTxt = leftM <= 0 ? "\u2713 \u5373\u5C06\u6210\u4EA4\u7ED3\u7B97" : `\u2713 \u9884\u8BA1 ${fmtClockHM(eta.endAt, now)} \u6210\u4EA4\uFF08\u5269 ${fmtCdShort(leftM)}${eta.myst ? " \xB7 \u795E\u79D8\u968F\u5F02\u8272\u6570\u53D8" : ""}\uFF09`;
         } else if (eta.kind === "expire") {
           const leftE = Math.max(0, eta.expiresAt - now);
           const paidN = estimateTradeFee(T, c);
@@ -15349,13 +15695,14 @@
     if (document.getElementById("pd3-style")) return;
     const st = document.createElement("style");
     st.id = "pd3-style";
-    st.textContent = true ? '#pd-app,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-bg: #f1f5f9;--pd-surface: #ffffff;--pd-surface-2: #f8fafc;--pd-surface-3: #e2e8f0;--pd-border: #cbd5e1;--pd-border-soft: #e2e8f0;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #2563eb;--pd-accent-hover: #1d4ed8;--pd-accent-soft: #eff6ff;--pd-on-accent: #ffffff;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #92400e;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-shadow: 0 12px 36px rgba(15, 23, 42, .22);--pd-radius: 12px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-bg: #0b1120;--pd-surface: #131c31;--pd-surface-2: #1b2742;--pd-surface-3: #243356;--pd-border: rgba(148, 163, 184, .26);--pd-border-soft: rgba(148, 163, 184, .14);--pd-text: #f1f5f9;--pd-text-sub: #cbd5e1;--pd-text-muted: #94a3b8;--pd-accent: #38bdf8;--pd-accent-hover: #0ea5e9;--pd-accent-soft: rgba(56, 189, 248, .14);--pd-on-accent: #082f49;--pd-good: #4ade80;--pd-good-bg: rgba(74, 222, 128, .14);--pd-good-bd: rgba(74, 222, 128, .38);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(251, 191, 36, .14);--pd-warn-bd: rgba(251, 191, 36, .42);--pd-danger: #f87171;--pd-danger-bg: rgba(248, 113, 113, .16);--pd-danger-bd: rgba(248, 113, 113, .44);--pd-on-danger: #450a0a;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .16);--pd-tier-4-bd: rgba(167, 139, 250, .42);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .16);--pd-tier-3-bd: rgba(251, 191, 36, .42);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .16);--pd-tier-2-bd: rgba(96, 165, 250, .42);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .14);--pd-tier-1-bd: rgba(74, 222, 128, .38);--pd-tier-0: #94a3b8;--pd-tier-0-bg: rgba(148, 163, 184, .14);--pd-tier-0-bd: rgba(148, 163, 184, .3);--pd-shadow: 0 16px 44px rgba(0, 0, 0, .55)}:where(#pd-app,#pd-app *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:46px;height:46px;border-radius:50%;border:2px solid var(--pd-accent);background:var(--pd-surface);color:var(--pd-text);box-shadow:0 6px 20px #0f172a52;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;user-select:none;touch-action:none;transition:transform .15s ease}#pd-fab:active{transform:scale(.93)}#pd-fab img{width:34px;height:34px;border-radius:50%;object-fit:cover;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:-2px;right:-2px;width:12px;height:12px;border-radius:50%;background:#ef4444;border:2px solid var(--pd-surface);display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-app{position:fixed;top:48px;right:18px;width:504px;max-width:calc(100vw - 24px);height:min(82vh,740px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:1px solid var(--pd-border);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:row}.pd-rail{width:60px;flex:0 0 60px;background:var(--pd-surface);border-right:1px solid var(--pd-border-soft);display:flex;flex-direction:column;align-items:center;padding:8px 4px;gap:6px}.pd-rail-btn{width:50px;min-height:48px;border:none;border-radius:10px;background:transparent;color:var(--pd-text-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:600;cursor:pointer;padding:4px 2px}.pd-rail-btn:hover{background:var(--pd-surface-2);color:var(--pd-text)}.pd-rail-btn.is-active{background:var(--pd-accent-soft);color:var(--pd-accent)}.pd-rail-btn svg{width:18px;height:18px;flex-shrink:0}.pd-rail-spacer{flex:1}.pd-main{flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:40px;flex:0 0 40px;display:flex;align-items:center;gap:8px;padding:0 12px;background:var(--pd-surface);border-bottom:1px solid var(--pd-border-soft);cursor:move;user-select:none}.pd-head-title{font-size:13.5px;font-weight:700;color:var(--pd-text);white-space:nowrap}.pd-head-ver{font-size:11px;font-weight:600;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-head-spacer{flex:1}.pd-icon-btn{width:30px;height:30px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--pd-text-sub);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}.pd-icon-btn:hover{background:var(--pd-surface-2);color:var(--pd-text)}.pd-icon-btn svg{width:16px;height:16px}.pd-head-gear{display:none}.pd-tabs{display:flex;align-items:center;gap:4px;padding:6px 10px 0;background:var(--pd-surface);border-bottom:1px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}.pd-tab{position:relative;border:none;background:transparent;color:var(--pd-text-muted);font-size:12.5px;font-weight:600;padding:7px 10px 8px;white-space:nowrap;cursor:pointer;border-bottom:2px solid transparent}.pd-tab:hover{color:var(--pd-text)}.pd-tab.is-active{color:var(--pd-accent);border-bottom-color:var(--pd-accent)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 12px 18px;display:flex;flex-direction:column;gap:10px}.pd-body>*{flex-shrink:0}.pd-card{background:var(--pd-surface);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:11px 13px;display:flex;flex-direction:column;gap:8px}.pd-card-accent{border-left:3px solid var(--pd-accent)}.pd-card-warn{background:var(--pd-warn-bg);border:1px solid var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1px solid var(--pd-good-bd);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 12px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12.5px;font-weight:600;white-space:nowrap;cursor:pointer}.pd-btn:hover{background:var(--pd-surface-3)}.pd-btn:disabled{opacity:.5;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger)}.pd-btn-sm{min-height:28px;padding:3px 9px;font-size:12px}.pd-btn-block{width:100%;min-height:38px;font-size:13px}.pd-btn-link{border:none;background:transparent;color:var(--pd-accent);padding:2px 4px;min-height:24px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent)}.pd-chip.is-muted{opacity:.55}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-accent);color:var(--pd-accent)}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:8px 10px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:600}.pd-kpi-val{font-size:15px;font-weight:800;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:11px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:6px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:999px;background:var(--pd-accent);transition:width .2s ease}.pd-bar-good>i{background:var(--pd-good)}.pd-bar-warn>i{background:var(--pd-warn-strong)}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1px solid var(--pd-border);border-radius:8px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:600;padding:4px 10px;border-radius:6px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:9px 11px;border-radius:var(--pd-radius-sm);font-size:12px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-accent);font-weight:700}.pd-empty{text-align:center;padding:20px 12px;color:var(--pd-text-muted);font-size:12.5px}.pd-details{border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);background:var(--pd-surface);overflow:hidden}.pd-details>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#0f172a8f;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(440px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:1px solid var(--pd-border);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);padding:16px;display:flex;flex-direction:column;gap:12px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:240px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-mega-row{display:flex;flex-direction:column;gap:5px;padding:8px 10px;border-radius:8px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text)}.pd-mega-row.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-dock{display:none}.pd-nw-cmax{margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--pd-surface);color:var(--pd-text);border:1px solid var(--pd-border);display:flex;flex-direction:column;gap:8px;font-size:12.5px}.pd-nw-slider-wrap{display:flex;align-items:center;gap:8px}.pd-nw-step-btn{width:32px;height:32px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:16px;font-weight:700;cursor:pointer;flex-shrink:0}.pd-nw-track-box{position:relative;flex:1;height:28px;display:flex;align-items:center}.pd-nw-track{position:absolute;left:0;right:0;height:8px;border-radius:999px;overflow:hidden;display:flex;background:var(--pd-surface-3);pointer-events:none}.pd-nw-seg-exp{background:#64748b;height:100%}.pd-nw-seg-green{background:#22c55e;height:100%}.pd-nw-seg-rare{background:#f59e0b;height:100%}.pd-nw-range{position:relative;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;z-index:2}.pd-nw-range::-webkit-slider-runnable-track{height:8px;background:transparent}.pd-nw-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59;margin-top:-7px}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-surface);color:var(--pd-text);border:1.5px solid var(--pd-accent);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;white-space:nowrap}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,560px);height:min(84vh,760px);height:min(84dvh,760px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{inset:auto 0 0;transform:none;width:100vw;max-width:100vw;height:min(84vh,740px);height:min(84dvh,740px);max-height:calc(100vh - env(safe-area-inset-top) - 16px);max-height:calc(100dvh - env(safe-area-inset-top) - 16px);border-radius:16px 16px 0 0;border-left:none;border-right:none;border-bottom:none}#pd-app.is-open{flex-direction:column}.pd-rail{display:none}.pd-head{cursor:grab;height:44px;flex-basis:44px;touch-action:none}.pd-head-gear{display:inline-flex}.pd-dock{display:grid;grid-template-columns:repeat(4,1fr);background:var(--pd-surface);border-top:1px solid var(--pd-border-soft);padding:5px 6px max(10px,env(safe-area-inset-bottom));flex:0 0 auto;position:relative;z-index:3}.pd-dock-btn{border:none;background:transparent;color:var(--pd-text-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:10px;font-size:11px;font-weight:700;cursor:pointer}.pd-dock-btn.is-active{background:var(--pd-accent-soft);color:var(--pd-accent)}.pd-dock-btn svg{width:18px;height:18px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:38px;padding:6px 12px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-accent-ink);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:4px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:3px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:7px 9px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .15s}#pd-app .pd-sum-box:hover{border-color:var(--pd-accent)}#pd-app .pd-sum-lbl{font-size:11px;color:var(--pd-text-muted)}#pd-app .pd-sum-val{font-size:13px;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:7px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer}#pd-app .pd-sum-row:hover{border-color:var(--pd-accent)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-accent)}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:2px;padding:5px 8px;border-radius:7px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-accent)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:pan-y}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--pd-accent)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border);border-left:3px solid var(--pd-accent);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--pd-accent);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-accent);color:var(--pd-accent)}@media(max-width:680px){.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}}' : "";
+    st.textContent = true ? '#pd-app,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-bg: #f1f5f9;--pd-surface: #ffffff;--pd-surface-2: #f8fafc;--pd-surface-3: #e2e8f0;--pd-border: #cbd5e1;--pd-border-soft: #e2e8f0;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #2563eb;--pd-accent-hover: #1d4ed8;--pd-accent-soft: #eff6ff;--pd-on-accent: #ffffff;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #92400e;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-shadow: 0 12px 36px rgba(15, 23, 42, .22);--pd-radius: 12px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-bg: #0b1120;--pd-surface: #131c31;--pd-surface-2: #1b2742;--pd-surface-3: #243356;--pd-border: rgba(148, 163, 184, .26);--pd-border-soft: rgba(148, 163, 184, .14);--pd-text: #f1f5f9;--pd-text-sub: #cbd5e1;--pd-text-muted: #94a3b8;--pd-accent: #38bdf8;--pd-accent-hover: #0ea5e9;--pd-accent-soft: rgba(56, 189, 248, .14);--pd-on-accent: #082f49;--pd-good: #4ade80;--pd-good-bg: rgba(74, 222, 128, .14);--pd-good-bd: rgba(74, 222, 128, .38);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(251, 191, 36, .14);--pd-warn-bd: rgba(251, 191, 36, .42);--pd-danger: #f87171;--pd-danger-bg: rgba(248, 113, 113, .16);--pd-danger-bd: rgba(248, 113, 113, .44);--pd-on-danger: #450a0a;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .16);--pd-tier-4-bd: rgba(167, 139, 250, .42);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .16);--pd-tier-3-bd: rgba(251, 191, 36, .42);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .16);--pd-tier-2-bd: rgba(96, 165, 250, .42);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .14);--pd-tier-1-bd: rgba(74, 222, 128, .38);--pd-tier-0: #94a3b8;--pd-tier-0-bg: rgba(148, 163, 184, .14);--pd-tier-0-bd: rgba(148, 163, 184, .3);--pd-shadow: 0 16px 44px rgba(0, 0, 0, .55)}:where(#pd-app,#pd-app *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:46px;height:46px;border-radius:50%;border:2px solid var(--pd-accent);background:var(--pd-surface);color:var(--pd-text);box-shadow:0 6px 20px #0f172a52;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;user-select:none;touch-action:none;transition:transform .15s ease}#pd-fab:active{transform:scale(.93)}#pd-fab img{width:34px;height:34px;border-radius:50%;object-fit:cover;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:-2px;right:-2px;width:12px;height:12px;border-radius:50%;background:#ef4444;border:2px solid var(--pd-surface);display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-app{position:fixed;top:48px;right:18px;width:504px;max-width:calc(100vw - 24px);height:min(82vh,740px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:1px solid var(--pd-border);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:row}.pd-rail{width:60px;flex:0 0 60px;background:var(--pd-surface);border-right:1px solid var(--pd-border-soft);display:flex;flex-direction:column;align-items:center;padding:8px 4px;gap:6px}.pd-rail-btn{width:50px;min-height:48px;border:none;border-radius:10px;background:transparent;color:var(--pd-text-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:600;cursor:pointer;padding:4px 2px}.pd-rail-btn:hover{background:var(--pd-surface-2);color:var(--pd-text)}.pd-rail-btn.is-active{background:var(--pd-accent-soft);color:var(--pd-accent)}.pd-rail-btn svg{width:18px;height:18px;flex-shrink:0}.pd-rail-spacer{flex:1}.pd-main{flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:40px;flex:0 0 40px;display:flex;align-items:center;gap:8px;padding:0 12px;background:var(--pd-surface);border-bottom:1px solid var(--pd-border-soft);cursor:move;user-select:none}.pd-head-title{font-size:13.5px;font-weight:700;color:var(--pd-text);white-space:nowrap}.pd-head-ver{font-size:11px;font-weight:600;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-head-spacer{flex:1}.pd-icon-btn{width:30px;height:30px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--pd-text-sub);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}.pd-icon-btn:hover{background:var(--pd-surface-2);color:var(--pd-text)}.pd-icon-btn svg{width:16px;height:16px}.pd-head-gear{display:none}.pd-tabs{display:flex;align-items:center;gap:4px;padding:6px 10px 0;background:var(--pd-surface);border-bottom:1px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}.pd-tab{position:relative;border:none;background:transparent;color:var(--pd-text-muted);font-size:12.5px;font-weight:600;padding:7px 10px 8px;white-space:nowrap;cursor:pointer;border-bottom:2px solid transparent}.pd-tab:hover{color:var(--pd-text)}.pd-tab.is-active{color:var(--pd-accent);border-bottom-color:var(--pd-accent)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 12px 18px;display:flex;flex-direction:column;gap:10px}.pd-body>*{flex-shrink:0}.pd-card{background:var(--pd-surface);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:11px 13px;display:flex;flex-direction:column;gap:8px}.pd-card-accent{border-left:3px solid var(--pd-accent)}.pd-card-warn{background:var(--pd-warn-bg);border:1px solid var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1px solid var(--pd-good-bd);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 12px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12.5px;font-weight:600;white-space:nowrap;cursor:pointer}.pd-btn:hover{background:var(--pd-surface-3)}.pd-btn:disabled{opacity:.5;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger)}.pd-btn-sm{min-height:28px;padding:3px 9px;font-size:12px}.pd-btn-block{width:100%;min-height:38px;font-size:13px}.pd-btn-link{border:none;background:transparent;color:var(--pd-accent);padding:2px 4px;min-height:24px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent)}.pd-chip.is-muted{opacity:.55}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-accent);color:var(--pd-accent)}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:8px 10px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:600}.pd-kpi-val{font-size:15px;font-weight:800;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:11px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:6px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:999px;background:var(--pd-accent);transition:width .2s ease}.pd-bar-good>i{background:var(--pd-good)}.pd-bar-warn>i{background:var(--pd-warn-strong)}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1px solid var(--pd-border);border-radius:8px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:600;padding:4px 10px;border-radius:6px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:9px 11px;border-radius:var(--pd-radius-sm);font-size:12px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-accent);font-weight:700}.pd-empty{text-align:center;padding:20px 12px;color:var(--pd-text-muted);font-size:12.5px}.pd-details{border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);background:var(--pd-surface);overflow:hidden}.pd-details>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#0f172a8f;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(440px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:1px solid var(--pd-border);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);padding:16px;display:flex;flex-direction:column;gap:12px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:240px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-mega-row{display:flex;flex-direction:column;gap:5px;padding:8px 10px;border-radius:8px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text)}.pd-mega-row.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-dock{display:none}.pd-nw-cmax{margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--pd-surface);color:var(--pd-text);border:1px solid var(--pd-border);display:flex;flex-direction:column;gap:8px;font-size:12.5px}.pd-nw-slider-wrap{display:flex;align-items:center;gap:8px}.pd-nw-step-btn{width:32px;height:32px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:16px;font-weight:700;cursor:pointer;flex-shrink:0}.pd-nw-track-box{position:relative;flex:1;height:28px;display:flex;align-items:center}.pd-nw-track{position:absolute;left:0;right:0;height:8px;border-radius:999px;overflow:hidden;display:flex;background:var(--pd-surface-3);pointer-events:none}.pd-nw-seg-exp{background:#64748b;height:100%}.pd-nw-seg-green{background:#22c55e;height:100%}.pd-nw-seg-rare{background:#f59e0b;height:100%}.pd-nw-range{position:relative;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;z-index:2}.pd-nw-range::-webkit-slider-runnable-track{height:8px;background:transparent}.pd-nw-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59;margin-top:-7px}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-surface);color:var(--pd-text);border:1.5px solid var(--pd-accent);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;white-space:nowrap}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,560px);height:min(84vh,760px);height:min(84dvh,760px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{inset:auto 0 0;transform:none;width:100vw;max-width:100vw;height:min(84vh,740px);height:min(84dvh,740px);max-height:calc(100vh - env(safe-area-inset-top) - 16px);max-height:calc(100dvh - env(safe-area-inset-top) - 16px);border-radius:16px 16px 0 0;border-left:none;border-right:none;border-bottom:none}#pd-app.is-open{flex-direction:column}.pd-rail{display:none}.pd-head{cursor:grab;height:44px;flex-basis:44px;touch-action:none}.pd-head-gear{display:inline-flex}.pd-dock{display:grid;grid-template-columns:repeat(4,1fr);background:var(--pd-surface);border-top:1px solid var(--pd-border-soft);padding:5px 6px max(10px,env(safe-area-inset-bottom));flex:0 0 auto;position:relative;z-index:3}.pd-dock-btn{border:none;background:transparent;color:var(--pd-text-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:10px;font-size:11px;font-weight:700;cursor:pointer}.pd-dock-btn.is-active{background:var(--pd-accent-soft);color:var(--pd-accent)}.pd-dock-btn svg{width:18px;height:18px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:38px;padding:6px 12px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-accent-ink);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:4px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:3px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:7px 9px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .15s}#pd-app .pd-sum-box:hover{border-color:var(--pd-accent)}#pd-app .pd-sum-lbl{font-size:11px;color:var(--pd-text-muted)}#pd-app .pd-sum-val{font-size:13px;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:7px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer}#pd-app .pd-sum-row:hover{border-color:var(--pd-accent)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-accent)}#pd-app .pd-train-card{gap:4px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:700;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:4px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:700;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:700;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-accent);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-accent)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:pan-y}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--pd-accent)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border);border-left:3px solid var(--pd-accent);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--pd-accent);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-accent);color:var(--pd-accent)}@media(max-width:680px){.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}}' : "";
     (document.head || document.documentElement).appendChild(st);
   }
   function bootUI() {
     if (window.__pd3Mounted) return;
     window.__pd3Mounted = true;
     injectStyles();
+    installUgLaunchGuard();
     mountShell(true ? "data:image/jpeg;base64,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" : "");
     installNativeWidgets();
     ensureApiReady().catch(() => {
