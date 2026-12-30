@@ -1,11 +1,13 @@
 // ==UserScript==
 // @name         跑爷的Diao
+// @name:zh-CN   跑爷的水箭龟
+// @name:zh      跑爷的水箭龟
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.1.1
+// @version      3.3.1
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
-// @description  PokeCatch 全能辅助 V3.1 稳定收敛版（零误差战斗核 · 地下双轨精准求解 · 全站状态网关 · 双端适配）
+// @description  跑爷的水箭龟 V3.3.1 · PokeCatch 洛托姆漫画引擎全能辅助（零误差联盟/团战战斗核 · 防漏宠网关 · 全量BOX交易 · 定点冷却 · 手机满屏记忆）
 // @icon         data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAQDAwQDAwQEAwQFBAQFBgoHBgYGBg0JCggKDw0QEA8NDw4RExgUERIXEg4PFRwVFxkZGxsbEBQdHx0aHxgaGxr/2wBDAQQFBQYFBgwHBwwaEQ8RGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhr/wAARCACAAIADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0F7RuBnsKjNo3v+ddI9mMjjsKjNn6Cvf5z5h0jm3s296gazf1JrpmtPamNZ57VamQ6RyzWjd9w/GomtGHrXUtZA9qiax9qrnM3SOWNoT3NQtZt2JrqjYA9VqNtP64FWpkOkcm1m3vULWbHua61rD1GKifT/QVSqGbpHHyWT+9Vns2HrXYPYH0qrJYeq1oqhk6RyT2jAHk1A9q31rq5LDjpVSSyx2/KrUzJ0l2OXe2PqRULW7dMkjBrpJLM+lVjZ8nKkcGrUzF0j6EeyGeB2H8qhaywOldG9ouenYfyqF7UjpyK+e5z7FwOce09qha29q6N7b1GDUDWntWikZumYBth6Uw2vtmtx7M9qhNqR2q+YzcDI+yj0pptAe1bItweoxQYQByKfMQ4GGbHPbNRtYZ7VuhVJ44pxgBFVzEciOZfTj6VXk031FdUbf2pDag9RTUyHTRxcumg9qpyabjOBXcvYBugqnLp3WtFMzdI4aTTv8AZqq1hyRjHBrt5dOPPy1UfTuT8vY1opmEqR7O9tyOOw/lUbW3tWw0IOCOhUHI+lRtDjtXh3PqOVGK9t7VC1t7VuGEelQvBiqUjNxMNrb0GageEDrxW1JCBzXKeNvEEXhLw5qWtXMD3MNjEJXhRwrONwGATxnnvWsXcykrFH/hJdFOrPpR1G3XUEnW38hmwzSmPzNij+IhPmOOgIzjNYvxQ8QXnhHwdfalpNqbq/GI4F2FlVjn52A7AAmvCvgNrk2sfFzVru703fc6sLm4Nz5Zma3GQdm/PyKehOOSFXgYr6d8VaLDq/hy/s7+5a1tJbeRZWC53AowxgfXtz6VopW1Zk43dj490aL4r36XPiWPX79Wtykpt2mLF0YnDeUPlCZUrg856gcV9HfDvx7D408OG+uIfst9aDZfQp821x1YAc4PUDrj6V8j+I/ipfXNvpcHh67uIJNNkkVL1GKGWM4GCnfO0ZDDHJGKg+HfxM1LwJr+oa3C6ajLe2zw3FpPKY4XPVXYgYBXnAx3PrW0qlO3ItXffyMVRq83M3pbbz/rufesYSVQ8bB0boynINVLa8W41m608eWTBCsnBO7kkH24NeE/C/8AaX02+SWz8d20Hh5LWJBbzxM8yS84I2quV7HPIPtW/Z/Eew1nXrKe2n/tHazRW80Y4Ybs8gjPAz156VGhXK/uPaDa/wCzTTZbuq0alrkGnKsqn7VHNAs0IAK7xuAfBxycEHFad1cQ22nPfqRJAsfmA5xlfWpuyuRGNJp/+zVZtOGenY/yrP8AB/j3/hJdeu9Lmtoo1SBriCVGJLIDzketdlaPa6jC81nIs0abgxUjggU+ZoTppnnumfE6/wBNm0wahu2pN5E8RzllMakcHvnJz2HavS/AGur4g8M21xLOJLhQRLk8jnIz+Bxn2r5KvdcndI42u5pIY2EqoWICPhQT78AD8uK9E+CfxC07w/c39tqM6rHeKoUkEskinAGOmDuJrnmk9EdUG1q2fSrKm3cWXbjOc8YrNn1axhhu5WmBS1VWlwDkBuhHrk5HHcGvEvF3xRbQUmsba5L/AGUmzmEeCkgV2G7rweMH169DXLeIfibcw+Exqwu7fztXb+z5bfaC7RpgCTHXhlb0zv471CiurNHJu1kfTcsJOeP0r59/aA1xpvButWmnPHc28hg3BXIdFDqXbHcDC8HHUntXWeA/jFpWt6M9ld3Ev22NGjEsy4yBGAD1PO7t2zXgmu6/Hq02raLbm4mNyJIkEfUFVI5AzwSEz2xyTVx90mS5rl79l28Sy8R6rh1MtwLeAxNgbkYvzn2YJ+de567qWoweHLm1uIRNdW2oCDzM4G5jlDz/AN8gZ5yPXFfGfh7XdS8Fa7HqNkq+bb5yu4EH8R3Hr2NN8b/FTxJ4yiWG71C4jsInV0txMWzIpO2Qt1LDI68cDGK2kmYwa3Ol+LPw98Ot4hMvh/U9F8MST2zTXlhdzkrHIueYmRWHz7eE/vZHBrxe3gt4Y8y759pwBtxgepFaK3U13ZIPOmdVZuGJIVict+Zyfqa0Y/DN7d6KdWkjjtdOEvlLPK+wTSYyURerkdyOBxk1FKnyqy19SpzvvoZH2JLpgbRk2sMAeh7fnWl4Z1B7G6glS6WKZj5RilH7uV8gbWOflyOjdjjPBJFNNO8tRJbOVkTnGeo+lQXGlXYSfWoFU2aTKLhM/Mrkc8eh65reV4rUyi03oe8WXjmfXNOuElvTNDBAwjWY4IHGY2I5PIXOCAQvejQ/jHrVvpVzok98kttOjWJnlfhIQTjbk8YBwCe2PSvD9L1F4LvahXyLkFOTgDcOD7V2fh7wRfeK79re1vY7Kcwh43mjPluwOGG7sQRjp1rCfO3aJvBwSvIWLxXPpGr2dzJdzyRxuGYQylSEBOUyhBB6Zx616V4O+Lo8MeIbZ7mWeLTppy1xGGLCWNhjB6k4z168V53418EappWpwW05W8luEVkNnbYWSQA71XgAsU5wueUrqfCPgC78T6TYX2o2d48MKyW6wFQoSRTtfJ6hcqeOxJ6cmlGNS/KOVSnbm6Ci0vNVdbaztzLO/wAiqRgsQobqeOldnoPwi8SX0LTT2klsrcfKVY7cjcTtJ7V9djQNEnIh0y0aMRKDGYoQsaYHABK89eBz14rCuNPsrKCeC4a9luotzMDCyxxq33WAUbm64HXBGT0qIzi3sEoSS3Pn2f4K6vql1fNJbtb2dxMrxrbo+IgG5wCpySB64ySavw/s/wBvc2FrZar/AGs5gZiZIkxuBJI4YHaQD269a9win06O3U6faajEQgXcqSp82Pfjn1xSRapqUk4+yWGqRR5ALy3DFR9OMVpv0I2t733Hn3hb4WWXhCN5ms44GSEm4ubsAqAF+Z/m4TjOa+Y/iH4m0qfU7+w8CRNaaG0pMtxvbzL988uxPIj/ALidB1PJ49Y+MX7Qs88Go+FvDDl4C0kF7eykMG7MsQA575c/gO9fNylZvlRgcfpWkfMiXkME+9HBPK9RVW2ksLS9im1S0a8s1fMsUcvll19jggH8DXqXgv4L6n438LanrmmXUIvbS6WJNOchTcJsViQ5OMjPTvk15z4h0C80W6ubbULaW2uLZiJo5YyhUZ7g+lU3cSSWxq+KPEPgHUYba3+HGjaxo02WN3aXoWdJumHWXcSjDnjGGyBxW/8AF7W4ppNC0CxIeLQ9NhhuHBU/6QyAugK8YjAVPchieTXGxWFz4KubK8vbN4tVljivbOOZcCOMndFI69TnG4KcZGCeDg5U11Lc3M090xklnkaSVj1Z2OS34kmnBWQpu7HRTlI1kADmJt2D3A5wfwr1L4IjTNS8YtoPiGzE+ma3A0DjCndJ83lrzzg+3ciuSfT7Ky0C1Gbe5u5gbqedM5jVhtWDnuAGZuOpHOBWFaeIJPCmoaXqVo5SSzuIZckdFWZGOT24GPxq5aLUiKu9C/8AFj4bap8NvE91p11bGPTZpHk065JyrQnlR/vAEAg19e/BZNO8afD3QNZ/sqKa8t4XtZpsKv71Xw7A9fmKqx9Sa88/aq0OLVmsNSOn392YrJ1tpYXRbeIb9zmRz8xOCCFGBUP7L3jOOTwfqeiyQLH/AGddrNH5n8SSj+77FD+dZK70RcrWuz6Lm0WAFWNnbB1OQ0mwMp6ZySecHtjqauW/hqMkhJIIUCnn7x/JVrIiuLjU0f7JaSuq5PyQttK+ucf1q9b6P4glGItOkVcEhnAUDj35pNNbuxKae0bnXR+GJF8u4h1m6uNo4VztVuPfp+Vcp8Sfi5b/AA30iKWS2+23UrhIY/OZsjOCzHAAAJ9eamtZdXkmktbe9eO7tcebFnLFCPvqDwRWD46+GafEhrL/AISG8ug1tGQklm4VWVjzvRgQ3PGeOlcTWvvHu/VrQUoNa+ev4/5mb4K+Nml+NPtGnajqkvhvVJ5Qxt5ZkVZWbgrCxwduR93g/N3rM+KXjvR/DPgbXBputJr+vzbraNWmRmgz8rNhSSNo5wa4bxZ+ypq0089zpfiS0uQ5+WK+tmiKjsNylh+grkJ/gj8QNNij83S476KKNVP2CdJd20nnGQxPPcZrSM4N2TscM6FWK5pRf9fgeGtIHHynIx1rpvBPhpdc1K3k1G9g0nR0kH2zULk4iiX0PqT6Dnmmad8OPFera7/Zg0K+024kMkpN9bvBHDEuWZ2dgAFUZJ/SvcvFOreFrHw1beGNCvYDpmmWSKWiUJ9uu2YCQsMZI5JGfQ49aTk1qKMFLQ948KWGiJ4b0628G6rp9xo5DmCWJQxnYcuxbqW7n0HsK5/x7pPhaC4i1TxLBaX2paXEt25YhY2iBwomLDBUkcL944Pavkjwf4xu/Cs1utvey2p0u+Mhh3ny3bBxuTODkFlz6HrTviH40uviBC8MkkVpCt20qRWpKxCZlX922eSoCqF7DFaXb2Y/ZRVL2j72t8jjPGPiO58W+KdV1jWbpL67vbgyvKv3cHoq+gAwAPassQMsbNa5LqN6qeQw9MVizTm2meOcGKSNirBxjmuq8F3IfX9DBtxeiS/t4zCBnzN0ijbjvnNdEXFnJJM09T1qxggtrKFyzRKDKDjPmY5H4dKzfBPg3UPil4qstCjV9P0+a5VtT1G4Xy4bW3B3OSzYGSBtA7nFfdmpfBPwxcaek2gWlodQjl2XFxPMGRWHX7o5Pt2xWbafBueyu5bm3tIPEq5KwAqiRwL1+4xwPqKnnjUWsrCanTekbmL8dJ7K+8JWvh3wSdN1e1uka2vJIpmnktdoGyYBSd2ACu3jrXmP7PWmeIPhF431u58TWyR2F1Z/ZfNt2S48xgwcOEYqduMjPXn0ya+g7j4Z6xcOrXl9o9lhdzQwEloxjgbsYz06V51qfgXWmvJoDAdSlAPEb5BGfVsFuvQVrTp0p6ORzVa1enqoHq1v+0DoHzpf2t8qKQEZYlJf1+UN8v5mpI/jx4buwGmtb+FnOFOArLnIJPoAPrXg194Y1rT1Y3mlXNgqjmR4H/mRiti1vdH/ALE8qe2L3ysdhU42jHr3HsTW7wlDdJv5nKsdidpNL1R9BrZXUpspNO06S2ubWLy1uZblZmkXqVfHU5zz2qzdatLYKXFk+1RvkcMPkbuCO6n1FbEdlY+FbFnRdo+UuqOTk46jJrnPFBTVNNmt45FVp1K7u/PQD2Arxk+Zn1VOXIlBk9t4nhvRHJMqNYzfIGYZaJ+hRvp6+mKuWsVsbmSAI0Lg5AByK8Rsvh7qv9tj+wvErwWbRF5oZRuSYKMsMdnHb2zUI+LepaZPBbajpU6/ZyBHcA7iydg2O4rlq058t3G9vmfS0cPRxMuTC1NX3dvTfTyZ7ff6RLcF5LC7ZSR8yBiAT9K4nWvhxpGtKx1zw7pd+7jBZ7UK3/faYP61u+H/AIg6JrtrFdwTos2cSIGwwPrjuK6yK7jLrJGwe3l4z6GuBQi5Xpza9H+hhVdfD/u8TSvb+Zdul/yPnPUv2cfBV7cXE1nBqGj3UkPklra9MgC+ySA8/jXFXX7LEltbX0eh+KLa4E+1okvrVoSjL0+ZNw7DsK+u7xbJ3ZLyDZ6SL/Osu58NqUMtjP5iHkZP9aHXxdH4WpJff92hkqOX4jWcXC/3fqfDXiX9mjxfq2sWMDpZWyXUginvo7pZYLdOSZGAIY8DgYyTgV6p8BP2aND8GeL5dSuvEDeKtXsl3WNoLZ7SCF+hmJJcsQDgDjGSeuMez6ppVx5h86JgQDnC5B/Gq+n28EMb7/k3jDEscj8fSnTzP2krSj+P6f8ABOyeQ05U1KlU+Vr/AI3/AEOmW78F+D5Vt9RvbK2vmy74lZVZgeRgseRnq1SH4gaZqFzcWum6nYW9gLckTSblUMTjrjB79K87vfhr4euzI401Y55AS0sbFCw9MqcH8qwpfhlY2LvJbS3WEYH95iUDHbsQK9BY3BRV60pL1V1+Fzw62T5lF2oqMl5Oz/Gx6Rp+t6D4Z1NpI/Ej3UF0M3Eawh0LL0IwSV/ImtW3+KHh8SXEge7jhA3s32cELgdFHXJ9SK8Q1PQ9VMjy6fFaXIbkrHIYm/JuP1rjtRvtVsHjivbK4tppDgo6kD8+h/CvVw6wmNV6VRS9GvyPnMU8dlztWouK807ffsfUdr488Oav5LX99d5jYMEuItinjjIXII+tWmfwPrUX2uaCxLMWyFQCQ9eoHr718evrt7NdGBVeN4z868g+4+leneDbywmtv9DkBuDCxIY7iCe1dFTBqmrps5KWYSqu0oo7/WtauNUka6tPtskOVV3ELMgcjgf4DnpW5Z+HdQvdHW4e+hRzCHMJ4YMeise2R+VUYfFGp+K54baF9r7x5PkZjYZGCMg/dx1qzrtxPpay6Bp8LLk5mnkyzTt257CuN8ytFaM9eNpe9e5yOo6Jd2l8gkcWgHK+TN5hPbK7fxqKPQdpElujyE/fJU7h+PauuttNaaLffu/m7du4HDKAMDB7Vr2tylha+Tb25kjQZZj/ADPrW31iSWhtGTicH/wgVrfxSTy2ZSfdkTQjym/Fh1/Kqsl34l8EJMYJv7U0rGXhnX94gHcHv+H5V3N/rN9YtlYdiMu4BVDYz3xWFf6pfaqiIlkZJGXdgDble5/OuKrhYYp3krPutH/Xqe1hc2r0Pcl78P5Zar5dvlYn8N/EzTPEsa2t65tbpfuMxyD7Guv025ks5cZWW1l/iRtwHvXnNl4A0cX0V5q1tFDKreaUiZgWbr857/SqPiOWfw9PFeeFLkxDLebbSsTFNzn/AICR2I/GvLeCq0pc1+e21tH6dn+Hqb1sbg6yapJwvunrFPye6+49bmkaObapDIx4zUE1nZXGfOiEUndk4z9a8u8PeNNe8TK32LTJomgUNKt1GY9gPTkjnPUYzkc12V+Nefwuuq2EB/tBIy8lm4yr4JBUN1BIHBrwnQqSnOdGDa3109UvQujWUFFSmk9tP1Nb+xY4zm1m2g849aDp5RDhULd8cA1zel63qb6NbajqWk3djDOnmFHGXi/3lHI/Wnw+KYrgf6NcLKCOCrZrKpiJUoL2kHG/c9ulGrWvyTUrGnF4ejG/MeQ38JxiqF/4XE6sqquw9Y3+ZT+BqeLW5WwRnPtT5NWmIIKk++Oa8apXo8vuqzXVf5nT/tSbUrNM838WfDdLGFtX02CINEMXcIJIeI/eIHYgc8V5G2vrpGrvLpJDRI37th0I9/WvpDUdVuY7Sd4I/OkEbFI24DHHAz79K+dL+3s7TVXmaBVsryIXMKn+AMMlPwOR+FffcM5vLFqWHrttrZvdrs/6/I/OOJMo+r2xVFKKb1S0Sfdfqf/Z
 // @match        https://pokecatch-online.app/*
 // @match        https://*.pokecatch-online.app/*
@@ -281,6 +283,13 @@
     "Mont Chimn\xE9e": "\u70DF\u56F1\u5C71",
     "Site M\xE9t\xE9ore": "\u6D41\u661F\u7011\u5E03",
     "Mont M\xE9moria": "\u9001\u795E\u5C71",
+    "Sommet du Mont M\xE9moria": "\u9001\u795E\u5C71\u5C71\u9876",
+    "Tour Ma\xEEtrise": "\u7CBE\u7EC3\u4E4B\u5854",
+    "Pont P\xE9pite": "\u91D1\u7403\u5927\u6865",
+    "Square Paisible": "\u4E92\u52A8\u5E7F\u573A",
+    "Pr\xE9 de Floraville": "\u82B1\u82D1\u82B1\u7530",
+    "Phare d'Oliville": "\u6D45\u8471\u706F\u5854",
+    "Badge V\xE9g\xE9tal": "\u690D\u7269\u5FBD\u7AE0",
     "Grotte Tr\xE9fonds": "\u6D45\u6EE9\u6D1E\u7A74",
     "Pilier C\xE9leste": "\u5929\u7A7A\u4E4B\u67F1",
     "Grotte Origine": "\u89C9\u9192\u7960\u5802",
@@ -542,6 +551,10 @@
   var DEFAULT_SETTINGS = {
     theme: "auto",
     // 'auto' | 'light' | 'dark'
+    showHomeCover: true,
+    // 首次展开显示大水箭龟漫画主屏
+    onHome: true,
+    // 记忆关闭前是否停留在主屏（进入任意功能页后置 false，关闭再打开直接回上次页面）
     group: "monitor",
     // 'monitor' | 'explore' | 'combat' | 'growth'
     tab: "daily",
@@ -724,13 +737,30 @@
     }
     return String(mon.id || "");
   }
-  function isMonPairConflict(T, a, b) {
+  function speciesKeyOf(T, mon) {
+    if (!mon) return "";
+    try {
+      if (T?.Game && typeof T.Game.speciesOf === "function") return String(T.Game.speciesOf(mon));
+    } catch {
+    }
+    try {
+      if (T?.FORMS && typeof T.FORMS.baseOf === "function") return String(T.FORMS.baseOf(mon.id) || mon.id);
+    } catch {
+    }
+    return String(mon.id || "");
+  }
+  function isMonPairConflict(T, a, b, opts) {
     if (!a || !b) return false;
     if (a.uid && b.uid && String(a.uid) === String(b.uid)) return true;
     const G = T?.Game;
     if (G) {
+      const bySpecies = !!(opts && opts.uniqueBySpecies);
       try {
-        if (typeof G.beingOf === "function" && G.beingOf(a) === G.beingOf(b)) return true;
+        if (bySpecies && typeof G.speciesOf === "function") {
+          if (G.speciesOf(a) === G.speciesOf(b)) return true;
+        } else if (typeof G.beingOf === "function") {
+          if (G.beingOf(a) === G.beingOf(b)) return true;
+        }
       } catch {
       }
       try {
@@ -895,9 +925,36 @@
       if (w && w.mon) push(w.mon, "trade");
     }
     if (G.S.tradeOut && G.S.tradeOut.mon) push(G.S.tradeOut.mon, "trade");
+    if (Array.isArray(G.S.tradeIn)) {
+      for (const ti of G.S.tradeIn) push(ti?.mon || ti, "trade");
+    } else if (G.S.tradeIn && G.S.tradeIn.mon) {
+      push(G.S.tradeIn.mon, "trade");
+    }
+    for (const mk of Array.isArray(G.S.mktOut) ? G.S.mktOut : []) {
+      push(mk?.mon || mk, "trade");
+    }
+    if (typeof G.tradingMons === "function") {
+      try {
+        for (const m of G.tradingMons() || []) push(m, "trade");
+      } catch {
+      }
+    }
+    if (typeof G.ownedMons === "function") {
+      try {
+        for (const m of G.ownedMons() || []) push(m, "box");
+      } catch {
+      }
+    }
     return out;
   }
-  function assertLaunchableTeam(T, teamUids, { mode = "battle", maxLen = 6 } = {}) {
+  function assertLaunchableTeam(T, teamUids, {
+    mode = "battle",
+    maxLen = 6,
+    zoneId = null,
+    region = null,
+    checkElite = false,
+    allowMultiLegend = false
+  } = {}) {
     const G = T?.Game;
     if (!G || !G.S) return { ok: false, missing: [], reason: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
     const uids = (Array.isArray(teamUids) ? teamUids : []).slice(0, maxLen).map(String).filter(Boolean);
@@ -905,8 +962,38 @@
     const occ = getUndergroundOccupancy(T);
     const missing = [];
     const valid = [];
+    const resolvedMons = [];
     for (const u of uids) {
-      if (u.startsWith("f:")) {
+      const isLendUid = /^f[l]?:/.test(u);
+      if (isLendUid) {
+        let lendMon = null;
+        try {
+          lendMon = T?.FriendLend?.mon?.(u) || G.getMon?.(u) || null;
+        } catch {
+        }
+        if (lendMon) {
+          if (zoneId != null && typeof G.can === "function") {
+            try {
+              const why = G.can(lendMon, "zone", zoneId);
+              if (why) {
+                missing.push({ uid: u, why: "\u8DE8\u533A\u9650\u5236" });
+                continue;
+              }
+            } catch {
+            }
+          }
+          if (region != null && typeof G.can === "function") {
+            try {
+              const why = G.can(lendMon, "region", region);
+              if (why) {
+                missing.push({ uid: u, why: "\u975E\u672C\u533A\u56FE\u9274" });
+                continue;
+              }
+            } catch {
+            }
+          }
+          resolvedMons.push(lendMon);
+        }
         valid.push(u);
         continue;
       }
@@ -919,6 +1006,26 @@
         missing.push({ uid: u, why: "\u4E0D\u5728\u7535\u8111\u76D2\u5185" });
         continue;
       }
+      if (zoneId != null && typeof G.can === "function") {
+        try {
+          const why = G.can(found, "zone", zoneId);
+          if (why) {
+            missing.push({ uid: u, why: "\u8DE8\u533A\u9650\u5236" });
+            continue;
+          }
+        } catch {
+        }
+      }
+      if (region != null && typeof G.can === "function") {
+        try {
+          const why = G.can(found, "region", region);
+          if (why) {
+            missing.push({ uid: u, why: "\u975E\u672C\u533A\u56FE\u9274" });
+            continue;
+          }
+        } catch {
+        }
+      }
       if (mode === "underground" && T?.Underground && typeof T.Underground.why === "function") {
         try {
           const why = T.Underground.why(found);
@@ -929,7 +1036,29 @@
         } catch {
         }
       }
+      resolvedMons.push(found);
       valid.push(u);
+    }
+    if (!missing.length && resolvedMons.length > 1) {
+      let megaCnt = 0;
+      let legCnt = 0;
+      for (let i = 0; i < resolvedMons.length; i++) {
+        const a = resolvedMons[i];
+        if (isMegaMon(T, a)) {
+          megaCnt++;
+          if (megaCnt > 1) missing.push({ uid: String(a.uid || ""), why: "\u8D85\u8FC71\u53EAMega" });
+        }
+        if (checkElite && !allowMultiLegend && typeof G.isLegend === "function" && G.isLegend(a.id)) {
+          legCnt++;
+          if (legCnt > 1) missing.push({ uid: String(a.uid || ""), why: "\u8D85\u8FC71\u53EA\u4F20\u8BF4" });
+        }
+        for (let j = i + 1; j < resolvedMons.length; j++) {
+          if (isMonPairConflict(T, a, resolvedMons[j], { uniqueBySpecies: checkElite })) {
+            missing.push({ uid: String(resolvedMons[j].uid || ""), why: checkElite ? "\u540C\u7269\u79CD\u6216\u53CC\u9F99\u4E92\u65A5" : "\u540C\u672C\u4F53\u6216\u53CC\u9F99\u4E92\u65A5" });
+            break;
+          }
+        }
+      }
     }
     if (missing.length) {
       const reasons = Array.from(new Set(missing.map((x) => x.why))).join("/");
@@ -954,10 +1083,75 @@
   var _friendsLastRefresh = 0;
   var _pendingFromWant = /* @__PURE__ */ new Map();
   var _filledBayExpect = /* @__PURE__ */ new Map();
-  var _ugFromObserver = null;
+  var _ugSyncBusy = false;
   var _ugGuardInstalled = false;
   function isBayFromPending(bay) {
     return _pendingFromWant.has(Number(bay));
+  }
+  function isBayFloorLocked(bay, startFloor) {
+    if (_isolated) return false;
+    const T = getApi();
+    if (!T?.Underground?.send) return false;
+    const exp = _filledBayExpect.get(Number(bay));
+    return !!(exp && Number(exp.start) === Math.max(1, Number(startFloor) || 1) && Date.now() - exp.at < 30 * 60 * 1e3);
+  }
+  function isPcUgFromCorrupted() {
+    try {
+      if (typeof localStorage === "undefined") return false;
+      const raw = localStorage.getItem("pc-ug-from");
+      if (raw == null || raw === "") return false;
+      const parsed = JSON.parse(raw);
+      return !(parsed && typeof parsed === "object" && !Array.isArray(parsed));
+    } catch {
+      return true;
+    }
+  }
+  function sanitizePcUgFromStorage() {
+    try {
+      if (typeof localStorage === "undefined") return { healed: false, prev: null };
+      const raw = localStorage.getItem("pc-ug-from");
+      if (raw == null || raw === "") return { healed: false, prev: null };
+      let parsed;
+      try {
+        parsed = JSON.parse(raw);
+      } catch {
+        localStorage.setItem("pc-ug-from", "{}");
+        return { healed: true, prev: raw, next: {} };
+      }
+      if (typeof parsed === "string") {
+        try {
+          const inner = JSON.parse(parsed);
+          if (inner && typeof inner === "object" && !Array.isArray(inner)) {
+            const clean = {};
+            for (const [k, v] of Object.entries(inner)) {
+              const nv = Math.floor(Number(v));
+              if (Number.isFinite(nv) && nv >= 1) clean[String(k)] = nv;
+            }
+            localStorage.setItem("pc-ug-from", JSON.stringify(clean));
+            return { healed: true, prev: raw, next: clean };
+          }
+        } catch {
+        }
+        localStorage.setItem("pc-ug-from", "{}");
+        return { healed: true, prev: raw, next: {} };
+      }
+      if (Array.isArray(parsed)) {
+        const clean = {};
+        parsed.forEach((v, idx) => {
+          const nv = Math.floor(Number(v));
+          if (Number.isFinite(nv) && nv >= 1) clean[String(idx)] = nv;
+        });
+        localStorage.setItem("pc-ug-from", JSON.stringify(clean));
+        return { healed: true, prev: raw, next: clean };
+      }
+      if (!parsed || typeof parsed !== "object") {
+        localStorage.setItem("pc-ug-from", "{}");
+        return { healed: true, prev: raw, next: {} };
+      }
+      return { healed: false, prev: raw };
+    } catch {
+      return { healed: false, prev: null };
+    }
   }
   function readSavedUgFrom(bayIdx) {
     try {
@@ -973,29 +1167,43 @@
     return 1;
   }
   function setNativeSelectValue(sel, valStr) {
+    if (!sel) return;
     const pw = getPageWindow();
     try {
       const proto = pw?.HTMLSelectElement?.prototype || HTMLSelectElement.prototype;
       const desc = Object.getOwnPropertyDescriptor(proto, "value");
       if (desc && typeof desc.set === "function") {
         desc.set.call(sel, valStr);
-        return;
       }
     } catch {
     }
-    sel.value = valStr;
-  }
-  function dispatchNativeChange(sel) {
-    const pw = getPageWindow();
-    try {
-      const EvCtor = pw && typeof pw.Event === "function" ? pw.Event : Event;
-      sel.dispatchEvent(new EvCtor("change", { bubbles: true, cancelable: true }));
-      return;
-    } catch {
+    if (String(sel.value) !== String(valStr)) {
+      try {
+        sel.value = valStr;
+      } catch {
+      }
     }
-    try {
-      sel.dispatchEvent(new Event("change", { bubbles: true, cancelable: true }));
-    } catch {
+  }
+  function dispatchNativeChange(sel, bayIdx, want) {
+    if (!sel) return;
+    const tries = [
+      () => new Event("change", { bubbles: true, cancelable: true, composed: true }),
+      () => {
+        const dv = sel.ownerDocument && sel.ownerDocument.defaultView;
+        return dv && typeof dv.Event === "function" ? new dv.Event("change", { bubbles: true, cancelable: true, composed: true }) : null;
+      },
+      () => {
+        const pw = getPageWindow();
+        return pw && typeof pw.Event === "function" ? new pw.Event("change", { bubbles: true, cancelable: true, composed: true }) : null;
+      }
+    ];
+    for (const mk of tries) {
+      try {
+        const ev = mk();
+        if (ev) sel.dispatchEvent(ev);
+      } catch {
+      }
+      if (bayIdx != null && want != null && readSavedUgFrom(bayIdx) === Number(want)) return;
     }
   }
   function applyNativeSelectFloor(sel, bayIdx, startFloor) {
@@ -1004,19 +1212,52 @@
     const wantStr = String(want);
     const hasOpt = Array.from(sel.options || []).some((o) => Number(o.value) === want);
     if (!hasOpt && sel.options && sel.options.length) return false;
-    const savedBefore = readSavedUgFrom(bayIdx);
-    if (String(sel.value) === wantStr && savedBefore !== want) {
-      const fallbackOpt = Array.from(sel.options || []).find((o) => Number(o.value) !== want);
-      if (fallbackOpt) {
-        setNativeSelectValue(sel, String(fallbackOpt.value));
-        dispatchNativeChange(sel);
-      }
-    }
     if (String(sel.value) !== wantStr || readSavedUgFrom(bayIdx) !== want) {
       setNativeSelectValue(sel, wantStr);
-      dispatchNativeChange(sel);
+      dispatchNativeChange(sel, bayIdx, want);
     }
     return String(sel.value) === wantStr && readSavedUgFrom(bayIdx) === want;
+  }
+  async function syncBayFromViaPicker(bayIdx, startFloor) {
+    const want = Math.max(1, Number(startFloor) || 1);
+    if (readSavedUgFrom(bayIdx) === want) return true;
+    if (typeof document === "undefined") return false;
+    try {
+      const slotBtn = document.querySelector(
+        `#ug-root ${OFFICIAL_DOM.ugSlotBtn(bayIdx)}, #ug-root [data-ug-slot="${bayIdx}.0"], #ug-root [data-ug-slot^="${bayIdx}."]`
+      );
+      if (!slotBtn) return false;
+      slotBtn.click();
+      const modal = await domWaitFor(() => document.querySelector(OFFICIAL_DOM.evtPickOpen), 1e3);
+      if (!modal) return false;
+      await domSleep(50);
+      const evtGo = modal.querySelector("#evt-go");
+      const modalSel = modal.querySelector("#evt-go select[data-ug-from], select[data-ug-from]");
+      if (modalSel) {
+        const wantStr = String(want);
+        const hasOpt = Array.from(modalSel.options || []).some((o) => Number(o.value) === want);
+        if (hasOpt || !modalSel.options?.length) {
+          setNativeSelectValue(modalSel, wantStr);
+          dispatchNativeChange(modalSel, bayIdx, want);
+          if (readSavedUgFrom(bayIdx) !== want && evtGo && typeof evtGo.onchange === "function") {
+            try {
+              evtGo.onchange({ target: modalSel, currentTarget: evtGo });
+            } catch {
+            }
+          }
+        }
+      }
+      await domSleep(40);
+      await domCloseEventPicker();
+      await domSleep(80);
+      return readSavedUgFrom(bayIdx) === want;
+    } catch {
+      try {
+        await domCloseEventPicker();
+      } catch {
+      }
+      return readSavedUgFrom(bayIdx) === want;
+    }
   }
   function showGuardNotice(msg, isError = false) {
     try {
@@ -1036,6 +1277,80 @@
         el.style.display = "none";
       }, isError ? 5200 : 2800);
     } catch {
+    }
+  }
+  async function launchUndergroundBayDirect(bayIdx, wantFloor, goBtn) {
+    const T = getApi();
+    const G = T?.Game, U = T?.Underground;
+    if (_isolated || !G?.S || typeof U?.send !== "function") return { ok: false, reason: "no-api" };
+    const teamRef = typeof G.eventTeam === "function" ? G.eventTeam("under:" + bayIdx) : G.S.eventTeams?.["under:" + bayIdx];
+    const uids = Array.isArray(teamRef) ? teamRef.slice() : [];
+    const needTeam = Number(T.CONFIG?.UNDERGROUND?.TEAM) || 3;
+    if (uids.length !== needTeam) return { ok: false, reason: "team-incomplete" };
+    const roadList = Array.isArray(G.S.road) ? G.S.road : [];
+    const onRoad = uids.filter((u) => roadList.includes(u)).map((u) => typeof G.getMon === "function" ? G.getMon(u) : null).filter((m) => m && !m.lent);
+    if (onRoad.length && typeof T.UI?.confirm === "function") {
+      const names = onRoad.map((m) => `<b>${monName(T, m.id)}</b>`).join("\u3001");
+      const ok = await T.UI.confirm(`${names} \u6B63\u5728\u4E3B\u7EBF\u6218\u6597\u4E2D\uFF1A\u6D3E\u51FA\u6316\u77FF\u540E\u5C06\u6682\u65F6\u79BB\u5F00\u961F\u4F0D\uFF0C\u8FD4\u56DE\u540E\u56DE\u5230 PC \u76D2\u3002\u786E\u8BA4\u4ECD\u8981\u6D3E\u51FA\u5417\uFF1F`, "\u4ECD\u7136\u6D3E\u51FA", "primary");
+      if (!ok) return { ok: false, cancelled: true };
+    }
+    const prevTxt = goBtn ? goBtn.textContent : "";
+    if (goBtn) {
+      goBtn.disabled = true;
+      goBtn.textContent = "\u51C6\u5907\u4E2D\u2026";
+    }
+    try {
+      const res = await U.send(uids, bayIdx, wantFloor);
+      if (res && res.error) {
+        if (typeof T.UI?.toast === "function") T.UI.toast(res.error);
+        else showGuardNotice(res.error, true);
+        if (goBtn) {
+          goBtn.disabled = false;
+          goBtn.textContent = prevTxt || "\u51FA\u53D1";
+        }
+        try {
+          T.App?.refresh?.();
+        } catch {
+        }
+        return { ok: false, error: res.error };
+      }
+      if (Array.isArray(teamRef)) teamRef.length = 0;
+      else if (G.S.eventTeams) G.S.eventTeams["under:" + bayIdx] = [];
+      try {
+        let cur = null;
+        try {
+          cur = JSON.parse(localStorage.getItem("pc-ug-from") || "{}");
+        } catch {
+          cur = null;
+        }
+        const clean = cur && typeof cur === "object" && !Array.isArray(cur) ? cur : {};
+        clean[String(bayIdx)] = wantFloor;
+        localStorage.setItem("pc-ug-from", JSON.stringify(clean));
+      } catch {
+      }
+      _pendingFromWant.delete(bayIdx);
+      _filledBayExpect.delete(bayIdx);
+      try {
+        if (typeof G.save === "function") G.save();
+      } catch {
+      }
+      try {
+        if (typeof T.App?.refreshHeader === "function") T.App.refreshHeader();
+      } catch {
+      }
+      try {
+        if (typeof T.App?.refresh === "function") T.App.refresh();
+      } catch {
+      }
+      showGuardNotice(`\u2713 \u5DF2\u7CBE\u51C6\u6309 ${wantFloor}F \u53D1\u8F66\uFF08\u69FD${bayIdx + 1}\uFF09\uFF01`, false);
+      return { ok: true };
+    } catch (err) {
+      if (goBtn) {
+        goBtn.disabled = false;
+        goBtn.textContent = prevTxt || "\u51FA\u53D1";
+      }
+      showGuardNotice(err?.message || "\u53D1\u8F66\u5931\u8D25\uFF0C\u8BF7\u91CD\u8BD5", true);
+      return { ok: false, error: err?.message };
     }
   }
   function installUgLaunchGuard() {
@@ -1078,8 +1393,8 @@
         const expFresh = exp && Date.now() - exp.at < 30 * 60 * 1e3 ? exp.start : 0;
         const domVal = sel ? Number(sel.value) || 1 : 1;
         const savedVal = readSavedUgFrom(bayIdx);
-        const wantFloor = Math.max(domVal, expFresh || 1);
-        if (wantFloor > 1 && savedVal !== wantFloor) {
+        const wantFloor = domVal !== savedVal && (domVal > 1 || expFresh <= 1) ? domVal : expFresh > 0 ? expFresh : domVal;
+        if (savedVal !== wantFloor) {
           e.preventDefault();
           e.stopImmediatePropagation();
           e.stopPropagation();
@@ -1095,17 +1410,58 @@
               try {
                 const liveBtn = cardGo ? document.querySelector(`#ug-root [data-ug-go="${bayIdx}"]`) : document.querySelector("#evt-pick.open #evt-go .mp-go");
                 if (liveBtn && !liveBtn.disabled) {
-                  const pw = getPageWindow();
-                  const MouseCtor = pw && typeof pw.MouseEvent === "function" ? pw.MouseEvent : MouseEvent;
-                  const ev = new MouseCtor("click", { bubbles: true, cancelable: true });
+                  const ev = new MouseEvent("click", { bubbles: true, cancelable: true });
                   ev.__pdUgGuardBypass = true;
                   liveBtn.dispatchEvent(ev);
                 }
               } catch {
               }
             }, 60);
+          } else if (cardGo) {
+            const wasCorrupted = isPcUgFromCorrupted();
+            if (wasCorrupted) sanitizePcUgFromStorage();
+            if (wasCorrupted && !_isolated && typeof getApi()?.Underground?.send === "function") {
+              const liveBtn = document.querySelector(`#ug-root [data-ug-go="${bayIdx}"]`);
+              launchUndergroundBayDirect(bayIdx, wantFloor, liveBtn).catch(() => {
+              });
+              return;
+            }
+            if (wasCorrupted && _isolated) {
+              showGuardNotice("\u26A0 \u68C0\u6D4B\u5230\u65E7\u8D77\u8DF3\u5C42\u7F13\u5B58\u635F\u574F\u5DF2\u81EA\u52A8\u4FEE\u590D\uFF0C\u8BF7\u5237\u65B0\u4E00\u6B21\u9875\u9762\u5373\u53EF\u6062\u590D\u300C\u5956\u52B1 \xD7\u300D\u5E76\u6309\u76EE\u6807\u5C42\u51FA\u53D1\uFF01", true);
+              return;
+            }
+            showGuardNotice(`\u23F3 \u6B63\u5728\u6821\u51C6\u69FD${bayIdx + 1}\u81F3 ${wantFloor}F \u5E76\u5B89\u5168\u53D1\u8F66\u2026`, false);
+            syncBayFromViaPicker(bayIdx, wantFloor).then(async (ok2) => {
+              if (ok2 && readSavedUgFrom(bayIdx) === wantFloor) {
+                _pendingFromWant.delete(bayIdx);
+                showGuardNotice(`\u2713 \u5DF2\u81EA\u52A8\u6821\u51C6\u69FD${bayIdx + 1}\u8D77\u8DF3\u5C42\u81F3 ${wantFloor}F \u5E76\u5B89\u5168\u51FA\u53D1`, false);
+                setTimeout(() => {
+                  try {
+                    const liveBtn = document.querySelector(`#ug-root [data-ug-go="${bayIdx}"]`);
+                    if (liveBtn && !liveBtn.disabled) {
+                      const ev = new MouseEvent("click", { bubbles: true, cancelable: true });
+                      ev.__pdUgGuardBypass = true;
+                      liveBtn.dispatchEvent(ev);
+                    }
+                  } catch {
+                  }
+                }, 80);
+              } else if (!_isolated && typeof getApi()?.Underground?.send === "function") {
+                const liveBtn = document.querySelector(`#ug-root [data-ug-go="${bayIdx}"]`);
+                await launchUndergroundBayDirect(bayIdx, wantFloor, liveBtn);
+              } else {
+                showGuardNotice(`\u26A0 \u5DF2\u62E6\u622A 1F \u8BEF\u53D1\uFF01\u69FD${bayIdx + 1}\u76EE\u6807 ${wantFloor}F \u672A\u843D\u76D8\uFF0C\u8BF7\u624B\u52A8\u5148\u5207\u522B\u7684\u5C42\u518D\u5207\u56DE ${wantFloor}F \u540E\u51FA\u53D1`, true);
+              }
+            }).catch(() => {
+            });
+          } else if (!_isolated && typeof getApi()?.Underground?.send === "function") {
+            launchUndergroundBayDirect(bayIdx, wantFloor, goBtn).then((r) => {
+              if (r?.ok) domCloseEventPicker().catch(() => {
+              });
+            }).catch(() => {
+            });
           } else {
-            showGuardNotice(`\u26A0 \u5DF2\u62E6\u622A 1F \u8BEF\u53D1\uFF01\u69FD${bayIdx + 1}\u76EE\u6807 ${wantFloor}F \u5C1A\u672A\u540C\u6B65\u5230\u6E38\u620F\u5185\u5B58\uFF0C\u8BF7\u624B\u52A8\u70B9\u4E00\u4E0B\u8D77\u8DF3\u5C42\u4E0B\u62C9\u6846\u540E\u518D\u70B9\u51FA\u53D1`, true);
+            showGuardNotice(`\u26A0 \u5DF2\u62E6\u622A 1F \u8BEF\u53D1\uFF01\u69FD${bayIdx + 1}\u76EE\u6807 ${wantFloor}F \u5C1A\u672A\u540C\u6B65\u5230\u6E38\u620F\u5185\u5B58\uFF0C\u8BF7\u5148\u5207\u522B\u7684\u5C42\u518D\u5207\u56DE ${wantFloor}F \u540E\u51FA\u53D1`, true);
           }
         }
       } catch {
@@ -1122,58 +1478,73 @@
     }
     return typeof window !== "undefined" ? window : globalThis;
   }
+  var _localFreezeHooked = false;
+  var _saveWaitTimer = null;
+  function watchSaveReady(api) {
+    if (!api) return;
+    if (api.Game?.S) {
+      emitEvent("save-ready", { api });
+      return;
+    }
+    if (_saveWaitTimer) clearInterval(_saveWaitTimer);
+    let tries = 0;
+    _saveWaitTimer = setInterval(() => {
+      tries++;
+      if (api.Game?.S) {
+        clearInterval(_saveWaitTimer);
+        _saveWaitTimer = null;
+        emitEvent("save-ready", { api });
+        return;
+      }
+      if (tries >= 60) {
+        clearInterval(_saveWaitTimer);
+        _saveWaitTimer = null;
+      }
+    }, 250);
+  }
   function installEarlyCapture() {
+    sanitizePcUgFromStorage();
     const pw = getPageWindow();
     try {
       if (isValidApi(pw.__pcAPI)) {
         _api = pw.__pcAPI;
+        watchSaveReady(_api);
         return true;
       }
     } catch {
     }
+    if (_localFreezeHooked) return true;
     try {
       const origFreeze = pw.Object && pw.Object.freeze;
-      if (typeof origFreeze !== "function" || origFreeze.__pd3Hooked) return false;
-      const hookFn = function pd3FreezeHook(obj) {
-        const res = origFreeze.call(pw.Object, obj);
+      if (typeof origFreeze !== "function") return false;
+      _localFreezeHooked = true;
+      const onFrozen = (cand) => {
         try {
-          const cand = res || obj;
           if (isValidApi(cand) && (!_api || _isolated)) {
             _api = cand;
             _isolated = false;
             emitEvent("api-ready", { api: _api, isolated: false });
+            watchSaveReady(_api);
           }
         } catch {
         }
+      };
+      const hookFn = function pd33FreezeHook(obj) {
+        const res = origFreeze.call(pw.Object, obj);
+        onFrozen(res || obj);
         return res;
       };
       if (typeof exportFunction === "function") {
         const exported = exportFunction(hookFn, pw);
-        try {
-          exported.__pd3Hooked = true;
-        } catch {
-        }
         pw.Object.freeze = exported;
       } else {
         const proxy = new Proxy(origFreeze, {
           apply(target, thisArg, argArray) {
             const res = Reflect.apply(target, thisArg, argArray);
-            try {
-              const cand = res || argArray[0];
-              if (isValidApi(cand) && (!_api || _isolated)) {
-                _api = cand;
-                _isolated = false;
-                emitEvent("api-ready", { api: _api, isolated: false });
-              }
-            } catch {
-            }
+            onFrozen(res || argArray[0]);
             return res;
           }
         });
-        try {
-          proxy.__pd3Hooked = true;
-        } catch {
-        }
         pw.Object.freeze = proxy;
       }
       return true;
@@ -1198,7 +1569,7 @@
     out = out.replace(/,[A-Za-z_$][\w$]*\(\)\.catch\([A-Za-z_$][\w$]*\)\}\(\)\}\)\(\);?\s*$/, "}()}());");
     return out;
   }
-  function buildIsoGlobals(storeMap, zhPackObj) {
+  function buildIsoGlobals(storeMap, zhPackObj, zhUiObj) {
     const mkCtx2d = () => ({
       fillStyle: "",
       strokeStyle: "",
@@ -1408,6 +1779,7 @@
       } },
       LANG_PICK: { pref: "zh-Hans", lang: "zh-Hans" },
       I18N_DATA: zhPackObj || {},
+      I18N: zhUiObj || {},
       __PCT__: null,
       Date,
       Math,
@@ -1516,19 +1888,23 @@
         ]);
         if (!appSrc) return null;
         let zhPackObj = {};
+        let zhUiObj = {};
         if (zhSrc) {
           try {
-            const box = { window: null, self: null, I18N_DATA: {} };
+            const box = { window: null, self: null, I18N_DATA: {}, I18N: {} };
             box.window = box.self = box;
-            new Function("window", "self", "I18N_DATA", zhSrc)(box, box, box.I18N_DATA);
+            new Function("window", "self", "I18N_DATA", "I18N", zhSrc)(box, box, box.I18N_DATA, box.I18N);
             zhPackObj = box.I18N_DATA || {};
+            zhUiObj = box.I18N || {};
             const zhEntry = zhPackObj["zh-Hans"] || zhPackObj.zh || Object.values(zhPackObj)[0];
             if (zhEntry) mergeRuntimeZhPack(zhEntry);
+            const zhUiEntry = zhUiObj["zh-Hans"] || zhUiObj.zh || Object.values(zhUiObj)[0];
+            if (zhUiEntry) mergeRuntimeZhPack({ ui: zhUiEntry });
           } catch {
           }
         }
         const transformed = transformGameSource(appSrc);
-        const sampleEnv = buildIsoGlobals(/* @__PURE__ */ new Map(), zhPackObj);
+        const sampleEnv = buildIsoGlobals(/* @__PURE__ */ new Map(), zhPackObj, zhUiObj);
         const argKeys = Object.keys(sampleEnv.fake);
         const compiled = new Function(...argKeys, transformed + '\nreturn typeof __PCT__!=="undefined"?__PCT__:null;');
         const syncFriendsIntoT = (T2, map) => {
@@ -1543,11 +1919,12 @@
           }
         };
         const createIsoSession = (saveStr) => {
+          sanitizePcUgFromStorage();
           const map = /* @__PURE__ */ new Map();
           try {
             for (let i = 0; i < localStorage.length; i++) {
               const lk = localStorage.key(i);
-              if (lk && /^(?:gachamon-|pokecatch[-.]|sb-)/.test(lk)) {
+              if (lk && /^(?:gachamon-|pokecatch[-.]|sb-|pc-ug-from$)/.test(lk)) {
                 const lv = localStorage.getItem(lk);
                 if (lv != null) map.set(lk, lv);
               }
@@ -1556,7 +1933,7 @@
           }
           if (saveStr) map.set("gachamon-save-v1", saveStr);
           else if (!map.has("gachamon-save-v1")) map.set("gachamon-save-v1", "{}");
-          const env = buildIsoGlobals(map, zhPackObj);
+          const env = buildIsoGlobals(map, zhPackObj, zhUiObj);
           const resT = compiled(...argKeys.map((k) => env.fake[k]));
           const T2 = resT || env.fake.__PCT__;
           if (!isValidApi(T2)) return null;
@@ -1581,6 +1958,8 @@
           } catch {
           }
           emitEvent("api-ready", { api: _api, isolated: true });
+          hydrateDailyCloudMeta(_api).catch(() => {
+          });
         }
         return _api;
       } catch {
@@ -1598,6 +1977,13 @@
       if (isValidApi(pw.__pcAPI)) {
         _api = pw.__pcAPI;
         _isolated = false;
+        try {
+          const uiZh = pw.I18N?.["zh-Hans"] || pw.I18N?.zh;
+          if (uiZh) mergeRuntimeZhPack({ ui: uiZh });
+          const dataZh = pw.I18N_DATA?.["zh-Hans"] || pw.I18N_DATA?.zh;
+          if (dataZh) mergeRuntimeZhPack(dataZh);
+        } catch {
+        }
         return _api;
       }
     } catch {
@@ -1630,6 +2016,7 @@
         _isoSession.storeMap.set("gachamon-save-v1", raw);
         if (rawFr) _isoSession.storeMap.set("pokecatch-cloud-friends", rawFr);
         try {
+          sanitizePcUgFromStorage();
           const rawFrom = localStorage.getItem("pc-ug-from");
           if (rawFrom != null) _isoSession.storeMap.set("pc-ug-from", rawFrom);
         } catch {
@@ -1676,6 +2063,124 @@
     } catch {
     }
     return Date.now();
+  }
+  function readCachedDayFile(T) {
+    const now = getClockNow(T);
+    let todayStr = "";
+    try {
+      todayStr = T?.DayFile?.dayOf && T.DayFile.dayOf(now) || T?.CandyRun?.dayKey && T.CandyRun.dayKey() || T?.Underground?.dayKey && T.Underground.dayKey() || "";
+    } catch {
+    }
+    const check = (df) => {
+      if (!df || typeof df !== "object") return null;
+      if (todayStr && df.day && String(df.day) !== String(todayStr)) return null;
+      return df;
+    };
+    try {
+      const live = check(T?.DayFile?.file);
+      if (live) return live;
+    } catch {
+    }
+    try {
+      if (typeof localStorage !== "undefined") {
+        const raw = localStorage.getItem("pokecatch.dayfile");
+        if (raw) {
+          const parsed = check(JSON.parse(raw));
+          if (parsed) return parsed;
+        }
+      }
+    } catch {
+    }
+    return null;
+  }
+  function resolveCandyToday(T) {
+    const CR = T?.CandyRun;
+    try {
+      const cur = typeof CR?.today === "function" ? CR.today() : null;
+      if (cur && cur.type) return cur;
+    } catch {
+    }
+    const df = readCachedDayFile(T);
+    const c = df?.candy;
+    if (c && c.type) {
+      const validTypes = Array.isArray(CR?.TYPES) ? CR.TYPES : null;
+      if (!validTypes || validTypes.includes(c.type)) {
+        return { day: String(c.day || df.day || ""), type: String(c.type), ...Number(c.reset) > 0 ? { reset: Number(c.reset) } : {} };
+      }
+    }
+    return null;
+  }
+  function resolveBlocToday(T) {
+    const BB = T?.BlocBoss;
+    try {
+      const cur = typeof BB?.today === "function" ? BB.today() : null;
+      if (cur && (cur.boss || cur.id)) return cur;
+    } catch {
+    }
+    const df = readCachedDayFile(T);
+    const b = df?.bloc;
+    if (b && (b.boss || b.id)) {
+      return { day: String(b.day || df.day || ""), boss: Number(b.boss || b.id), taste: b.taste || "atk" };
+    }
+    return null;
+  }
+  function resolveMegaRaidBoss(T) {
+    const MR = T?.MegaRaid;
+    try {
+      const b = typeof MR?.boss === "function" ? Number(MR.boss()) : 0;
+      if (b > 0) return b;
+    } catch {
+    }
+    const df = readCachedDayFile(T);
+    const m = df?.mega;
+    if (m && Number(m.boss) > 0) {
+      let wk = "";
+      try {
+        wk = typeof MR?.weekKey === "function" ? String(MR.weekKey()) : "";
+      } catch {
+      }
+      if (!wk || !m.week || String(m.week) === wk) return Number(m.boss);
+    }
+    return 0;
+  }
+  var _dailyMetaPromise = null;
+  var _dailyMetaAt = 0;
+  async function hydrateDailyCloudMeta(T, { force = false, timeoutMs = 2500 } = {}) {
+    if (!T) return false;
+    const hasCandy = !!resolveCandyToday(T);
+    const hasBloc = !!resolveBlocToday(T);
+    const hasMega = !!(resolveMegaRaidBoss(T) || T.MegaRaid?.closed?.());
+    if (!force && hasCandy && hasBloc && hasMega) return true;
+    const now = Date.now();
+    if (_dailyMetaPromise) return _dailyMetaPromise;
+    if (!force && now - _dailyMetaAt < 12e3) return false;
+    _dailyMetaAt = now;
+    _dailyMetaPromise = (async () => {
+      try {
+        const beforeSig = `${resolveCandyToday(T)?.type || ""}|${resolveBlocToday(T)?.boss || ""}|${resolveMegaRaidBoss(T) || 0}`;
+        if (_isolated && T.Clock && !T.Clock.sure && typeof T.Clock.retry === "function") {
+          try {
+            await Promise.race([Promise.resolve(T.Clock.retry()), new Promise((r) => setTimeout(r, 400))]);
+          } catch {
+          }
+        }
+        const tasks = [];
+        if (typeof T.CandyRun?.loadDay === "function" && !T.CandyRun?.today?.()) tasks.push(Promise.resolve(T.CandyRun.loadDay()).catch(() => null));
+        if (typeof T.BlocBoss?.loadDay === "function" && !T.BlocBoss?.today?.()) tasks.push(Promise.resolve(T.BlocBoss.loadDay()).catch(() => null));
+        if (typeof T.MegaRaid?.loadWeek === "function" && !T.MegaRaid?.week?.()) tasks.push(Promise.resolve(T.MegaRaid.loadWeek()).catch(() => null));
+        if (tasks.length) {
+          await Promise.race([Promise.allSettled(tasks), new Promise((r) => setTimeout(r, timeoutMs))]);
+        }
+        const afterSig = `${resolveCandyToday(T)?.type || ""}|${resolveBlocToday(T)?.boss || ""}|${resolveMegaRaidBoss(T) || 0}`;
+        if (afterSig !== beforeSig) emitEvent("daily-meta-ready", { at: Date.now() });
+        return !!(resolveCandyToday(T) || resolveBlocToday(T) || resolveMegaRaidBoss(T));
+      } catch {
+        return false;
+      } finally {
+        _dailyMetaPromise = null;
+      }
+    })();
+    return _dailyMetaPromise;
   }
   function isUnderSlotDone(T, sl) {
     if (!sl) return true;
@@ -1762,7 +2267,7 @@
     }
     return { fpLv, pts, lootMult, lootBonusPct: Math.round((lootMult - 1) * 100) };
   }
-  function getFriendLends(T, { region = null, mode = null, includeLocked = false } = {}) {
+  function getFriendLends(T, { region = null, zoneId = null, mode = null, includeLocked = false } = {}) {
     const out = [];
     const seenUid = /* @__PURE__ */ new Set();
     const FL = T && T.FriendLend;
@@ -1775,6 +2280,7 @@
         try {
           if (typeof FL.lock === "function" && FL.lock(m)) return;
           if (effRegion && typeof FL.hereLock === "function" && FL.hereLock(effRegion)) return;
+          if (zoneId != null && T.Game && typeof T.Game.can === "function" && T.Game.can(m, "zone", zoneId)) return;
           if (effRegion && T.Game && typeof T.Game.can === "function" && (mode === "league" || mode === "underground") && T.Game.can(m, "region", effRegion)) return;
           if (mode === "underground" && T.Underground && typeof T.Underground.why === "function" && T.Underground.why(m)) return;
         } catch {
@@ -2021,11 +2527,16 @@
         push(cn.replace(/^超级|^原始/, "").replace(/（.*?）|\(.*?\)|[XY]$/g, "").trim());
       }
       const d = T?.Game?.DEX?.[m.id];
+      if (d?.num != null) push(String(d.num));
+      else if (Number(m.id) > 0 && Number(m.id) < 1e4) push(String(m.id));
       if (d?.name) push(d.name);
       const base = T?.FORMS?.baseOf?.(m.id);
       if (base) {
         push(monName(T, base));
-        if (T?.Game?.DEX?.[base]?.name) push(T.Game.DEX[base].name);
+        const bd = T?.Game?.DEX?.[base];
+        if (bd?.num != null) push(String(bd.num));
+        else if (Number(base) > 0 && Number(base) < 1e4) push(String(base));
+        if (bd?.name) push(bd.name);
       }
     } catch {
     }
@@ -2077,66 +2588,93 @@
       const safe = domEscAttr(uid);
       return modal.querySelector(`#evt-pc .pc-cell:not(.evt-lock):not(.ug-out):not(.muted)[data-uid="${safe}"], #evt-lend .pc-cell:not(.evt-lock):not(.ug-out):not(.muted)[data-uid="${safe}"]`);
     };
-    let picked = 0;
-    for (const uid of want) {
-      if (teamUidsNow().includes(uid)) {
-        picked++;
-        continue;
+    const findScrollHost = (isLend) => {
+      const grid = modal.querySelector(isLend ? "#evt-lend" : "#evt-pc");
+      let sc = grid;
+      while (sc && !(sc.scrollHeight > sc.clientHeight + 8 && /(auto|scroll)/.test(getComputedStyle(sc).overflowY))) {
+        sc = sc.parentElement;
       }
-      const isLend = /^f[l]?:/.test(uid);
-      const wantTab = isLend ? "lend" : "pc";
-      const tabBtn = modal.querySelector(`#evt-seg [data-tab="${wantTab}"]`);
-      if (tabBtn && !tabBtn.classList.contains("on")) {
-        tabBtn.click();
-        await domSleep(140);
+      return sc && sc.scrollHeight > sc.clientHeight + 8 ? sc : null;
+    };
+    const scrollScanPool = async (uid, isLend, maxSteps = 28) => {
+      const sc = findScrollHost(isLend);
+      if (!sc) return findPoolCell(uid);
+      const step = Math.max(160, Math.floor(sc.clientHeight * 0.7));
+      let steps = 0;
+      for (let y = 0; y <= sc.scrollHeight && steps < maxSteps; y += step, steps++) {
+        sc.scrollTop = y;
+        await domSleep(55);
+        const hit = findPoolCell(uid);
+        if (hit) return hit;
       }
-      let cell = findPoolCell(uid);
-      if (!cell && searchInp) {
-        const names = domMonSearchNames(T, uid);
-        for (const nm of names) {
-          domSetInputVal(searchInp, nm);
-          cell = await domWaitFor(() => findPoolCell(uid), 700);
-          if (cell) break;
+      return findPoolCell(uid);
+    };
+    const tryPickList = async (uidsToPick) => {
+      for (const uid of uidsToPick) {
+        if (teamUidsNow().includes(uid)) continue;
+        const isLend = /^f[l]?:/.test(uid);
+        const wantTab = isLend ? "lend" : "pc";
+        const tabBtn = modal.querySelector(`#evt-seg [data-tab="${wantTab}"]`);
+        if (tabBtn && !tabBtn.classList.contains("on")) {
+          tabBtn.click();
+          await domSleep(140);
         }
-      }
-      if (!cell) {
+        let cell = findPoolCell(uid);
+        if (!cell && searchInp) {
+          const names = domMonSearchNames(T, uid);
+          for (const nm of names) {
+            domSetInputVal(searchInp, nm);
+            cell = await domWaitFor(() => findPoolCell(uid), 360);
+            if (!cell) cell = await scrollScanPool(uid, isLend, 14);
+            if (cell) break;
+          }
+        }
+        if (!cell) {
+          if (searchInp && searchInp.value) {
+            domSetInputVal(searchInp, "");
+            await domSleep(80);
+          }
+          cell = await scrollScanPool(uid, isLend, 60);
+        }
+        if (cell) {
+          domTap(cell);
+          const added = await domWaitFor(() => teamUidsNow().includes(uid), 380);
+          if (!added) {
+            try {
+              cell.click();
+            } catch {
+            }
+            await domSleep(60);
+          }
+        }
         if (searchInp && searchInp.value) {
           domSetInputVal(searchInp, "");
-          await domSleep(70);
-        }
-        const grid = modal.querySelector(isLend ? "#evt-lend" : "#evt-pc");
-        let sc = grid;
-        while (sc && !(sc.scrollHeight > sc.clientHeight + 8 && /(auto|scroll)/.test(getComputedStyle(sc).overflowY))) {
-          sc = sc.parentElement;
-        }
-        if (sc && sc.scrollHeight > sc.clientHeight + 8) {
-          const step = Math.max(180, Math.floor(sc.clientHeight * 0.75));
-          for (let y = 0; y <= sc.scrollHeight && !cell; y += step) {
-            sc.scrollTop = y;
-            await domSleep(45);
-            cell = findPoolCell(uid);
-          }
+          await domSleep(55);
         }
       }
-      if (cell) {
-        domTap(cell);
-        const added = await domWaitFor(() => teamUidsNow().includes(uid), 350);
-        if (added) picked++;
-        else {
-          try {
-            cell.click();
-          } catch {
-          }
-          await domSleep(50);
-          if (teamUidsNow().includes(uid)) picked++;
-        }
-      }
-      if (searchInp && searchInp.value) {
-        domSetInputVal(searchInp, "");
-        await domSleep(50);
-      }
+    };
+    await tryPickList(want);
+    let finalTeam = teamUidsNow();
+    let finalSet = new Set(finalTeam);
+    let missing = want.filter((u) => !finalSet.has(u));
+    if (missing.length > 0 && missing.length < want.length) {
+      await domSleep(80);
+      await tryPickList(missing);
+      finalTeam = teamUidsNow();
+      finalSet = new Set(finalTeam);
+      missing = want.filter((u) => !finalSet.has(u));
     }
-    return { ok: picked > 0, picked, total: want.length };
+    const matchedCount = want.length - missing.length;
+    const ok = want.length > 0 && missing.length === 0 && finalTeam.length === want.length;
+    const missingNames = missing.map((u) => {
+      try {
+        const m = T?.Game?.getMon?.(u) || (T?.Game?.S?.mons || []).find((x) => x && String(x.uid) === u);
+        return m ? monName(T, m.id) : u;
+      } catch {
+        return u;
+      }
+    });
+    return { ok, picked: matchedCount, actualCount: finalTeam.length, total: want.length, missing, missingNames };
   }
   async function openNativeMonDialogDom(T, uid) {
     if (!T || !uid) return { ok: false, msg: "\u672A\u627E\u5230\u76EE\u6807\u7CBE\u7075" };
@@ -2241,7 +2779,7 @@
   }
   async function launchRaidZone(T, { zoneId, tier, teamUids, refreshFriends = true }) {
     if (_isolated) refreshIsolatedSaveIfNeeded();
-    const guard = assertLaunchableTeam(T, teamUids, { mode: "battle", maxLen: 6 });
+    const guard = assertLaunchableTeam(T, teamUids, { mode: "battle", maxLen: 6, zoneId: Number(zoneId), checkElite: true });
     if (!guard.ok) return { ok: false, started: false, msg: guard.reason };
     if (refreshFriends) {
       refreshFriendsPool(T, { timeoutMs: 2500, cooldownMs: 15e3 }).catch(() => {
@@ -2253,7 +2791,7 @@
         const zObj = T?.LegendZones?.get?.(Number(zoneId));
         const isMega2 = !!zObj?.mega;
         const isChroma = Number(tier) === 6 && !isMega2;
-        let picked = 0, total = guard.valid.length, started = false;
+        let picked = 0, total = guard.valid.length, started = false, fillOk = false, missingNames = [];
         if (isMega2) {
           domClickScreen("raid");
           const mrCard = await domWaitFor(() => document.querySelector(`${OFFICIAL_DOM.megaDrawer}, ${OFFICIAL_DOM.megaTeamBtn}`), 1600);
@@ -2267,12 +2805,16 @@
             if (await domWaitFor(() => document.querySelector(OFFICIAL_DOM.evtPickOpen), 1500)) {
               const r = await domFillEventPicker(T, guard.valid, 6);
               picked = r.picked;
-              await domCloseEventPicker();
-              await domSleep(100);
+              fillOk = !!r.ok;
+              missingNames = r.missingNames || [];
+              if (fillOk) {
+                await domCloseEventPicker();
+                await domSleep(100);
+              }
             }
           }
           const goBtn = document.querySelector(OFFICIAL_DOM.megaGoBtn);
-          if (goBtn && picked > 0) {
+          if (goBtn && fillOk) {
             goBtn.click();
             started = true;
           }
@@ -2303,20 +2845,28 @@
               if (await domWaitFor(() => document.querySelector(OFFICIAL_DOM.evtPickOpen), 1500)) {
                 const r = await domFillEventPicker(T, guard.valid, 6);
                 picked = r.picked;
-                await domCloseEventPicker();
-                await domSleep(120);
+                fillOk = !!r.ok;
+                missingNames = r.missingNames || [];
+                if (fillOk) {
+                  await domCloseEventPicker();
+                  await domSleep(120);
+                }
               }
             }
             const goBtn = document.querySelector(OFFICIAL_DOM.mapGoBtn);
-            if (goBtn && picked > 0) {
+            if (goBtn && fillOk) {
               goBtn.click();
               started = true;
             }
           }
         }
         setTimeout(() => refreshIsolatedSaveIfNeeded(true), 260);
-        if (started) return { ok: true, started: true, isolated: true, msg: `\u2713 \u624B\u673A\u7AEF\u5DF2\u81EA\u52A8\u914D\u9F50 ${picked}/${total} \u5BA0\u5E76\u5207\u53BB\u5F00\u6253\uFF01` };
-        if (picked > 0) return { ok: true, started: false, isolated: true, msg: `\u2713 \u5DF2\u81EA\u52A8\u9009\u597D ${picked}/${total} \u5BA0\u63A8\u8350\u9635\u5BB9\uFF0C\u8BF7\u70B9\u51FB\u6E38\u620F\u5185\u300C\u51FA\u53D1/\u6311\u6218\u300D` };
+        if (started) return { ok: true, started: true, isolated: true, msg: `\u2713 \u624B\u673A\u7AEF\u5DF2\u914D\u9F50 ${picked}/${total} \u5BA0\u5E76\u5207\u53BB\u5F00\u6253\uFF01` };
+        if (fillOk) return { ok: true, started: false, isolated: true, msg: `\u2713 \u5DF2\u914D\u9F50 ${picked}/${total} \u5BA0\u63A8\u8350\u9635\u5BB9\uFF0C\u8BF7\u70B9\u51FB\u6E38\u620F\u5185\u300C\u51FA\u53D1/\u6311\u6218\u300D` };
+        if (picked > 0) {
+          const missTxt = missingNames.length ? `\uFF08\u7F3A\uFF1A${missingNames.join("\u3001")}\uFF09` : "";
+          return { ok: false, started: false, isolated: true, msg: `\u26A0 \u4EC5\u9009\u4E0A ${picked}/${total} \u5BA0${missTxt}\uFF0C\u5DF2\u4E2D\u6B62\u81EA\u52A8\u5F00\u6253\u4EE5\u9632\u5C11\u6253\u591A\uFF0C\u8BF7\u5728\u9009\u5BA0\u7A97\u8865\u9F50\u540E\u624B\u52A8\u51FA\u53D1` };
+        }
         return { ok: false, started: false, isolated: true, msg: "\u5DF2\u5207\u81F3\u76EE\u6807\u533A\u57DF\uFF0C\u672A\u80FD\u81EA\u52A8\u6253\u5F00\u8BE5\u96BE\u5EA6\u7F16\u961F\u5F39\u7A97\uFF0C\u8BF7\u624B\u52A8\u70B9\u5F00\u7F16\u961F\u540E\u518D\u8BD5" };
       } catch (e) {
         return { ok: false, started: false, isolated: true, msg: e?.message || "\u624B\u673A\u7AEF\u5207\u53BB\u6253\u5931\u8D25" };
@@ -2328,9 +2878,17 @@
       const cleanUids = guard.valid;
       if (cleanUids.length) {
         if (!G.S.eventTeams) G.S.eventTeams = {};
-        G.S.eventTeams["zone:" + zoneId] = cleanUids;
+        const teamKey = "zone:" + zoneId;
+        G.S.eventTeams[teamKey] = cleanUids;
+        if (G.S.teamAway && teamKey in G.S.teamAway) delete G.S.teamAway[teamKey];
         hydrateBorrowedCopies(T, cleanUids);
         if (typeof G.save === "function") G.save();
+        if (typeof G.eliteTeam === "function" && typeof G.eventTeam === "function") {
+          const realTeam = G.eliteTeam(G.eventTeam(teamKey));
+          if (Array.isArray(realTeam) && realTeam.length < cleanUids.length) {
+            return { ok: false, started: false, msg: `\u26A0 \u5B98\u670D\u5B9E\u9645\u4EC5\u63A5\u53D7 ${realTeam.length}/${cleanUids.length} \u5BA0\uFF08\u53EF\u80FD\u8DE8\u533A\u6216\u4E92\u65A5\uFF09\uFF0C\u5DF2\u62E6\u622A\u5F00\u6253\uFF0C\u8BF7\u91CD\u65B0\u626B\u63CF\uFF01` };
+          }
+        }
       }
       const alreadyInZone = G.S.adv?.zone?.id === Number(zoneId);
       if (alreadyInZone) G.S.road = null;
@@ -2338,7 +2896,7 @@
         T.Screens.adventure.goZone(Number(zoneId), Number(tier) || 0);
         if (alreadyInZone && typeof G.healTeam === "function") G.healTeam();
         if (typeof G.save === "function") G.save();
-        return { ok: true, started: true, msg: "\u5DF2\u81EA\u52A8\u914D\u961F\u5207\u53BB\u6253\uFF0C\u5E76\u540E\u53F0\u5237\u65B0\u597D\u53CB\u6C60" };
+        return { ok: true, started: true, msg: `\u5DF2\u914D\u9F50 ${cleanUids.length} \u5BA0\u5207\u53BB\u6253\uFF0C\u5E76\u540E\u53F0\u5237\u65B0\u597D\u53CB\u6C60` };
       }
       if (typeof A.startZone === "function") {
         const started = A.startZone(Number(zoneId), Number(tier) || 0);
@@ -2353,7 +2911,7 @@
   }
   async function launchLeagueBattle(T, { reg, tier, teamUids, refreshFriends = true }) {
     if (_isolated) refreshIsolatedSaveIfNeeded();
-    const guard = assertLaunchableTeam(T, teamUids, { mode: "battle", maxLen: 6 });
+    const guard = assertLaunchableTeam(T, teamUids, { mode: "battle", maxLen: 6, region: String(reg), checkElite: true });
     if (!guard.ok) return { ok: false, started: false, msg: guard.reason };
     if (refreshFriends) {
       refreshFriendsPool(T, { timeoutMs: 2500, cooldownMs: 15e3 }).catch(() => {
@@ -2363,7 +2921,7 @@
       try {
         await domDismissOfflineModal();
         const mapEl = await domOpenMapScreen();
-        let picked = 0, total = guard.valid.length, started = false;
+        let picked = 0, total = guard.valid.length, started = false, fillOk = false, missingNames = [];
         if (mapEl) {
           const rgBtn = mapEl.querySelector(OFFICIAL_DOM.mapRegionBtn(domEscAttr(reg)));
           if (rgBtn && !rgBtn.classList.contains("active")) {
@@ -2386,19 +2944,27 @@
             if (await domWaitFor(() => document.querySelector(OFFICIAL_DOM.evtPickOpen), 1500)) {
               const r = await domFillEventPicker(T, guard.valid, 6);
               picked = r.picked;
-              await domCloseEventPicker();
-              await domSleep(120);
+              fillOk = !!r.ok;
+              missingNames = r.missingNames || [];
+              if (fillOk) {
+                await domCloseEventPicker();
+                await domSleep(120);
+              }
             }
           }
           const goBtn = document.querySelector(OFFICIAL_DOM.lgGoBtn);
-          if (goBtn && picked > 0) {
+          if (goBtn && fillOk) {
             goBtn.click();
             started = true;
           }
         }
         setTimeout(() => refreshIsolatedSaveIfNeeded(true), 260);
         if (started) return { ok: true, started: true, isolated: true, msg: `\u2713 \u624B\u673A\u7AEF\u5DF2\u914D\u9F50 ${picked}/${total} \u5BA0\u5E76\u5207\u53BB\u6311\u6218\u5730\u533A\u8054\u76DF\uFF01` };
-        if (picked > 0) return { ok: true, started: false, isolated: true, msg: `\u2713 \u5DF2\u81EA\u52A8\u9009\u597D ${picked}/${total} \u5BA0\u5730\u533A\u8054\u76DF\u9635\u5BB9\uFF0C\u8BF7\u70B9\u51FB\u6E38\u620F\u5185\u300C\u6311\u6218\u300D` };
+        if (fillOk) return { ok: true, started: false, isolated: true, msg: `\u2713 \u5DF2\u914D\u9F50 ${picked}/${total} \u5BA0\u5730\u533A\u8054\u76DF\u9635\u5BB9\uFF0C\u8BF7\u70B9\u51FB\u6E38\u620F\u5185\u300C\u6311\u6218\u300D` };
+        if (picked > 0) {
+          const missTxt = missingNames.length ? `\uFF08\u7F3A\uFF1A${missingNames.join("\u3001")}\uFF09` : "";
+          return { ok: false, started: false, isolated: true, msg: `\u26A0 \u4EC5\u9009\u4E0A ${picked}/${total} \u5BA0${missTxt}\uFF0C\u5DF2\u4E2D\u6B62\u81EA\u52A8\u5F00\u6253\u4EE5\u9632\u5C11\u6253\u591A\uFF0C\u8BF7\u5728\u9009\u5BA0\u7A97\u8865\u9F50\u540E\u624B\u52A8\u51FA\u53D1` };
+        }
         return { ok: false, started: false, isolated: true, msg: "\u5DF2\u5207\u81F3\u5730\u533A\u8054\u76DF\u7CBE\u82F1\u754C\u9762\uFF0C\u8BF7\u70B9\u5F00\u7F16\u961F\u540E\u518D\u8BD5" };
       } catch (e) {
         return { ok: false, started: false, isolated: true, msg: e?.message || "\u624B\u673A\u7AEF\u5730\u533A\u8054\u76DF\u4E0A\u9635\u5931\u8D25" };
@@ -2410,9 +2976,17 @@
       const cleanUids = guard.valid;
       if (cleanUids.length) {
         if (!G.S.eventTeams) G.S.eventTeams = {};
-        G.S.eventTeams["league:" + reg] = cleanUids;
+        const teamKey = "league:" + reg;
+        G.S.eventTeams[teamKey] = cleanUids;
+        if (G.S.teamAway && teamKey in G.S.teamAway) delete G.S.teamAway[teamKey];
         hydrateBorrowedCopies(T, cleanUids);
         if (typeof G.save === "function") G.save();
+        if (typeof G.eliteTeam === "function" && typeof G.eventTeam === "function") {
+          const realTeam = G.eliteTeam(G.eventTeam(teamKey));
+          if (Array.isArray(realTeam) && realTeam.length < cleanUids.length) {
+            return { ok: false, started: false, msg: `\u26A0 \u5B98\u670D\u5B9E\u9645\u4EC5\u63A5\u53D7 ${realTeam.length}/${cleanUids.length} \u5BA0\uFF0C\u5DF2\u62E6\u622A\u5F00\u6253\uFF0C\u8BF7\u91CD\u65B0\u626B\u63CF\uFF01` };
+          }
+        }
       }
       const alreadyInLeague = G.S.adv?.league?.reg === String(reg);
       if (alreadyInLeague) G.S.road = null;
@@ -2420,7 +2994,7 @@
         T.Screens.adventure.goLeague(String(reg), Number(tier) || 1);
         if (alreadyInLeague && typeof G.healTeam === "function") G.healTeam();
         if (typeof G.save === "function") G.save();
-        return { ok: true, started: true, msg: "\u5DF2\u81EA\u52A8\u914D\u961F\u5207\u53BB\u6253\u5730\u533A\u8054\u76DF\uFF0C\u5E76\u540E\u53F0\u5237\u65B0\u597D\u53CB\u6C60" };
+        return { ok: true, started: true, msg: `\u5DF2\u914D\u9F50 ${cleanUids.length} \u5BA0\u5207\u53BB\u6253\u5730\u533A\u8054\u76DF\uFF0C\u5E76\u540E\u53F0\u5237\u65B0\u597D\u53CB\u6C60` };
       }
       if (typeof A.startLeague === "function") {
         const ok = A.startLeague(String(reg), Number(tier) || 1);
@@ -2434,7 +3008,10 @@
     }
   }
   function syncPendingUgFroms() {
-    if (!_pendingFromWant.size || typeof document === "undefined") return { synced: 0, remaining: 0 };
+    if (_ugSyncBusy || !_pendingFromWant.size || typeof document === "undefined") {
+      return { synced: 0, remaining: _pendingFromWant.size };
+    }
+    _ugSyncBusy = true;
     let synced = 0;
     try {
       const ugRoot = document.querySelector("#ug-root, #screen-underground") || document;
@@ -2462,13 +3039,8 @@
         firstBayEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
     } catch {
-    }
-    if (_pendingFromWant.size === 0 && _ugFromObserver) {
-      try {
-        _ugFromObserver.disconnect();
-      } catch {
-      }
-      _ugFromObserver = null;
+    } finally {
+      _ugSyncBusy = false;
     }
     return { synced, remaining: _pendingFromWant.size };
   }
@@ -2481,24 +3053,6 @@
       _filledBayExpect.set(bayIdx, { start: startFloor, at: now });
     }
     syncPendingUgFroms();
-    if (_pendingFromWant.size && typeof document !== "undefined") {
-      setTimeout(() => syncPendingUgFroms(), 50);
-      setTimeout(() => syncPendingUgFroms(), 180);
-      setTimeout(() => syncPendingUgFroms(), 450);
-      setTimeout(() => syncPendingUgFroms(), 950);
-      if (!_ugFromObserver && typeof MutationObserver === "function") {
-        try {
-          const root = document.querySelector("#ug-root, #screen-underground") || document.body;
-          if (root) {
-            _ugFromObserver = new MutationObserver(() => {
-              if (_pendingFromWant.size) syncPendingUgFroms();
-            });
-            _ugFromObserver.observe(root, { childList: true, subtree: true });
-          }
-        } catch {
-        }
-      }
-    }
   }
   async function prepareAllUndergroundBays(T, items) {
     if (_isolated) refreshIsolatedSaveIfNeeded();
@@ -2530,6 +3084,7 @@
         armUgFromSync(list);
         await domSleep(80);
         let filledBays = 0;
+        const partialBays = [];
         for (const it of list) {
           const bayIdx = Number(it.bay) || 0;
           const startFloor = Math.max(1, Number(it.start) || 1);
@@ -2539,26 +3094,44 @@
           const modal = await domWaitFor(() => document.querySelector(OFFICIAL_DOM.evtPickOpen), 1500);
           if (!modal) continue;
           await domSleep(80);
-          const modalSel = modal.querySelector("select[data-ug-from]");
+          const evtGo = modal.querySelector("#evt-go");
+          const modalSel = modal.querySelector("#evt-go select[data-ug-from], select[data-ug-from]");
           if (modalSel) {
             applyNativeSelectFloor(modalSel, bayIdx, startFloor);
+            if (readSavedUgFrom(bayIdx) !== startFloor && evtGo && typeof evtGo.onchange === "function") {
+              try {
+                evtGo.onchange({ target: modalSel, currentTarget: evtGo });
+              } catch {
+              }
+            }
             await domSleep(45);
           }
           const r = await domFillEventPicker(T, it.teamUids, 3);
           if (r.ok) filledBays++;
+          else partialBays.push(`\u69FD${bayIdx + 1}(\u4EC5\u9009\u4E2D${r.picked}/${r.total}\u53EA)`);
           await domCloseEventPicker();
           await domSleep(130);
         }
         armUgFromSync(list);
         await domSleep(80);
         syncPendingUgFroms();
+        for (const it of list) {
+          const bayIdx = Number(it.bay) || 0;
+          const startFloor = Math.max(1, Number(it.start) || 1);
+          if (readSavedUgFrom(bayIdx) !== startFloor) {
+            await syncBayFromViaPicker(bayIdx, startFloor);
+          }
+        }
+        _pendingFromWant.clear();
         const verifiedFroms = list.filter((it) => readSavedUgFrom(Number(it.bay) || 0) === Math.max(1, Number(it.start) || 1)).length;
         setTimeout(() => refreshIsolatedSaveIfNeeded(true), 250);
+        const partialNote = partialBays.length ? `\uFF1B\u672A\u9009\u6EE1\uFF1A${partialBays.join("\u3001")}` : "";
         return {
-          ok: filledBays > 0,
+          ok: filledBays === list.length && verifiedFroms === list.length,
           isolated: true,
+          filledBays,
           syncedFroms: verifiedFroms,
-          msg: filledBays > 0 ? verifiedFroms === list.length ? `\u2713 \u624B\u673A\u771F DOM \u5DF2\u586B\u5165 ${filledBays}/${list.length} \u5751\u5E76\u6838\u9A8C\u8D77\u8DF3\u5C42\u843D\u76D8\uFF0C\u6838\u5BF9\u540E\u8BF7\u70B9\u6E38\u620F\u5185\u300C\u51FA\u53D1\u300D` : `\u26A0 \u5DF2\u586B\u5165 ${filledBays}/${list.length} \u5751\uFF0C\u4F46\u6709 ${list.length - verifiedFroms} \u69FD\u8D77\u8DF3\u5C42\u672A\u843D\u76D8\u6E38\u620F\u5185\u5B58\uFF0C\u8BF7\u6838\u5BF9\u5956\u52B1\u500D\u7387\u5FBD\u7AE0\u6216\u8F7B\u70B9\u4E0B\u62C9\u6846\u540E\u518D\u51FA\u53D1` : "\u5DF2\u5207\u81F3\u5730\u4E0B\u63A2\u9669\u5E76\u540C\u6B65\u51FA\u53D1\u5C42\uFF0C\u8BF7\u8F7B\u70B9\u7A7A\u95F2\u5751\u4F4D\u540E\u518D\u70B9\u586B\u5165\u786E\u8BA4"
+          msg: filledBays > 0 ? verifiedFroms === list.length && !partialBays.length ? `\u2713 \u624B\u673A\u771F DOM \u5DF2\u5B8C\u6574\u586B\u5165 ${filledBays}/${list.length} \u5751\u5E76\u6838\u9A8C\u8D77\u8DF3\u5C42\u843D\u76D8\uFF0C\u6838\u5BF9\u540E\u8BF7\u6309\u69FD\u4F4D\u987A\u5E8F\u70B9\u300C\u51FA\u53D1\u300D` : `\u26A0 \u5DF2\u586B\u5165 ${filledBays}/${list.length} \u5751\uFF08\u8D77\u8DF3\u5C42\u843D\u76D8 ${verifiedFroms}/${list.length}${partialNote}\uFF09\uFF0C\u8BF7\u6838\u5BF9\u540E\u518D\u51FA\u53D1` : `\u586B\u5165\u672A\u5B8C\u6210${partialNote}\uFF0C\u8BF7\u8F7B\u70B9\u7A7A\u95F2\u5751\u4F4D\u540E\u518D\u91CD\u8BD5`
         };
       } catch (e) {
         return { ok: false, isolated: true, msg: e?.message || "\u624B\u673A\u7AEF\u586B\u5165\u5931\u8D25" };
@@ -2601,19 +3174,79 @@
       }
       hydrateBorrowedCopies(T, Array.from(allNewUids));
       if (typeof G.save === "function") G.save();
-      if (typeof T.App?.show === "function") T.App.show("underground");
-      if (typeof T.App?.refresh === "function") T.App.refresh();
-      armUgFromSync(list);
-      await domSleep(90);
-      const syncRes = syncPendingUgFroms();
+      try {
+        if (typeof T.App?.show === "function") T.App.show("underground");
+      } catch {
+      }
+      try {
+        if (typeof T.App?.refresh === "function") T.App.refresh();
+      } catch {
+      }
+      if (typeof document !== "undefined") {
+        const expTabNow = document.querySelector(`#ug-root ${OFFICIAL_DOM.ugExpTab}, ${OFFICIAL_DOM.ugExpTab}`);
+        if (expTabNow && !expTabNow.classList.contains("on") && !expTabNow.classList.contains("active")) {
+          expTabNow.click();
+        }
+        await domWaitFor(() => list.every((it) => document.querySelector(`#ug-root ${OFFICIAL_DOM.ugFromSelect(Number(it.bay) || 0)}, ${OFFICIAL_DOM.ugFromSelect(Number(it.bay) || 0)}`)), 600);
+        armUgFromSync(list);
+        await domSleep(80);
+        syncPendingUgFroms();
+        const hadCorruptFrom = isPcUgFromCorrupted();
+        if (hadCorruptFrom) sanitizePcUgFromStorage();
+        if (!hadCorruptFrom) {
+          for (const it of list) {
+            const bayIdx = Number(it.bay) || 0;
+            const startFloor = Math.max(1, Number(it.start) || 1);
+            if (readSavedUgFrom(bayIdx) !== startFloor) {
+              const ok2 = await syncBayFromViaPicker(bayIdx, startFloor);
+              if (ok2) {
+                _pendingFromWant.delete(bayIdx);
+                _filledBayExpect.set(bayIdx, { start: startFloor, at: Date.now() });
+              }
+            }
+          }
+        }
+        _pendingFromWant.clear();
+      } else if (typeof localStorage !== "undefined") {
+        try {
+          let parsed = null;
+          try {
+            parsed = JSON.parse(localStorage.getItem("pc-ug-from") || "{}");
+          } catch {
+            parsed = null;
+          }
+          const cur = parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+          for (const it of list) cur[String(Number(it.bay) || 0)] = Math.max(1, Number(it.start) || 1);
+          localStorage.setItem("pc-ug-from", JSON.stringify(cur));
+        } catch {
+        }
+      }
+      if (typeof T.App?.refresh === "function") {
+        try {
+          T.App.refresh();
+        } catch {
+        }
+      }
       const unverified = list.filter((it) => readSavedUgFrom(Number(it.bay) || 0) !== Math.max(1, Number(it.start) || 1));
       const bayDesc = list.length === 1 ? `\u69FD${(Number(list[0].bay) || 0) + 1}\uFF08${list[0].start}F\uFF09` : `${list.length} \u4E2A\u5751\u4F4D\uFF08${list.map((x) => `\u69FD${(Number(x.bay) || 0) + 1}:${x.start}F`).join("\u3001")}\uFF09`;
+      if (unverified.length > 0 && typeof T.Underground?.send === "function") {
+        const healedNow = sanitizePcUgFromStorage().healed;
+        for (const it of unverified) {
+          _filledBayExpect.set(Number(it.bay) || 0, { start: Math.max(1, Number(it.start) || 1), at: Date.now() });
+        }
+        return {
+          ok: true,
+          pendingFromCount: 0,
+          tier3Armed: true,
+          msg: healedNow ? `\u2713 \u5DF2\u81EA\u52A8\u51C0\u5316\u65E7\u7248\u5F02\u5E38\u7F13\u5B58 pc-ug-from\uFF01\u672C\u6B21\u76F4\u63A5\u70B9\u7EA2\u8272\u300C\u51FA\u53D1\u300D\u5373\u53EF\u6309\u76EE\u6807\u5C42\u7CBE\u51C6\u53D1\u8F66\uFF08\u5237\u65B0\u4E00\u6B21\u9875\u9762\u5373\u53EF\u5F7B\u5E95\u6062\u590D\u539F\u751F\u300C\u5956\u52B1\xD7\u300D\u5FBD\u7AE0\uFF09` : `\u2713 \u5DF2\u586B\u5165 ${bayDesc} \u9635\u5BB9\u5E76\u9501\u5B9A\u76EE\u6807\u8D77\u8DF3\u5C42\uFF0C\u6838\u5BF9\u540E\u76F4\u63A5\u70B9\u6E38\u620F\u5185\u7EA2\u8272\u300C\u51FA\u53D1\u300D\u5373\u53EF\u6309\u76EE\u6807\u5C42\u7CBE\u786E\u53D1\u8F66\uFF01`
+        };
+      }
       if (unverified.length > 0) {
         const badDesc = unverified.map((x) => `\u69FD${(Number(x.bay) || 0) + 1}(\u76EE\u6807${x.start}F)`).join("\u3001");
         return {
           ok: true,
-          pendingFromCount: Math.max(syncRes.remaining, unverified.length),
-          msg: `\u26A0 \u9635\u5BB9\u5DF2\u586B\u5165\uFF0C\u4F46 ${badDesc} \u8D77\u8DF3\u5C42\u672A\u540C\u6B65\u5230\u6E38\u620F\u5185\u5B58\uFF08\u70B9\u51FA\u53D1\u65F6\u5B88\u536B\u4F1A\u81EA\u52A8\u518D\u6821\u51C6\uFF0C\u6216\u8BF7\u624B\u52A8\u70B9\u4E00\u4E0B\u4E0B\u62C9\u6846\u786E\u8BA4\u51FA\u73B0\u300C\u5956\u52B1\xD7\u300D\u5FBD\u7AE0\uFF09`
+          pendingFromCount: unverified.length,
+          msg: `\u26A0 \u9635\u5BB9\u5DF2\u586B\u5165\uFF0C\u4F46 ${badDesc} \u8D77\u8DF3\u5C42\u672A\u540C\u6B65\uFF0C\u8BF7\u5148\u5728\u4E0B\u62C9\u6846\u5207\u5230\u5176\u4ED6\u5C42\u518D\u5207\u56DE\u76EE\u6807\u5C42\u540E\u70B9\u51FA\u53D1`
         };
       }
       return {
@@ -2631,6 +3264,7 @@
   function goAdventureChapter(T, ch) {
     const targetCh = Number(ch);
     if (!Number.isFinite(targetCh) || targetCh < 0) return { ok: false, msg: "\u672A\u627E\u5230\u76EE\u6807\u7AE0\u8282" };
+    const chTitle = T?.STORY?.CHAPTERS?.[targetCh]?.name || `\u7B2C ${targetCh + 1} \u7AE0`;
     if (_isolated) {
       (async () => {
         const mapEl = await domOpenMapScreen();
@@ -2649,17 +3283,22 @@
         }
         if (row) row.click();
       })();
-      return { ok: true, isolated: true, msg: "\u5DF2\u901A\u8FC7\u5730\u56FE\u8DF3\u8F6C\u81F3\u76EE\u6807\u7AE0\u8282" };
+      showGuardNotice(`\u2713 \u6B63\u5728\u524D\u5F80\u7B2C ${targetCh + 1} \u7AE0`, false);
+      return { ok: true, isolated: true, msg: `\u5DF2\u901A\u8FC7\u5730\u56FE\u8DF3\u8F6C\u81F3\u7B2C ${targetCh + 1} \u7AE0` };
     }
     try {
+      const alreadyThere = Number(T.Game?.S?.adv?.chapter) === targetCh && !T.Game?.S?.adv?.zone && !T.Game?.S?.adv?.event && !T.Game?.S?.adv?.tower;
       if (typeof T.Screens?.adventure?.goChapter === "function") {
         T.Screens.adventure.goChapter(targetCh);
-        return { ok: true, msg: "\u5DF2\u8DF3\u8F6C\u81F3\u76EE\u6807\u7AE0\u8282" };
+        if (typeof T.App?.show === "function") T.App.show("adventure");
+        showGuardNotice(alreadyThere ? `\u2713 \u5F53\u524D\u5DF2\u5728\u76EE\u6807\u7AE0\u8282\uFF08\u7B2C ${targetCh + 1} \u7AE0\uFF09\uFF0C\u76F4\u63A5\u6302\u673A\u5373\u53EF` : `\u2713 \u5DF2\u5207\u81F3\u76EE\u6807\u7AE0\u8282\uFF08\u7B2C ${targetCh + 1} \u7AE0\uFF09`, false);
+        return { ok: true, msg: alreadyThere ? `\u5F53\u524D\u5DF2\u5728\u76EE\u6807\u7AE0\u8282\uFF08${chTitle}\uFF09` : `\u5DF2\u8DF3\u8F6C\u81F3 ${chTitle}` };
       }
       if (typeof T.Adventure?.setChapter === "function") {
         T.Adventure.setChapter(targetCh);
         if (typeof T.App?.show === "function") T.App.show("adventure");
-        return { ok: true, msg: "\u5DF2\u5207\u6362\u81F3\u76EE\u6807\u7AE0\u8282" };
+        showGuardNotice(`\u2713 \u5DF2\u5207\u81F3\u76EE\u6807\u7AE0\u8282\uFF08\u7B2C ${targetCh + 1} \u7AE0\uFF09`, false);
+        return { ok: true, msg: `\u5DF2\u5207\u6362\u81F3 ${chTitle}` };
       }
       return { ok: false, msg: "\u5207\u7AE0\u63A5\u53E3\u4E0D\u53EF\u7528" };
     } catch (e) {
@@ -2667,8 +3306,11 @@
     }
   }
   async function applyEventTeamAndShow(T, { teamKey, teamUids, subPage = null, screen = "raid", maxLen = 6, autoStart = false }) {
+    if (_isolated) refreshIsolatedSaveIfNeeded();
     const pageKey = subPage || (teamKey === "bloc" ? "bloc" : teamKey === "candy" ? "candy" : null);
-    const wantUids = (teamUids || []).slice(0, maxLen);
+    const guard = assertLaunchableTeam(T, teamUids, { mode: "battle", maxLen, checkElite: false, allowMultiLegend: true });
+    if (!guard.ok) return { ok: false, started: false, msg: guard.reason };
+    const wantUids = guard.valid;
     if (_isolated) {
       try {
         domClickScreen("raid");
@@ -2682,19 +3324,23 @@
         }
         const teamSel = pageKey === "bloc" ? "[data-bb-team]" : pageKey === "candy" ? "[data-cr-team]" : "[data-evt-edit]";
         const goSel = pageKey === "bloc" ? "[data-bb-go]:not([disabled])" : pageKey === "candy" ? "[data-cr-go]:not([disabled])" : ".mp-go:not([disabled])";
-        let picked = 0;
+        let picked = 0, fillOk = false, missingNames = [];
         const editBtn = await domWaitFor(() => document.querySelector(teamSel), 1400);
         if (editBtn && wantUids.length) {
           editBtn.click();
           if (await domWaitFor(() => document.querySelector("#evt-pick.open"), 1500)) {
             const r = await domFillEventPicker(T, wantUids, maxLen);
             picked = r.picked;
-            await domCloseEventPicker();
-            await domSleep(130);
+            fillOk = !!r.ok;
+            missingNames = r.missingNames || [];
+            if (fillOk) {
+              await domCloseEventPicker();
+              await domSleep(130);
+            }
           }
         }
         let started = false;
-        if (autoStart && picked > 0) {
+        if (autoStart && fillOk) {
           const goBtn = await domWaitFor(() => document.querySelector(goSel), 1e3);
           if (goBtn) {
             goBtn.click();
@@ -2703,7 +3349,11 @@
         }
         setTimeout(() => refreshIsolatedSaveIfNeeded(), 260);
         if (started) return { ok: true, started: true, isolated: true, msg: `\u2713 \u624B\u673A\u7AEF\u5DF2\u914D\u9F50 ${picked}/${wantUids.length} \u5BA0\u5E76\u76F4\u63A5\u5207\u53BB\u5F00\u6253\uFF01` };
-        if (picked > 0) return { ok: true, started: false, isolated: true, msg: `\u2713 \u624B\u673A\u7AEF\u5DF2\u4E00\u952E\u4E0A\u9635 ${picked}/${wantUids.length} \u5BA0\u63A8\u8350\u9635\u5BB9` };
+        if (fillOk) return { ok: true, started: false, isolated: true, msg: `\u2713 \u624B\u673A\u7AEF\u5DF2\u4E00\u952E\u4E0A\u9635 ${picked}/${wantUids.length} \u5BA0\u5E76\u5207\u81F3\u6D3B\u52A8\u9875\uFF0C\u786E\u8BA4\u540E\u8BF7\u624B\u52A8\u70B9\u300C\u5F00\u59CB\u300D` };
+        if (picked > 0) {
+          const missTxt = missingNames.length ? `\uFF08\u7F3A\uFF1A${missingNames.join("\u3001")}\uFF09` : "";
+          return { ok: false, started: false, isolated: true, msg: `\u26A0 \u4EC5\u9009\u4E0A ${picked}/${wantUids.length} \u5BA0${missTxt}\uFF0C\u5DF2\u4E2D\u6B62\u81EA\u52A8\u5F00\u6253\u4EE5\u9632\u5C11\u6253\u591A\uFF0C\u8BF7\u5728\u9009\u5BA0\u7A97\u8865\u9F50\u540E\u518D\u5F00\u59CB` };
+        }
         return { ok: false, started: false, isolated: true, msg: "\u5DF2\u5207\u81F3\u6D3B\u52A8\u9875\u9762\uFF0C\u672A\u627E\u5230\u7F16\u961F\u6309\u94AE\uFF08\u8BF7\u786E\u8BA4\u672A\u5728\u8FDB\u884C\u4E2D\u4E14\u5DF2\u89E3\u9501\uFF09" };
       } catch (e) {
         return { ok: false, started: false, isolated: true, msg: e?.message || "\u624B\u673A\u7AEF\u6D3B\u52A8\u4E0A\u9635\u5931\u8D25" };
@@ -2714,7 +3364,19 @@
       if (!G || !G.S) return { ok: false, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
       if (!G.S.eventTeams) G.S.eventTeams = {};
       G.S.eventTeams[teamKey] = wantUids;
+      if (G.S.teamAway && teamKey in G.S.teamAway) delete G.S.teamAway[teamKey];
       if (typeof G.save === "function") G.save();
+      let acceptedLen = wantUids.length;
+      try {
+        if (pageKey === "candy" && typeof T.CandyRun?.picked === "function") {
+          const pk = T.CandyRun.picked();
+          if (Array.isArray(pk)) acceptedLen = pk.length;
+        } else if (pageKey === "bloc" && typeof T.BlocBoss?.picked === "function") {
+          const pk = T.BlocBoss.picked();
+          if (Array.isArray(pk)) acceptedLen = pk.length;
+        }
+      } catch {
+      }
       if (pageKey && typeof T.Screens?.raid?.open === "function") {
         try {
           T.Screens.raid.open(pageKey);
@@ -2731,6 +3393,9 @@
           T.App.refresh();
         } catch {
         }
+      }
+      if (acceptedLen < wantUids.length) {
+        return { ok: false, started: false, msg: `\u26A0 \u5B98\u670D\u5B9E\u9645\u4EC5\u63A5\u53D7 ${acceptedLen}/${wantUids.length} \u5BA0\uFF08\u53EF\u80FD\u5B58\u5728\u4E92\u65A5\u6216\u72B6\u6001\u53D8\u5316\uFF09\uFF0C\u5DF2\u62E6\u622A\u81EA\u52A8\u5F00\u6253\uFF0C\u8BF7\u91CD\u65B0\u8BA1\u7B97\u9635\u5BB9\uFF01` };
       }
       if (autoStart) {
         let started = false;
@@ -2765,114 +3430,16 @@
             }
           }
         }
-        return { ok: true, started, msg: started ? `\u2713 \u5DF2\u81EA\u52A8\u5199\u5165 ${wantUids.length} \u5BA0\u5E76\u76F4\u63A5\u5207\u53BB\u5F00\u6253\uFF01` : `\u2713 \u5DF2\u5199\u5165 ${wantUids.length} \u5BA0\u5E76\u6253\u5F00\u6D3B\u52A8\u9875\uFF0C\u8BF7\u70B9\u51FB\u9875\u9762\u300C\u5F00\u59CB\u300D` };
+        return { ok: true, started, msg: started ? `\u2713 \u5DF2\u914D\u9F50 ${wantUids.length} \u5BA0\u5E76\u76F4\u63A5\u5207\u53BB\u5F00\u6253\uFF01` : `\u2713 \u5DF2\u5199\u5165 ${wantUids.length} \u5BA0\u5E76\u6253\u5F00\u6D3B\u52A8\u9875\uFF0C\u8BF7\u70B9\u51FB\u9875\u9762\u300C\u5F00\u59CB\u300D` };
       }
-      return { ok: true, started: false, msg: `\u2713 \u5DF2\u4E00\u952E\u4E0A\u9635 ${wantUids.length} \u5BA0\u63A8\u8350\u9635\u5BB9\u5E76\u5207\u81F3\u6D3B\u52A8\u9875` };
+      return { ok: true, started: false, msg: `\u2713 \u5DF2\u4E00\u952E\u4E0A\u9635 ${wantUids.length} \u5BA0\u5E76\u5207\u81F3\u6D3B\u52A8\u9875\uFF0C\u786E\u8BA4\u540E\u8BF7\u624B\u52A8\u70B9\u300C\u5F00\u59CB\u300D` };
     } catch (e) {
       return { ok: false, started: false, msg: e?.message || "\u5199\u5165\u9635\u5BB9\u5931\u8D25" };
     }
   }
 
-  // src/core/scheduler.js
-  var activeScrollingUntil = 0;
-  var scrollHooked = false;
-  function installScrollGuard() {
-    if (scrollHooked || typeof window === "undefined") return;
-    scrollHooked = true;
-    const mark = () => {
-      activeScrollingUntil = performance.now() + 90;
-    };
-    try {
-      window.addEventListener("touchstart", mark, { passive: true, capture: true });
-      window.addEventListener("touchmove", mark, { passive: true, capture: true });
-      window.addEventListener("pointerdown", mark, { passive: true, capture: true });
-      window.addEventListener("keydown", mark, { passive: true, capture: true });
-      window.addEventListener("wheel", mark, { passive: true, capture: true });
-    } catch {
-    }
-  }
-  function yieldFrame(ms = 0) {
-    return new Promise((resolve) => {
-      const now = typeof performance !== "undefined" ? performance.now() : Date.now();
-      const wait = now < activeScrollingUntil ? Math.max(16, ms) : ms;
-      if (wait <= 0 && typeof requestAnimationFrame === "function") {
-        let done = false;
-        const fin = () => {
-          if (!done) {
-            done = true;
-            resolve();
-          }
-        };
-        const t = setTimeout(fin, 24);
-        requestAnimationFrame(() => {
-          clearTimeout(t);
-          fin();
-        });
-      } else {
-        setTimeout(resolve, Math.max(0, wait));
-      }
-    });
-  }
-  function createBudget(budgetMs = 12) {
-    let sliceStart = performance.now();
-    let cancelled = false;
-    return {
-      cancel() {
-        cancelled = true;
-      },
-      get cancelled() {
-        return cancelled;
-      },
-      get signal() {
-        return { aborted: cancelled };
-      },
-      async yieldFrame() {
-        if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
-        await yieldFrame(0);
-        sliceStart = performance.now();
-        if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
-      },
-      async maybeYield() {
-        if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
-        const now = performance.now();
-        if (now - sliceStart >= budgetMs || now < activeScrollingUntil) {
-          await yieldFrame(0);
-          sliceStart = performance.now();
-          if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
-        }
-      }
-    };
-  }
-  var TaskRunner = class {
-    constructor() {
-      this._jobs = /* @__PURE__ */ new Map();
-    }
-    cancel(channel) {
-      const cur = this._jobs.get(channel);
-      if (cur) {
-        cur.cancel();
-        this._jobs.delete(channel);
-      }
-    }
-    cancelAll() {
-      for (const cur of this._jobs.values()) cur.cancel();
-      this._jobs.clear();
-    }
-    async run(channel, fn, budgetMs = 12) {
-      this.cancel(channel);
-      const budget = createBudget(budgetMs);
-      this._jobs.set(channel, budget);
-      try {
-        return await fn(budget);
-      } finally {
-        if (this._jobs.get(channel) === budget) this._jobs.delete(channel);
-      }
-    }
-  };
-  var taskRunner = new TaskRunner();
-
   // src/core/net.js
-  var PLUGIN_VERSION = "3.1.1";
+  var PLUGIN_VERSION = "3.3.1";
   var UPDATE_MIRRORS = [
     "https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
     "https://cdn.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
@@ -3076,7 +3643,7 @@
     };
     let gistId = String(settings.gistId || "").trim();
     const body = {
-      description: "\u8DD1\u7237\u7684Diao V3.0 \u8DE8\u8BBE\u5907\u540C\u6B65\u914D\u7F6E",
+      description: `\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION} \u8DE8\u8BBE\u5907\u540C\u6B65\u914D\u7F6E`,
       public: false,
       files: { "paoye-diao-v3-sync.json": { content: payload } }
     };
@@ -3110,6 +3677,104 @@
     updateSettings({ lastSyncAt: Date.now(), syncMsg: "\u5DF2\u4ECE\u4E91\u7AEF\u62C9\u53D6\u5E76\u5408\u5E76" });
     return payload;
   }
+
+  // src/core/scheduler.js
+  var activeScrollingUntil = 0;
+  var scrollHooked = false;
+  function installScrollGuard() {
+    if (scrollHooked || typeof window === "undefined") return;
+    scrollHooked = true;
+    const mark = () => {
+      activeScrollingUntil = performance.now() + 90;
+    };
+    try {
+      window.addEventListener("touchstart", mark, { passive: true, capture: true });
+      window.addEventListener("touchmove", mark, { passive: true, capture: true });
+      window.addEventListener("pointerdown", mark, { passive: true, capture: true });
+      window.addEventListener("keydown", mark, { passive: true, capture: true });
+      window.addEventListener("wheel", mark, { passive: true, capture: true });
+    } catch {
+    }
+  }
+  function yieldFrame(ms = 0) {
+    return new Promise((resolve) => {
+      const now = typeof performance !== "undefined" ? performance.now() : Date.now();
+      const wait = now < activeScrollingUntil ? Math.max(16, ms) : ms;
+      if (wait <= 0 && typeof requestAnimationFrame === "function") {
+        let done = false;
+        const fin = () => {
+          if (!done) {
+            done = true;
+            resolve();
+          }
+        };
+        const t = setTimeout(fin, 24);
+        requestAnimationFrame(() => {
+          clearTimeout(t);
+          fin();
+        });
+      } else {
+        setTimeout(resolve, Math.max(0, wait));
+      }
+    });
+  }
+  function createBudget(budgetMs = 12) {
+    let sliceStart = performance.now();
+    let cancelled = false;
+    return {
+      cancel() {
+        cancelled = true;
+      },
+      get cancelled() {
+        return cancelled;
+      },
+      get signal() {
+        return { aborted: cancelled };
+      },
+      async yieldFrame() {
+        if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
+        await yieldFrame(0);
+        sliceStart = performance.now();
+        if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
+      },
+      async maybeYield() {
+        if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
+        const now = performance.now();
+        if (now - sliceStart >= budgetMs || now < activeScrollingUntil) {
+          await yieldFrame(0);
+          sliceStart = performance.now();
+          if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
+        }
+      }
+    };
+  }
+  var TaskRunner = class {
+    constructor() {
+      this._jobs = /* @__PURE__ */ new Map();
+    }
+    cancel(channel) {
+      const cur = this._jobs.get(channel);
+      if (cur) {
+        cur.cancel();
+        this._jobs.delete(channel);
+      }
+    }
+    cancelAll() {
+      for (const cur of this._jobs.values()) cur.cancel();
+      this._jobs.clear();
+    }
+    async run(channel, fn, budgetMs = 12) {
+      this.cancel(channel);
+      const budget = createBudget(budgetMs);
+      this._jobs.set(channel, budget);
+      try {
+        return await fn(budget);
+      } finally {
+        if (this._jobs.get(channel) === budget) this._jobs.delete(channel);
+      }
+    }
+  };
+  var taskRunner = new TaskRunner();
 
   // src/engine/sim-port.js
   function paoyeMakeBattlePort(NS) {
@@ -3390,17 +4055,22 @@
           for (const m of towerList) if (curHp(m) > 0 && out.push(m.uid) >= C.TEAM_SIZE) break;
           return out;
         }
+        const ugHasLink = !!(ugFast && S.link);
         const activeTeam = () => {
-          if (ugFast) return S.team;
+          if (ugFast && !ugHasLink) {
+            if (!S.road || !S.road.length) S.road = S.team.slice();
+            return S.road;
+          }
           return fixIn || (adv.tower ? runTeam() : G.activeTeam());
         };
         const teamMons = () => {
-          if (ugFast) {
-            if (ugTeamRef !== S.team) {
-              ugTeamRef = S.team;
+          if (ugFast && !ugHasLink) {
+            const road = activeTeam();
+            if (ugTeamRef !== road) {
+              ugTeamRef = road;
               const out = [];
-              for (let i = 0; i < S.team.length; i++) {
-                const m = ugByUid.get(S.team[i]);
+              for (let i = 0; i < road.length; i++) {
+                const m = ugByUid.get(road[i]);
                 if (m) out.push(m);
               }
               ugTeamMons = out;
@@ -4220,11 +4890,10 @@
           if (!boss || !done.some((x) => x.type === "attack" && x.target === boss.uid && x.damage > 0)) return [];
           if (boss.status === "sleep" || boss.status === "freeze") return [];
           if (boss.status === "paralysis" && rnd() < C.BOSS_STATUS.PARA_BLOCK) return [{ type: "status", uid: boss.uid, side: "enemy", status: "paralysis", what: "block" }];
-          const LEG = C.LEGEND_ZONE, ev = [], z = LZ.get(b.zone) || {};
-          boss.rage = Math.min(boss.rageMax, boss.rage + C.TEAM_SIZE / (LEG.RAGE_TEAM && b.brought ? b.brought : C.TEAM_SIZE));
+          const LEG = C.LEGEND_ZONE, ev = [], z = LZ.get(b.zone) || {}, mons = alliesIn(b);
+          boss.rage = Math.min(boss.rageMax, boss.rage + C.TEAM_SIZE / (LEG.RAGE_TEAM ? Math.max(1, Math.min(C.TEAM_SIZE, mons.length)) : C.TEAM_SIZE));
           const full = boss.rage >= boss.rageMax - 1e-9;
           ev.push({ type: "rage", uid: boss.uid, rage: boss.rage, full });
-          const mons = alliesIn(b);
           if (!mons.length) return ev;
           const strike = (def, k, n) => {
             const dodge = z.burst && typeEff(MOVES[z.burst]?.type, G.DEX[def.id].types, true) === 0;
@@ -4300,6 +4969,7 @@
           if (n.type !== "static" && !n.megaRaid) throw new Error(`meet ${n.type}`);
           const m = Object.assign(G.makeMon(n.raid ? NS.Raids.formOf(n.id, adv.event.reg, adv.event.date) : x.id, x.level, { shiny: !!x.shiny }), { foe: true, hp: 1 });
           if (n.elite) Object.assign(m, { rank: n.elite, elite: n.elite });
+          if (n.chroma && C.ELITE?.CHROMA?.STAT) m.sb = C.ELITE.CHROMA.STAT * 100;
           if (up > 1) m.aura = up;
           if (n.megaRaid) {
             const k2 = MC.knobs(n.megaRaid);
@@ -4555,7 +5225,10 @@
           else if (closed()) out.end = "shut";
           else if (n) w.meet(n);
           else if (done()) out.end = "shut";
-          else again();
+          else {
+            if (v && typeof RD.lentJoin === "function") RD.lentJoin(v.reg);
+            again();
+          }
           if (w.ties) {
             const met = foes || adv.battle?.enemies || [], theirs = met.filter((m) => w.tied.includes(m.uid));
             Object.assign(out, { end: "tie", tied: [...w.tied.filter((u) => !theirs.some((m) => m.uid === u)).map((u) => G.getMon(u)), ...theirs].map((m) => m.id), foes: theirs.length });
@@ -4777,7 +5450,10 @@
         const ban = Array.isArray(m.ban) && m.ban.length ? m.ban.slice().sort().join(",") : "";
         const t = m.taste;
         const tk = t ? `${t.h || ""}:${t.n || 0}:${t.up ? Object.keys(t.up).sort().map((k) => k + "=" + t.up[k]).join(",") : ""}` : "";
-        return `${m.id}@${m.level || 1}@${m.rank || 0}@${m.shiny ? m.sb ?? 1 : 0}@${ban}@${tk}`;
+        const shKey = m.shiny ? m.sb != null ? `s${m.sb}` : "so" : "0";
+        const lentKey = m.lent ? "L" : "O";
+        const xpKey = !m.lent && (Number(m.level) || 1) < C.MAX_LEVEL ? `@x${Number(m.xp) || 0}` : "";
+        return `${m.id}@${m.level || 1}@${m.rank || 0}@${shKey}@${lentKey}${xpKey}@${ban}@${tk}`;
       }
       async function verifyUgParity(team, theme, start, seed) {
         if (!ugOk || typeof UG?.simulate !== "function") return { ok: true, skipped: true };
@@ -4792,7 +5468,7 @@
         var _a, _b, _c;
         if (!ugOk || !(Number.isInteger(seed) || typeof seed === "string" && seed !== "")) return null;
         let memoKey = "";
-        if (fast && skipLoot && job && job.simMemo) {
+        if (fast && skipLoot && job && job.simMemo && !G.S?.link) {
           memoKey = `${theme.key}|${start}|${seed}|${team.map(canonMonForMemo).sort().join("|")}`;
           const hit = job.simMemo.get(memoKey);
           if (hit) return hit;
@@ -4846,11 +5522,9 @@
           Object.assign(adv, { unlocked: from?.unlocked || 0, badges: [...from?.badges || []], chapter: from?.chapter || 0 });
           Object.assign(adv, { nodes: plan.nodes, node: 0, battle: null, pending: null, event: null, zone: null, tower: null, _ugFast: !!fast, _ugAllMaxLv: allMaxLv, _ugFoeFig: fast ? job.foeFig : null, _ugCaches: fast ? job.ugCaches : null });
           NS.Adventure.ensure();
-        });
-        G.sandbox(fresh, () => {
           G.setDice(dice);
           try {
-            const S = G.S, adv = S.adv, w = world(adv, false, false, false, job.share);
+            const S = G.S, w = world(adv, false, false, false, job.share);
             const mark = fast ? null : (n) => {
               for (; at.length < n; ) {
                 if (at.length + 1 < start) {
@@ -4994,7 +5668,7 @@
     const prices = Array.isArray(UC.GEM_PRICE) && UC.GEM_PRICE.length >= 5 ? UC.GEM_PRICE : [100, 170, 340, 1e3, 5e3];
     const up = Array.isArray(UC.GEODE_UP) ? UC.GEODE_UP : [0.1, 0.06, 0.03];
     const legPrice = Number(prices[3]) || 1e3;
-    const supPrice = Math.round(legPrice * 2);
+    const supPrice = Math.round(legPrice * 3);
     const megaOpen = !!(T?.Mega && typeof T.Mega.open === "function" ? T.Mega.open() : true);
     const w4 = megaOpen ? supPrice : 0;
     const w3 = legPrice;
@@ -5029,22 +5703,22 @@
   function classifyMineTier(worth, tierUnit, { supCount = 0, pushed = 999, mode = "online" } = {}) {
     const eqL = (Number(worth) || 0) / Math.max(1, tierUnit);
     if (mode === "offline") {
-      if (pushed < 15 && eqL < 3.7) return { ...MINE_TIERS[6], eqL };
-      if (eqL >= 9.2 || supCount >= 2 && eqL >= 7.6) return { ...MINE_TIERS[0], eqL };
-      if (eqL >= 7.8) return { ...MINE_TIERS[1], eqL };
-      if (eqL >= 6.3) return { ...MINE_TIERS[2], eqL };
-      if (eqL >= 4.9) return { ...MINE_TIERS[3], eqL };
-      if (eqL >= 3.7) return { ...MINE_TIERS[4], eqL };
-      if (eqL >= 2.6) return { ...MINE_TIERS[5], eqL };
+      if (pushed < 15 && eqL < 4) return { ...MINE_TIERS[6], eqL };
+      if (eqL >= 10.2 || supCount >= 2 && eqL >= 8.8) return { ...MINE_TIERS[0], eqL };
+      if (eqL >= 8.5) return { ...MINE_TIERS[1], eqL };
+      if (eqL >= 6.8) return { ...MINE_TIERS[2], eqL };
+      if (eqL >= 5.3) return { ...MINE_TIERS[3], eqL };
+      if (eqL >= 4) return { ...MINE_TIERS[4], eqL };
+      if (eqL >= 2.8) return { ...MINE_TIERS[5], eqL };
       return { ...MINE_TIERS[6], eqL };
     }
-    if (pushed < 15 && eqL < 3.2) return { ...MINE_TIERS[6], eqL };
-    if (eqL >= 7.3) return { ...MINE_TIERS[0], eqL };
-    if (eqL >= 6.2) return { ...MINE_TIERS[1], eqL };
-    if (eqL >= 5.3) return { ...MINE_TIERS[2], eqL };
-    if (eqL >= 4.3) return { ...MINE_TIERS[3], eqL };
-    if (eqL >= 3.2) return { ...MINE_TIERS[4], eqL };
-    if (eqL >= 2.1) return { ...MINE_TIERS[5], eqL };
+    if (pushed < 15 && eqL < 3.4) return { ...MINE_TIERS[6], eqL };
+    if (eqL >= 7.9) return { ...MINE_TIERS[0], eqL };
+    if (eqL >= 6.7) return { ...MINE_TIERS[1], eqL };
+    if (eqL >= 5.7) return { ...MINE_TIERS[2], eqL };
+    if (eqL >= 4.6) return { ...MINE_TIERS[3], eqL };
+    if (eqL >= 3.4) return { ...MINE_TIERS[4], eqL };
+    if (eqL >= 2.2) return { ...MINE_TIERS[5], eqL };
     return { ...MINE_TIERS[6], eqL };
   }
   function isUndergroundServerSeeded(T) {
@@ -5671,21 +6345,35 @@
         simCount: 0
       };
     }
-    const runningThemeSet = new Set(runningSlots.map((s) => s.theme).filter(Boolean));
+    const occupiedThemeSet = new Set(
+      [...runningSlots, ...claimableSlots].map((s) => s?.theme).filter(Boolean)
+    );
+    const openBayThemeByIdx = /* @__PURE__ */ new Map();
     const openBays = [];
     for (let bay = 0; bay < slotsMax; bay++) {
-      if (singleBayOnly != null && bay !== Number(singleBayOnly)) continue;
-      if (!isPreviewMode && busyBays.has(bay)) continue;
-      let thKey = under.next?.[bay];
-      if (!thKey && typeof U.theme === "function") {
+      let rawTh = under.next?.[bay];
+      if (!rawTh && typeof U.theme === "function") {
         try {
-          thKey = U.theme(bay);
+          rawTh = U.theme(bay);
         } catch {
         }
       }
+      let thKey = typeof rawTh === "object" && rawTh ? rawTh.key : rawTh;
       if (!thKey) thKey = themes[bay % themes.length]?.key;
       const thObj = themeByKey[thKey] || themes[0];
-      const willReroll = !isPreviewMode && runningThemeSet.has(thObj.key);
+      if (!busyBays.has(bay)) openBayThemeByIdx.set(bay, thObj.key);
+      if (singleBayOnly != null && bay !== Number(singleBayOnly)) continue;
+      if (!isPreviewMode && busyBays.has(bay)) continue;
+      let dupLowerOpen = false;
+      if (!isPreviewMode) {
+        for (const [prevBay, prevKey] of openBayThemeByIdx.entries()) {
+          if (prevBay < bay && prevKey === thObj.key) {
+            dupLowerOpen = true;
+            break;
+          }
+        }
+      }
+      const willReroll = !isPreviewMode && (occupiedThemeSet.has(thObj.key) || dupLowerOpen);
       openBays.push({ bay, theme: thObj, willReroll });
     }
     const planCount = maxStepsOverride != null ? maxStepsOverride : singleBayOnly != null ? 1 : isTomorrowPreview ? openBays.length : Math.min(leftToday, openBays.length);
@@ -5714,7 +6402,7 @@
     const poolCache = /* @__PURE__ */ new Map();
     const job = { simMemo: /* @__PURE__ */ new Map() };
     let simCount = 0;
-    const atlas = compute12ThemeAtlas(T, effectiveOwn);
+    const atlas = serverSeeded ? compute12ThemeAtlas(T, effectiveOwn) : { byTheme: {}, monCoverage: /* @__PURE__ */ new Map(), weakThemes: [], avgScore: 0 };
     if (serverSeeded) {
       let evalTeamSample = function(team, themeObj, st, seedStr, needEnd = false) {
         const sim = port.ugSim(team, themeObj, st, seedStr, job, !needEnd, !needEnd);
@@ -6089,6 +6777,10 @@
           willReroll: !!item.willReroll,
           start: fin.start,
           floors: fin.floors,
+          avgFloors: fin.avgFloors,
+          minFloors: fin.minFloors,
+          p25Floors: fin.p25Floors,
+          p75Floors: fin.p75Floors,
           samples: fin.samples,
           pushed: fin.pushed,
           geodes: fin.geodes,
@@ -6262,13 +6954,18 @@
       }
       return false;
     }
+    const maxFriendWorthBoost = legPrice * 0.24;
     function evalAllStarts(team, themeObj, seed, prefixes, startsOrder = null) {
       const list = startsOrder || descStarts;
       let best = null;
       for (let i = 0; i < list.length; i++) {
         const st = list[i];
         const pfx = prefixes[st];
-        if (best && pfx.hiWorth[maxFloors] < best.hiWorth - 1) continue;
+        if (best) {
+          const maxHi = pfx.hiWorth[maxFloors];
+          if (maxHi < best.hiWorth - 1) continue;
+          if (Math.abs(maxHi - best.hiWorth) <= 1 && pfx.worth[maxFloors] + maxFriendWorthBoost < best.worth - 1) continue;
+        }
         const ev = evalSingleStart(team, themeObj, seed, st, prefixes);
         if (isBetterEv(ev, best)) best = ev;
       }
@@ -6280,16 +6977,19 @@
     const baseFriendUsed = initFriendUsedMap(T);
     const mainProbeStart = descStarts[0] || 1;
     const stableFutureFloor = Math.min(maxFloors, Math.max(220, deepest >= 300 ? 300 : Math.round((deepest || 260) * 0.92)));
+    const slackBays = Math.max(0, openBays.length - actualCount);
     for (let bi = 0; bi < openBays.length; bi++) {
       if (budget) await budget.maybeYield();
       const ob = openBays[bi];
+      const probeSi = Math.min(actualCount - 1, bi);
+      const probeSeed = baseSeed + probeSi;
       const pool = buildPrunedPool(T, effectiveOwn, eligLend, ob.theme, emptyTaken, poolCache, powerMap, 12, 6);
       const probeSeedTeam = buildDiverseSeeds(T, pool, powerMap, baseFriendUsed)[0];
       const probePrefixes = {};
       for (const st of descStarts) {
-        probePrefixes[st] = buildLootPrefix(port, ob.theme, st, baseSeed, maxFloors, weights, plateWorth, job);
+        probePrefixes[st] = buildLootPrefix(port, ob.theme, st, probeSeed, maxFloors, weights, plateWorth, job);
       }
-      const evMain = probeSeedTeam ? evalSingleStart(probeSeedTeam, ob.theme, baseSeed, mainProbeStart, probePrefixes) : null;
+      const evMain = probeSeedTeam ? evalSingleStart(probeSeedTeam, ob.theme, probeSeed, mainProbeStart, probePrefixes) : null;
       const fMain = evMain ? evMain.floors : mainProbeStart;
       const estFloorByStart = {};
       let bestProbeFloor = fMain;
@@ -6302,7 +7002,7 @@
           estFloorByStart[st] = Math.min(maxFloors, Math.max(st + 25, Math.round(fMain - gap * 0.12)));
         }
       }
-      bayProbe.push({ bay: ob.bay, theme: ob.theme, estFloorByStart, bestProbeFloor, bestProbeWorth });
+      bayProbe.push({ bay: ob.bay, theme: ob.theme, estFloorByStart, bestProbeFloor, bestProbeWorth, probeSi, probePrefixes });
     }
     const cellRealWorth = [];
     const cellPrefixes = [];
@@ -6311,13 +7011,14 @@
       cellPrefixes[bi] = [];
       const ob = openBays[bi];
       const probe = bayProbe[bi];
-      for (let si = 0; si < actualCount; si++) {
+      const minSi = Math.max(0, bi - slackBays);
+      const maxSi = Math.min(actualCount - 1, bi);
+      for (let si = minSi; si <= maxSi; si++) {
         const seed = baseSeed + si;
-        const pfxs = {};
+        const pfxs = si === probe.probeSi && probe.probePrefixes ? probe.probePrefixes : {};
         let bestW = 0;
         for (const st of descStarts) {
-          const pfx = buildLootPrefix(port, ob.theme, st, seed, maxFloors, weights, plateWorth, job);
-          pfxs[st] = pfx;
+          const pfx = pfxs[st] || (pfxs[st] = buildLootPrefix(port, ob.theme, st, seed, maxFloors, weights, plateWorth, job));
           const estF = Math.min(maxFloors, Math.max(st, probe.estFloorByStart[st] || st));
           const sc = pfx.hiWorth[estF] * 1.5 + pfx.worth[estF] * 0.35;
           if (sc > bestW) bestW = sc;
@@ -6328,9 +7029,8 @@
     }
     let bestOrder = null;
     let bestOrderScore = -1;
-    const usedBay = new Array(openBays.length).fill(false);
     const curOrd = [];
-    function searchBayOrder(si, acc) {
+    function searchNaturalSubset(startBi, si, acc) {
       if (si === actualCount) {
         if (acc > bestOrderScore) {
           bestOrderScore = acc;
@@ -6338,23 +7038,21 @@
         }
         return;
       }
-      for (let bi = 0; bi < openBays.length; bi++) {
-        if (usedBay[bi]) continue;
-        usedBay[bi] = true;
+      const maxBi = openBays.length - (actualCount - si);
+      for (let bi = startBi; bi <= maxBi; bi++) {
         curOrd.push(bi);
-        searchBayOrder(si + 1, acc + cellRealWorth[bi][si]);
+        searchNaturalSubset(bi + 1, si + 1, acc + cellRealWorth[bi][si]);
         curOrd.pop();
-        usedBay[bi] = false;
       }
     }
-    searchBayOrder(0, 0);
+    searchNaturalSubset(0, 0, 0);
     const selectedBayIdxSet = new Set(bestOrder);
     const skippedBays = [];
     for (let bi = 0; bi < openBays.length; bi++) {
       if (selectedBayIdxSet.has(bi)) continue;
       const ob = openBays[bi];
       const probe = bayProbe[bi];
-      const w = cellRealWorth[bi][0] || probe.bestProbeWorth || 0;
+      const w = cellRealWorth[bi][probe.probeSi] || probe.bestProbeWorth || 0;
       const tier = classifyMineTier(w, tierUnit, { pushed: Math.max(0, probe.bestProbeFloor - mainProbeStart), mode: "offline" });
       skippedBays.push({ bay: ob.bay, theme: ob.theme.key, estFloors: probe.bestProbeFloor, estWorth: Math.round(w), tier });
     }
@@ -6393,7 +7091,7 @@
           candStarts.splice(1, 0, descStarts[0]);
         }
       }
-      const runObj = { bay: ob.bay, seed, sendOrder: si, theme: ob.theme, prefixes, candStarts, ceilingWorth, estFloorByStart: probe.estFloorByStart };
+      const runObj = { bay: ob.bay, seed, sendOrder: si, theme: ob.theme, willReroll: !!ob.willReroll, prefixes, candStarts, ceilingWorth, estFloorByStart: probe.estFloorByStart };
       dayForecastRuns.push({ seed, known: true, bay: ob.bay, theme: ob.theme.key, ceilingWorth, tier: classifyMineTier(ceilingWorth, tierUnit, { mode: "offline" }) });
       return runObj;
     });
@@ -6444,7 +7142,7 @@
       const seeds = buildDiverseSeeds(T, pool, powerMap, friendUsed);
       const top2Starts = r.candStarts.slice(0, Math.min(2, r.candStarts.length));
       let best = null;
-      for (const sd of seeds.slice(0, 5)) {
+      for (const sd of seeds.slice(0, 4)) {
         if (!isValidUgTeam(T, sd, friendUsed)) continue;
         for (const stTry of top2Starts) {
           const ev = evalSingleStart(sd, r.theme, r.seed, stTry, r.prefixes);
@@ -6453,11 +7151,13 @@
       }
       if (!best) continue;
       const topCands = [
-        ...pool.filter((m) => !m.lent).slice(0, 5),
-        ...pool.filter((m) => m.lent).slice(0, 4)
+        ...pool.filter((m) => !m.lent).slice(0, 4),
+        ...pool.filter((m) => m.lent).slice(0, 3)
       ];
       for (let slot = 0; slot < 3; slot++) {
+        const otherHasLent = best.team.some((m, idx) => idx !== slot && m.lent);
         for (const cand of topCands) {
+          if (cand.lent && otherHasLent) continue;
           if (best.team.some((m) => m.uid === cand.uid)) continue;
           const trial = best.team.slice();
           trial[slot] = cand;
@@ -6481,40 +7181,26 @@
     }
     const activeRuns = orderedRuns.filter((r) => assign.has(r));
     const cliffGainOf = (r, ev, lookAhead = 60) => r.prefixes[ev.start].worth[Math.min(maxFloors, ev.floors + lookAhead)] - ev.rawWorth;
+    const isBetterPair = (evA, evB, curA, curB) => {
+      if (!evA || !evB) return false;
+      const newHi = (evA.hiWorth || 0) + (evB.hiWorth || 0);
+      const oldHi = (curA.hiWorth || 0) + (curB.hiWorth || 0);
+      if (Math.abs(newHi - oldHi) > 1) return newHi > oldHi;
+      const newW = (evA.worth || 0) + (evB.worth || 0);
+      const oldW = (curA.worth || 0) + (curB.worth || 0);
+      if (Math.abs(newW - oldW) > 1) return newW > oldW;
+      return evA.floors + evB.floors > curA.floors + curB.floors;
+    };
     if (activeRuns.length >= 1) {
       if (budget) await budget.maybeYield();
-      if (onProgress) onProgress("\u5168\u5C40\u8DE8\u5751\u7CBE\u4F18\u2026", 0.78);
+      if (onProgress) onProgress("\u5168\u5C40\u8DE8\u5751\u7CBE\u4F18\uFF08\u4FDD\u6301\u81EA\u7136\u69FD\u5E8F\uFF09\u2026", 0.78);
       for (let i = 0; i < activeRuns.length; i++) {
         for (let j = i + 1; j < activeRuns.length; j++) {
           const rA = activeRuns[i], rB = activeRuns[j];
           const curA = assign.get(rA), curB = assign.get(rB);
           const evA = evalSingleStart(curB.team, rA.theme, rA.seed, curA.start, rA.prefixes);
           const evB = evalSingleStart(curA.team, rB.theme, rB.seed, curB.start, rB.prefixes);
-          if (evA && evB && evA.worth + evB.worth > curA.worth + curB.worth + 1) {
-            assign.set(rA, evA);
-            assign.set(rB, evB);
-          }
-        }
-      }
-      for (let i = 0; i < activeRuns.length; i++) {
-        for (let j = i + 1; j < activeRuns.length; j++) {
-          const rA = activeRuns[i], rB = activeRuns[j];
-          const curA = assign.get(rA), curB = assign.get(rB);
-          const pfxAWithB = {}, pfxBWithA = {};
-          for (const st of descStarts) {
-            pfxAWithB[st] = buildLootPrefix(port, rA.theme, st, rB.seed, maxFloors, weights, plateWorth, job);
-            pfxBWithA[st] = buildLootPrefix(port, rB.theme, st, rA.seed, maxFloors, weights, plateWorth, job);
-          }
-          const evA = evalSingleStart(curA.team, rA.theme, rB.seed, curA.start, pfxAWithB);
-          const evB = evalSingleStart(curB.team, rB.theme, rA.seed, curB.start, pfxBWithA);
-          if (evA && evB && evA.worth + evB.worth > curA.worth + curB.worth + 2) {
-            const tmpSeed = rA.seed, tmpOrd = rA.sendOrder;
-            rA.seed = rB.seed;
-            rA.sendOrder = rB.sendOrder;
-            rA.prefixes = pfxAWithB;
-            rB.seed = tmpSeed;
-            rB.sendOrder = tmpOrd;
-            rB.prefixes = pfxBWithA;
+          if (isBetterPair(evA, evB, curA, curB)) {
             assign.set(rA, evA);
             assign.set(rB, evB);
           }
@@ -6526,7 +7212,6 @@
           const rA = activeRuns[i], rB = activeRuns[j];
           const curA = assign.get(rA), curB = assign.get(rB);
           if (curA.pushed >= 25 && curB.pushed >= 25 && cliffGainOf(rA, curA, 55) < legPrice * 0.55 && cliffGainOf(rB, curB, 55) < legPrice * 0.55) continue;
-          const oldSum = curA.worth + curB.worth;
           let bestPair = null;
           for (let a = 0; a < 3; a++) {
             for (let b = 0; b < 3; b++) {
@@ -6537,8 +7222,10 @@
               if (!isValidUgTeam(T, tA) || !isValidUgTeam(T, tB)) continue;
               const qA = evalSingleStart(tA, rA.theme, rA.seed, curA.start, rA.prefixes);
               const qB = evalSingleStart(tB, rB.theme, rB.seed, curB.start, rB.prefixes);
-              if (qA && qB && qA.worth + qB.worth > oldSum + 1) {
-                if (!bestPair || qA.worth + qB.worth > bestPair.sum) bestPair = { evA: qA, evB: qB, sum: qA.worth + qB.worth };
+              const refA = bestPair ? bestPair.evA : curA;
+              const refB = bestPair ? bestPair.evB : curB;
+              if (isBetterPair(qA, qB, refA, refB)) {
+                bestPair = { evA: qA, evB: qB };
               }
             }
           }
@@ -6564,24 +7251,31 @@
         if (!availFree.length) continue;
         const minTeamScore = Math.min(...cur.team.map((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap)));
         const byFitFree = availFree.slice().sort((a, b) => getThemeCounterScore(T, b, r.theme, poolCache, powerMap) - getThemeCounterScore(T, a, r.theme, poolCache, powerMap));
-        const topOwnFree = byFitFree.filter((m) => !m.lent).slice(0, 5).filter((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap) >= minTeamScore * 0.72);
-        const topLendFree = byFitFree.filter((m) => m.lent).slice(0, 4).filter((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap) >= minTeamScore * 0.78);
+        const topOwnFree = byFitFree.filter((m) => !m.lent).slice(0, 6).filter((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap) >= minTeamScore * 0.6);
+        const topLendFree = byFitFree.filter((m) => m.lent).slice(0, 4).filter((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap) >= minTeamScore * 0.72);
         const topFree = [...topOwnFree, ...topLendFree];
         if (!topFree.length) continue;
         let teamChanged = false;
-        const polishStarts = r.candStarts[0] != null && r.candStarts[0] !== cur.start ? [cur.start, r.candStarts[0]] : [cur.start];
+        const pCur0 = r.prefixes[cur.start];
+        const atLootCap = cur.hiWorth >= pCur0.hiWorth[maxFloors] && cur.rawWorth >= pCur0.worth[maxFloors];
+        if (atLootCap && cur.team.some((m) => m.lent)) continue;
+        const polishStarts = r.candStarts.length > 1 && r.candStarts[0] !== cur.start ? [cur.start, r.candStarts[0]] : [cur.start];
         for (let slot = 0; slot < 3; slot++) {
           let bestTrial = null;
           let bestCand = null;
+          const otherHasLent = cur.team.some((m, idx) => idx !== slot && m.lent);
           for (const cand of topFree) {
             if (taken.has(cand.uid)) continue;
+            if (cand.lent && otherHasLent) continue;
+            if (atLootCap && !cand.lent) continue;
             const trial = cur.team.slice();
             const removed = trial[slot];
             trial[slot] = cand;
             if (!isValidUgTeam(T, trial, cand.lent && !removed.lent ? friendUsed : null)) continue;
-            for (const stTry of polishStarts) {
-              const qEv = evalSingleStart(trial, r.theme, r.seed, stTry, r.prefixes);
-              if (isBetterEv(qEv, bestTrial || cur)) {
+            const curBest = bestTrial || cur;
+            for (const pSt of polishStarts) {
+              const qEv = evalSingleStart(trial, r.theme, r.seed, pSt, r.prefixes);
+              if (isBetterEv(qEv, curBest)) {
                 bestTrial = qEv;
                 bestCand = cand;
               }
@@ -6652,6 +7346,7 @@
         bay: r.bay,
         seed: r.seed,
         theme: r.theme.key,
+        willReroll: !!r.willReroll,
         start: res.start,
         floors,
         pushed,
@@ -6685,7 +7380,9 @@
           shiny: !!m.shiny,
           lent: !!m.lent,
           friendName: m.lent?.name || "",
-          lootBonusPct: m.lent?.lootBonusPct || 0
+          lootBonusPct: m.lent?.lootBonusPct || 0,
+          banSig: Array.isArray(m.ban) && m.ban.length ? m.ban.slice().sort().join(",") : "",
+          tasteSig: m.taste ? `${m.taste.h || ""}:${m.taste.n || 0}:${m.taste.up ? Object.keys(m.taste.up).sort().map((k) => k + "=" + m.taste.up[k]).join(",") : ""}` : ""
         }))
       });
     }
@@ -6745,6 +7442,8 @@
     if (onProgress) onProgress("\u7CBE\u51C6\u79CD\u5B50\u5168\u5C40\u65B9\u6848\u8BA1\u7B97\u5B8C\u6210", 1);
     return {
       mode: "offline",
+      naturalOrder: true,
+      baseSeed,
       maxFloors,
       lendPoolCount: eligLend.length,
       dayKey,
@@ -6791,8 +7490,13 @@
     const usedToday = new Set(Object.keys(under.used || {}).filter((k) => under.used[k]));
     const isPreview = !!(cachedPlan.isTomorrowPreview || cachedPlan.isNextWavePreview);
     let staleReason = "";
+    let seedMismatch = false;
+    const curServerSeeded = !!(T.Cloud && T.Cloud.eggServer);
+    const curMode = curServerSeeded ? "online" : "offline";
     if (cachedPlan.dayKey && cachedPlan.dayKey !== curDay) {
       staleReason = "\u5DF2\u8DE8\u65B0\u7684\u4E00\u5929\uFF0C\u8BF7\u70B9\u51FB\u91CD\u65B0\u89C4\u5212\u4ECA\u65E5\u77FF\u533A";
+    } else if (cachedPlan.mode && cachedPlan.mode !== curMode) {
+      staleReason = "\u5B98\u670D\u79CD\u5B50\u6A21\u5F0F\u5DF2\u5207\u6362\uFF0C\u8BF7\u70B9\u51FB\u91CD\u65B0\u89C4\u5212";
     } else if (!cachedPlan.isTomorrowPreview && leftToday <= 0) {
       staleReason = "\u4ECA\u65E5\u6B21\u6570\u5DF2\u5168\u90E8\u7528\u5B8C\uFF0C\u53EF\u70B9\u51FB\u8BA1\u7B97\u660E\u65E5\u9884\u6F14\u65B9\u6848";
     } else if (cachedPlan.isNextWavePreview && occ.freeBayCount > 0) {
@@ -6817,15 +7521,29 @@
         staleReason = `\u69FD${st.bay + 1} \u5DF2\u5237\u65B0\u65B0\u4E3B\u9898\uFF0C\u5EFA\u8BAE\u70B9\u51FB\u91CD\u65B0\u89C4\u5212`;
       }
       let conflictMon = "";
+      let statChangedMon = false;
       if (!isPreview) {
         for (const m of st.team || []) {
           if (busyUids.has(String(m.uid)) || usedToday.has(String(m.uid))) {
             conflictMon = String(m.uid);
             break;
           }
+          if (!m.lent && typeof G.getMon === "function") {
+            const liveM = G.getMon(m.uid);
+            if (liveM) {
+              const liveRank = G.rankOf ? G.rankOf(liveM) : liveM.rank || 0;
+              const liveBan = Array.isArray(liveM.ban) && liveM.ban.length ? liveM.ban.slice().sort().join(",") : "";
+              const liveTaste = liveM.taste ? `${liveM.taste.h || ""}:${liveM.taste.n || 0}:${liveM.taste.up ? Object.keys(liveM.taste.up).sort().map((k) => k + "=" + liveM.taste.up[k]).join(",") : ""}` : "";
+              if (Number(liveM.level) !== Number(m.level) || Number(liveRank) !== Number(m.rank || 0) || m.banSig !== void 0 && liveBan !== m.banSig || m.tasteSig !== void 0 && liveTaste !== m.tasteSig) {
+                statChangedMon = true;
+              }
+            }
+          }
         }
         if (conflictMon && !staleReason) {
           staleReason = `\u69FD${st.bay + 1} \u9635\u5BB9\u4E2D\u6709\u5B9D\u53EF\u68A6\u5DF2\u88AB\u5360\u7528\uFF0C\u8BF7\u70B9\u51FB\u91CD\u65B0\u89C4\u5212`;
+        } else if (statChangedMon && !staleReason) {
+          staleReason = `\u69FD${st.bay + 1} \u9635\u5BB9\u4E2D\u6709\u5B9D\u53EF\u68A6\u7B49\u7EA7/\u5347\u9636/\u7981\u62DB/\u53E3\u5473\u5DF2\u53D8\u52A8\uFF0C\u5EFA\u8BAE\u70B9\u51FB\u91CD\u65B0\u89C4\u5212`;
         }
       }
       const evTeam = G.S.eventTeams?.["under:" + st.bay] || [];
@@ -6841,7 +7559,7 @@
       }
       const pendingSync = isBayFromPending(st.bay);
       const savedStartVal = Number(fromMap[String(st.bay)]) || 1;
-      const startMatched = !pendingSync && savedStartVal === Number(st.start) && (domStartVal == null || domStartVal === Number(st.start));
+      const startMatched = !pendingSync && (savedStartVal === Number(st.start) && (domStartVal == null || domStartVal === Number(st.start)) || isBayFloorLocked(st.bay, st.start));
       pendingSteps.push(Object.assign({}, st, {
         isFilled: teamMatched && startMatched,
         startMismatch: teamMatched && !startMatched,
@@ -6861,10 +7579,22 @@
         totGeodes[g] = Math.round((totGeodes[g] + (Number(s.geodes?.[g]) || 0)) * 10) / 10;
       }
     }
+    const curUnderN = Number.isFinite(Number(under.n)) ? Number(under.n) : 0;
+    if (!isPreview && cachedPlan.mode === "offline" && pendingSteps.length > 0) {
+      const firstSeed = Number(pendingSteps[0].seed);
+      if (Number.isFinite(firstSeed) && firstSeed !== curUnderN) {
+        seedMismatch = true;
+        if (!staleReason) {
+          staleReason = `\u53D1\u8F66\u5E8F\u53F7\u5DF2\u53D8\u52A8\uFF08\u5F53\u524D #${curUnderN} \u2260 \u8BA1\u5212 #${firstSeed}\uFF09\uFF0C\u8BF7\u70B9\u51FB\u91CD\u65B0\u89C4\u5212\u5BF9\u9F50\u7CBE\u51C6\u79CD\u5B50`;
+        }
+      }
+    }
     return Object.assign({}, cachedPlan, {
       steps: pendingSteps,
       dispatchedCount,
       staleReason,
+      seedMismatch,
+      liveUnderN: curUnderN,
       totals: {
         floors: totFloors,
         geodeWorth: Math.round(totWorth),
@@ -7333,8 +8063,9 @@
       for (let i = 0; i < sentF && x < 0; i++) if (inF[i] >= 0 && hp[inF[i]] > 0 && who[inF[i]].boss) x = inF[i];
       if (x < 0 || st[x] === SLEEP || st[x] === FREEZE) return;
       if (st[x] === PARA && rnd() < PARA_BLOCK) return;
-      rage = Math.min(RAGE, rage + TEAM / (RAGE_TEAM && nA ? Math.min(TEAM, nA) : TEAM));
-      const fullR = rage >= RAGE - 1e-9, n = mine();
+      const n = mine();
+      rage = Math.min(RAGE, rage + TEAM / (RAGE_TEAM ? Math.max(1, Math.min(TEAM, n)) : TEAM));
+      const fullR = rage >= RAGE - 1e-9;
       if (!n) return;
       if (!fullR) {
         const y = field[Math.floor(rnd() * n)];
@@ -7907,6 +8638,7 @@
     const hpPower = Number(kn.hp != null ? kn.hp : LEG.HP != null ? LEG.HP : 1);
     const power = Number(kn.power != null ? kn.power : LEG.POWER != null ? LEG.POWER : 1);
     const hpScale = (1 + (Number(C.ENEMY_HP_PER_ALLY) || 0) * (slots - 1)) * hpPower;
+    const chromaStat = chromaStage && C.ELITE?.CHROMA?.STAT ? C.ELITE.CHROMA.STAT * 100 : null;
     const foeM = {
       uid: `ef_${foeId}_${fightTier}_${chromaStage}`,
       id: foeId,
@@ -7916,6 +8648,7 @@
       foe: true,
       rank: fightTier,
       elite: fightTier,
+      ...chromaStat != null ? { sb: chromaStat } : {},
       hpMult: hpScale,
       rage: 0,
       rageMax: LEG.RAGE || 100,
@@ -7936,7 +8669,11 @@
     };
     if ("weather" in z) bossNode.weather = z.weather;
     if (z.weatherDamage) bossNode.weatherDamage = z.weatherDamage;
-    const sky = types.map((tp) => WX && typeof WX.damageMult === "function" ? WX.damageMult(bossNode, tp) : 1);
+    const sky = withZoneContext(
+      T,
+      zoneCtx,
+      () => types.map((tp) => WX && typeof WX.damageMult === "function" ? WX.damageMult(bossNode, tp) : 1)
+    );
     const course = {
       stages: [{
         at: 0,
@@ -8089,7 +8826,10 @@
     if (!chs.length) return null;
     const lgCfg = C.ELITE?.LEAGUE || {};
     const powerMult = lgCfg.POWER && lgCfg.POWER[tier] != null ? Number(lgCfg.POWER[tier]) : 1;
-    const trainerDmg = C.ENEMY_DAMAGE?.trainer != null ? Number(C.ENEMY_DAMAGE.trainer) : 1;
+    const gymDmg = C.GYM_DAMAGE != null ? Number(C.GYM_DAMAGE) : 1.3;
+    const gymHpMult = C.GYM_HP_MULT != null ? Number(C.GYM_HP_MULT) : 1.3;
+    const gymTeamExp = C.GYM_TEAM_EXP != null ? Number(C.GYM_TEAM_EXP) : 0.7;
+    const teamSize = Number(C.TEAM_SIZE) || 6;
     const maxLv = Number(C.MAX_LEVEL) || 100;
     const types = Object.keys(T.TYPE_CHART || {});
     const WX = T.WEATHER;
@@ -8101,17 +8841,26 @@
     const stages = [];
     const skies = [];
     const allFoeIds = [];
+    const aceIds = [];
     for (let idx = 0; idx < chs.length; idx++) {
       const ch = chs[idx];
       const steps = ST.CHAPTERS?.[ch]?.steps || [];
       const hasHeal = steps.some((s) => s && s.kind === "heal");
       const gym = steps.find((s) => s && s.kind === "gym");
       if (!gym || !Array.isArray(gym.team) || !gym.team.length) continue;
-      const foes = [];
-      for (let fi = 0; fi < gym.team.length; fi++) {
-        const entry = gym.team[fi];
+      const gymEffPower = (Number(gym.power) || 1) * powerMult;
+      const validEntries = gym.team.filter((entry) => {
         const fid = Number(Array.isArray(entry) ? entry[0] : entry);
-        if (!fid || !G.DEX[fid]) continue;
+        return fid && G.DEX[fid];
+      });
+      const enemyCount = Math.max(1, validEntries.length);
+      const foeHpMult = gymHpMult * gymEffPower * Math.pow(Math.max(1, teamSize / enemyCount), gymTeamExp);
+      const foes = [];
+      let stageAceId = 0;
+      for (let fi = 0; fi < validEntries.length; fi++) {
+        const entry = validEntries[fi];
+        const fid = Number(Array.isArray(entry) ? entry[0] : entry);
+        stageAceId = fid;
         allFoeIds.push(fid);
         const fm = {
           uid: `lg_${reg}_${tier}_${idx}_${fi}_${fid}`,
@@ -8121,17 +8870,24 @@
           foe: true,
           rank: tier,
           elite: tier,
+          hpMult: foeHpMult,
           hp: 1
         };
         const f = compileFighter(T, fm, [], null, zoneCtx);
         if (f) foes.push(f);
       }
       if (!foes.length) continue;
+      if (stageAceId) aceIds.push({ id: stageAceId, champion: !!gym.champion, leader: gym.leader || "" });
       const node = { name: gym.name, bg: gym.bg, fallback: gym.fallback, scene: gym.scene, ch };
-      const sky = types.map((tp) => WX && typeof WX.damageMult === "function" ? WX.damageMult(node, tp) : 1);
+      const sky = withZoneContext(
+        T,
+        zoneCtx,
+        () => types.map((tp) => WX && typeof WX.damageMult === "function" ? WX.damageMult(node, tp) : 1)
+      );
       const skyIdx = skies.length;
       skies.push(sky);
-      const pwr = trainerDmg * (Number(gym.power) || 1) * powerMult;
+      const pwr = gymDmg * gymEffPower;
+      const stageSlots = gym.double ? 2 : 1;
       stages.push({
         at: stages.length,
         steps: 1,
@@ -8145,8 +8901,8 @@
         passes: false,
         power: pwr,
         back: pwr,
-        slots: 1,
-        foeSlots: 1,
+        slots: stageSlots,
+        foeSlots: stageSlots,
         boss: false,
         rages: false,
         mid: false,
@@ -8244,6 +9000,7 @@
       skies,
       course,
       sampleFoes,
+      aceIds,
       fighterOf,
       evaluate,
       evaluateAdaptive
@@ -8295,55 +9052,72 @@
     }
     return String(m.id);
   }
-  function isValidEventTeam(T, list, { maxLen = 6, maxLegend = 1, maxMega = 1, maxLent = 1, uniqueSpecies = true } = {}) {
+  function isValidEventTeam(T, list, {
+    maxLen = 6,
+    maxLegend = 1,
+    maxMega = 1,
+    maxLent = 1,
+    uniqueSpecies = true,
+    uniqueBySpecies = false
+  } = {}) {
     if (!list || !list.length || list.length > maxLen) return false;
     let leg = 0, meg = 0, lent = 0;
     const uids = /* @__PURE__ */ new Set();
-    const species = /* @__PURE__ */ new Set();
-    for (const m of list) {
+    const keys = /* @__PURE__ */ new Set();
+    for (let i = 0; i < list.length; i++) {
+      const m = list[i];
       if (!m || uids.has(m.uid)) return false;
       uids.add(m.uid);
       if (uniqueSpecies) {
-        const bk = beingKeyOf2(T, m);
-        if (species.has(bk)) return false;
-        species.add(bk);
+        const k = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf2(T, m);
+        if (keys.has(k)) return false;
+        keys.add(k);
       }
       if (isLegend(T, m)) leg++;
       if (isMega(T, m)) meg++;
       if (m.lent) lent++;
+      for (let j = i + 1; j < list.length; j++) {
+        if (isMonPairConflict(T, m, list[j], { uniqueBySpecies })) return false;
+      }
     }
     return leg <= maxLegend && meg <= maxMega && lent <= maxLent;
   }
   function buildSeedTeam(T, scoredPool, opts = {}) {
-    const { maxLen = 6, maxLegend = 1, maxMega = 1, maxLent = 1, uniqueSpecies = true } = opts;
+    const { maxLen = 6, maxLegend = 1, maxMega = 1, maxLent = 1, uniqueSpecies = true, uniqueBySpecies = false } = opts;
     const team = [];
     let leg = 0, meg = 0, lent = 0;
-    const species = /* @__PURE__ */ new Set();
+    const keys = /* @__PURE__ */ new Set();
     for (const item of scoredPool) {
       if (team.length >= maxLen) break;
-      const m = item.mon;
+      const m = item?.mon || item;
+      if (!m || !m.uid) continue;
       const lg = isLegend(T, m) ? 1 : 0;
       const mg = isMega(T, m) ? 1 : 0;
       const lt = m.lent ? 1 : 0;
-      const bk = beingKeyOf2(T, m);
-      if (uniqueSpecies && species.has(bk)) continue;
       if (leg + lg > maxLegend || meg + mg > maxMega || lent + lt > maxLent) continue;
+      const k = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf2(T, m);
+      if (uniqueSpecies && keys.has(k)) continue;
+      if (team.some((e) => isMonPairConflict(T, e, m, { uniqueBySpecies }))) continue;
       team.push(m);
-      if (uniqueSpecies) species.add(bk);
+      if (uniqueSpecies) keys.add(k);
       leg += lg;
       meg += mg;
       lent += lt;
     }
     return team;
   }
-  function preScoreMonAgainstFoes(T, m, fighterFn, foes, sky) {
+  function preScoreMonMetrics(T, m, fighterFn, foes, sky) {
     const f = fighterFn(m);
-    if (!f || !foes.length) return -1;
+    if (!f || !foes.length) return { score: -1, tankScore: -1, ailScore: 0 };
     const chart = T.TYPE_CHART || {};
     const types = Object.keys(chart);
-    let total = 0;
+    const A = T.Adventure;
+    let totalBal = 0;
+    let totalTank = 0;
+    let totalAil = 0;
     for (const foe of foes) {
       let bestOff = 0;
+      let secAil = 0;
       for (let i = 0; i < f.n; i++) {
         const mv = f.moves[i];
         let eff = 1;
@@ -8353,6 +9127,9 @@
         const foeDef = mv.ph ? foe.def : foe.spd;
         const score = mv.p * (mv.acc / 100) * mv.st * (sky ? sky[mv.t] ?? 1 : 1) * eff * (stat / Math.max(1, foeDef));
         if (score > bestOff) bestOff = score;
+        if (mv.fs > 0 && mv.fc > 0 && !foe.no?.[mv.fs] && eff > 0) {
+          secAil = Math.max(secAil, mv.fc * (mv.acc / 100) * 0.6);
+        }
       }
       let worstIn = 1;
       for (let i = 0; i < foe.n; i++) {
@@ -8363,10 +9140,79 @@
         if (v > worstIn) worstIn = v;
       }
       const bulk = f.hp / Math.max(1, worstIn);
-      total += bestOff * Math.pow(Math.max(1, bulk), 0.38);
+      let pureAil = 0;
+      if (f.ail && f.ail.length) {
+        for (const a of f.ail) {
+          if (a && a.s > 0 && !foe.no?.[a.s]) {
+            pureAil = Math.max(pureAil, (a.c || 75) / 100);
+          }
+        }
+      }
+      let cpDotPara = 0;
+      if (A && typeof A.counterParts === "function" && foes.length <= 2) {
+        try {
+          const cp = A.counterParts(m, { id: foe.id, level: foe.lv || 100, foe: true });
+          if (cp) cpDotPara = Math.max(0, (Number(cp.dot) || 0) + (Number(cp.para) || 0));
+        } catch {
+        }
+      }
+      const effAil = Math.max(pureAil, secAil, Math.min(1.2, cpDotPara * 0.8));
+      totalBal += bestOff * Math.pow(Math.max(1, bulk), 0.52) * (1 + effAil * 0.28);
+      totalTank += bestOff * Math.pow(Math.max(1, bulk), 0.78) * (1 + effAil * 0.45);
+      if (effAil > 0.15) totalAil += effAil * Math.pow(Math.max(1, bulk), 0.65) * Math.max(1, f.spe * 0.01);
     }
-    const ailBonus = f.ail && f.ail.length ? 1.08 : 1;
-    return total / foes.length * ailBonus;
+    return {
+      score: totalBal / foes.length,
+      tankScore: totalTank / foes.length,
+      ailScore: totalAil / foes.length
+    };
+  }
+  function preScoreMonAgainstFoes(T, m, fighterFn, foes, sky) {
+    return preScoreMonMetrics(T, m, fighterFn, foes, sky).score;
+  }
+  function buildSlotBuckets(T, scored, { quick = false, includeLend = true, uniqueBySpecies = true } = {}) {
+    const dedupBucket = (list, lim) => {
+      const out = [];
+      const seen = /* @__PURE__ */ new Set();
+      const seenKey = /* @__PURE__ */ new Set();
+      for (const it of list) {
+        if (out.length >= lim) break;
+        const m = it.mon;
+        if (!m || seen.has(m.uid)) continue;
+        const sk = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf2(T, m);
+        if (seenKey.has(sk)) continue;
+        seen.add(m.uid);
+        seenKey.add(sk);
+        out.push(m);
+      }
+      return out;
+    };
+    const legends = dedupBucket(scored.filter((x) => !x.mon.lent && isLegend(T, x.mon) && !isMega(T, x.mon)), quick ? 6 : 8);
+    const megas = dedupBucket(scored.filter((x) => !x.mon.lent && isMega(T, x.mon)), quick ? 6 : 8);
+    const regulars = dedupBucket(scored.filter((x) => !x.mon.lent && !isLegend(T, x.mon) && !isMega(T, x.mon)), quick ? 18 : 26);
+    const lends = includeLend ? dedupBucket(scored.filter((x) => !!x.mon.lent), quick ? 6 : 8) : [];
+    const ailmenters = dedupBucket(
+      scored.filter((x) => (x.ailScore || 0) > 0 && !x.mon.lent && !isLegend(T, x.mon) && !isMega(T, x.mon)).sort((a, b) => (b.ailScore || 0) - (a.ailScore || 0)),
+      6
+    );
+    return { legends, megas, regulars, lends, ailmenters };
+  }
+  function candidatesForSlot(T, team, slotIdx, buckets) {
+    const cur = team[slotIdx];
+    const curIsLeg = cur && isLegend(T, cur) && !isMega(T, cur);
+    const curIsMega = cur && isMega(T, cur);
+    const curIsLend = cur && !!cur.lent;
+    const order = curIsLeg ? [buckets.legends, buckets.regulars, buckets.ailmenters, buckets.megas, buckets.lends] : curIsMega ? [buckets.megas, buckets.regulars, buckets.ailmenters, buckets.legends, buckets.lends] : curIsLend ? [buckets.lends, buckets.regulars, buckets.ailmenters, buckets.legends, buckets.megas] : [buckets.regulars, buckets.ailmenters, buckets.lends, buckets.megas, buckets.legends];
+    const out = [];
+    const seen = /* @__PURE__ */ new Set();
+    for (const arr of order) {
+      for (const m of arr) {
+        if (!m || seen.has(m.uid)) continue;
+        seen.add(m.uid);
+        out.push(m);
+      }
+    }
+    return out;
   }
   async function huntRaidTeam(ctx, zoneId, foeId, tier, {
     includeLend = true,
@@ -8382,58 +9228,93 @@
     const arena = buildZoneArena(ctx, zoneId, foeId, tier);
     if (!arena) return null;
     const reg = arena.z?.region || null;
+    const canInZone = (m) => {
+      if (!m || !m.id) return false;
+      try {
+        if (typeof G.can === "function" && G.can(m, "zone", zoneId)) return false;
+      } catch {
+      }
+      return true;
+    };
     let pool;
     if (poolOverride) {
-      pool = poolOverride;
+      pool = poolOverride.filter(canInZone);
     } else {
-      const owned = Array.isArray(ownedPool) ? ownedPool : getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 60);
-      const lends = includeLend ? Array.isArray(lendPool) ? lendPool : getFriendLends(T, { region: reg, mode: "raid" }).filter((m) => m && m.id && (Number(m.level) || 1) >= 80) : [];
+      const rawOwned = Array.isArray(ownedPool) ? ownedPool : getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent);
+      const zoneOwned = rawOwned.filter(canInZone);
+      const highOwned = zoneOwned.filter((m) => (Number(m.level) || 1) >= 60);
+      const owned = highOwned.length >= 6 ? highOwned : zoneOwned;
+      const lends = includeLend ? (Array.isArray(lendPool) ? lendPool : getFriendLends(T, { region: reg, zoneId, mode: "raid" })).filter((m) => m && m.id && (Number(m.level) || 1) >= 80 && canInZone(m)) : [];
       pool = lends.length ? [...owned, ...lends] : owned;
     }
     if (!pool.length) return null;
     const scored = [];
     for (const m of pool) {
-      const sc = preScoreMonAgainstFoes(T, m, arena.fighterOf, [arena.foeF], arena.sky);
-      if (sc > 0) scored.push({ mon: m, score: sc });
+      const mt = preScoreMonMetrics(T, m, arena.fighterOf, [arena.foeF], arena.sky);
+      if (mt.score > 0) scored.push({ mon: m, score: mt.score, tankScore: mt.tankScore, ailScore: mt.ailScore });
     }
+    if (!scored.length) return null;
     scored.sort((a, b) => b.score - a.score);
-    const bucketSeen = /* @__PURE__ */ new Set();
-    const topCand = [];
-    const pushBucket = (list, lim) => {
-      let n = 0;
-      for (const it of list) {
-        if (n >= lim) break;
-        if (bucketSeen.has(it.mon.uid)) continue;
-        bucketSeen.add(it.mon.uid);
-        topCand.push(it);
-        n++;
-      }
+    const teamRules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend ? 1 : 0, uniqueSpecies: true, uniqueBySpecies: true };
+    const buckets = buildSlotBuckets(T, scored, { quick, includeLend, uniqueBySpecies: true });
+    const candidateSeeds = [];
+    const seedSigSet = /* @__PURE__ */ new Set();
+    const pushSeed = (tm) => {
+      if (!tm || !tm.length) return;
+      if (!isValidEventTeam(T, tm, teamRules)) return;
+      const sig = tm.map((m) => m.uid).sort().join("|");
+      if (seedSigSet.has(sig)) return;
+      seedSigSet.add(sig);
+      candidateSeeds.push(tm);
     };
-    pushBucket(scored.filter((x) => !x.mon.lent && isLegend(T, x.mon) && !isMega(T, x.mon)), 6);
-    pushBucket(scored.filter((x) => !x.mon.lent && isMega(T, x.mon)), 6);
-    pushBucket(scored.filter((x) => !x.mon.lent && !isLegend(T, x.mon) && !isMega(T, x.mon)), quick ? 14 : 22);
-    pushBucket(scored.filter((x) => !!x.mon.lent), 6);
-    topCand.sort((a, b) => b.score - a.score);
-    const teamRules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend ? 1 : 0, uniqueSpecies: true };
-    let bestTeam = buildSeedTeam(T, topCand, teamRules);
-    if (!bestTeam.length) return null;
-    const evalOpts = quick ? { minRuns: 10, maxRuns: 20 } : { minRuns: 12, maxRuns: 36 };
-    let bestRes = arena.evaluateAdaptive(bestTeam, evalOpts);
+    pushSeed(buildSeedTeam(T, scored, teamRules));
+    const tankScored = scored.slice().sort((a, b) => b.tankScore - a.tankScore);
+    if (buckets.ailmenters.length) {
+      const ailFirst = [{ mon: buckets.ailmenters[0] }, ...tankScored];
+      pushSeed(buildSeedTeam(T, ailFirst, teamRules));
+    } else {
+      pushSeed(buildSeedTeam(T, tankScored, teamRules));
+    }
+    if (T.Adventure && typeof T.Adventure.counterTeam === "function") {
+      try {
+        const poolByUid = new Map(pool.map((m) => [String(m.uid), m]));
+        const ct = T.Adventure.counterTeam({ id: foeId, level: arena.foeF.lv || 100, foe: true }, pool, 6);
+        if (Array.isArray(ct) && ct.length) {
+          const mapped = ct.map((x) => x && x.uid ? poolByUid.get(String(x.uid)) : null).filter(Boolean);
+          if (mapped.length) {
+            pushSeed(buildSeedTeam(T, [...mapped.map((mon) => ({ mon })), ...scored], teamRules));
+          }
+        }
+      } catch {
+      }
+    }
+    if (!candidateSeeds.length) return null;
+    const evalOpts = quick ? { minRuns: 12, maxRuns: 24 } : { minRuns: 16, maxRuns: 40 };
     const cmpRes = (a, b) => {
       if (Math.abs(a.winRate - b.winRate) > 0.015) return a.winRate - b.winRate;
       if (a.winRate >= 0.98 && b.winRate >= 0.98) return a.avgHpLeft - b.avgHpLeft || b.avgSteps - a.avgSteps;
       return a.avgFar - b.avgFar;
     };
+    let bestTeam = candidateSeeds[0];
+    let bestRes = arena.evaluateAdaptive(bestTeam, evalOpts);
+    for (let si = 1; si < candidateSeeds.length; si++) {
+      const res = arena.evaluateAdaptive(candidateSeeds[si], evalOpts);
+      if (cmpRes(res, bestRes) > 0) {
+        bestTeam = candidateSeeds[si];
+        bestRes = res;
+      }
+    }
     if (!(quick && bestRes.winRate >= 0.95 && bestRes.avgHpLeft >= 0.22)) {
       const rounds = quick ? 1 : 2;
-      const candLimit = quick ? 12 : 28;
       for (let r = 0; r < rounds; r++) {
         let changed = false;
         for (let slot = 0; slot < bestTeam.length; slot++) {
           if (budget) await budget.maybeYield();
           if (quick && bestRes.winRate >= 0.96 && bestRes.avgHpLeft >= 0.25) break;
-          for (let ci = 0; ci < Math.min(topCand.length, candLimit); ci++) {
-            const cand = topCand[ci].mon;
+          const slotCands = candidatesForSlot(T, bestTeam, slot, buckets);
+          const slotLimit = quick ? 22 : 34;
+          for (let ci = 0; ci < Math.min(slotCands.length, slotLimit); ci++) {
+            const cand = slotCands[ci];
             if (bestTeam.some((x) => x.uid === cand.uid)) continue;
             const trial = bestTeam.slice();
             trial[slot] = cand;
@@ -8454,7 +9335,8 @@
     if (quick && !wantTally && bestRes.winRate === 0 && bestRes.avgFar < 0.65) {
       confirmed = bestRes;
     } else {
-      const effFinalRuns = quick && !wantTally && bestRes.winRate >= 1 && bestRes.avgHpLeft >= 0.35 ? Math.min(finalRuns, 16) : finalRuns;
+      const isSuspense = bestRes.winRate >= 0.35 && bestRes.winRate <= 0.85;
+      const effFinalRuns = isSuspense ? Math.max(finalRuns, quick ? 64 : 80) : quick && !wantTally && bestRes.winRate >= 1 && bestRes.avgHpLeft >= 0.35 ? Math.min(finalRuns, 20) : finalRuns;
       confirmed = arena.evaluate(bestTeam, effFinalRuns, "final", 0, wantTally);
     }
     let dmgShares = null;
@@ -8483,52 +9365,214 @@
   function computeElitePriority(row) {
     const isCore = CORE_LEGEND_IDS.has(Number(row.zoneId)) || CORE_LEGEND_IDS.has(Number(row.foeId)) || !!row.isMega;
     const shinyOk = row.shinyWinRate != null ? row.shinyWinRate : row.tier === 6 ? row.winRate : 0;
-    if (isCore && shinyOk >= 0.8) return { pri: 7, tag: "\u2605 \u6838\u5FC3\u4F20\u8BF4\xB7\u5F02\u8272\u7A33\u8FC7", filter: "core_shiny" };
-    if (isCore && shinyOk >= 0.5) return { pri: 6, tag: "\u2605 \u6838\u5FC3\u4F20\u8BF4\xB7\u5F02\u8272\u53EF\u62FC", filter: "core_shiny" };
-    if (shinyOk >= 0.8) return { pri: 5, tag: "\u2726 \u5F02\u8272\u7A33\u8FC7", filter: "shiny_pass" };
-    if (shinyOk >= 0.5) return { pri: 4, tag: "\u2726 \u53EF\u8FDE\u63A8\u81F3\u5F02\u8272", filter: "shiny_pass" };
-    if (row.winRate >= 0.5) return { pri: 3, tag: "\u2713 \u5F53\u524D\u76F4\u63A5\u53EF\u6253", filter: "direct" };
-    if (row.trainableWinRate != null && row.trainableWinRate >= 0.5) return { pri: 2, tag: "\u2191 \u7EC3\u6EE1/\u5347\u9636\u53EF\u8FC7", filter: "trainable" };
+    if (isCore && shinyOk >= 0.85) return { pri: 7, tag: "\u2605 \u6838\u5FC3\u4F20\u8BF4\xB7\u5F02\u8272\u7A33\u8FC7", filter: "core_shiny" };
+    if (isCore && shinyOk >= 0.55) return { pri: 6, tag: "\u2605 \u6838\u5FC3\u4F20\u8BF4\xB7\u5F02\u8272\u53EF\u62FC", filter: "core_shiny" };
+    if (shinyOk >= 0.85) return { pri: 5, tag: "\u2726 \u5F02\u8272\u7A33\u8FC7", filter: "shiny_pass" };
+    if (shinyOk >= 0.55) return { pri: 4, tag: "\u2726 \u53EF\u8FDE\u63A8\u81F3\u5F02\u8272", filter: "shiny_pass" };
+    if (row.winRate >= 0.85) return { pri: 3, tag: "\u2713 \u5F53\u524D\u7A33\u8FC7", filter: "direct" };
+    if (row.winRate >= 0.55) return { pri: 3, tag: "\u2713 \u53EF\u62FC\u4E00\u6218", filter: "direct" };
+    if (row.trainableWinRate != null && row.trainableWinRate >= 0.55) return { pri: 2, tag: "\u2191 \u7EC3\u6EE1/\u5347\u9636\u53EF\u8FC7", filter: "trainable" };
     if (row.winRate >= 0.25) return { pri: 1, tag: "\u2191 \u5DEE\u4E00\u70B9\u53EF\u8FC7", filter: "trainable" };
     return { pri: 0, tag: "\u6682\u96BE", filter: "hard" };
+  }
+  function fnv1a32(str) {
+    let h = 2166136261;
+    for (let i = 0; i < str.length; i++) h = Math.imul(h ^ str.charCodeAt(i), 16777619);
+    return h >>> 0;
+  }
+  function predictDailyRaidReroll(T) {
+    const G = T?.Game, R = T?.Raids, S = G?.S;
+    if (!G || !R || !S) return null;
+    try {
+      const date = (typeof R.dateKey === "function" ? R.dateKey() : "") || (readCachedDayFile(T)?.day || "");
+      const df = readCachedDayFile(T);
+      const draw = S.dayDraw;
+      const regs = Array.isArray(draw?.regs) && draw.regs.length ? draw.regs.slice() : typeof R.regions === "function" ? R.regions() || [] : [];
+      if (!date || !regs.length) return null;
+      const dayMap = {};
+      try {
+        const dfDays = df?.raids?.days?.[date];
+        if (dfDays && typeof dfDays === "object") Object.assign(dayMap, dfDays);
+      } catch {
+      }
+      try {
+        const offers = typeof R.offers === "function" ? R.offers() || [] : [];
+        for (const o of offers) {
+          if (o && o.reg && (o.id || o.foe)) dayMap[o.reg] = Number(o.id || o.foe);
+        }
+      } catch {
+      }
+      const drawnReg = draw?.day === date ? draw.reg || "" : "";
+      const rerolled = !!(draw?.day === date && draw.rerolled);
+      const seed = df?.day === date ? df.raids?.seed || "" : "";
+      const who = S.trainer?.id || T.Cloud?.user?.id || "";
+      let nextReg = null;
+      if (seed && drawnReg && !rerolled && regs.length > 1) {
+        const cands = regs.filter((reg) => reg !== drawnReg);
+        cands.sort((a, b) => fnv1a32(`${seed}|${who}|${a}|reroll`) - fnv1a32(`${seed}|${who}|${b}|reroll`) || a.localeCompare(b));
+        nextReg = cands[0] || null;
+      }
+      const liveShinyIds = /* @__PURE__ */ new Set();
+      const markLiveShiny = (m) => {
+        if (!m || !m.shiny || m.lent) return;
+        const mid = Number(m.id);
+        if (!mid) return;
+        liveShinyIds.add(mid);
+        try {
+          const b = T.FORMS?.baseOf?.(mid);
+          if (b) liveShinyIds.add(Number(b));
+        } catch {
+        }
+      };
+      for (const m of S.mons || []) markLiveShiny(m);
+      for (const p of S.pension?.mons || []) if (p?.mon) markLiveShiny(p.mon);
+      for (const sl of S.under?.slots || []) for (const m of sl?.mons || []) markLiveShiny(m);
+      for (const w of S.worldOuts || []) if (w?.mon) markLiveShiny(w.mon);
+      if (S.tradeOut?.mon) markLiveShiny(S.tradeOut.mon);
+      const shinyOwnedOf = (id, fid = 0) => {
+        const ids = [Number(id), Number(fid)].filter((x) => x > 0);
+        for (const x of ids) {
+          if (liveShinyIds.has(x)) return true;
+          try {
+            if (typeof G.shinyGot === "function" && G.shinyGot(x)) return true;
+          } catch {
+          }
+          if (S.dex?.[x]?.shiny || S.dex?.[x]?.s) return true;
+        }
+        return false;
+      };
+      const familyShinyOf = (id) => {
+        const nid = Number(id);
+        if (!nid) return false;
+        const prevo = G.PREVO || {};
+        let root = nid;
+        const guard = /* @__PURE__ */ new Set();
+        while (prevo[root] && !guard.has(root)) {
+          guard.add(root);
+          const from = Number(prevo[root].from);
+          if (!from) break;
+          root = from;
+        }
+        const seen = /* @__PURE__ */ new Set();
+        const stack = [root];
+        while (stack.length) {
+          const cur = stack.pop();
+          if (seen.has(cur)) continue;
+          seen.add(cur);
+          if (shinyOwnedOf(cur, 0)) return true;
+          for (const e of T.EVOLUTIONS && T.EVOLUTIONS[cur] || []) {
+            if (e && e.to) stack.push(Number(e.to));
+          }
+        }
+        return false;
+      };
+      const lane = regs.map((reg) => {
+        const rawId = Number(dayMap[reg]) || 0;
+        const formId = rawId && typeof R.formOf === "function" ? Number(R.formOf(rawId, reg, date)) || rawId : rawId;
+        const exactOwned = rawId ? shinyOwnedOf(rawId, formId) : false;
+        const famOwned = !exactOwned && rawId ? familyShinyOf(rawId) : exactOwned;
+        return {
+          reg,
+          regZh: regionName(reg),
+          bossId: rawId,
+          formId,
+          name: formId ? monName(T, formId) : regionName(reg),
+          shinyOwned: exactOwned,
+          familyShinyOwned: famOwned,
+          isDrawn: reg === drawnReg,
+          isNext: !!nextReg && reg === nextReg
+        };
+      });
+      const curItem = lane.find((x) => x.isDrawn) || null;
+      const nextItem = lane.find((x) => x.isNext) || null;
+      const canReroll = !rerolled && !!drawnReg && regs.length > 1 && (typeof R.canReroll === "function" ? !!R.canReroll() : true);
+      return {
+        date,
+        drawnReg,
+        rerolled,
+        canReroll,
+        curItem,
+        nextItem,
+        lane
+      };
+    } catch {
+      return null;
+    }
   }
   function evaluateDailyShinyRaidDecision(T) {
     const G = T.Game, R = T.Raids;
     if (!G || !R || !G.S) return null;
     try {
+      const rerollPreview = predictDailyRaidReroll(T);
       const caughtToday = typeof R.caughtToday === "function" ? !!R.caughtToday() : !!(G.S.raid?.caught === R.dateKey?.());
       if (caughtToday) {
-        return { hasShiny: false, caughtToday: true, canReroll: false, action: "\u4ECA\u65E5\u5DF2\u6355\u83B7", tone: "good", reason: "\u4ECA\u65E5\u56E2\u4F53\u6218\u5DF2\u5B8C\u6210\u6355\u83B7" };
+        return { hasShiny: false, caughtToday: true, canReroll: false, rerollPreview, action: "\u4ECA\u65E5\u5DF2\u6355\u83B7", tone: "good", reason: "\u4ECA\u65E5\u56E2\u4F53\u6218\u5DF2\u5B8C\u6210\u6355\u83B7" };
       }
       const offers = typeof R.offers === "function" ? R.offers() || [] : [];
-      const canReroll = typeof R.canReroll === "function" ? !!R.canReroll() : false;
+      const canReroll = typeof R.canReroll === "function" ? !!R.canReroll() : !!rerollPreview?.canReroll;
+      const nextItem = rerollPreview?.nextItem || null;
+      const nextNote = nextItem && nextItem.formId ? `\u91CD\u62BD\u5FC5\u51FA ${nextItem.name}\u2726\uFF08${nextItem.shinyOwned ? "\u5DF2\u95EA" : "\u672A\u5F00\u95EA\uFF01"}\uFF09` : "";
       const shinyOffers = offers.filter((o) => o && (o.shiny || o.chroma));
-      if (!shinyOffers.length) {
+      const curItem = rerollPreview?.curItem;
+      const id = Number(shinyOffers[0]?.id || shinyOffers[0]?.foe || curItem?.formId || 0);
+      if (!id) {
         return {
           hasShiny: false,
           canReroll,
-          action: canReroll ? "\u5EFA\u8BAE\u91CD\u62BD" : "\u4ECA\u65E5\u65E0\u95EA\u5149\u56E2\u6218",
+          rerollPreview,
+          action: nextItem && !nextItem.shinyOwned ? `\u5EFA\u8BAE\u91CD\u62BD \u2192 ${nextItem.name}` : canReroll ? "\u53EF\u91CD\u62BD" : "\u4ECA\u65E5\u65E0\u95EA\u5149\u56E2\u6218",
           tone: canReroll ? "warn" : "muted",
-          reason: canReroll ? "\u5F53\u524D\u6C60\u5185\u65E0\u95EA\u5149\u76EE\u6807\uFF0C\u4ECA\u65E5\u91CD\u62BD\u6B21\u6570\u4ECD\u53EF\u7528" : "\u4ECA\u65E5\u91CD\u62BD\u6B21\u6570\u5DF2\u7528\u5C3D"
+          reason: nextNote || (canReroll ? "\u5F53\u524D\u6C60\u5185\u65E0\u95EA\u5149\u76EE\u6807\uFF0C\u4ECA\u65E5\u91CD\u62BD\u6B21\u6570\u4ECD\u53EF\u7528" : "\u4ECA\u65E5\u91CD\u62BD\u6B21\u6570\u5DF2\u7528\u5C3D")
         };
       }
-      const target = shinyOffers[0];
-      const id = Number(target.id || target.foe || 0);
-      const hasShiny = typeof G.shinyGot === "function" ? !!G.shinyGot(id) : !!(G.S.dex?.[id]?.s || G.S.dex?.[id]?.shiny);
-      const isCore = CORE_LEGEND_IDS.has(id) || !!(G.isLegend && G.isLegend(id));
+      const baseId = Number(shinyOffers[0]?.id || curItem?.bossId || id);
+      const hasShiny = typeof G.shinyGot === "function" ? !!G.shinyGot(baseId) : !!(G.S.dex?.[baseId]?.s || G.S.dex?.[baseId]?.shiny);
+      const isCore = CORE_LEGEND_IDS.has(id) || CORE_LEGEND_IDS.has(baseId) || !!(G.isLegend && G.isLegend(baseId));
       if (!hasShiny) {
-        return { hasShiny: true, id, name: monName(T, id), action: "+1 \u5FC5\u6253\u7559\u5B58", tone: "good", reason: "\u672A\u5F00\u95EA\u5149\u56FE\u9274\uFF0C\u6293\u83B7\u76F4\u63A5\u5F00\u95EA\u56FE\u9274+\u6218\u529B\u52A0\u6210" };
+        return {
+          hasShiny: true,
+          id,
+          name: monName(T, id),
+          canReroll,
+          rerollPreview,
+          action: "+1 \u5FC5\u6253\u7559\u5B58",
+          tone: "good",
+          reason: `\u672A\u5F00\u95EA\u5149\u56FE\u9274\uFF0C\u6293\u83B7\u76F4\u63A5\u5F00\u95EA\u56FE\u9274+\u6218\u529B\u52A0\u6210${nextNote ? ` \xB7 ${nextNote}` : ""}`
+        };
+      }
+      if (canReroll && nextItem && nextItem.formId && !nextItem.shinyOwned) {
+        return {
+          hasShiny: true,
+          id,
+          name: monName(T, id),
+          canReroll: true,
+          rerollPreview,
+          action: `\u5F3A\u70C8\u5EFA\u8BAE\u91CD\u62BD \u2192 ${nextItem.name}\u2726`,
+          tone: "warn",
+          reason: `\u5F53\u524D\u76EE\u6807\u5DF2\u5F00\u95EA\uFF0C${nextNote}\uFF0C\u76F4\u63A5\u91CD\u62BD\u7A33\u62FF\u65B0\u95EA\uFF01`
+        };
       }
       if (isCore) {
-        return { hasShiny: true, id, name: monName(T, id), action: "\u7559\u4F5C\u6838\u5FC3/\u53D8\u7CD6\u7686\u53EF", tone: "accent", reason: "\u6838\u5FC3\u4F20\u8BF4\u5DF2\u5F00\u95EA\u56FE\u9274\uFF0C\u91CD\u590D\u6293\u83B7\u53EF\u9AD8\u989D\u7ECF\u9A8C/\u5347\u9636\u7D20\u6750" };
+        return {
+          hasShiny: true,
+          id,
+          name: monName(T, id),
+          canReroll,
+          rerollPreview,
+          action: "\u7559\u4F5C\u6838\u5FC3/\u53D8\u7CD6\u7686\u53EF",
+          tone: "accent",
+          reason: `\u6838\u5FC3\u4F20\u8BF4\u5DF2\u5F00\u95EA\u56FE\u9274\uFF0C\u91CD\u590D\u6293\u83B7\u53EF\u9AD8\u989D\u7ECF\u9A8C/\u5347\u9636\u7D20\u6750${nextNote ? ` \xB7 ${nextNote}` : ""}`
+        };
       }
       return {
         hasShiny: true,
         id,
         name: monName(T, id),
-        action: canReroll ? "\u5EFA\u8BAE\u91CD\u62BD\u5BFB\u672A\u5F00\u95EA" : "\u53EF\u6253\u53D8\u7CD6/\u7701\u4F53\u529B",
+        canReroll,
+        rerollPreview,
+        action: nextItem && nextItem.shinyOwned ? "\u91CD\u62BD\u4E5F\u5DF2\u95EA \xB7 \u968F\u610F" : canReroll ? "\u5EFA\u8BAE\u91CD\u62BD\u5BFB\u672A\u5F00\u95EA" : "\u53EF\u6253\u53D8\u7CD6/\u7701\u4F53\u529B",
         tone: "warn",
-        reason: "\u8BE5\u666E\u901A\u95EA\u5149\u5DF2\u5F00\u56FE\u9274\uFF0C\u82E5\u6709\u91CD\u62BD\u673A\u4F1A\u5EFA\u8BAE\u535A\u672A\u5F00\u95EA\u56FE\u9274"
+        reason: nextNote ? `\u5F53\u524D\u76EE\u6807\u5DF2\u5F00\u95EA\uFF0C${nextNote}` : "\u8BE5\u666E\u901A\u95EA\u5149\u5DF2\u5F00\u56FE\u9274\uFF0C\u82E5\u6709\u91CD\u62BD\u673A\u4F1A\u5EFA\u8BAE\u535A\u672A\u5F00\u95EA\u56FE\u9274"
       };
     } catch {
       return null;
@@ -8556,17 +9600,18 @@
       if (best >= 5 && chromaDone) continue;
       targets.push({ z, zoneId: z.id, foeId, tier: nextTier, best, isMega: !!z.mega });
     }
-    const ownedPool = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 60);
-    const lendPoolByReg = /* @__PURE__ */ new Map();
-    const getRegLends = (regKey) => {
-      const k = String(regKey || "");
-      if (!lendPoolByReg.has(k)) {
-        lendPoolByReg.set(
+    const allOwnedAvail = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent);
+    const ownedPool = allOwnedAvail;
+    const lendPoolByZone = /* @__PURE__ */ new Map();
+    const getZoneLends = (regKey, zId) => {
+      const k = `${regKey || ""}:${zId}`;
+      if (!lendPoolByZone.has(k)) {
+        lendPoolByZone.set(
           k,
-          getFriendLends(T, { region: regKey || null, mode: "raid" }).filter((m) => m && m.id && (Number(m.level) || 1) >= 80)
+          getFriendLends(T, { region: regKey || null, zoneId: zId, mode: "raid" }).filter((m) => m && m.id && (Number(m.level) || 1) >= 80)
         );
       }
-      return lendPoolByReg.get(k);
+      return lendPoolByZone.get(k);
     };
     const rows = [];
     for (let i = 0; i < targets.length; i++) {
@@ -8578,7 +9623,7 @@
       const res = await huntRaidTeam(ctx, tg.zoneId, tg.foeId, tg.tier, {
         includeLend: allowLend,
         ownedPool,
-        lendPool: allowLend ? getRegLends(tg.z?.region || null) : [],
+        lendPool: allowLend ? getZoneLends(tg.z?.region || null, tg.zoneId) : [],
         quick: true,
         finalRuns: 36,
         budget
@@ -8656,7 +9701,7 @@
       if (typeof LZ.leagueCan === "function" && !LZ.leagueCan(r.key, nextTier)) continue;
       targets.push({ reg: r.key, name: `${regionName(r.key)}\u8054\u76DF`, tier: nextTier, best });
     }
-    const ownedAll = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 60);
+    const ownedAll = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent);
     const rows = [];
     for (let i = 0; i < targets.length; i++) {
       if (budget) await budget.maybeYield();
@@ -8664,54 +9709,60 @@
       if (onProgress) onProgress(`\u626B\u63CF\u8054\u76DF ${i + 1}/${targets.length} \xB7 ${tg.name} \u7CBE\u82F1${tg.tier}\u2026`, (i + 1) / Math.max(1, targets.length));
       const arena = buildLeagueArena(ctx, tg.reg, tg.tier);
       if (!arena) continue;
-      const regOwn = ownedAll.filter((m) => {
+      const regOwnAll = ownedAll.filter((m) => {
         try {
           return typeof G.can === "function" ? !G.can(m, "region", tg.reg) : true;
         } catch {
           return true;
         }
       });
+      const regOwnHigh = regOwnAll.filter((m) => (Number(m.level) || 1) >= 60);
+      const regOwn = regOwnHigh.length >= 6 ? regOwnHigh : regOwnAll;
       const regLends = includeLend ? getFriendLends(T, { region: tg.reg, mode: "league" }).filter((m) => m && m.id && (Number(m.level) || 1) >= 80) : [];
       const pool = [...regOwn, ...regLends];
       if (!pool.length) continue;
       const scored = [];
       for (const m of pool) {
-        const sc = preScoreMonAgainstFoes(T, m, arena.fighterOf, arena.sampleFoes.slice(0, 12), arena.skies[0]);
-        if (sc > 0) scored.push({ mon: m, score: sc });
+        const mt = preScoreMonMetrics(T, m, arena.fighterOf, arena.sampleFoes.slice(0, 12), arena.skies[0]);
+        if (mt.score > 0) scored.push({ mon: m, score: mt.score, tankScore: mt.tankScore, ailScore: mt.ailScore });
       }
+      if (!scored.length) continue;
       scored.sort((a, b) => b.score - a.score);
-      const lSeen = /* @__PURE__ */ new Set();
-      const topCand = [];
-      const pushLg = (list, lim) => {
-        let n = 0;
-        for (const it of list) {
-          if (n >= lim) break;
-          if (lSeen.has(it.mon.uid)) continue;
-          lSeen.add(it.mon.uid);
-          topCand.push(it);
-          n++;
-        }
+      const rules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend ? 1 : 0, uniqueSpecies: true, uniqueBySpecies: true };
+      const buckets = buildSlotBuckets(T, scored, { quick: true, includeLend, uniqueBySpecies: true });
+      const seeds = [];
+      const sSeen = /* @__PURE__ */ new Set();
+      const addSeed = (tm) => {
+        if (!tm?.length || !isValidEventTeam(T, tm, rules)) return;
+        const sig = tm.map((m) => m.uid).sort().join("|");
+        if (sSeen.has(sig)) return;
+        sSeen.add(sig);
+        seeds.push(tm);
       };
-      pushLg(scored.filter((x) => !x.mon.lent && isLegend(T, x.mon) && !isMega(T, x.mon)), 5);
-      pushLg(scored.filter((x) => !x.mon.lent && isMega(T, x.mon)), 5);
-      pushLg(scored.filter((x) => !x.mon.lent && !isLegend(T, x.mon) && !isMega(T, x.mon)), 18);
-      pushLg(scored.filter((x) => !!x.mon.lent), 5);
-      topCand.sort((a, b) => b.score - a.score);
-      const rules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend ? 1 : 0, uniqueSpecies: true };
-      let bestTeam = buildSeedTeam(T, topCand, rules);
-      if (!bestTeam.length) continue;
-      let bestRes = arena.evaluateAdaptive(bestTeam, { minRuns: 10, maxRuns: 24 });
+      addSeed(buildSeedTeam(T, scored, rules));
+      addSeed(buildSeedTeam(T, scored.slice().sort((a, b) => b.tankScore - a.tankScore), rules));
+      if (!seeds.length) continue;
       const cmpRes = (a, b) => Math.abs(a.winRate - b.winRate) > 0.015 ? a.winRate - b.winRate : a.winRate >= 0.95 ? a.avgHpLeft - b.avgHpLeft : a.avgFar - b.avgFar;
+      let bestTeam = seeds[0];
+      let bestRes = arena.evaluateAdaptive(bestTeam, { minRuns: 12, maxRuns: 24 });
+      for (let si = 1; si < seeds.length; si++) {
+        const r = arena.evaluateAdaptive(seeds[si], { minRuns: 12, maxRuns: 24 });
+        if (cmpRes(r, bestRes) > 0) {
+          bestTeam = seeds[si];
+          bestRes = r;
+        }
+      }
       if (!(bestRes.winRate >= 1 && bestRes.avgHpLeft >= 0.4)) {
         for (let slot = 0; slot < bestTeam.length; slot++) {
           if (budget) await budget.maybeYield();
-          for (let ci = 0; ci < Math.min(topCand.length, 14); ci++) {
-            const cand = topCand[ci].mon;
+          const slotCands = candidatesForSlot(T, bestTeam, slot, buckets);
+          for (let ci = 0; ci < Math.min(slotCands.length, 22); ci++) {
+            const cand = slotCands[ci];
             if (bestTeam.some((x) => x.uid === cand.uid)) continue;
             const trial = bestTeam.slice();
             trial[slot] = cand;
             if (!isValidEventTeam(T, trial, rules)) continue;
-            const res = arena.evaluateAdaptive(trial, { minRuns: 10, maxRuns: 24 });
+            const res = arena.evaluateAdaptive(trial, { minRuns: 12, maxRuns: 24 });
             if (cmpRes(res, bestRes) > 0) {
               bestTeam = trial;
               bestRes = res;
@@ -8719,13 +9770,14 @@
           }
         }
       }
-      const conf = arena.evaluate(bestTeam, 36, "lg_final");
+      const lgFinalRuns = bestRes.winRate >= 0.35 && bestRes.winRate <= 0.85 ? 64 : 36;
+      const conf = arena.evaluate(bestTeam, lgFinalRuns, "lg_final");
       const chain = [];
       if (conf.winRate >= 0.5 && tg.tier < 5) {
         for (let nt = tg.tier + 1; nt <= 5; nt++) {
           const na = buildLeagueArena(ctx, tg.reg, nt);
           if (!na) break;
-          const nr = na.evaluateAdaptive(bestTeam, { minRuns: 10, maxRuns: 24 });
+          const nr = na.evaluateAdaptive(bestTeam, { minRuns: 12, maxRuns: 24 });
           chain.push({ tier: nt, winRate: nr.winRate });
           if (nr.winRate < 0.35) break;
         }
@@ -8733,11 +9785,11 @@
       let filterBucket = "hard";
       let priTag = "\u6682\u96BE";
       let pri = 0;
-      if (conf.winRate >= 0.8) {
+      if (conf.winRate >= 0.85) {
         filterBucket = "direct";
         priTag = "\u2713 \u8054\u76DF\u7A33\u8FC7";
         pri = 4;
-      } else if (conf.winRate >= 0.5) {
+      } else if (conf.winRate >= 0.55) {
         filterBucket = "direct";
         priTag = "\u2713 \u8054\u76DF\u53EF\u62FC";
         pri = 3;
@@ -8759,6 +9811,7 @@
         priTag,
         filterBucket,
         chain,
+        aceIds: Array.isArray(arena.aceIds) ? arena.aceIds : [],
         team: bestTeam.map((m) => ({
           uid: m.uid,
           id: m.id,
@@ -8781,7 +9834,7 @@
     let curBoss = null;
     let curOpen = false;
     try {
-      curBoss = typeof MR?.boss === "function" ? Number(MR.boss()) : null;
+      curBoss = resolveMegaRaidBoss(T) || null;
       curOpen = curBoss ? typeof MR?.open === "function" ? !!MR.open(curBoss) : typeof MR?.closed === "function" ? !MR.closed() : false : false;
     } catch {
     }
@@ -8870,6 +9923,275 @@
       return !m.lent && fedRes.winRate < 0.9 && rk < 5 ? Object.assign({}, m, { rank: rk + 1 }) : m;
     });
     const upgRes = fedRes.winRate >= 0.95 ? fedRes : curRes.arena.evaluate(upgTeam, 100, "upg");
+    let upgradeAdvice = null;
+    const bestAchieved = Math.max(curRes.winRate, lv100Res.winRate, fedRes.winRate, upgRes.winRate);
+    if (bestAchieved < 0.9) {
+      if (onProgress) onProgress(`\u5F53\u524D\u6700\u9AD8 ${Math.round(bestAchieved * 100)}%\uFF0C\u6B63\u5728\u63A8\u6F14\u51B2 90%+ \u57F9\u517B\u4E0E\u83B7\u53D6\u65B9\u6848\u2026`);
+      const baseT = upgTeam.slice();
+      const baseWr = upgRes.winRate;
+      const teamRules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend ? 1 : 0, uniqueSpecies: true };
+      const slotOrderByWeak = baseT.map((m, idx) => ({ idx, share: shares[idx] || 0, leg: isLegend(T, m), mega: isMega(T, m) })).sort((a, b) => a.share - b.share);
+      const speciesBaseOf = (mOrId) => {
+        const id = typeof mOrId === "object" ? Number(mOrId?.id) : Number(mOrId);
+        if (!id) return 0;
+        try {
+          const b = T.FORMS?.baseOf?.(id);
+          if (b) return Number(b);
+        } catch {
+        }
+        return id;
+      };
+      const findBestSwap = (team, cand, lockedSlots = null) => {
+        const isLocked = (idx) => !!(lockedSlots && lockedSlots.has(idx));
+        const cBase = speciesBaseOf(cand);
+        const sameIdx = team.findIndex((m) => speciesBaseOf(m) === cBase);
+        if (sameIdx >= 0) {
+          if (isLocked(sameIdx)) return null;
+          const trial = team.slice();
+          trial[sameIdx] = cand;
+          return isValidEventTeam(T, trial, teamRules) ? { slot: sameIdx, trial, replaceMon: team[sameIdx] } : null;
+        }
+        if (isLegend(T, cand)) {
+          const legIdx = team.findIndex((m) => isLegend(T, m));
+          if (legIdx >= 0) {
+            if (isLocked(legIdx)) return null;
+            const trial = team.slice();
+            trial[legIdx] = cand;
+            if (isValidEventTeam(T, trial, teamRules)) return { slot: legIdx, trial, replaceMon: team[legIdx] };
+          }
+        }
+        if (isMega(T, cand)) {
+          const mgIdx = team.findIndex((m) => isMega(T, m));
+          if (mgIdx >= 0) {
+            if (isLocked(mgIdx)) return null;
+            const trial = team.slice();
+            trial[mgIdx] = cand;
+            if (isValidEventTeam(T, trial, teamRules)) return { slot: mgIdx, trial, replaceMon: team[mgIdx] };
+          }
+        }
+        for (const s of slotOrderByWeak) {
+          if (s.idx >= team.length || isLocked(s.idx)) continue;
+          const trial = team.slice();
+          trial[s.idx] = cand;
+          if (isValidEventTeam(T, trial, teamRules)) return { slot: s.idx, trial, replaceMon: team[s.idx] };
+        }
+        return null;
+      };
+      const bulkyPreScore = (m) => {
+        const f = curRes.arena.fighterOf(m);
+        const foe = curRes.arena.foeF;
+        if (!f || !foe) return -1;
+        const chart = T.TYPE_CHART || {};
+        const types = Object.keys(chart);
+        const sky = curRes.arena.sky;
+        let bestOff = 0;
+        for (let i = 0; i < f.n; i++) {
+          const mv = f.moves[i];
+          let eff = 1;
+          for (const dt of foe.t) eff *= chart[types[mv.t]]?.[types[dt]] ?? 1;
+          eff = Math.min(T.CONFIG.TYPE_EFF_MAX || 4, Math.max(T.CONFIG.TYPE_EFF_MIN || 0.25, eff));
+          const sc = mv.p * (mv.acc / 100) * mv.st * (sky ? sky[mv.t] ?? 1 : 1) * eff * ((mv.ph ? f.atk : f.spa) / Math.max(1, mv.ph ? foe.def : foe.spd));
+          if (sc > bestOff) bestOff = sc;
+        }
+        let worstIn = 1;
+        for (let i = 0; i < foe.n; i++) {
+          const mv = foe.moves[i];
+          let eff = 1;
+          for (const at of f.t) eff *= chart[types[mv.t]]?.[types[at]] ?? 1;
+          const v = mv.p * mv.st * (sky ? sky[mv.t] ?? 1 : 1) * eff / Math.max(1, mv.ph ? f.def : f.spd);
+          if (v > worstIn) worstIn = v;
+        }
+        return bestOff * Math.pow(Math.max(1, f.hp / Math.max(1, worstIn)), 0.72);
+      };
+      const baseKeySet = new Set(baseT.map((m) => `${m.id}|${m.shiny ? 1 : 0}|${G.rankOf ? G.rankOf(m) : m.rank || 0}`));
+      const baseSpeciesSet = new Set(baseT.map((m) => speciesBaseOf(m)));
+      const baseFar = upgRes.avgFar || 0;
+      const ownedAll = getAllOwnedMons(T).filter((m) => m && m.id && !m.lent && G.DEX?.[m.id]);
+      const bestOwnById = /* @__PURE__ */ new Map();
+      for (const m of ownedAll) {
+        const prev = bestOwnById.get(m.id);
+        const rk = G.rankOf ? G.rankOf(m) : Number(m.rank) || 0;
+        const sc = (m.shiny ? 1e3 : 0) + rk * 100 + (Number(m.level) || 1);
+        if (!prev || sc > prev.sc) bestOwnById.set(m.id, { mon: m, sc, rk });
+      }
+      const boxScored = [];
+      for (const { mon: m, rk } of bestOwnById.values()) {
+        if (baseSpeciesSet.has(speciesBaseOf(m)) && rk >= 5 && (Number(m.level) || 1) >= 100) continue;
+        if (baseKeySet.has(`${m.id}|${m.shiny ? 1 : 0}|${rk}`)) continue;
+        const atkKey = getMainAttackStatOf(T, m).key;
+        const simMon = simulateFedTasteMon(Object.assign({}, m, { level: 100, rank: 5 }), atkKey);
+        const sc = Math.max(
+          preScoreMonAgainstFoes(T, simMon, curRes.arena.fighterOf, [curRes.arena.foeF], curRes.arena.sky),
+          bulkyPreScore(simMon)
+        );
+        if (sc > 0) boxScored.push({ raw: m, simMon, curLv: Number(m.level) || 1, curRk: rk, score: sc });
+      }
+      boxScored.sort((a, b) => b.score - a.score);
+      const boxTop = [];
+      const pushBox = (list, lim) => {
+        let n = 0;
+        for (const it of list) {
+          if (n >= lim) break;
+          if (boxTop.some((x) => x.raw.id === it.raw.id)) continue;
+          boxTop.push(it);
+          n++;
+        }
+      };
+      pushBox(boxScored.filter((x) => isLegend(T, x.raw) && !isMega(T, x.raw)), 4);
+      pushBox(boxScored.filter((x) => isMega(T, x.raw)), 4);
+      pushBox(boxScored.filter((x) => !isLegend(T, x.raw) && !isMega(T, x.raw)), 6);
+      const boxPicks = [];
+      for (const cand of boxTop) {
+        if (budget) await budget.maybeYield();
+        const sw = findBestSwap(baseT, cand.simMon);
+        if (!sw) continue;
+        const ev = curRes.arena.evaluate(sw.trial, 36, "mp_box");
+        if (ev.winRate >= baseWr + 0.02 || baseWr < 0.15 && ev.avgFar >= baseFar + 0.03) {
+          boxPicks.push({
+            uid: cand.raw.uid,
+            id: cand.raw.id,
+            name: monName(T, cand.raw.id),
+            shiny: !!cand.raw.shiny,
+            curLv: cand.curLv,
+            curRk: cand.curRk,
+            replaceName: monName(T, sw.replaceMon.id),
+            newWinRate: ev.winRate,
+            avgFar: ev.avgFar,
+            gain: ev.winRate - baseWr,
+            isLegend: isLegend(T, cand.raw),
+            isMega: isMega(T, cand.raw),
+            simMon: cand.simMon,
+            source: "box"
+          });
+        }
+      }
+      boxPicks.sort((a, b) => b.newWinRate - a.newWinRate || b.avgFar - a.avgFar);
+      const dexScored = [];
+      const dexObj = G.DEX || {};
+      for (const idStr of Object.keys(dexObj)) {
+        const id = Number(idStr);
+        if (!id || id >= 9e4) continue;
+        const d = dexObj[id];
+        if (!d || !d.stats || d.unobtainable) continue;
+        const bst = (d.stats.hp || 0) + (d.stats.atk || 0) + (d.stats.def || 0) + (d.stats.spa || 0) + (d.stats.spd || 0) + (d.stats.spe || 0);
+        if (bst < 480) continue;
+        if (baseSpeciesSet.has(speciesBaseOf(id))) continue;
+        const ownedBest = bestOwnById.get(id);
+        if (ownedBest && ownedBest.mon.shiny) continue;
+        const atkKey = (d.stats.spa || 0) > (d.stats.atk || 0) ? "spa" : "atk";
+        const virtMon = {
+          uid: `mp_virt_${id}`,
+          id,
+          level: 100,
+          rank: 5,
+          shiny: true,
+          xp: 0,
+          taste: { n: 25, up: { [atkKey]: 25 } }
+        };
+        const scOff = preScoreMonAgainstFoes(T, virtMon, curRes.arena.fighterOf, [curRes.arena.foeF], curRes.arena.sky);
+        const scBulk = bulkyPreScore(virtMon);
+        if (scOff > 0 || scBulk > 0) dexScored.push({ id, simMon: virtMon, score: scOff, bulkScore: scBulk });
+      }
+      const dexByBulk = dexScored.slice().sort((a, b) => b.bulkScore - a.bulkScore);
+      dexScored.sort((a, b) => b.score - a.score);
+      const dexTop = [];
+      const pushDex = (list, lim) => {
+        let n = 0;
+        for (const it of list) {
+          if (n >= lim) break;
+          if (dexTop.some((x) => x.id === it.id)) continue;
+          dexTop.push(it);
+          n++;
+        }
+      };
+      pushDex(dexByBulk.filter((x) => isLegend(T, x.simMon) && !isMega(T, x.simMon)), 6);
+      pushDex(dexByBulk.filter((x) => isMega(T, x.simMon)), 6);
+      pushDex(dexByBulk.filter((x) => !isLegend(T, x.simMon) && !isMega(T, x.simMon)), 6);
+      pushDex(dexScored.filter((x) => isLegend(T, x.simMon) && !isMega(T, x.simMon)), 3);
+      pushDex(dexScored.filter((x) => isMega(T, x.simMon)), 3);
+      pushDex(dexScored.filter((x) => !isLegend(T, x.simMon) && !isMega(T, x.simMon)), 4);
+      const acquirePicks = [];
+      for (const cand of dexTop) {
+        if (budget) await budget.maybeYield();
+        const sw = findBestSwap(baseT, cand.simMon);
+        if (!sw) continue;
+        const ev = curRes.arena.evaluate(sw.trial, 36, "mp_acq");
+        if (ev.winRate >= baseWr + 0.02 || baseWr < 0.15 && ev.avgFar >= baseFar + 0.03) {
+          acquirePicks.push({
+            id: cand.id,
+            name: monName(T, cand.id),
+            shiny: true,
+            replaceName: monName(T, sw.replaceMon.id),
+            newWinRate: ev.winRate,
+            avgFar: ev.avgFar,
+            gain: ev.winRate - baseWr,
+            isLegend: isLegend(T, cand.simMon),
+            isMega: isMega(T, cand.simMon),
+            simMon: cand.simMon,
+            source: "acquire"
+          });
+        }
+      }
+      acquirePicks.sort((a, b) => b.newWinRate - a.newWinRate || b.avgFar - a.avgFar);
+      let combo = null;
+      const poolAll = [...boxPicks.slice(0, 6), ...acquirePicks.slice(0, 12)];
+      if (poolAll.length >= 2) {
+        let curTeam = baseT.slice();
+        let curBestWr = baseWr;
+        let curBestFar = baseFar;
+        const steps = [];
+        const usedSpecies = /* @__PURE__ */ new Set();
+        const lockedSlots = /* @__PURE__ */ new Set();
+        for (let step = 0; step < 3 && curBestWr < 0.9; step++) {
+          let bestStep = null;
+          for (const p of poolAll) {
+            const sb = speciesBaseOf(p.simMon);
+            if (usedSpecies.has(sb)) continue;
+            const sw = findBestSwap(curTeam, p.simMon, lockedSlots);
+            if (!sw) continue;
+            if (budget) await budget.maybeYield();
+            const ev = curRes.arena.evaluate(sw.trial, 40, `mp_g${step}`);
+            const better = ev.winRate > curBestWr + 0.02 || ev.winRate === curBestWr && ev.winRate < 0.15 && ev.avgFar > curBestFar + 0.03;
+            if (better && (!bestStep || ev.winRate > bestStep.ev.winRate || ev.winRate === bestStep.ev.winRate && ev.avgFar > bestStep.ev.avgFar)) {
+              bestStep = { p, sw, ev, sb };
+            }
+          }
+          if (!bestStep) break;
+          curTeam = bestStep.sw.trial;
+          curBestWr = bestStep.ev.winRate;
+          curBestFar = bestStep.ev.avgFar;
+          usedSpecies.add(bestStep.sb);
+          lockedSlots.add(bestStep.sw.slot);
+          steps.push({
+            id: bestStep.p.id,
+            name: bestStep.p.name,
+            replaceName: monName(T, bestStep.sw.replaceMon.id),
+            source: bestStep.p.source,
+            winRate: bestStep.ev.winRate
+          });
+        }
+        if (steps.length >= 2 && curBestWr > Math.max(baseWr, poolAll[0]?.newWinRate || 0) + 0.02) {
+          const finalCheck = curRes.arena.evaluate(curTeam, 60, "mp_combo_fin");
+          combo = {
+            names: steps.map((s) => s.name),
+            ids: steps.map((s) => s.id),
+            steps,
+            winRate: finalCheck.winRate,
+            gain: finalCheck.winRate - baseWr
+          };
+        }
+      }
+      const stripSim = ({ simMon: _drop, ...rest }) => rest;
+      if (boxPicks.length || acquirePicks.length || combo) {
+        upgradeAdvice = {
+          targetWinRate: 0.9,
+          baseWinRate: baseWr,
+          boxPicks: boxPicks.slice(0, 3).map(stripSim),
+          acquirePicks: acquirePicks.slice(0, 4).map(stripSim),
+          combo
+        };
+      }
+    }
     const alreadySafe = curRes.winRate >= 0.95;
     const members = curRes.team.map((m, i) => {
       const lv = Number(m.level) || 1;
@@ -8920,6 +10242,7 @@
       lv100: { winRate: lv100Res.winRate, avgSteps: lv100Res.avgSteps },
       fed: { winRate: fedRes.winRate, avgSteps: fedRes.avgSteps },
       upgraded: { winRate: upgRes.winRate, avgSteps: upgRes.avgSteps },
+      upgradeAdvice,
       members,
       ms: Math.round(performance.now() - t0)
     };
@@ -9007,16 +10330,26 @@
     const t0 = performance.now();
     const cfg = C.CANDY_RUN;
     const ctx = createArenaContext(T);
-    const today = typeof CR.today === "function" ? CR.today() : { day: "", type: "normal" };
-    const dayType = today?.type || "normal";
-    const owned = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => {
+    let today = resolveCandyToday(T);
+    if (!today) {
+      if (onProgress) onProgress("\u6B63\u5728\u540C\u6B65\u4ECA\u65E5\u7CD6\u679C\u5C5E\u6027\u2026");
+      await hydrateDailyCloudMeta(T, { timeoutMs: 2500 }).catch(() => {
+      });
+      today = resolveCandyToday(T);
+    }
+    const typeUnknown = !today?.type;
+    const safeToday = today && today.type ? today : { day: typeof CR.dayKey === "function" ? CR.dayKey() : "", type: "normal" };
+    const dayType = safeToday.type;
+    const ownedAllCandy = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => {
       if (!m || !m.id || m.lent) return false;
       try {
         if (typeof CR.allowed === "function" && !CR.allowed(m)) return false;
       } catch {
       }
-      return (Number(m.level) || 1) >= 60;
+      return true;
     });
+    const ownedHighCandy = ownedAllCandy.filter((m) => (Number(m.level) || 1) >= 60);
+    const owned = ownedHighCandy.length >= 6 ? ownedHighCandy : ownedAllCandy;
     if (!owned.length) return { error: "\u65E0\u53EF\u7528\u7CD6\u679C\u5DE5\u5382\u5B9D\u53EF\u68A6" };
     const chart = T.TYPE_CHART || {};
     const types = Object.keys(chart);
@@ -9026,7 +10359,7 @@
       if (floorCache.has(f)) return floorCache.get(f);
       let fl = null;
       try {
-        fl = typeof CR.floorOf === "function" ? CR.floorOf(f, today) : null;
+        fl = typeof CR.floorOf === "function" ? CR.floorOf(f, safeToday) : null;
       } catch {
       }
       if (!fl || !Array.isArray(fl.team) || !fl.team.length) {
@@ -9064,8 +10397,11 @@
       const sc = bst * ((Number(m.level) || 1) / 100) * Math.pow(1.15, rk) * (m.shiny ? 1.15 : 1) * (off / Math.sqrt(Math.max(0.4, def)));
       return { mon: m, score: sc };
     }).sort((a, b) => b.score - a.score);
-    const topCand = scored.slice(0, 22);
-    const rules = { maxLen: 6, maxLegend: 6, maxMega: 1, maxLent: 0, uniqueSpecies: true };
+    const rules = { maxLen: 6, maxLegend: 6, maxMega: 1, maxLent: 0, uniqueSpecies: true, uniqueBySpecies: false };
+    const candyCands = [
+      ...scored.filter((x) => isMega(T, x.mon)).slice(0, 4),
+      ...scored.filter((x) => !isMega(T, x.mon)).slice(0, 20)
+    ];
     const fighterCache = /* @__PURE__ */ new Map();
     const compileAlly = (m) => {
       const k = `${m.uid}|${m.level}|${m.rank || 0}|${(m.ban || []).join(",")}`;
@@ -9090,13 +10426,13 @@
       }
       return { floors: Math.round(fSum / seeds), steps: Math.round(sSum / seeds) };
     };
-    let bestTeam = buildSeedTeam(T, topCand, rules);
+    let bestTeam = buildSeedTeam(T, scored, rules);
     let bestRes = evalTeam(bestTeam, 2);
     for (let slot = 0; slot < bestTeam.length; slot++) {
       if (budget) await budget.maybeYield();
       if (onProgress) onProgress(`\u7CD6\u679C\u5DE5\u5382\u5BFB\u4F18 ${slot + 1}/${bestTeam.length}\u2026`);
-      for (let ci = 0; ci < Math.min(topCand.length, 14); ci++) {
-        const cand = topCand[ci].mon;
+      for (let ci = 0; ci < candyCands.length; ci++) {
+        const cand = candyCands[ci].mon;
         if (bestTeam.some((x) => x.uid === cand.uid)) continue;
         const trial = bestTeam.slice();
         trial[slot] = cand;
@@ -9116,10 +10452,11 @@
     for (let f = sbAt; f <= predFloor; f += f >= sbSlow ? sbSlowEv : sbEv) rareCandies++;
     const candyStops = Math.floor(predFloor / stepMod);
     const perDay = typeof CR.perDay === "function" ? Number(CR.perDay()) : Number(cfg.PER_DAY) || 1;
-    const runsToday = typeof CR.runsToday === "function" ? Number(CR.runsToday()) : G.S?.candy?.day === today?.day ? Number(G.S?.candy?.runs) || 0 : 0;
+    const runsToday = typeof CR.runsToday === "function" ? Number(CR.runsToday()) : G.S?.candy?.day === safeToday.day ? Number(G.S?.candy?.runs) || 0 : 0;
     return {
       dayType,
       dayTypeZh: typeName(dayType),
+      typeUnknown,
       predFloor,
       candyStops,
       rareCandies,
@@ -9145,22 +10482,26 @@
     if (!G || !BB) return { error: "\u65B9\u5757\u9996\u9886\u6A21\u5757\u672A\u5C31\u7EEA" };
     const t0 = performance.now();
     const teamSize = Number(C.TEAM) || 10;
-    let today = null;
-    try {
-      today = typeof BB.today === "function" ? BB.today() : null;
-    } catch {
+    let today = resolveBlocToday(T);
+    if (!today) {
+      if (onProgress) onProgress("\u6B63\u5728\u540C\u6B65\u4ECA\u65E5\u65B9\u5757\u9996\u9886\u2026");
+      await hydrateDailyCloudMeta(T, { timeoutMs: 2500 }).catch(() => {
+      });
+      today = resolveBlocToday(T);
     }
     const bossId = Number(today?.boss || today?.id || 0) || null;
     const tasteKey = today?.taste || "atk";
     const isMulti = typeof BB.isMulti === "function" ? !!BB.isMulti(tasteKey) : false;
-    const owned = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => {
+    const ownedAllBloc = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => {
       if (!m || !m.id || m.lent) return false;
       try {
         if (typeof BB.allowed === "function" && !BB.allowed(m)) return false;
       } catch {
       }
-      return (Number(m.level) || 1) >= 40;
+      return true;
     });
+    const ownedHighBloc = ownedAllBloc.filter((m) => (Number(m.level) || 1) >= 40);
+    const owned = ownedHighBloc.length >= teamSize ? ownedHighBloc : ownedAllBloc;
     if (!owned.length) return { error: "\u65E0\u53EF\u7528\u65B9\u5757\u9996\u9886\u5B9D\u53EF\u68A6" };
     const bossTypes = bossId && G.DEX[bossId]?.types ? G.DEX[bossId].types : [];
     const pool = owned.map((m) => {
@@ -9173,8 +10514,12 @@
       }
       return { mon: m, score: bst * ((Number(m.level) || 1) / 100) * Math.pow(1.15, rk) * (m.shiny ? 1.15 : 1) * Math.max(0.5, eff) };
     }).sort((a, b) => b.score - a.score);
-    const rules = { maxLen: teamSize, maxLegend: teamSize, maxMega: 1, maxLent: 0, uniqueSpecies: true };
-    let bestTeam = buildSeedTeam(T, pool.slice(0, 32), rules);
+    const rules = { maxLen: teamSize, maxLegend: teamSize, maxMega: 1, maxLent: 0, uniqueSpecies: true, uniqueBySpecies: false };
+    const blocCands = [
+      ...pool.filter((x) => isMega(T, x.mon)).slice(0, 4),
+      ...pool.filter((x) => !isMega(T, x.mon)).slice(0, 24)
+    ];
+    let bestTeam = buildSeedTeam(T, pool, rules);
     const memo = /* @__PURE__ */ new Map();
     const evalTeam = (team) => {
       const key = team.map((m) => m.uid).join(",");
@@ -9213,12 +10558,11 @@
       return a.dmg - b.dmg;
     };
     let bestEv = evalTeam(bestTeam);
-    const topN = Math.min(pool.length, 22);
     for (let slot = 0; slot < bestTeam.length; slot++) {
       if (budget) await budget.maybeYield();
       if (onProgress) onProgress(`\u65B9\u5757\u9996\u9886 10 \u5BA0\u5BFB\u4F18 ${slot + 1}/${bestTeam.length}\u2026`);
-      for (let ci = 0; ci < topN; ci++) {
-        const cand = pool[ci].mon;
+      for (let ci = 0; ci < blocCands.length; ci++) {
+        const cand = blocCands[ci].mon;
         if (bestTeam.some((m) => m.uid === cand.uid)) continue;
         const trial = bestTeam.slice();
         trial[slot] = cand;
@@ -9854,23 +11198,45 @@
       const EVOS = T && T.EVOLUTIONS || {};
       if (!G || !G.DEX || !mon) return [];
       const tIdx = G.tierIndex ? Number(G.tierIndex(mon.id)) : 0;
+      const shinyBaseOnly = !!T?.CONFIG?.ONLINE_TRADE?.SHINY_BASE;
       const prevMap = /* @__PURE__ */ Object.create(null);
-      for (const [fromId, edges] of Object.entries(EVOS)) {
-        for (const e of edges || []) if (e && e.to) prevMap[Number(e.to)] = Number(fromId);
+      if (shinyBaseOnly) {
+        for (const [fromId, edges] of Object.entries(EVOS)) {
+          for (const e of edges || []) if (e && e.to) prevMap[Number(e.to)] = Number(fromId);
+        }
       }
       const ownedSet = /* @__PURE__ */ Object.create(null);
-      for (const m of S?.mons || []) {
+      for (const m of getAllOwnedMons(T)) {
         if (!m || !m.id || !!m.shiny !== !!mon.shiny) continue;
-        ownedSet[Number(m.id)] = 1;
+        const mid = Number(m.id);
+        ownedSet[mid] = 1;
+        try {
+          const b = T.FORMS?.baseOf?.(mid);
+          if (b) ownedSet[Number(b)] = 1;
+        } catch {
+        }
+      }
+      const unlockedRegs = /* @__PURE__ */ new Set();
+      try {
+        for (const r of T.STORY?.REGIONS || []) {
+          if (!r?.key) continue;
+          if (typeof G.regionUnlocked === "function" ? G.regionUnlocked(r.key) : true) unlockedRegs.add(r.key);
+        }
+      } catch {
       }
       const pool = [];
       for (const [k, d] of Object.entries(G.DEX)) {
         const id = Number(k);
-        if (!d || d.mega || d.legendary || d.mythical) continue;
-        if (prevMap[id]) continue;
+        if (!d || d.mega || d.legendary || d.mythical || id >= 1e4) continue;
+        if (shinyBaseOnly && prevMap[id]) continue;
+        if (unlockedRegs.size && d.reg && !unlockedRegs.has(d.reg)) continue;
         if (G.tierIndex && Number(G.tierIndex(id)) !== tIdx) continue;
         if (G.shinyTradeOk && mon.shiny && !G.shinyTradeOk(id)) continue;
-        if (ownedSet[id]) continue;
+        if (mon.shiny) {
+          if (ownedSet[id] || typeof G.shinyGot === "function" && G.shinyGot(id) || S?.dex?.[id]?.s || S?.dex?.[id]?.shiny) continue;
+        } else if (ownedSet[id] || (S?.dex?.[id]?.n || 0) > 0) {
+          continue;
+        }
         pool.push(id);
       }
       return pool;
@@ -9878,24 +11244,86 @@
       return [];
     }
   }
+  function getShinyMystCfg(T) {
+    const m = T?.CONFIG?.WORLD_TRADE?.SHINY_MYST;
+    return {
+      EVERY: Array.isArray(m?.EVERY) && m.EVERY.length >= 3 ? m.EVERY.map(Number) : [7.5, 15, 10],
+      FIRST: Array.isArray(m?.FIRST) && m.FIRST.length >= 2 ? m.FIRST.map(Number) : [2, 8],
+      P: Array.isArray(m?.P) && m.P.length >= 2 ? m.P.map(Number) : [0.02, 0.108],
+      BANDS: Array.isArray(m?.BANDS) && m.BANDS.length >= 3 ? m.BANDS : [[0.8, 1.25], [0.5, 1], [0, 0.8]],
+      POP: Number(m?.POP) || 2 / 3
+    };
+  }
+  function fnv1aHash(str) {
+    let h = 2166136261;
+    for (let k = 0; k < str.length; k++) h = Math.imul(h ^ str.charCodeAt(k), 16777619);
+    return h >>> 0;
+  }
+  function mulberry32(a) {
+    let t = a >>> 0;
+    return () => {
+      t = t + 1831565813 >>> 0;
+      let r = Math.imul(t ^ t >>> 15, 1 | t);
+      r ^= r + Math.imul(r ^ r >>> 7, 61 | r);
+      return ((r ^ r >>> 14) >>> 0) / 4294967296;
+    };
+  }
   function predictActiveTradeExact(T, c) {
     if (!c || !c.world) {
       return { kind: "online", endAt: Number(c?.expires) || 0, expiresAt: Number(c?.expires) || 0 };
     }
     if (c.ready && !c.no) {
-      return { kind: "match", endAt: Number(c.ready), expiresAt: Number(c.expires) || 0, myst: !!c.myst };
+      return { kind: "match", endAt: Number(c.ready), expiresAt: Number(c.expires) || 0, myst: !!c.myst, anyId: Number(c.anyId) || 0, mb: c.mb };
     }
     if (c.no === true) {
-      return { kind: "expire", endAt: Number(c.expires) || 0, expiresAt: Number(c.expires) || 0 };
+      return { kind: "expire", endAt: Number(c.expires) || 0, expiresAt: Number(c.expires) || 0, myst: !!c.myst };
     }
-    if (c.myst && T?.WorldTrade && typeof T.WorldTrade.mystTick === "function" && c.expires) {
-      try {
-        const x = Object.assign({}, c);
-        const pool = mystPoolFor(T, c.mon);
-        T.WorldTrade.mystTick(x, Number(c.expires), () => pool);
-        if (x.ready) return { kind: "match", endAt: Math.round(Number(x.ready)), expiresAt: Number(c.expires), myst: true };
-        return { kind: "expire", endAt: Number(c.expires), expiresAt: Number(c.expires), myst: true };
-      } catch {
+    if (c.myst && c.expires) {
+      if (T?.WorldTrade && typeof T.WorldTrade.mystTick === "function") {
+        try {
+          const x = Object.assign({}, c);
+          const pool = mystPoolFor(T, c.mon);
+          T.WorldTrade.mystTick(x, Number(c.expires), () => pool);
+          if (x.ready) {
+            return {
+              kind: "match",
+              endAt: Math.round(Number(x.ready)),
+              expiresAt: Number(c.expires),
+              myst: true,
+              anyId: Number(x.anyId) || 0,
+              mb: x.mb
+            };
+          }
+          return { kind: "expire", endAt: Number(c.expires), expiresAt: Number(c.expires), myst: true };
+        } catch {
+        }
+      }
+      if (c.at) {
+        const WT = T && T.WorldTrade;
+        const myst = getShinyMystCfg(T);
+        const cut = Number(c.expires) - 5 * 6e4;
+        const segMs = (Number(c.expires) - Number(c.at)) / 3;
+        const pHit = myst.P[0] + myst.P[1] * (Number(c.pop) || 0);
+        for (let k = Number(c.mk) || 0, t = Number(c.mt) || Number(c.at); k < 1e3; k++) {
+          const rng = mulberry32(fnv1aHash(`${c.id}:${k}`));
+          const roll = rng();
+          let spd = 1;
+          try {
+            if (WT && WT.speed) spd = Number(WT.speed(t)) || 1;
+          } catch {
+            spd = 1;
+          }
+          const seg = Math.min(2, Math.max(0, Math.floor((t - Number(c.at)) / Math.max(1, segMs))));
+          const stepMin = k ? myst.EVERY[seg] : myst.FIRST[0] + (myst.FIRST[1] - myst.FIRST[0]) * rng();
+          t += stepMin * 6e4 / spd;
+          if (t > cut) {
+            if (c.sure) return { kind: "match", endAt: Math.round(cut), expiresAt: Number(c.expires), myst: true, mb: 2 };
+            return { kind: "expire", endAt: Number(c.expires), expiresAt: Number(c.expires), myst: true };
+          }
+          if (roll < pHit) {
+            return { kind: "match", endAt: Math.round(t), expiresAt: Number(c.expires), myst: true, mb: Math.min(2, Math.max(0, Math.floor((t - Number(c.at)) / Math.max(1, segMs)))) };
+          }
+        }
       }
     }
     if (c.tx && c.at && c.expires) {
@@ -9988,8 +11416,9 @@
       const eta = etaMap[tid] || predictActiveTradeExact(T, c);
       const paid = estimateTradeFee(T, c);
       const giveName = monName(T, c.mon.id) + (c.mon.shiny ? "\u2726" : "");
-      const wantId = c.want || c.anyId || 0;
-      const wantName = c.myst ? "\u795E\u79D8\u4EA4\u6362" : wantId ? monName(T, wantId) + (c.mon.shiny ? "\u2726" : "") : "\u4EFB\u610F\u7B49\u4EF7\u76EE\u6807";
+      const predAnyId = Number(eta.anyId) || Number(c.anyId) || 0;
+      const wantId = c.want || predAnyId || 0;
+      const wantName = c.myst ? predAnyId ? `\u795E\u79D8\u4EA4\u6362\uFF08\u9884\u8BA1 ${monName(T, predAnyId)}${c.mon.shiny ? "\u2726" : ""}\uFF09` : "\u795E\u79D8\u4EA4\u6362" : wantId ? monName(T, wantId) + (c.mon.shiny ? "\u2726" : "") : "\u4EFB\u610F\u7B49\u4EF7\u76EE\u6807";
       const targetTs = eta.kind === "match" ? eta.endAt : eta.expiresAt;
       const leftMs = Math.max(0, (Number(targetTs) || 0) - now);
       return {
@@ -9999,6 +11428,8 @@
         wantName,
         lv: Number(c.mon.level) || 1,
         myst: !!c.myst,
+        mystAnyId: predAnyId,
+        mystBand: eta.mb != null ? Number(eta.mb) : null,
         world: !!c.world,
         paid,
         etaKind: eta.kind,
@@ -10085,10 +11516,12 @@
     const now = getClockNow(T);
     const ownedGems = /* @__PURE__ */ new Set();
     const ownedShiny = /* @__PURE__ */ new Set();
+    const gemToMega = /* @__PURE__ */ new Map();
     const gemsList = Array.isArray(M.GEMS) ? M.GEMS : Object.values(M.byKey || {});
     for (const g of gemsList) {
       const key = typeof g === "string" ? g : g.key || g.gem;
       if (!key) continue;
+      if (g && typeof g === "object" && g.mega) gemToMega.set(key, Number(g.mega));
       let hasN = false, hasS = false;
       try {
         if (typeof M.found === "function") {
@@ -10150,7 +11583,7 @@
       }
       return fallbackCh != null && Number.isFinite(Number(fallbackCh)) ? Number(fallbackCh) : null;
     }
-    function predictMegaDrops(tag, gemKeys, rate, fromPity, startCount, dryInit, shinyRate = 0.2, nsPrefix = "gem:") {
+    function predictMegaDrops(tag, gemKeys, rate, fromPity, startCount, dryInit, shinyRate = 0.1, nsPrefix = "gem:") {
       if (!G || typeof G.fixedRoll !== "function") return { nextNormal: null, nextShiny: null, forecastTxt: "" };
       const needKeys = gemKeys.filter((k) => !ownedGems.has(k) || !ownedShiny.has(k));
       if (!needKeys.length) return { nextNormal: null, nextShiny: null, forecastTxt: "" };
@@ -10165,6 +11598,7 @@
       const pityFrom = Number(fromPity) || Math.round(1.5 / baseRate);
       const maxScan = 3e3;
       const rollNs = `${nsPrefix}${tag}`;
+      const isSpot = nsPrefix === "spot:";
       for (let step = 1; step <= maxScan; step++) {
         const c = startCount + step - 1;
         const chance = Math.min(1, baseRate + Math.max(0, dry + 2 - pityFrom) * 5e-3);
@@ -10175,8 +11609,9 @@
         dry = 0;
         const pool = gemKeys.filter((k) => !simHasN.has(k) || !simHasS.has(k));
         if (!pool.length) break;
-        const picked = pool[Math.min(pool.length - 1, Math.floor(G.fixedRoll(rollNs, c, 1) * pool.length))];
-        const isShiny = simHasN.has(picked) ? true : simHasS.has(picked) ? false : G.fixedRoll(rollNs, c, 2) < shinyRate;
+        const picked = isSpot ? pool[0] : pool[Math.min(pool.length - 1, Math.floor(G.fixedRoll(rollNs, c, 1) * pool.length))];
+        const shinyCh = isSpot ? 1 : 2;
+        const isShiny = simHasN.has(picked) ? true : simHasS.has(picked) ? false : G.fixedRoll(rollNs, c, shinyCh) < shinyRate;
         if (isShiny) {
           simHasS.add(picked);
           if (nextShiny == null) nextShiny = step;
@@ -10189,6 +11624,56 @@
       const parts = [];
       if (needN && nextNormal != null) parts.push(`\u5269${nextNormal}\u6B21\u77F3`);
       if (needS && nextShiny != null) parts.push(`\u5269${nextShiny}\u6B21\u95EA`);
+      return { nextNormal, nextShiny, forecastTxt: parts.join(" \xB7 ") };
+    }
+    function predictMegaChapterBoss(key, raidObj, hasNInit, hasSInit) {
+      if (!G || typeof G.fixedRoll !== "function" || hasNInit && hasSInit) {
+        return { nextNormal: null, nextShiny: null, forecastTxt: "" };
+      }
+      const cfg = T.CONFIG?.MEGA_CHAPTER || {};
+      const shinyP = Number(cfg.SHINY) || 0.2;
+      const baseGem = raidObj?.gem != null ? Number(raidObj.gem) : Number(cfg.GEM) || 0.25;
+      const fixedGem = raidObj?.gem != null;
+      const pity = cfg.PITY || null;
+      const c0 = Math.max(0, Math.floor(Number(G.S.mega?.r?.[key]) || 0));
+      const dryObj = G.S.mega?.dry?.[key];
+      let dryN = dryObj && Number.isFinite(Number(dryObj.n)) ? Number(dryObj.n) : c0;
+      let dryS = dryObj && Number.isFinite(Number(dryObj.s)) ? Number(dryObj.s) : Math.floor(c0 * shinyP);
+      let simHasN = !!hasNInit;
+      let simHasS = !!hasSInit;
+      let nextNormal = null;
+      let nextShiny = null;
+      const rollNs = `mraid:${key}`;
+      for (let step = 1; step <= 600; step++) {
+        const c = c0 + step - 1;
+        const isShiny = !!raidObj?.shiny || simHasN || G.fixedRoll(rollNs, c, 0) < shinyP;
+        let chance = baseGem;
+        if (!fixedGem && pity) {
+          const pe = (isShiny ? dryS : dryN) + 1;
+          const from = Number(isShiny ? pity.SHINY_FROM : pity.FROM) || 0;
+          const st = Number(isShiny ? pity.SHINY_STEP : pity.STEP) || 0;
+          chance = Math.min(1, baseGem + Math.max(0, pe - from + 1) * st);
+        }
+        const hit = G.fixedRoll(rollNs, c, 1) < chance;
+        const already = isShiny ? simHasS : simHasN;
+        if (!already) {
+          if (isShiny) dryS = hit ? 0 : dryS + 1;
+          else dryN = hit ? 0 : dryN + 1;
+          if (hit) {
+            if (isShiny) {
+              simHasS = true;
+              if (nextShiny == null) nextShiny = step;
+            } else {
+              simHasN = true;
+              if (nextNormal == null) nextNormal = step;
+            }
+          }
+        }
+        if (simHasN && simHasS) break;
+      }
+      const parts = [];
+      if (!hasNInit && nextNormal != null) parts.push(`\u5269${nextNormal}\u573A\u77F3`);
+      if (!hasSInit && nextShiny != null) parts.push(`\u5269${nextShiny}\u573A\u95EA`);
       return { nextNormal, nextShiny, forecastTxt: parts.join(" \xB7 ") };
     }
     const readyNow = [];
@@ -10245,13 +11730,11 @@
         } catch {
         }
       }
-      const mcN = Number(G.S.mega?.mc?.[key] || G.S.mega?.n?.[key] || 0);
-      const mcDry = Number(G.S.mega?.mcd?.[key] ?? G.S.mega?.nd?.[key] ?? (hasN || hasS ? 0 : mcN));
-      const mcRate = Number(T.CONFIG?.MEGA_CHAPTER?.RATE) || 0.25;
-      const mcPred = fullyDone ? { nextNormal: null, nextShiny: null, forecastTxt: "" } : predictMegaDrops(key, [key], mcRate, 12, mcN, mcDry, 0.25);
+      const mcPred = fullyDone ? { nextNormal: null, nextShiny: null, forecastTxt: "" } : predictMegaChapterBoss(key, r, hasN, hasS);
       const row = {
         keys: [key],
         gemKey: key,
+        megaId: Number(r.mega) || gemToMega.get(key) || 0,
         monName: r.mega ? monName(T, r.mega) : itemName(T, key),
         gemName: itemName(T, key),
         catType: "boss",
@@ -10357,7 +11840,7 @@
           const startN = Number(G.S.mega?.n?.[tag] || 0);
           const ndRaw = G.S.mega?.nd?.[tag];
           const dryInit = ndRaw != null && Number.isFinite(Number(ndRaw)) ? Number(ndRaw) : ownedGems.has(keys[0]) || ownedShiny.has(keys[0]) ? 0 : startN;
-          pred = predictMegaDrops(tag, origKeys || keys, rate, fromPity, startN, dryInit, 0.2);
+          pred = predictMegaDrops(tag, origKeys || keys, rate, fromPity, startN, dryInit, Number(M?.SHINY_FIRST) || 0.1);
         } else if (catType === "spot") {
           const tag = keys[0];
           const spotRate = Number(M?.SPOT_RATE) || Number(T.CONFIG?.MEGA?.SPOT_RATE) || 0.01;
@@ -10366,11 +11849,19 @@
           const qdRaw = G.S.mega?.qd?.[tag];
           const dryInit = qdRaw != null && Number.isFinite(Number(qdRaw)) ? Number(qdRaw) : ownedGems.has(tag) || ownedShiny.has(tag) ? 0 : startQ;
           pred = predictMegaDrops(tag, keys, spotRate, spotPity, startQ, dryInit, Number(M?.SHINY_FIRST) || 0.1, "spot:");
+          const needStep = missingN ? pred.nextNormal : pred.nextShiny;
+          if (needStep != null && spotGap > 0) {
+            const totalBattles = (Number(spotCooldown) || 0) + Math.max(0, needStep - 1) * spotGap;
+            pred.totalBattles = totalBattles;
+            pred.forecastTxt = `${pred.forecastTxt}${pred.forecastTxt ? " \xB7 " : ""}\u7EA6${totalBattles}\u573A`;
+          }
         }
       }
       const item = {
         keys,
         gemKey: keys[0],
+        megaId: gemToMega.get(keys[0]) || Number(baseId) || 0,
+        monId: Number(baseId) || 0,
         monName: labelName,
         gemName: itemName(T, keys[0]),
         catType,
@@ -10383,6 +11874,7 @@
         missingS,
         nextNormal: pred.nextNormal,
         nextShiny: pred.nextShiny,
+        totalBattles: pred.totalBattles ?? null,
         forecastTxt: pred.forecastTxt,
         spotCooldown,
         spotGap,
@@ -10395,9 +11887,9 @@
           return { raw: p, label: placeName(T, p, pCh), ch: pCh };
         }),
         endsAt,
-        priority
+        priority: catType === "spot" && !spotWaiting && Number(spotCooldown) > 0 ? Math.max(1, priority - 8) : priority
       };
-      if (!fullyDone && when && conditionMet) {
+      if (!fullyDone && (when && conditionMet || catType === "spot" && (conditionMet || spotWaiting))) {
         readyNow.push(item);
       }
       return item;
@@ -10545,6 +12037,7 @@
       specialRows.push({
         keys: [key],
         gemKey: key,
+        megaId: Number(g.mega) || gemToMega.get(key) || 0,
         monName: g.mega ? monName(T, g.mega) : itemName(T, key),
         gemName: itemName(T, key),
         catType: "special",
@@ -10607,32 +12100,30 @@
     const tradeCfg = C.ONLINE_TRADE || {};
     const noShiny = new Set(tradeCfg.NO_SHINY || [132]);
     const questIds = new Set(tradeCfg.QUEST || []);
+    const questShinyOk = tradeCfg.QUEST_SHINY !== false;
     const prevo = G.PREVO || {};
-    const ownedShinyBases = /* @__PURE__ */ new Set();
-    const markOwnedShiny = (m) => {
-      if (!m || !m.shiny || m.lent) return;
-      const id = Number(m.id);
-      if (!id) return;
-      ownedShinyBases.add(id);
+    const baseIdOf = (rawId) => {
+      const nid = Number(rawId);
+      if (!nid) return 0;
       try {
-        const base = T.FORMS?.baseOf?.(id);
-        if (base) ownedShinyBases.add(Number(base));
+        const b = T.FORMS?.baseOf?.(nid);
+        if (b) return Number(b);
       } catch {
       }
+      return nid;
     };
-    for (const m of G.S.mons || []) markOwnedShiny(m);
-    if (typeof G.ownedMons === "function") {
-      try {
-        for (const m of G.ownedMons() || []) markOwnedShiny(m);
-      } catch {
-      }
+    const allOwnedPool = getAllOwnedMons(T);
+    const ownedShinyBases = /* @__PURE__ */ new Set();
+    const shinyBaseCounts = /* @__PURE__ */ new Map();
+    for (const m of allOwnedPool) {
+      if (!m || !m.shiny || m.lent) continue;
+      const id = Number(m.id);
+      if (!id) continue;
+      const bId = baseIdOf(id);
+      ownedShinyBases.add(id);
+      ownedShinyBases.add(bId);
+      shinyBaseCounts.set(bId, (shinyBaseCounts.get(bId) || 0) + 1);
     }
-    for (const p of G.S.pension?.mons || []) if (p?.mon) markOwnedShiny(p.mon);
-    for (const sl of G.S.under?.slots || []) {
-      for (const m of sl?.mons || []) markOwnedShiny(m);
-    }
-    for (const w of G.S.worldOuts || []) if (w?.mon) markOwnedShiny(w.mon);
-    if (G.S.tradeOut?.mon) markOwnedShiny(G.S.tradeOut.mon);
     const hasShinyDex = (id) => {
       const nid = Number(id);
       if (!nid) return false;
@@ -10647,7 +12138,8 @@
     const canShinyTrade = (id) => {
       if (!id || id > 1e4) return false;
       if (T.FORMS?.isForm?.(id) || T.FORMS?.isMega?.(id) || G.DEX[id]?.mega) return false;
-      if (noShiny.has(id) || questIds.has(id)) return false;
+      if (noShiny.has(id)) return false;
+      if (!questShinyOk && questIds.has(id)) return false;
       if (G.isLegend && G.isLegend(id)) return false;
       if (typeof G.shinyTradeOk === "function") {
         try {
@@ -10665,8 +12157,26 @@
       }
       return "common";
     }
+    function getDescendantEvolutions(speciesId) {
+      const start = baseIdOf(speciesId);
+      if (!start || !G.DEX[start]) return [];
+      const out = [];
+      const seen = /* @__PURE__ */ new Set([start]);
+      const walk = (id) => {
+        const evos = T.EVOLUTIONS && T.EVOLUTIONS[id] || [];
+        for (const e of evos) {
+          const to = Number(e?.to);
+          if (!to || to >= 1e4 || seen.has(to) || !G.DEX[to]) continue;
+          seen.add(to);
+          out.push(to);
+          walk(to);
+        }
+      };
+      walk(start);
+      return out;
+    }
     function getEvolutionChain(speciesId) {
-      let cur = Number(speciesId);
+      let cur = baseIdOf(speciesId);
       const guard = /* @__PURE__ */ new Set();
       while (prevo[cur] && !guard.has(cur)) {
         guard.add(cur);
@@ -10682,7 +12192,7 @@
         chain.push(id);
         const evos = T.EVOLUTIONS && T.EVOLUTIONS[id] || [];
         for (const e of evos) {
-          if (e && e.to && G.DEX[e.to]) walk(Number(e.to));
+          if (e && e.to && Number(e.to) < 1e4 && G.DEX[e.to]) walk(Number(e.to));
         }
       };
       walk(cur);
@@ -10767,17 +12277,13 @@
     }
     dexMissingList.sort((a, b) => b.pri - a.pri || a.askId - b.askId);
     const dexWantByTier = {
-      rare: dexMissingList.filter((x) => x.tierKey === "rare").slice(0, 12),
-      uncommon: dexMissingList.filter((x) => x.tierKey === "uncommon").slice(0, 12),
-      common: dexMissingList.filter((x) => x.tierKey === "common").slice(0, 15)
+      rare: dexMissingList.filter((x) => x.tierKey === "rare"),
+      uncommon: dexMissingList.filter((x) => x.tierKey === "uncommon"),
+      common: dexMissingList.filter((x) => x.tierKey === "common")
     };
     const nowTs = getClockNow(T);
-    const busyUids = /* @__PURE__ */ new Set([...G.S.team || []]);
-    for (const p of G.S.pension?.mons || []) if (p?.mon?.uid) busyUids.add(p.mon.uid);
-    const shinyCounts = /* @__PURE__ */ new Map();
-    for (const m of G.S.mons || []) {
-      if (m && m.shiny && !m.lent) shinyCounts.set(m.id, (shinyCounts.get(m.id) || 0) + 1);
-    }
+    const busyUids = new Set([...G.S.team || []].map(String));
+    for (const p of G.S.pension?.mons || []) if (p?.mon?.uid) busyUids.add(String(p.mon.uid));
     const valueBandOf = (sc) => {
       if (sc >= 2.2) return { label: "\u9AD8\u4EF7\u503C", tone: "good" };
       if (sc >= 1.1) return { label: "\u4E2D\u9AD8", tone: "accent" };
@@ -10825,14 +12331,22 @@
     };
     const offerable = [];
     for (const m of G.S.mons || []) {
-      if (!m || !m.shiny || m.lent || busyUids.has(m.uid) || !canShinyTrade(m.id)) continue;
+      if (!m || !m.shiny || m.lent || busyUids.has(String(m.uid)) || !canShinyTrade(m.id)) continue;
       if ((Number(m.rank) || 0) > 0) continue;
-      const chain = getEvolutionChain(m.id);
-      const missingInChain = chain.some((cid) => canShinyTrade(cid) && !hasShinyDex(cid));
-      if (missingInChain) continue;
-      const cnt = shinyCounts.get(m.id) || 0;
-      const isCoreLine = chain.some((cid) => coreFinalSet.has(cid));
-      if (cnt >= 2 || !isCoreLine && (Number(m.level) || 1) < 30) {
+      if (typeof G.tradeBlock === "function") {
+        try {
+          if (G.tradeBlock(m)) continue;
+        } catch {
+        }
+      }
+      const baseId = baseIdOf(m.id);
+      const descendants = getDescendantEvolutions(baseId);
+      const missingDescendant = descendants.some((cid) => !hasShinyDex(cid));
+      if (missingDescendant) continue;
+      const cnt = shinyBaseCounts.get(baseId) || 0;
+      const hasHigherOwned = descendants.some((cid) => (shinyBaseCounts.get(cid) || 0) > 0);
+      const isCoreLine = [baseId, ...descendants].some((cid) => coreFinalSet.has(cid));
+      if (cnt >= 2 || hasHigherOwned || !isCoreLine) {
         const tk = tierKeyOf(m.id);
         let shinyScore = 1;
         try {
@@ -10864,9 +12378,9 @@
       (a, b) => b.bestDem - a.bestDem || b.bestProb - a.bestProb || b.shinyScore - a.shinyScore || b.lv - a.lv
     );
     const offerableByTier = {
-      rare: offerable.filter((x) => x.tierKey === "rare").slice(0, 12),
-      uncommon: offerable.filter((x) => x.tierKey === "uncommon").slice(0, 15),
-      common: offerable.filter((x) => x.tierKey === "common").slice(0, 18)
+      rare: offerable.filter((x) => x.tierKey === "rare"),
+      uncommon: offerable.filter((x) => x.tierKey === "uncommon"),
+      common: offerable.filter((x) => x.tierKey === "common")
     };
     const dayInfo = WT && typeof WT.day === "function" ? WT.day() : { ns: [0, 0, 0] };
     const caps = WT && typeof WT.caps === "function" ? WT.caps() : [5, 2, 1];
@@ -10907,30 +12421,24 @@
     };
     const ledgerToday = readLedger(todayParisKey);
     const ledgerUidMap = new Map((ledgerToday?.shinies || []).map((x) => [String(x.uid), Number(x.at) || Date.now()]));
+    const locLabelOf = (loc) => {
+      if (loc === "pension") return "\u57F9\u80B2\u5C4B";
+      if (loc === "mining" || loc === "claimable") return "\u6316\u77FF\u4E2D";
+      if (loc === "trade") return "\u6302\u5355\u4E2D";
+      return "";
+    };
     const allShinies = [];
     const seenShinyUid = /* @__PURE__ */ new Set();
     const locByUid = /* @__PURE__ */ new Map();
-    const pushShiny = (m, locLabel) => {
-      if (!m || !m.shiny || m.lent || !m.id || !G.DEX?.[m.id]) return;
+    for (const m of allOwnedPool) {
+      if (!m || !m.shiny || m.lent || !m.id || !G.DEX?.[m.id]) continue;
       const u = String(m.uid || `${m.id}_${allShinies.length}`);
-      if (seenShinyUid.has(u)) return;
+      if (seenShinyUid.has(u)) continue;
       seenShinyUid.add(u);
-      if (locLabel) locByUid.set(u, locLabel);
+      const lbl = locLabelOf(m._pdLoc);
+      if (lbl) locByUid.set(u, lbl);
       allShinies.push(m);
-    };
-    for (const m of G.S.mons || []) pushShiny(m, "");
-    for (const e of G.S.pension?.mons || []) pushShiny(e && (e.mon || e), "\u57F9\u80B2\u5C4B");
-    for (const sl of G.S.under?.slots || []) for (const m of sl?.mons || []) pushShiny(m, "\u6316\u77FF\u4E2D");
-    if (G.S.tradeOut?.mon) pushShiny(G.S.tradeOut.mon, "\u6302\u5355\u4E2D");
-    for (const w of G.S.worldOuts || []) if (w?.mon) pushShiny(w.mon, "\u6302\u5355\u4E2D");
-    if (typeof G.ownedMons === "function") {
-      try {
-        for (const m of G.ownedMons() || []) pushShiny(m, "");
-      } catch {
-      }
     }
-    const allShinyCounts = /* @__PURE__ */ new Map();
-    for (const m of allShinies) allShinyCounts.set(Number(m.id), (allShinyCounts.get(Number(m.id)) || 0) + 1);
     const tierCnMap = { rare: "\u7A00\u6709", uncommon: "\u5C11\u89C1", common: "\u5E38\u89C1" };
     const todayShinies = [];
     for (const m of allShinies) {
@@ -10939,14 +12447,16 @@
       const isToday = ledgerUidMap.has(u) || ts > 0 && (fmtParisDay(ts) === todayParisKey || fmtLocalDay(ts) === todayLocalKey);
       if (!isToday) continue;
       const id = Number(m.id);
+      const baseId = baseIdOf(id);
       const rk = Number(G.rankOf ? G.rankOf(m) : m.rank) || 0;
       const lv = Number(m.level) || 1;
       const isLeg = !!(G.isLegend?.(id) || G.isSupreme?.(id) || G.DEX[id]?.legendary || G.DEX[id]?.mythical);
       const tk = tierKeyOf(id);
-      const dupCnt = allShinyCounts.get(id) || 1;
-      const chain = getEvolutionChain(id);
-      const missingEvos = chain.filter((cid) => cid !== id && canShinyTrade(cid) && !hasShinyDex(cid));
-      const isCoreLine = chain.some((cid) => coreFinalSet.has(cid));
+      const dupCnt = shinyBaseCounts.get(baseId) || 1;
+      const descendants = getDescendantEvolutions(baseId);
+      const missingEvos = descendants.filter((cid) => !hasShinyDex(cid));
+      const hasHigherOwned = descendants.some((cid) => (shinyBaseCounts.get(cid) || 0) > 0);
+      const isCoreLine = [baseId, ...descendants].some((cid) => coreFinalSet.has(cid));
       const locLabel = locByUid.get(u) || "";
       const isBusy = busyUids.has(u) || !!locLabel;
       let statusTag = "\u53EF\u4EA4\u6613";
@@ -10955,7 +12465,7 @@
         statusTag = "\u4F20\u8BF4\u4FDD\u62A4";
         statusTone = "warn";
       } else if (missingEvos.length > 0) {
-        statusTag = `\u5148\u7559\u8FDB\u5316\u5F00\u95EA(${monName(T, missingEvos[0])})`;
+        statusTag = `\u5148\u7559\u8FDB\u5316\u5F00\u95EA\u56FE\u9274(${monName(T, missingEvos[0])})`;
         statusTone = "warn";
       } else if (rk >= 1) {
         statusTag = `\u5DF2\u5347\u9636 R${rk}`;
@@ -10963,14 +12473,14 @@
       } else if (isBusy) {
         statusTag = locLabel || "\u7F16\u961F\u4FDD\u62A4";
         statusTone = "muted";
-      } else if (isCoreLine && dupCnt <= 1) {
+      } else if (isCoreLine && dupCnt <= 1 && !hasHigherOwned) {
         statusTag = "\u57F9\u517B\u6838\u5FC3\u4FDD\u62A4";
         statusTone = "warn";
-      } else if (dupCnt > 1) {
-        statusTag = `\u91CD\u590D\xD7${dupCnt} \u53EF\u4EA4`;
+      } else if (dupCnt > 1 || hasHigherOwned) {
+        statusTag = dupCnt > 1 ? `\u91CD\u590D\xD7${dupCnt} \u53EF\u4EA4` : "\u5DF2\u6709\u7EC8\u6001\u95EA\xB7\u53EF\u4EA4";
         statusTone = "good";
       } else if (!isCoreLine) {
-        statusTag = "\u5DF2\u5F00\u5168\u94FE\xB7\u53EF\u4EA4";
+        statusTag = "\u65E0\u5F85\u5F00\u95EA\u540E\u4EE3\xB7\u53EF\u4EA4";
         statusTone = "good";
       }
       todayShinies.push({
@@ -10995,7 +12505,7 @@
       wantByTier,
       dexWantByTier,
       offerableByTier,
-      offerable: offerable.slice(0, 24),
+      offerable,
       activeOrders: Array.isArray(G.S.worldOuts) ? G.S.worldOuts : [],
       todayShinies,
       waitingShinyEggs,
@@ -11037,8 +12547,8 @@
     "sachet",
     "whipped-dream"
   ];
-  var BERRY_PROTECTED = /* @__PURE__ */ new Set(["berry-oran", "berry-pecha", "berry-sitrus", "enigma-berry", "belue-berry", "starf-berry"]);
-  var BERRY_SELL_KEYS = ["razz-berry", "golden-razz-berry", "cheri-berry", "bluk-berry", "nanab-berry", "pinap-berry", "lansat-berry", "rowap-berry", "pomeg-berry"];
+  var BERRY_PROTECTED = /* @__PURE__ */ new Set(["berry-oran", "berry-pecha", "berry-sitrus", "berry-leppa", "belue-berry", "starf-berry"]);
+  var BERRY_SELL_KEYS = ["enigma-berry", "razz-berry", "golden-razz-berry", "cheri-berry", "bluk-berry", "nanab-berry", "pinap-berry", "lansat-berry", "rowap-berry", "pomeg-berry"];
   function buildOneClickSellPlan(T, mode = "evo", keepEach = 1) {
     const G = T.Game;
     if (!G || !G.S) return { sell: [], keep: [], totalItems: 0, totalMoney: 0, keepEach };
@@ -11083,6 +12593,30 @@
     _ewmaWeight = 0;
     _lastSnap = null;
   }
+  function getMainAdventureTeam(T) {
+    const G = T?.Game;
+    if (!G || !G.S) return [];
+    const uids = Array.isArray(G.S.team) ? G.S.team : [];
+    if (uids.length) {
+      const byUid = /* @__PURE__ */ new Map();
+      for (const m of G.S.mons || []) {
+        if (m && m.uid != null) byUid.set(String(m.uid), m);
+      }
+      const list = [];
+      for (const u of uids) {
+        if (!u) continue;
+        let m = null;
+        try {
+          if (typeof G.getMon === "function") m = G.getMon(u);
+        } catch {
+        }
+        if (!m) m = byUid.get(String(u)) || null;
+        if (m) list.push(m);
+      }
+      if (list.length) return list;
+    }
+    return typeof G.teamMons === "function" ? G.teamMons() || [] : [];
+  }
   function remXpToLevel(G, mon, targetLv) {
     const curLv = Math.max(1, Number(mon.level) || 1);
     if (curLv >= targetLv) return 0;
@@ -11107,8 +12641,18 @@
     };
   }
   function getExpCandyXlXp(T) {
-    const cfgXp = Number(T?.CONFIG?.EXP_CANDIES?.["exp-candy-xl"]?.xp);
-    if (Number.isFinite(cfgXp) && cfgXp > 0) return cfgXp;
+    try {
+      const map = T?.CONFIG?.EXP_CANDIES;
+      if (map && typeof map === "object") {
+        let best = 0;
+        for (const k of Object.keys(map)) {
+          const v = Number(T?.Game?.expCandyXp?.(k)) || Number(map[k]?.xp) || 0;
+          if (v > best) best = v;
+        }
+        if (best > 0) return best;
+      }
+    } catch {
+    }
     return 25e4;
   }
   function computeChapterBaseXpPerHour(T) {
@@ -11143,7 +12687,7 @@
     } catch {
     }
     xpPerKill *= buffMult;
-    const team = typeof G.teamMons === "function" ? G.teamMons() || [] : [];
+    const team = getMainAdventureTeam(T);
     const avgTeamLv = team.length ? team.reduce((s, m) => s + (Number(m.level) || 1), 0) / team.length : avgFoeLv;
     const lvAdv = avgTeamLv - avgFoeLv;
     const stepsPerKill = lvAdv >= 15 ? 2.6 : lvAdv >= 5 ? 3.5 : lvAdv >= -3 ? 4.8 : 6.5;
@@ -11154,7 +12698,7 @@
     const G = T.Game, C = T.CONFIG || {};
     if (!G || !G.S) return { liveRate: 0, sampleWeight: 0 };
     const adv = G.S.adv || {};
-    const team = typeof G.teamMons === "function" ? G.teamMons() || [] : [];
+    const team = getMainAdventureTeam(T);
     const contextKey = `${adv.chapter || 0}|${adv.zone?.id || 0}|${team.map((m) => m.uid).join(",")}`;
     const now = Date.now();
     const xpMap = {};
@@ -11213,7 +12757,7 @@
     const buddyMult = Number(C.BUDDY_XP_MULT) || 1.3;
     const xlXp = getExpCandyXlXp(T);
     const buddyUid = G.S.buddy ? String(G.S.buddy.uid) : "";
-    const team = typeof G.teamMons === "function" ? G.teamMons() || [] : [];
+    const team = getMainAdventureTeam(T);
     const rows = team.map((m, idx) => {
       const lv = Math.max(1, Number(m.level) || 1);
       const rk = G.rankOf ? G.rankOf(m) : Number(m.rank) || 0;
@@ -11344,6 +12888,7 @@
       const rareCount = Math.max(0, 100 - switchLv);
       const candiesToSwitch = simCandiesTo(switchLv);
       const savedMs = Math.max(0, etaMs - candiesToSwitch * candyMin * 6e4);
+      const candyBrief = rareCount > 0 ? { switchLv, rareCount, grindToSwitchMs: candiesToSwitch * candyMin * 6e4, savedMs } : { switchLv, rareCount: 0, grindToSwitchMs: etaMs, savedMs: 0 };
       return {
         uid: m.uid,
         id: m.id,
@@ -11356,9 +12901,10 @@
         candiesNeed,
         eta90Ms,
         etaMs,
-        switchLv,
-        rareCount,
-        savedMs,
+        switchLv: candyBrief.switchLv,
+        rareCount: candyBrief.rareCount,
+        grindToSwitchMs: candyBrief.grindToSwitchMs,
+        savedMs: candyBrief.savedMs,
         maxed: lv0 >= 100
       };
     }).filter(Boolean);
@@ -11576,6 +13122,57 @@
   function fmtPct(rate) {
     return `${Math.round((Number(rate) || 0) * 100)}%`;
   }
+  function monSpriteUrl(T, id, shiny = false) {
+    const numId = Number(id) || 0;
+    if (!numId) return "";
+    try {
+      if (T?.UI && typeof T.UI.monSrc === "function") {
+        const s = T.UI.monSrc(numId, !!shiny);
+        if (s) return s;
+      }
+    } catch {
+    }
+    const rev = T?.ICON_REV || "";
+    return `assets/pokemon/${shiny ? "shiny/" : ""}${numId}.png${rev}`;
+  }
+  function itemSpriteUrl(T, key) {
+    if (!key) return "";
+    try {
+      if (T?.UI && typeof T.UI.itemSrc === "function") {
+        const s = T.UI.itemSrc(key);
+        if (s) return s;
+      }
+    } catch {
+    }
+    return `assets/items/${key}.png`;
+  }
+  function monSpriteImg(T, id, shiny = false, cls = "pd-mon-ic", alt = "") {
+    const numId = Number(id) || 0;
+    const src = monSpriteUrl(T, numId, shiny);
+    if (!src) return "";
+    let imgStyle = "";
+    try {
+      const b = T?.SPRITE_BOUNDS?.[`assets/pokemon/${numId}.png`];
+      if (Array.isArray(b) && b.length === 4) {
+        const bw = Math.max(1, Number(b[2]) - Number(b[0]));
+        const bh = Math.max(1, Number(b[3]) - Number(b[1]));
+        const cx = (Number(b[0]) + Number(b[2])) / 2;
+        const cy = (Number(b[1]) + Number(b[3])) / 2;
+        const fillRatio = cls.includes("pd-home-blastoise") ? 0.96 : 0.86;
+        const scale = Math.min(2.6, Math.max(1, fillRatio / (Math.max(bw, bh) / 68)));
+        const tx = (34 - cx) / 68 * 100;
+        const ty = (28 - cy) / 68 * 100;
+        imgStyle = ` style="transform:scale(${scale.toFixed(3)}) translate(${tx.toFixed(2)}%,${ty.toFixed(2)}%)"`;
+      }
+    } catch {
+    }
+    return `<span class="pd-sp-box ${escHtml(cls)}"><img class="pd-sp-img" src="${escHtml(src)}" alt="${escHtml(alt)}" loading="lazy"${imgStyle}></span>`;
+  }
+  function itemSpriteImg(T, key, cls = "pd-item-ic", alt = "") {
+    const src = itemSpriteUrl(T, key);
+    if (!src) return "";
+    return `<img class="${cls}" src="${escHtml(src)}" alt="${escHtml(alt)}" loading="lazy">`;
+  }
   async function copyText(text) {
     const s = String(text || "");
     try {
@@ -11599,18 +13196,40 @@
       return false;
     }
   }
+  var BLASTOISE_FAB_HTML = `<span class="pd-fab-avatar" aria-hidden="true"><img class="pd-fab-sp" src="assets/pokemon/9.png" alt="\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F"><svg class="pd-fab-fallback" style="display:none" width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="34" r="21" fill="#1d6de5" stroke="#07080d" stroke-width="3"/><path d="M16 20L10 8L22 14M48 20L54 8L42 14" fill="#cbd5e1" stroke="#07080d" stroke-width="3" stroke-linejoin="round"/><ellipse cx="25" cy="31" rx="3.2" ry="4" fill="#ffffff"/><ellipse cx="39" cy="31" rx="3.2" ry="4" fill="#ffffff"/><circle cx="25.8" cy="31.5" r="1.8" fill="#0f172a"/><circle cx="38.2" cy="31.5" r="1.8" fill="#0f172a"/><path d="M23 43C27 46 37 46 41 43" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/></svg></span>`;
+  var ROTOM_FAB_SVG = BLASTOISE_FAB_HTML;
   var ICONS = {
-    monitor: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>',
-    explore: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>',
-    combat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/></svg>',
-    growth: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>',
-    settings: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
-    refresh: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
-    close: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
+    home: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9 21v-6h6v6"/></svg>',
+    monitor: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>',
+    explore: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8"/></svg>',
+    combat: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/></svg>',
+    growth: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>',
+    menuGrid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>',
+    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
+    refresh: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
+    close: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
+  };
+  var FEATURE_ICONS = {
+    daily: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6M7 17h4"/></svg>',
+    train: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>',
+    shiny: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>',
+    nursery: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.4 0 7-3.4 7-8.2C19 8.2 15.6 2 12 2S5 8.2 5 13.8C5 18.6 7.6 22 12 22z"/><path d="M8.5 13.5l2.5 2 4.5-4"/></svg>',
+    underground: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
+    mega: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c0-4 2-6.5 3.5-6.5s3.5 2.5 3.5 6.5"/><path d="M7.5 10.5c3-2 6-2 9 0"/></svg>',
+    raid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/><path d="M5 19l3-3M19 19l-3-3"/></svg>',
+    tower: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21h12M8 21V8l4-5 4 5v13M10 13h4M10 17h4"/></svg>',
+    candy: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M7 7L3 5l2 4M17 17l4 2-2-4M17 7l4-2-2 4M7 17l-4 2 2-4"/></svg>',
+    bloc: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>',
+    cult: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 18 3 22 9 12 22 2 9 6 3"/><line x1="2" y1="9" x2="22" y2="9"/></svg>',
+    mega_prep: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>',
+    trade: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>',
+    sell: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-1.4 1.1-2.5 2.5-2.5s2.5 1.1 2.5 2.5c0 2-2.5 2-2.5 4M12 17h.01"/></svg>',
+    ban: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/></svg>',
+    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>'
   };
 
   // src/features/monitor/views.js
-  var PROTECTED_NO_SELL = /* @__PURE__ */ new Set(["berry-oran", "berry-pecha", "berry-sitrus", "enigma-berry", "belue-berry", "rare-candy", "mystery-candy", "master-ball", "event-shard"]);
+  var PROTECTED_NO_SELL = /* @__PURE__ */ new Set(["berry-oran", "berry-pecha", "berry-sitrus", "berry-leppa", "starf-berry", "belue-berry", "rare-candy", "mystery-candy", "master-ball", "event-shard"]);
   function syncDailyLedger(T) {
     const G = T && T.Game;
     if (!G || !G.S) return null;
@@ -11789,7 +13408,10 @@
     </div>
     <div class="pd-sum-row" data-pd-act="go-tab" data-pd-group="combat" data-pd-tab="raid">
       <span class="pd-muted">\u4ECA\u65E5\u56E2\u4F53\u6218</span>
-      <b class="${raidCls}">${escHtml(raidTxt)}</b>
+      <div class="pd-row-wrap" style="justify-content:flex-end">
+        <b class="${raidCls}">${escHtml(raidTxt)}</b>
+        ${raidDec?.rerollPreview?.nextItem?.formId ? `<span class="pd-badge ${raidDec.rerollPreview.nextItem.shinyOwned ? "" : "pd-badge-good"}">\u91CD\u62BD\u2192${escHtml(raidDec.rerollPreview.nextItem.name)}\u2726${raidDec.rerollPreview.nextItem.shinyOwned ? "(\u5DF2\u95EA)" : "(\u672A\u95EA!)"}</span>` : ""}
+      </div>
     </div>
     <div class="pd-sum-row" data-pd-act="go-tab" data-pd-group="growth" data-pd-tab="trade">
       <span class="pd-muted">\u4ECA\u65E5\u5F02\u8272\u4EA4\u6362\u6B21\u6570</span>
@@ -11868,7 +13490,35 @@
       <b class="pd-t-good pd-num">+${escHtml(fmtMoney(sellableValue))} \u2197</b>
     </div>` : ""}
   </div>`;
-    return summaryHtml + alertHtml + kpiHtml;
+    const activeTeam = getMainAdventureTeam(T);
+    const teamSlots = Array.from({ length: 6 }, (_, i) => activeTeam[i] || null);
+    const teamGridHtml = `<div class="pd-team-panel">
+    <div class="pd-team-head">
+      <span class="pd-team-head-title">\u5F53\u524D\u961F\u4F0D</span>
+      <span class="pd-team-head-cnt pd-num">${activeTeam.length} / 6</span>
+    </div>
+    <div class="pd-team-grid">
+      ${teamSlots.map((m, idx) => {
+      if (!m) {
+        return `<div class="pd-team-card is-empty"><span class="pd-team-empty-idx">#${idx + 1}</span><span class="pd-team-empty-lbl">\u7A7A\u4F4D</span></div>`;
+      }
+      const lv = Number(m.level) || 1;
+      const rk = Number(m.rank) || 0;
+      const nm = monName(T, m.id);
+      return `<button class="pd-team-card ${m.shiny ? "is-shiny" : ""}" type="button" data-pd-act="open-mon-card" data-pd-uid="${escHtml(m.uid)}" title="\u70B9\u51FB\u67E5\u770B ${escHtml(nm)} \u7CBE\u7075\u8BE6\u60C5">
+          <div class="pd-team-top">
+            <span class="pd-team-idx pd-num">#${idx + 1}</span>
+            ${m.shiny ? '<span class="pd-team-star" aria-label="\u5F02\u8272">\u2726</span>' : ""}
+            ${rk > 0 ? `<span class="pd-team-rk pd-num">R${rk}</span>` : ""}
+          </div>
+          <div class="pd-team-sprite">${monSpriteImg(T, m.id, !!m.shiny, "pd-team-sp", nm)}</div>
+          <div class="pd-team-name">${escHtml(nm)}</div>
+          <div class="pd-team-lv pd-num">Lv.${lv}${lv >= 100 ? " <b>MAX</b>" : ""}</div>
+        </button>`;
+    }).join("")}
+    </div>
+  </div>`;
+    return summaryHtml + alertHtml + kpiHtml + teamGridHtml;
   }
   function renderTrainView(T) {
     const data = computeTrainDashboard(T, settings.candyAt);
@@ -11890,23 +13540,24 @@
         <div class="pd-card-title">\u51FA\u6218\u961F\u4F0D\uFF08${data.rows.length} \u5BA0\uFF09</div>
         ${data.rows.map((r, idx) => {
       const name = escHtml(monName(T, r.id));
+      const ic = monSpriteImg(T, r.id, !!r.shiny, "pd-mon-ic", name);
       if (r.maxed) {
         return `<div class="pd-muted-row pd-train-maxed">
-              <span><b>${idx + 1}. ${name}</b>${r.shiny ? "\u2726" : ""}${r.isBuddy ? ' <span class="pd-badge pd-badge-warn">\u4F19\u4F34</span>' : ""} <span class="pd-muted pd-num">Lv.100${r.rk ? "\xB7R" + r.rk : ""}</span></span>
+              <span class="pd-inline-mon">${ic}<b>${idx + 1}. ${name}</b>${r.shiny ? "\u2726" : ""}${r.isBuddy ? ' <span class="pd-badge pd-badge-warn">\u4F19\u4F34</span>' : ""} <span class="pd-muted pd-num">Lv.100${r.rk ? "\xB7R" + r.rk : ""}</span></span>
               <span class="pd-t-good">\u2713 \u6EE1\u7EA7</span>
             </div>`;
       }
-      const candyBrief = r.rareCount > 0 ? `Lv.${r.switchLv}\u5207\u795E\u5947\u7CD6\xD7${r.rareCount}\uFF08\u7701${fmtEta(r.savedMs)}\uFF09` : "\u7EE7\u7EED\u6302\u673A\u5347\u7EA7";
+      const candyBrief = r.rareCount > 0 ? r.switchLv <= r.lv ? `Lv.${r.lv} \u5DF2\u8FBE\u5207\u7CD6\u7EBF \xB7 \u5403\u795E\u5947\u7CD6\xD7${r.rareCount}\uFF08\u7701 ${fmtEta(r.savedMs)}\uFF09` : `\u7EC3\u81F3 Lv.${r.switchLv} \u5403\u795E\u5947\u7CD6\xD7${r.rareCount}\uFF0C\u9884\u8BA1 ${fmtEta(r.grindToSwitchMs)}` : `\u81EA\u7136\u6302\u673A\u6EE1\u7EA7\uFF0C\u9884\u8BA1 ${fmtEta(r.eta100Ms)}`;
       return `<div class="pd-train-row">
-            <div class="pd-row">
-              <div class="pd-row-wrap pd-train-head-left">
-                <b>${idx + 1}. ${name}${r.shiny ? "\u2726" : ""}</b>
+            <div class="pd-row pd-train-top">
+              <div class="pd-train-head-left">
+                ${ic}<b class="pd-train-name">${idx + 1}. ${name}${r.shiny ? "\u2726" : ""}</b>
                 <span class="pd-badge pd-num">Lv.${r.lv}${r.rk ? "\xB7R" + r.rk : ""}</span>
                 ${r.isBuddy ? '<span class="pd-badge pd-badge-warn">\u4F19\u4F34</span>' : ""}
               </div>
-              <div class="pd-row-wrap pd-train-head-right">
-                <span class="pd-t-accent pd-num pd-train-eta">\u6EE1\u7EA7 ${escHtml(fmtEta(r.eta100Ms))}</span>
-                <button class="pd-btn pd-btn-sm pd-train-btn" data-pd-act="open-candy" data-pd-uid="${escHtml(r.uid)}">\u5582\u7CD6</button>
+              <div class="pd-train-head-right">
+                <span class="pd-t-accent pd-num pd-train-eta">\u5269 ${escHtml(fmtEta(r.eta100Ms))}</span>
+                <button class="pd-btn pd-btn-sm pd-btn-pri pd-train-btn" data-pd-act="open-candy" data-pd-uid="${escHtml(r.uid)}">\u5582\u7CD6</button>
               </div>
             </div>
             <div class="pd-bar pd-train-bar"><i style="width:${r.totalPct}%"></i></div>
@@ -11924,23 +13575,23 @@
     </div>
     ${nursery.length ? nursery.map((x, idx) => {
       const name = escHtml(monName(T, x.id));
+      const ic = monSpriteImg(T, x.id, !!x.shiny, "pd-mon-ic", name);
       if (x.maxed) {
         return `<div class="pd-muted-row pd-train-maxed">
-          <span><b>${idx + 1}. ${name}</b>${x.shiny ? "\u2726" : ""} <span class="pd-muted pd-num">Lv.100${x.rk ? "\xB7R" + x.rk : ""}</span></span>
+          <span class="pd-inline-mon">${ic}<b>${idx + 1}. ${name}</b>${x.shiny ? "\u2726" : ""} <span class="pd-muted pd-num">Lv.100${x.rk ? "\xB7R" + x.rk : ""}</span></span>
           <span class="pd-t-good">\u2713 \u5DF2\u6EE1\u7EA7\uFF08\u53EF\u9886\u51FA\uFF09</span>
         </div>`;
       }
-      const candyBrief = x.rareCount > 0 ? `Lv.${x.switchLv}\u5207\u795E\u5947\u7CD6\xD7${x.rareCount}\uFF08\u7701${fmtEta(x.savedMs)}\uFF09` : "\u5403\u57F9\u80B2\u5C4B\u7CD6\u81EA\u7136\u6EE1\u7EA7";
+      const candyBrief = x.rareCount > 0 ? x.switchLv <= x.lv ? `Lv.${x.lv} \u5DF2\u8FBE\u5207\u7CD6\u7EBF \xB7 \u5403\u795E\u5947\u7CD6\xD7${x.rareCount}\uFF08\u7701 ${fmtEta(x.savedMs)}\uFF09` : `\u7EC3\u81F3 Lv.${x.switchLv} \u5403\u795E\u5947\u7CD6\xD7${x.rareCount}\uFF0C\u9884\u8BA1 ${fmtEta(x.grindToSwitchMs ?? x.etaMs)}` : `\u5403\u57F9\u80B2\u5C4B\u7CD6\u81EA\u7136\u6EE1\u7EA7\uFF0C\u9884\u8BA1 ${fmtEta(x.etaMs)}`;
       return `<div class="pd-train-row">
-        <div class="pd-row">
-          <div class="pd-row-wrap pd-train-head-left">
-            <b>${idx + 1}. ${name}${x.shiny ? "\u2726" : ""}</b>
+        <div class="pd-row pd-train-top">
+          <div class="pd-train-head-left">
+            ${ic}<b class="pd-train-name">${idx + 1}. ${name}${x.shiny ? "\u2726" : ""}</b>
             <span class="pd-badge pd-num">Lv.${x.lv}${x.rk ? "\xB7R" + x.rk : ""}</span>
-            <span class="pd-badge">\u540C\u5BB6\u65CF\xD7${x.sameFamCount}\u5206\u644A</span>
           </div>
-          <div class="pd-row-wrap pd-train-head-right">
-            <span class="pd-t-accent pd-num pd-train-eta">\u6EE1\u7EA7 ${escHtml(fmtEta(x.etaMs))}</span>
-            <button class="pd-btn pd-btn-sm pd-train-btn" data-pd-act="open-candy" data-pd-uid="${escHtml(x.uid)}">\u5582\u7CD6</button>
+          <div class="pd-train-head-right">
+            <span class="pd-t-accent pd-num pd-train-eta">\u5269 ${escHtml(fmtEta(x.etaMs))}</span>
+            <button class="pd-btn pd-btn-sm pd-btn-pri pd-train-btn" data-pd-act="open-candy" data-pd-uid="${escHtml(x.uid)}">\u5582\u7CD6</button>
           </div>
         </div>
         <div class="pd-bar pd-train-bar"><i style="width:${x.totalPct}%"></i></div>
@@ -11960,15 +13611,41 @@
     const chName = chapterName(T, ch);
     const enigmaCnt = Number(G.itemCount?.("enigma-berry")) || Number(G.S?.items?.["enigma-berry"]) || 0;
     const pred = predictWildShiny(T);
-    let predCard = "";
+    const node = G.S?.adv?.nodes?.[G.S?.adv?.node || 0] || chObj?.steps?.[0];
+    let pool = [];
+    try {
+      if (node && typeof A?.zonePool === "function") {
+        pool = (A.zonePool(node, ch, false, null, false, false) || []).filter((e) => e && e.w > 0);
+      }
+    } catch {
+    }
+    const unshinyList = pool.filter((e) => !(G.shinyGot ? G.shinyGot(e.id) : G.S?.dex?.[e.id]?.shiny || G.S?.dex?.[e.id]?.s));
+    const unshinyPct = pool.length ? Math.round(unshinyList.length / pool.length * 1e3) / 10 : 0;
+    const heroId = unshinyList[0]?.id || pool[0]?.id || 384;
+    let heroCard = "";
+    let compareCard = "";
+    let trackCard = "";
     if (pred) {
       const toneCls = pred.adviceTone === "good" ? "pd-alert-good" : pred.adviceTone === "warn" ? "pd-alert-warn" : "";
-      predCard = `<div class="pd-card pd-card-accent">
-      <div class="pd-row">
-        <span class="pd-card-title">\u91CE\u751F\u9047\u95EA\u7CBE\u51C6\u9884\u6D4B</span>
-        <span class="pd-badge pd-num">\u7D2F\u8BA1\u9047\u654C #${pred.start} \xB7 \u661F\u6843\u679C ${pred.starfCnt}</span>
+      const bestNext = pred.starfActive ? pred.nextOn : pred.nextOff;
+      heroCard = `<div class="pd-card pd-card-accent pd-shiny-hero">
+      <div class="pd-shiny-hero-top">
+        <div class="pd-shiny-hero-copy">
+          <div class="pd-row-wrap">
+            <span class="pd-badge pd-badge-accent pd-num">\u7D2F\u8BA1\u9047\u654C #${pred.start}</span>
+            <span class="pd-badge pd-badge-warn pd-num">\u661F\u6843\u679C ${pred.starfCnt}</span>
+          </div>
+          <div class="pd-shiny-big pd-num">${bestNext != null ? `\u518D\u9047 <b>${bestNext}</b> \u53EA\u5FC5\u51FA\u95EA\uFF01` : "\u8FD1\u671F\u9047\u95EA\u8F83\u8FDC"}</div>
+          <div class="pd-alert ${toneCls}" style="padding:5px 8px"><b>${escHtml(pred.advice)}</b></div>
+        </div>
+        <div class="pd-shiny-hero-art">${monSpriteImg(T, heroId, true, "pd-shiny-art-img", monName(T, heroId))}</div>
       </div>
-      <div class="pd-alert ${toneCls}"><b>${escHtml(pred.advice)}</b></div>
+    </div>`;
+      compareCard = `<div class="pd-card">
+      <div class="pd-row">
+        <span class="pd-card-title">\u91CE\u751F\u9047\u95EA\u7CBE\u51C6\u9884\u6D4B\uFF08\u5BF9\u7167\u5E8F\u5217\uFF09</span>
+        ${pred.starfActive ? '<span class="pd-badge pd-badge-good">\u661F\u6843\u679C\u751F\u6548\u4E2D</span>' : '<span class="pd-badge">\u5E38\u89C4\u6982\u7387</span>'}
+      </div>
       <div class="pd-kpi-grid">
         <div class="pd-kpi">
           <span class="pd-kpi-label">\u65E0\u661F\u6843\u679C \xB7 \u4E0B\u6B21\u5FC5\u95EA</span>
@@ -11982,50 +13659,67 @@
         </div>
       </div>
     </div>`;
-    }
-    const node = G.S?.adv?.nodes?.[G.S?.adv?.node || 0] || chObj?.steps?.[0];
-    let pool = [];
-    try {
-      if (node && typeof A?.zonePool === "function") {
-        pool = (A.zonePool(node, ch, false, null, false, false) || []).filter((e) => e && e.w > 0);
+      const nodes = (pred.hitsOn || []).slice(0, 4);
+      const offSet = new Set(pred.hitsOff || []);
+      if (nodes.length) {
+        trackCard = `<div class="pd-card">
+        <div class="pd-row">
+          <span class="pd-card-title">\u540E\u7EED 4 \u6B21\u9047\u95EA\u8282\u70B9\u8F68\u8FF9\uFF08\u5F00\u661F\u6843\xD72 \u5BF9\u7167\uFF09</span>
+          <span class="pd-badge">1 \u5C4F\u76F4\u89C8</span>
+        </div>
+        <div class="pd-shiny-track">
+          ${nodes.map((n, i) => {
+          const isStarfOnly = !offSet.has(n);
+          return `<div class="pd-shiny-node ${i === 0 ? "is-first" : ""} ${isStarfOnly ? "is-starf" : ""}">
+              <span class="pd-muted">\u7B2C ${i + 1} \u95EA</span>
+              <b class="pd-num">#${n}</b>
+              <span class="pd-shiny-node-sub">${isStarfOnly ? "\u661F\u6843\u63D0\u524D" : "\u53CC\u5E8F\u5217\u91CD\u5408"}</span>
+            </div>`;
+        }).join("")}
+        </div>
+      </div>`;
       }
-    } catch {
     }
-    const totW = pool.reduce((s, e) => s + (e.w || 0), 0) || 1;
-    const totEnigmaW = pool.reduce((s, e) => {
-      const got = G.shinyGot ? G.shinyGot(e.id) : !!G.S?.dex?.[e.id]?.s;
-      return s + (e.w || 0) * (got ? 1 : 3);
-    }, 0) || 1;
-    const listHtml = pool.slice(0, 18).map((e) => {
-      const gotS = G.shinyGot ? G.shinyGot(e.id) : !!G.S?.dex?.[e.id]?.s;
-      const pBase = (e.w / totW * 100).toFixed(1);
-      const pEnig = (e.w * (gotS ? 1 : 3) / totEnigmaW * 100).toFixed(1);
-      return `<div class="pd-muted-row">
-      <span><b>${escHtml(monName(T, e.id))}</b> ${gotS ? '<span class="pd-badge pd-badge-good">\u5DF2\u95EA</span>' : '<span class="pd-badge pd-badge-warn">\u672A\u95EA</span>'}</span>
-      <span class="pd-num">\u5E38\u89C4 ${pBase}%${!gotS ? ` \u2192 <b class="pd-t-accent">\u8C1C\u829D ${pEnig}%</b>` : ""}</span>
-    </div>`;
-    }).join("");
-    return predCard + `<div class="pd-card">
+    const berryCard = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u5F53\u524D\u7AE0\u8282\u8DEF\u95EA\u5206\u5E03</span>
+      <span class="pd-card-title">\u6838\u5FC3\u9047\u95EA\u6811\u679C\u51B3\u7B56\uFF08\u4EC5\u5B9E\u6218 2 \u679C\uFF09</span>
       <span class="pd-badge">${escHtml(chName)}</span>
     </div>
-    <div class="pd-row pd-muted pd-num">
-      <span>\u8C1C\u829D\u679C\uFF08\u672A\u95EA\xD73\uFF09\uFF1A<b class="pd-t-accent">${enigmaCnt} \u9897</b></span>
-      <span>\u672A\u5F00\u95EA\uFF1A<b class="pd-t-warn">${pool.filter((e) => !(G.shinyGot ? G.shinyGot(e.id) : G.S?.dex?.[e.id]?.s)).length}/${pool.length}</b></span>
+    <div class="pd-berry-2col">
+      <div class="pd-berry-tile">
+        ${itemSpriteImg(T, "starf-berry", "pd-item-ic-lg", "\u661F\u6843\u679C")}
+        <div>
+          <div class="pd-muted">\u661F\u6843\u679C \xB7 \u9047\u95EA\xD72</div>
+          <b class="pd-num pd-t-warn">${pred?.starfCnt || 0} \u9897</b>
+          <div class="pd-berry-sub">${pred?.starfActive ? "\u2713 \u5F53\u524D\u5DF2\u5F00\u542F" : "\u8FD1\u95EA\u70B9\u5F00\u542F\u6700\u4F18"}</div>
+        </div>
+      </div>
+      <div class="pd-berry-tile">
+        ${itemSpriteImg(T, "enigma-berry", "pd-item-ic-lg", "\u8C1C\u829D\u679C")}
+        <div>
+          <div class="pd-muted">\u8C1C\u829D\u679C \xB7 \u672A\u6355\u83B7\xD73</div>
+          <b class="pd-num pd-t-accent">${enigmaCnt} \u9897</b>
+          <div class="pd-berry-sub">${unshinyPct >= 40 ? "\u9002\u5408\u5F00\u8352\u8865\u56FE\u9274" : "\u6EE1\u56FE\u9274\u53EF\u4E00\u952E\u51FA\u552E"}</div>
+        </div>
+      </div>
     </div>
-    ${listHtml || '<div class="pd-muted">\u5F53\u524D\u8282\u70B9\u6682\u65E0\u91CE\u751F\u9047\u654C\u6C60\u6570\u636E</div>'}
+    <div class="pd-row pd-num">
+      <span class="pd-muted">\u5F53\u524D\u7AE0\u8282\u672A\u5F00\u95EA\u6BD4\u4F8B</span>
+      <b>${unshinyList.length} / ${pool.length} (${unshinyPct}%)</b>
+    </div>
+    <div class="pd-bar"><i style="width:${Math.min(100, unshinyPct)}%"></i></div>
   </div>`;
+    return heroCard + compareCard + berryCard + trackCard;
   }
   function renderNurseryView(T) {
+    const G = T.Game;
     const eggPred = predictNurseryEggs(T);
-    const nursery = computeNurseryForecast(T);
     if (!eggPred) return '<div class="pd-empty">\u57F9\u80B2\u5C4B\u6A21\u5757\u5C1A\u672A\u5C31\u7EEA</div>';
     const toneCls = eggPred.adviceTone === "good" ? "pd-alert-good" : eggPred.adviceTone === "warn" ? "pd-alert-warn" : "";
     const head = `<div class="pd-card pd-card-accent">
     <div class="pd-row">
-      <span class="pd-card-title">\u57F9\u80B2\u5C4B\u95EA\u5149\u86CB\u7CBE\u51C6\u9884\u6D4B</span>
-      <button class="pd-btn-link" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="train">\u6EE1\u7EA7\u63D0\u9192\u5728\u7EC3\u7EA7\u9875 \u2197</button>
+      <span class="pd-card-title">\u95EA\u5149\u86CB\u7CBE\u51C6\u5E8F\u5217\u9884\u6D4B</span>
+      <button class="pd-btn-link" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="train">\u67E5\u770B\u6EE1\u7EA7\u8FDB\u5EA6 \u2197</button>
     </div>
     <div class="pd-alert ${toneCls}"><b>${escHtml(eggPred.advice)}</b></div>
     <div class="pd-kpi-grid">
@@ -12042,24 +13736,56 @@
     </div>
     ${eggPred.spikyStatus ? `<div class="pd-muted">\u26A1 ${escHtml(eggPred.spikyStatus)}</div>` : ""}
   </div>`;
-    const incHtml = `<div class="pd-card">
-    <div class="pd-card-title">\u5B75\u5316\u69FD\u5B9E\u65F6\u72B6\u6001\uFF08${eggPred.incubating.length} \u86CB\uFF09</div>
-    ${eggPred.incubating.length ? eggPred.incubating.map((e) => `<div class="pd-muted-row">
-      <span>#${e.idx} <b>${escHtml(e.name)}</b> ${e.isShiny ? '<span class="pd-badge pd-badge-warn">\u2726 \u95EA\u5149\u86CB</span>' : '<span class="pd-badge">\u666E\u901A\u86CB</span>'}</span>
-      <span class="${e.ready ? "pd-t-good" : "pd-muted"} pd-num">${e.ready ? "\u2713 \u53EF\u5B75\u5316" : "\u5269 " + fmtEta(e.remMs)}</span>
-    </div>`).join("") : '<div class="pd-muted">\u5F53\u524D\u5B75\u5316\u69FD\u4E3A\u7A7A</div>'}
-  </div>`;
-    const penSummary = nursery.length ? `<div class="pd-card">
+    const cntOf = (k) => Number(G.itemCount?.(k)) || Number(G.S?.items?.[k]) || 0;
+    const nurseryBerries = [
+      { key: "belue-berry", label: "\u975B\u8393\xB7\u5B75\u95EA", cnt: eggPred.belueCnt ?? cntOf("belue-berry") },
+      { key: "berry-oran", label: "\u6A59\u6A59\xB75\u5206", cnt: cntOf("berry-oran") },
+      { key: "berry-pecha", label: "\u6843\u6843\xB715\u5206", cnt: cntOf("berry-pecha") },
+      { key: "berry-sitrus", label: "\u6587\u67DA\xB730\u5206", cnt: cntOf("berry-sitrus") }
+    ];
+    const berryStrip = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u5728\u56ED\u4EB2\u672C\uFF08${nursery.length} \u5BA0 \xB7 \u540C\u5BB6\u65CF\u5206\u644A\u63D0\u9192\uFF09</span>
-      <button class="pd-btn pd-btn-sm" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="train">\u67E5\u770B\u6EE1\u7EA7\u8FDB\u5EA6 \u2197</button>
+      <span class="pd-card-title">\u57F9\u80B2\u5C4B\u6838\u5FC3\u6811\u679C\u5E93\u5B58</span>
+      <span class="pd-badge pd-badge-good">\u5B9E\u65F6\u8054\u52A8</span>
     </div>
-    ${nursery.map((x) => `<div class="pd-muted-row">
-      <span><b>${escHtml(monName(T, x.id))}</b>${x.shiny ? "\u2726" : ""} Lv.${x.lv}</span>
-      <span class="pd-muted pd-num">${x.maxed ? "\u5DF2\u6EE1\u7EA7" : `\u540C\u5BB6\u65CF ${x.sameFamCount} \u53EA\u5206\u644A \xB7 \u5269 ${fmtEta(x.etaMs)}`}</span>
-    </div>`).join("")}
-  </div>` : "";
-    return head + incHtml + penSummary;
+    <div class="pd-berry-4col">
+      ${nurseryBerries.map((b) => `<div class="pd-berry-mini">
+        <span class="pd-berry-mini-lbl">${escHtml(b.label)}</span>
+        ${itemSpriteImg(T, b.key, "pd-item-ic", b.label)}
+        <b class="pd-num">\xD7${b.cnt}</b>
+      </div>`).join("")}
+    </div>
+  </div>`;
+    const rawEggs = Array.isArray(eggPred.incubating) ? eggPred.incubating : [];
+    const maxEggs = Math.max(4, rawEggs.length);
+    const shinySlotIdx = rawEggs.find((e) => e.isShiny)?.idx;
+    const slots4 = Array.from({ length: maxEggs }, (_, i) => rawEggs[i] || null);
+    const incHtml = `<div class="pd-card">
+    <div class="pd-row">
+      <span class="pd-card-title">\u5B75\u5316\u69FD\u5B9E\u65F6\u72B6\u6001\uFF08${rawEggs.length}/4 \u86CB\uFF09</span>
+      ${shinySlotIdx ? `<span class="pd-badge pd-badge-warn">\u2605 \u69FD${shinySlotIdx} \u9501\u5B9A\u95EA\u5149\u86CB</span>` : '<span class="pd-badge">\u771F\u5B9E 4 \u86CB\u4E0A\u9650</span>'}
+    </div>
+    <div class="pd-egg-grid">
+      ${slots4.map((e, i) => {
+      if (!e) {
+        return `<div class="pd-egg-card is-empty">
+            <span class="pd-egg-slot pd-num">\u69FD\u4F4D #${i + 1}</span>
+            <span class="pd-muted">\u7A7A\u5B75\u5316\u69FD</span>
+          </div>`;
+      }
+      return `<div class="pd-egg-card ${e.isShiny ? "is-shiny" : ""}">
+          <div class="pd-egg-top">
+            <span class="pd-egg-slot pd-num">\u69FD\u4F4D #${e.idx}</span>
+            ${e.isShiny ? '<span class="pd-badge pd-badge-warn">\u2726 \u95EA\u5149\u86CB</span>' : '<span class="pd-badge">\u666E\u901A\u86CB</span>'}
+          </div>
+          <div class="pd-egg-sprite">${e.id ? monSpriteImg(T, e.id, !!e.isShiny, "pd-egg-sp", e.name) : ""}</div>
+          <div class="pd-egg-name"><b>#${e.idx} ${escHtml(e.name)}</b></div>
+          <div class="pd-egg-eta pd-num ${e.ready ? "pd-t-good" : ""}">${e.ready ? "\u2713 \u53EF\u7ACB\u5373\u5B75\u5316" : "\u5269 " + fmtEta(e.remMs)}</div>
+        </div>`;
+    }).join("")}
+    </div>
+  </div>`;
+    return head + berryStrip + incHtml;
   }
 
   // src/features/explore/views.js
@@ -12202,7 +13928,7 @@
     } else if (plan) {
       const t = plan.totals || {};
       const isOnline = plan.mode === "online";
-      const staleHtml = plan.staleReason ? `<div class="pd-alert pd-alert-warn"><div class="pd-row"><span>\u26A0 ${escHtml(plan.staleReason)}</span><button class="pd-btn pd-btn-sm pd-btn-pri" data-pd-act="ug-run">\u5237\u65B0\u65B9\u6848</button></div></div>` : "";
+      const staleHtml = plan.staleReason ? `<div class="pd-alert ${plan.seedMismatch ? "pd-alert-danger" : "pd-alert-warn"}"><div class="pd-row"><span>\u26A0 ${escHtml(plan.staleReason)}</span><button class="pd-btn pd-btn-sm pd-btn-pri" data-pd-act="ug-run">\u5237\u65B0\u65B9\u6848</button></div></div>` : "";
       const waitHtml = plan.waitBetterTip ? `<div class="pd-alert pd-alert-warn"><b>\u23F1 \u7B49\u5F85\u66F4\u80A5\u63D0\u9192</b><span>\u5728\u9014\u69FD${plan.waitBetterTip.bay + 1} \u4E0B\u8F6E\u660E\u724C\u4E3A ${THEME_ICON[plan.waitBetterTip.theme] || ""}${escHtml(themeName(plan.waitBetterTip.theme))}\uFF08${escHtml(plan.waitBetterTip.tier.badge)} \xB7 \u4F30 ${plan.waitBetterTip.estWorth}\uFF09\uFF0C\u4E0D\u7740\u6025\u53EF\u7B49\u56DE\u57CE\u518D\u6D3E\u3002</span></div>` : "";
       const skippedHtml = Array.isArray(plan.skippedBays) && plan.skippedBays.length ? `<div class="pd-card">
           <div class="pd-row">
@@ -12247,7 +13973,14 @@
       const nextWaveBanner = plan.isNextWavePreview ? `<div class="pd-alert pd-alert-warn"><b>\u23F3 4/4 \u5168\u5728\u9014 \xB7 \u4E0B\u8F6E\u56DE\u57CE\u9884\u6F14</b><span>\u5F53\u524D 4 \u69FD\u5747\u5728\u63A2\u9669\u4E2D${plan.earliestReturnAt > now ? `\uFF0C\u6700\u65E9\u7EA6 ${fmtEta(plan.earliestReturnAt - now)} \u540E\u56DE\u57CE` : ""}\u3002\u4EE5\u4E0B\u5DF2\u6309\u5404\u69FD\u4E0B\u8F6E\u4E3B\u9898\u9884\u6F14\u6700\u4F18\u9635\u5BB9\uFF0C\u56DE\u57CE\u817E\u51FA\u7A7A\u69FD\u540E\u518D\u70B9\u5237\u65B0\u586B\u5165\u3002</span></div>` : "";
       const stepCards = (plan.steps || []).map((st, idx) => {
         const tier = st.actualTier;
-        const teamTxt = st.team.map((m) => `<span class="pd-badge ${m.lent ? "pd-badge-accent" : ""}">${escHtml(monName(T, m.id))}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? `\xB7\u501F${m.lootBonusPct ? "+" + m.lootBonusPct + "%" : ""}` : ""}</span>`).join("");
+        const teamStrip = `<div class="pd-mini-roster">${st.team.map((m) => {
+          const nm = monName(T, m.id);
+          return `<div class="pd-mini-mon ${m.lent ? "is-lend" : ""}" title="${escHtml(nm)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? " \xB7 \u501F\u81EA" + escHtml(m.friendName || "\u597D\u53CB") : ""}">
+          ${monSpriteImg(T, m.id, !!m.shiny, "pd-mini-sp", nm)}
+          <span class="pd-mini-nm">${escHtml(nm)}</span>
+          <span class="pd-mini-rk pd-num">${m.lent ? `\u501F${m.lootBonusPct ? "+" + m.lootBonusPct + "%" : "R" + m.rank}` : `R${m.rank}`}</span>
+        </div>`;
+        }).join("")}</div>`;
         const durMin = Math.max(1, Math.round((st.durationMs || 0) / 6e4));
         const floorStr = `${st.start}F \u2192 ${st.floors}F`;
         const fillBtnLabel = st.isFilled ? "\u2713 \u5DF2\u586B\u5165 \xB7 \u53BB\u51FA\u53D1" : st.startMismatch ? `\u26A0 \u8D77\u5C42\u672A\u540C\u6B65 \xB7 \u8BBE\u56DE ${st.start}F` : "\u586B\u5165\u786E\u8BA4 \u2197";
@@ -12255,9 +13988,9 @@
         return `<div class="pd-card ${cardToneClass(tier)}">
         <div class="pd-row">
           <div class="pd-row-wrap">
-            <b>${isOnline ? "" : `\u987A\u5E8F #${idx + 1} \xB7 `}\u69FD${st.bay + 1} ${THEME_ICON[st.theme] || ""}${escHtml(themeName(st.theme))}</b>
+            <b>${isOnline ? "" : `\u987A\u53D1 #${idx + 1} \xB7 `}\u69FD${st.bay + 1} ${THEME_ICON[st.theme] || ""}${escHtml(themeName(st.theme))}</b>
             <span class="pd-badge ${tierBadgeClass(tier)}">${escHtml(tier.badge)}</span>
-            ${st.willReroll ? '<span class="pd-badge pd-badge-warn">\u91CD\u62BD\u63D0\u9192</span>' : ""}
+            ${st.willReroll ? '<span class="pd-badge pd-badge-danger">\u26A0 \u649E\u4E3B\u9898\u91CD\u62BD</span>' : ""}
           </div>
           <span class="pd-t-accent pd-num"><b>${floorStr}</b></span>
         </div>
@@ -12271,7 +14004,7 @@
         </div>
         ${st.dropWarn ? `<div class="pd-alert pd-alert-danger" style="padding:5px 8px"><span>${escHtml(st.dropWarn)}</span></div>` : ""}
         ${st.friendNote ? `<div class="pd-muted">\u{1F91D} <b class="pd-t-accent">${escHtml(st.friendNote)}</b></div>` : ""}
-        <div class="pd-row-wrap">${teamTxt}</div>
+        ${teamStrip}
         ${!isOnline && st.mineralMap ? renderMineralMapHtml(st.mineralMap, st.floors, plan.maxFloors || 500) : ""}
         <div class="pd-row">
           <div class="pd-row-wrap">${renderGeodeBadges(st.geodes, isOnline)}</div>
@@ -12281,10 +14014,10 @@
         </div>
       </div>`;
       }).join("");
-      const fillAllBtn = !isPreview && (plan.steps || []).length >= 2 ? `<button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="ug-fill-all" title="\u4E00\u6B21\u6027\u628A\u5168\u90E8\u5F85\u6D3E\u5751\u4F4D\u7684\u961F\u4F0D\u4E0E\u8D77\u5C42\u586B\u5165\u6E38\u620F\u5361\u7247\uFF0C\u7EDD\u4E0D\u81EA\u52A8\u51FA\u53D1">\u4E00\u952E\u5168\u90E8\u586B\u5165\uFF08${plan.steps.length} \u5751\uFF09\u2197</button>` : "";
+      const fillAllBtn = !isPreview && (plan.steps || []).length >= 2 ? `<button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="ug-fill-all" title="\u4E00\u6B21\u6027\u628A\u5168\u90E8\u5F85\u6D3E\u5751\u4F4D\u7684\u961F\u4F0D\u4E0E\u8D77\u5C42\u586B\u5165\u6E38\u620F\u5361\u7247\uFF0C\u6309\u69FD1\u2192\u69FD4\u987A\u5E8F\u51FA\u53D1\u5373\u53EF">\u4E00\u952E\u5168\u90E8\u586B\u5165 \u2197</button>` : "";
       const summaryCard = (plan.steps || []).length ? `<div class="pd-card pd-card-good">
           <div class="pd-row">
-            <b>${plan.isTomorrowPreview ? "\u660E\u65E5\u9884\u6F14\u6700\u4F18\u65B9\u6848" : plan.isNextWavePreview ? "\u4E0B\u8F6E\u56DE\u57CE\u9884\u6F14\u65B9\u6848" : isOnline ? "\u8054\u673A\u7A33\u5065\u6700\u4F18\u65B9\u6848" : "\u5168\u5C40\u6700\u4F18\u65B9\u6848\uFF08\u7CBE\u51C6\u79CD\u5B50\u63A8\u6F14\uFF09"}\uFF08${isPreview ? "\u9884\u6F14" : "\u5F85\u6D3E"} ${plan.steps.length} \u5751${plan.dispatchedCount ? ` \xB7 \u5DF2\u53D1 ${plan.dispatchedCount} \u5751` : ""}\uFF09</b>
+            <b>${plan.isTomorrowPreview ? "\u660E\u65E5\u9884\u6F14\u6700\u4F18\u65B9\u6848" : plan.isNextWavePreview ? "\u4E0B\u8F6E\u56DE\u57CE\u9884\u6F14\u65B9\u6848" : isOnline ? "\u8054\u673A\u7A33\u5065\u6700\u4F18\u65B9\u6848" : "\u5168\u5C40\u6700\u4F18\u65B9\u6848"}\uFF08${isPreview ? "\u9884\u6F14" : "\u5F85\u6D3E"} ${plan.steps.length} \u5751${plan.dispatchedCount ? ` \xB7 \u5DF2\u53D1 ${plan.dispatchedCount} \u5751` : ""}\uFF09</b>
             <span class="pd-num">${plan.ms}ms</span>
           </div>
           <div class="pd-row-wrap">${renderGeodeBadges(t.geodes, isOnline)}</div>
@@ -12313,22 +14046,31 @@
   </div>`;
     let readyCard = "";
     if (data.readyNow.length || settings.megaForecast2h && data.upcoming2h.length) {
-      const rows = data.readyNow.map((m) => {
+      const cardsHtml = data.readyNow.map((m) => {
         const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM2(m.endsAt)}` : "";
         const need = m.missingN ? "\u7F3A\u77F3" : "\u7F3A\u95EA";
         const p0 = m.places[0];
         const targetCh = p0?.ch ?? m.ch;
-        return `<div class="pd-mega-compact is-hot">
-        <div class="pd-row">
-          <div class="pd-row-wrap">
-            <b>${escHtml(m.monName)}</b>
-            <span class="pd-badge pd-badge-warn">${escHtml(m.condLabel)}${rem ? "\xB7" + escHtml(rem) : ""}</span>
-            <span class="pd-t-warn pd-num">${escHtml(need)}</span>
-            ${m.forecastTxt ? `<span class="pd-badge pd-badge-accent pd-num">${escHtml(m.forecastTxt)}</span>` : ""}
-          </div>
-          ${targetCh != null ? `<button class="pd-btn pd-btn-sm pd-btn-pri" data-pd-act="go-chapter" data-pd-ch="${targetCh}">\u524D\u5F80 \u2197</button>` : ""}
+        const spId = m.megaId || m.monId || 0;
+        const monArt = spId ? monSpriteImg(T, spId, !m.missingN, "pd-mega-hot-sp", m.monName) : "";
+        const gemArt = m.gemKey ? itemSpriteImg(T, m.gemKey, spId ? "pd-mega-gem-badge" : "pd-item-ic-lg", m.gemName) : "";
+        let topLeftBadge = `<span class="pd-badge pd-badge-warn">${escHtml(rem || m.condLabel)}</span>`;
+        if (m.catType === "spot") {
+          if (m.spotWaiting) topLeftBadge = '<span class="pd-badge pd-badge-good">\u2728 \u5F85\u62FE\u53D6</span>';
+          else if (Number(m.spotCooldown) > 0) topLeftBadge = `<span class="pd-badge pd-badge-warn pd-num">\u51B7\u5374\u5269${m.spotCooldown}\u573A</span>`;
+          else topLeftBadge = '<span class="pd-badge pd-badge-good pd-num">\u51B7\u5374\u5C31\u7EEA</span>';
+        }
+        const teamTxt = m.catType === "spot" && Array.isArray(m.spotTeamNames) && m.spotTeamNames.length ? ` \xB7 \u643A${m.spotTeamNames.join("+")}` : "";
+        const subTxt = [m.condLabel, m.forecastTxt].filter(Boolean).join(" \xB7 ") + teamTxt;
+        return `<div class="pd-mega-hot-card">
+        <div class="pd-mega-hot-head">
+          ${topLeftBadge}
+          <span class="pd-badge pd-badge-accent pd-num">${escHtml(need)}</span>
         </div>
-        ${p0 ? `<div class="pd-muted" style="font-size:11px">${escHtml(p0.label)}</div>` : ""}
+        <div class="pd-mega-hot-art">${monArt}${gemArt}</div>
+        <div class="pd-mega-hot-name"><b>${escHtml(m.monName)}</b></div>
+        <div class="pd-mega-hot-sub">${escHtml(subTxt)}</div>
+        ${targetCh != null ? `<button class="pd-btn pd-btn-sm ${m.catType === "spot" && Number(m.spotCooldown) > 0 && !m.spotWaiting ? "" : "pd-btn-pri"} pd-btn-block" data-pd-act="go-chapter" data-pd-ch="${targetCh}">${m.catType === "spot" && Number(m.spotCooldown) > 0 && !m.spotWaiting ? `\u51B7\u5374\u5269${m.spotCooldown}\u573A \u2197` : "\u524D\u5F80 \u2197"}</button>` : ""}
       </div>`;
       }).join("");
       const up2h = settings.megaForecast2h && data.upcoming2h.length ? `<div class="pd-muted" style="font-size:11px">2h \u9884\u544A\uFF1A${data.upcoming2h.slice(0, 4).map((u) => `<b>${escHtml(u.name)}</b>(${escHtml(u.weatherLabel)} ${fmtClockHM2(u.at)})`).join(" \xB7 ")}</div>` : "";
@@ -12337,7 +14079,7 @@
         <span>\u6B64\u523B\u6761\u4EF6\u5DF2\u8FBE\u6210 \xB7 \u7ACB\u5373\u53BB\u5237 (${data.readyNow.length})</span>
         <span class="pd-muted">\u7A00\u6709\u5929\u6C14/\u8D85Boss \u4F18\u5148</span>
       </div>
-      ${rows || '<div class="pd-muted">\u6B64\u523B\u6682\u65E0\u9650\u65F6\u6761\u4EF6\u8FBE\u6210\u9879</div>'}
+      ${cardsHtml ? `<div class="pd-mega-hot-grid">${cardsHtml}</div>` : '<div class="pd-muted">\u6B64\u523B\u6682\u65E0\u9650\u65F6\u6761\u4EF6\u8FBE\u6210\u9879</div>'}
       ${up2h}
     </div>`;
     }
@@ -12351,11 +14093,12 @@
         const targetCh = p0?.ch ?? r.ch;
         const placeTxt = r.places.length ? r.places.map((p) => p.label).join(" / ") : "";
         const actionBtn = !r.fullyDone && r.specialJump ? `<button class="pd-btn pd-btn-sm" data-pd-act="go-screen" data-pd-screen="${escHtml(r.specialJump.screen)}">${escHtml(r.specialJump.label)}</button>` : targetCh != null && !r.fullyDone ? `<button class="pd-btn pd-btn-sm" data-pd-act="go-chapter" data-pd-ch="${targetCh}">\u524D\u5F80 \u2197</button>` : "";
+        const spIc = r.megaId || r.monId ? monSpriteImg(T, r.megaId || r.monId, !r.missingN, "pd-mon-ic", r.monName) : "";
         if (r.catType === "special") {
           return `<div class="pd-mega-compact pd-mega-special">
               <div class="pd-mega-top">
                 <div class="pd-mega-top-left">
-                  <b>${escHtml(r.monName)}</b>
+                  ${spIc}<b>${escHtml(r.monName)}</b>
                   ${r.shortTag ? `<span class="pd-badge pd-badge-accent pd-num">${escHtml(r.shortTag)}</span>` : ""}
                 </div>
                 <div class="pd-mega-top-right">
@@ -12382,7 +14125,7 @@
         return `<div class="pd-mega-compact ${!r.fullyDone && (r.conditionMet && r.when || r.spotWaiting) ? "is-hot" : ""}">
             <div class="pd-mega-top">
               <div class="pd-mega-top-left">
-                <b>${escHtml(r.monName)}</b>
+                ${spIc}<b>${escHtml(r.monName)}</b>
                 ${r.condLabel ? `<span class="pd-badge ${r.isRareWeather || r.catType === "boss" ? "pd-badge-warn" : ""}">${escHtml(r.condLabel)}</span>` : ""}
                 ${spotBadgeHtml}
                 ${r.forecastTxt ? `<span class="pd-badge pd-badge-accent pd-num">${escHtml(r.forecastTxt)}</span>` : ""}
@@ -12395,7 +14138,7 @@
             ${metaLine ? `<div class="pd-mega-desc">${escHtml(metaLine)}</div>` : ""}
           </div>`;
       }).join("") : '<div class="pd-muted" style="padding:4px 0">\u672C\u5206\u7C7B\u5DF2\u5168\u90E8\u53CC\u5168\uFF01</div>';
-      return `<details class="pd-details" ${cat.id === "boss" || cat.id === "drop" && data.readyNow.length ? "open" : ""}>
+      return `<details class="pd-details" ${cat.id === "boss" || cat.id === "spot" && cat.fullCount < cat.total || cat.id === "drop" && data.readyNow.length ? "open" : ""}>
       <summary>
         <span>${escHtml(cat.title)} <span class="pd-muted pd-num">(\u77F3 ${cat.gemCount} \xB7 \u95EA ${cat.shinyCount})</span></span>
         <span class="pd-badge pd-num">\u5168\u6EE1 ${cat.fullCount}/${cat.total}</span>
@@ -12428,6 +14171,9 @@
     if (filterKey === "all") return true;
     return row.filterBucket === filterKey;
   }
+  function toastAlertCls(msg) {
+    return /^(?:⚠|有 \d+ 只|未|已切至.*未|.*失败|.*异常)/.test(String(msg || "")) ? "pd-alert-danger" : "pd-alert-good";
+  }
   function tierLabel(t) {
     if (t === 6) return "\u2726 \u5F02\u8272";
     if (t === 7) return "\u6355\u83B7\u6218";
@@ -12435,6 +14181,76 @@
   }
   function mineTagHtml() {
     return "";
+  }
+  function renderDailyRaidDrawCard(T) {
+    const prev = predictDailyRaidReroll(T);
+    if (!prev || !prev.lane?.length) return "";
+    const hasAnyBoss = prev.lane.some((x) => x.formId > 0);
+    if (!hasAnyBoss) return "";
+    const subParts = [`\u5171 ${prev.lane.length} \u533A\u5019\u9009`];
+    if (prev.rerolled) subParts.push("\u4ECA\u65E5\u5DF2\u91CD\u62BD");
+    else if (prev.nextItem?.formId) subParts.push(`\u91CD\u62BD\u5FC5\u51FA\uFF1A${prev.nextItem.name}\u2726\uFF08${prev.nextItem.shinyOwned ? "\u5DF2\u95EA" : "\u672A\u5F00\u95EA\uFF01"}\uFF09`);
+    else if (prev.canReroll) subParts.push("\u4ECA\u65E5\u5269\u4F59 1 \u6B21\u91CD\u62BD");
+    return `<div class="pd-card">
+    <div class="pd-row">
+      <div>
+        <div class="pd-card-title">\u4ECA\u65E5\u56E2\u4F53\u6218\u62BD\u7B7E \xB7 \u91CD\u62BD\u7ED3\u679C\u9884\u89C8</div>
+        <div class="pd-muted">${escHtml(subParts.join(" \xB7 "))}</div>
+      </div>
+      ${prev.nextItem?.formId ? `<span class="pd-badge ${prev.nextItem.shinyOwned ? "" : "pd-badge-good"}">\u91CD\u62BD\u2192${escHtml(prev.nextItem.name)}</span>` : ""}
+    </div>
+    <div class="pd-raid-draw-lane">
+      ${prev.lane.map((x) => `<div class="pd-raid-draw-tile ${x.isDrawn ? "is-drawn" : x.isNext ? "is-next" : ""}">
+        ${x.formId ? monSpriteImg(T, x.formId, true, "pd-draw-sp", x.name) : ""}
+        <div class="pd-raid-draw-name">${escHtml(x.name)}</div>
+        <div class="pd-raid-draw-sub">${escHtml(x.regZh)}${x.isDrawn ? " \xB7 <b>\u62BD\u4E2D</b>" : x.isNext ? " \xB7 <b>\u91CD\u62BD\u5FC5\u51FA</b>" : ""}</div>
+        <span class="pd-badge ${x.shinyOwned ? "" : x.familyShinyOwned ? "pd-badge-accent" : "pd-badge-warn"}" style="font-size:10px;padding:1px 5px">${x.shinyOwned ? "\u5DF2\u95EA" : x.familyShinyOwned ? "\u5BB6\u65CF\u5DF2\u95EA" : "\u672A\u95EA"}</span>
+      </div>`).join("")}
+    </div>
+  </div>`;
+  }
+  function renderCombatHubView(T, state) {
+    const G = T.Game, CR = T.CandyRun, BB = T.BlocBoss, TW = T.Tower;
+    const dec = evaluateDailyShinyRaidDecision(T);
+    const candyLeft = Math.max(0, (Number(CR?.perDay?.()) || 1) - (Number(CR?.runsToday?.()) || 0));
+    const blocLeft = Math.max(0, (Number(BB?.perDay?.()) || 2) - (Number(BB?.runsToday?.()) || 0));
+    const rawTwBest = typeof TW?.best === "function" ? TW.best() : G.S?.tower?.best;
+    const twBest = Number(rawTwBest && typeof rawTwBest === "object" ? rawTwBest.floor : rawTwBest) || 0;
+    const nextMega = resolveDefaultMegaPrepTarget(T);
+    const platesCnt = Object.keys(G.S?.plates || G.S?.under?.plates || {}).length;
+    const directRaidCnt = (state.raidScan?.rows || []).filter((r) => r.filterBucket === "direct" || r.filterBucket === "core_shiny").length;
+    const directLeagueCnt = (state.leagueScan?.rows || []).filter((r) => r.filterBucket === "direct").length;
+    const tiles = [
+      { group: "combat", tab: "raid", mode: "elite", title: "\u7CBE\u82F1 & \u8D85\u56E2\u626B\u63CF", sub: "\u5168\u5173\u5361\u7D27\u51D1\u5B9E\u6218\u5217\u8868", badge: state.raidScan ? `\u76F4\u6253 ${directRaidCnt} \u5173` : "\u70B9\u51FB\u626B\u63CF", tone: "good", id: 384 },
+      { group: "combat", tab: "raid", mode: "league", title: "\u5730\u533A\u8054\u76DF\u6218", sub: "6 \u5927\u5730\u533A\u56DB\u5929\u738B\u8FDE\u6218", badge: state.leagueScan ? `\u53EF\u63A8 ${directLeagueCnt} \u533A` : "6 \u5730\u533A", tone: "warn", id: 149 },
+      { group: "combat", tab: "candy", title: "\u7CD6\u679C\u5DE5\u5382", sub: "\u4ECA\u65E5\u5C5E\u6027 \xB7 6\u5BA0\u51B2\u5C42", badge: candyLeft > 0 ? `\u4F59 ${candyLeft}/1` : "\u5DF2\u5B8C\u6210", tone: candyLeft > 0 ? "warn" : "good", id: 445 },
+      { group: "combat", tab: "bloc", title: "\u5B9D\u53EF\u65B9\u5757\u9996\u9886", sub: "10 \u5BA0\u5355\u5217\u9632\u622A\u65AD\u6392\u9635", badge: blocLeft > 0 ? `\u4F59 ${blocLeft}/2` : "\u5DF2\u5B8C\u6210", tone: blocLeft > 0 ? "warn" : "good", id: 493 },
+      { group: "combat", tab: "tower", title: "\u5BF9\u6218\u5854\u9884\u6D4B", sub: "\u5206\u7247 3 \u5C40\u8BD5\u8DD1 \xB7 0 \u5361\u987F", badge: `${twBest}F`, tone: "accent", id: 487 },
+      { group: "growth", tab: "mega_prep", title: "\u8D85\u7EA7\u5F02\u8272\u5907\u6218", sub: `${monName(T, nextMega.zoneId)} \xB7 \u56DB\u6863\u6D4B\u7B97`, badge: nextMega.openNow ? "\u5F00\u653E\u4E2D" : "\u5907\u6218\u4E2D", tone: "danger", id: nextMega.zoneId || 71501 }
+    ];
+    return `<div class="pd-card pd-card-accent">
+    <div class="pd-row">
+      <div>
+        <div class="pd-card-title">\u6BCF\u65E5\u4F5C\u6218\u4E2D\u67A2</div>
+        <div class="pd-muted">\u7CBE\u82F1\u8D85\u56E2 \xB7 \u5730\u533A\u8054\u76DF \xB7 \u5854\u5C42 \xB7 \u7CD6\u679C \xB7 \u65B9\u5757\u4E00\u952E\u76F4\u8FBE</div>
+      </div>
+      ${dec ? `<span class="pd-badge pd-badge-warn">${escHtml(dec.action)}</span>` : ""}
+    </div>
+    <div class="pd-hub-grid">
+      ${tiles.map((x) => `<button class="pd-hub-tile" type="button" data-pd-act="go-tab" data-pd-group="${x.group}" data-pd-tab="${x.tab}"${x.mode ? ` data-pd-raid-mode="${x.mode}"` : ""}>
+        <div class="pd-hub-top">
+          ${monSpriteImg(T, x.id, false, "pd-hub-sp", x.title)}
+          <span class="pd-badge pd-badge-${x.tone} pd-num">${escHtml(x.badge)}</span>
+        </div>
+        <div class="pd-hub-title">${escHtml(x.title)}</div>
+        <div class="pd-hub-sub">${escHtml(x.sub)}</div>
+      </button>`).join("")}
+    </div>
+    <div class="pd-muted-row" style="margin-top:4px">
+      <span>\u963F\u5C14\u5B99\u65AF \xB7 \u4E16\u754C\u9996\u9886\u8FDB\u5EA6</span>
+      <span class="pd-badge pd-badge-warn pd-num">\u77F3\u677F ${platesCnt}/17</span>
+    </div>
+  </div>`;
   }
   function renderRaidView(T, state) {
     const mode = settings.raidMode === "league" ? "league" : "elite";
@@ -12453,11 +14269,11 @@
     const scan = state.raidScan;
     const busy = !!state.raidRunning;
     const activeFilter = settings.raidFilter || "all";
-    let decHtml = "";
-    const dec = scan?.decision;
+    let decHtml = renderDailyRaidDrawCard(T);
+    const dec = scan?.decision || evaluateDailyShinyRaidDecision(T);
     if (dec) {
       const cls = dec.tone === "good" ? "pd-alert-good" : dec.tone === "warn" ? "pd-alert-warn" : "";
-      decHtml = `<div class="pd-alert ${cls}">
+      decHtml += `<div class="pd-alert ${cls}">
       <div class="pd-row">
         <b>\u6BCF\u65E5\u95EA\u5149\u56E2\u6218\uFF1A${escHtml(dec.action)}</b>
         ${dec.name ? `<span class="pd-badge">${escHtml(dec.name)}\u2726</span>` : ""}
@@ -12476,7 +14292,7 @@
       ${escHtml(busy ? state.raidProgress || "\u6B63\u5728\u9AD8\u901F\u626B\u63CF\u5168\u5173\u5361\u2026" : "\u5F00\u59CB\u4E00\u952E\u6279\u91CF\u626B\u63CF")}
     </button>
     ${busy ? `<div class="pd-bar"><i data-pd-role="raid-prog-bar" style="width:${Math.round((state.raidPct || 0) * 100)}%"></i></div>` : ""}
-    ${state.raidToast ? `<div class="pd-alert pd-alert-good">${escHtml(state.raidToast)}</div>` : ""}
+    ${state.raidToast ? `<div class="pd-alert ${toastAlertCls(state.raidToast)}">${escHtml(state.raidToast)}</div>` : ""}
   </div>`;
     if (!scan || !scan.rows.length) {
       return decHtml + ctrlHtml + '<div class="pd-empty">\u70B9\u51FB\u4E0A\u65B9\u6309\u94AE\uFF0C\u81EA\u52A8\u4E3A\u5168\u90E8\u672A\u901A\u5173\u7CBE\u82F1\u4E0E\u8D85\u56E2\u5339\u914D\u6700\u4F73 6 \u5BA0\u9635\u5BB9\uFF08\u542B\u597D\u53CB\u501F\u7528\uFF09</div>';
@@ -12489,33 +14305,43 @@
       return `<button class="pd-chip ${isOn ? "is-active" : ""} ${muted}" data-pd-act="raid-filter" data-pd-val="${f.key}">${escHtml(f.label)} <span class="pd-num">(${cnt})</span></button>`;
     }).join("")}
   </div>`;
-    return decHtml + ctrlHtml + pillsHtml + `<div data-pd-role="raid-list">${renderEliteRowsHtml(scan.rows, activeFilter, state, mineMap)}</div>`;
+    return decHtml + ctrlHtml + pillsHtml + `<div data-pd-role="raid-list">${renderEliteRowsHtml(scan.rows, activeFilter, state, mineMap, T)}</div>`;
   }
-  function renderEliteRowsHtml(rows, activeFilter, state, mineMap) {
+  function renderEliteRowsHtml(rows, activeFilter, state, mineMap, T = null) {
     const visible = rows.filter((r) => matchesStrictBucket(r, activeFilter));
     if (!visible.length) return '<div class="pd-empty">\u5F53\u524D\u5206\u5C42\u7B5B\u9009\u4E0B\u6682\u65E0\u5339\u914D\u5173\u5361</div>';
     return visible.map((r) => {
-      const rateCls = r.winRate >= 0.8 ? "pd-t-good" : r.winRate >= 0.5 ? "pd-t-warn" : "pd-t-danger";
+      const rateCls = r.winRate >= 0.85 ? "pd-t-good" : r.winRate >= 0.55 ? "pd-t-warn" : "pd-t-danger";
       const priCls = r.pri >= 6 ? "pd-badge-warn" : r.pri >= 4 ? "pd-badge-accent" : r.pri >= 3 ? "pd-badge-good" : "";
       const chainHtml = r.chain && r.chain.length ? `<div class="pd-row-wrap pd-muted">
           <span>\u8FDE\u63A8\u5B9E\u6D4B\uFF1A</span>
           ${r.chain.map((c, idx) => `<span class="pd-num"><span class="pd-badge ${c.winRate >= 0.8 ? "pd-badge-good" : ""}">${c.tier === 6 ? "\u2726\u5F02\u8272" : "\u7CBE" + c.tier} ${fmtPct(c.winRate)}</span>${idx < r.chain.length - 1 ? " \u2192" : ""}</span>`).join("")}
         </div>` : "";
-      const teamBadges = r.team.map((m) => `<span class="pd-badge ${m.lent ? "pd-badge-accent" : ""}">${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? `\xB7\u501F${m.friendName ? "(" + escHtml(m.friendName) + ")" : ""}` : ""}${mineTagHtml(mineMap, m.uid)}</span>`).join("");
+      const bossIc = monSpriteImg(T, r.foeId || r.zoneId, r.tier === 6, "pd-boss-sp", r.name);
+      const teamStrip = `<div class="pd-mini-roster is-6">${r.team.map((m) => `<div class="pd-mini-mon ${m.lent ? "is-lend" : ""}" title="${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? "\xB7\u501F(" + escHtml(m.friendName || "\u597D\u53CB") + ")" : ""}${mineTagHtml(mineMap, m.uid)}">
+      ${monSpriteImg(T, m.id, !!m.shiny, "pd-mini-sp", m.name)}
+      <span class="pd-mini-rk pd-num">R${m.rank}${m.lent ? "\u501F" : ""}</span>
+    </div>`).join("")}</div>`;
       const launched = state.raidLastLaunched === `${r.zoneId}:${r.tier}`;
-      return `<div class="pd-card">
+      return `<div class="pd-card pd-raid-card">
       <div class="pd-row">
-        <span class="pd-badge ${priCls}">${escHtml(r.priTag)}</span>
-        <div class="pd-row">
-          <span class="${rateCls} pd-num">${fmtPct(r.winRate)}</span>
+        <div class="pd-raid-boss">
+          ${bossIc}
+          <div>
+            <div class="pd-row-wrap">
+              <b>${escHtml(r.name)}</b>
+              <span class="pd-badge ${priCls}">${escHtml(tierLabel(r.tier))}</span>
+              <span class="pd-badge">${escHtml(r.priTag)}</span>
+            </div>
+            <div class="pd-muted pd-num">${r.wins}/${r.attempts} \u80DC \xB7 \u5747 ${r.avgSteps} \u6B65</div>
+          </div>
+        </div>
+        <div class="pd-row" style="flex-shrink:0">
+          <span class="${rateCls} pd-num pd-raid-rate">${fmtPct(r.winRate)}</span>
           <button class="pd-btn pd-btn-sm pd-btn-pri" data-pd-act="raid-go" data-pd-zone="${r.zoneId}" data-pd-tier="${r.tier}">\u5207\u53BB\u6253 \u2197</button>
         </div>
       </div>
-      <div class="pd-row">
-        <b>${escHtml(r.name)} \xB7 <span class="pd-t-accent">${escHtml(tierLabel(r.tier))}</span></b>
-        <span class="pd-muted pd-num">${r.wins}/${r.attempts} \u80DC \xB7 ${r.avgSteps}\u6B65</span>
-      </div>
-      <div class="pd-row-wrap">${teamBadges}</div>
+      ${teamStrip}
       ${chainHtml}
       ${launched ? `<div class="pd-alert pd-alert-good">\u2713 ${escHtml(tierLabel(r.tier))} \u5DF2\u81EA\u52A8\u4E0A\u9635\u5F00\u6253\uFF0C\u5E76\u9759\u9ED8\u5237\u65B0\u597D\u53CB\u6C60\uFF01</div>` : ""}
     </div>`;
@@ -12531,7 +14357,7 @@
     <button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="league-scan" ${busy ? "disabled" : ""}>
       ${escHtml(busy ? state.leagueProgress || "\u6B63\u5728\u626B\u63CF\u5404\u5730\u533A\u8054\u76DF\u6218\u2026" : "\u626B\u63CF\u53EF\u6253\u901A\u7684\u5730\u533A\u8054\u76DF\u6218")}
     </button>
-    ${state.leagueToast ? `<div class="pd-alert pd-alert-good">${escHtml(state.leagueToast)}</div>` : ""}
+    ${state.leagueToast ? `<div class="pd-alert ${toastAlertCls(state.leagueToast)}">${escHtml(state.leagueToast)}</div>` : ""}
   </div>`;
     if (!scan) {
       return ctrlHtml + '<div class="pd-empty">\u70B9\u51FB\u4E0A\u65B9\u6309\u94AE\uFF0C\u81EA\u52A8\u68C0\u6D4B\u5F53\u524D\u5DF2\u80FD\u6253\u901A\u7684\u5730\u533A\u8054\u76DF\u9636\u4F4D\u5E76\u652F\u6301\u4E00\u952E\u5207\u53BB\u6253</div>';
@@ -12548,25 +14374,46 @@
   </div>`;
     const visible = scan.rows.filter((r) => matchesStrictBucket(r, activeFilter));
     const cardsHtml = visible.length ? visible.map((r) => {
-      const rateCls = r.winRate >= 0.8 ? "pd-t-good" : r.winRate >= 0.5 ? "pd-t-warn" : "pd-t-danger";
-      const priCls = r.winRate >= 0.5 ? "pd-badge-good" : r.winRate >= 0.25 ? "pd-badge-warn" : "";
-      const teamBadges = r.team.map((m) => `<span class="pd-badge ${m.lent ? "pd-badge-accent" : ""}">${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? `\xB7\u501F${m.friendName ? "(" + escHtml(m.friendName) + ")" : ""}` : ""}${mineTagHtml(mineMap, m.uid)}</span>`).join("");
+      const rateCls = r.winRate >= 0.85 ? "pd-t-good" : r.winRate >= 0.55 ? "pd-t-warn" : "pd-t-danger";
+      const priCls = r.winRate >= 0.85 ? "pd-badge-good" : r.winRate >= 0.55 ? "pd-badge-warn" : "";
+      const aces = Array.isArray(r.aceIds) ? r.aceIds : [];
+      const acesHtml = aces.length ? `<div class="pd-lg-aces">
+          ${aces.map((a, idx) => {
+        const nm = monName(T, a.id);
+        const isChamp = a.champion || idx === aces.length - 1;
+        return `<div class="pd-lg-ace ${isChamp ? "is-champ" : ""}" title="${isChamp ? "\u51A0\u519B\u738B\u724C" : "\u56DB\u5929\u738B\u738B\u724C"} \xB7 ${escHtml(nm)}">
+              ${monSpriteImg(T, a.id, false, "pd-lg-ace-sp", nm)}
+              <span class="pd-lg-ace-tag">${isChamp ? "\u2605\u51A0\u519B" : escHtml(nm)}</span>
+            </div>`;
+      }).join("")}
+        </div>` : "";
+      const teamMini = `<div class="pd-mini-roster is-6">${r.team.map((m) => `<div class="pd-mini-mon ${m.lent ? "is-lend" : ""}" title="${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? "\xB7\u501F(" + escHtml(m.friendName || "\u597D\u53CB") + ")" : ""}${mineTagHtml(mineMap, m.uid)}">
+      ${monSpriteImg(T, m.id, !!m.shiny, "pd-mini-sp", m.name)}
+      <span class="pd-mini-rk pd-num">R${m.rank}${m.lent ? "\u501F" : ""}</span>
+    </div>`).join("")}</div>`;
       const chainHtml = r.chain && r.chain.length ? `<div class="pd-row-wrap pd-muted"><span>\u540E\u7EED\u8FDE\u63A8\uFF1A</span>${r.chain.map((c, idx) => `<span class="pd-num"><span class="pd-badge ${c.winRate >= 0.8 ? "pd-badge-good" : ""}">\u7CBE${c.tier} ${fmtPct(c.winRate)}</span>${idx < r.chain.length - 1 ? " \u2192" : ""}</span>`).join("")}</div>` : "";
       const launched = state.leagueLastLaunched === `${r.reg}:${r.tier}`;
-      return `<div class="pd-card ${r.winRate >= 0.5 ? "pd-card-good" : ""}">
+      return `<div class="pd-card pd-lg-card pd-lg-${escHtml(r.reg)} ${r.winRate >= 0.5 ? "pd-card-good" : ""}">
       <div class="pd-row">
-        <span class="pd-badge ${priCls}">${escHtml(r.priTag)}</span>
-        <div class="pd-row">
-          <span class="${rateCls} pd-num">${fmtPct(r.winRate)}</span>
+        <div class="pd-row-wrap">
+          <span class="pd-badge ${priCls}">${escHtml(r.priTag)}</span>
+          <b>${escHtml(r.name)} \xB7 <span class="pd-t-accent">\u7CBE\u82F1 ${r.tier}</span></b>
+        </div>
+        <div class="pd-row" style="flex-shrink:0">
+          <span class="${rateCls} pd-num pd-raid-rate">${fmtPct(r.winRate)}</span>
           <button class="pd-btn pd-btn-sm pd-btn-pri" data-pd-act="league-go" data-pd-reg="${escHtml(r.reg)}" data-pd-tier="${r.tier}">\u5207\u53BB\u6253 \u2197</button>
         </div>
       </div>
-      <div class="pd-row">
-        <b>${escHtml(r.name)} \xB7 <span class="pd-t-accent">\u7CBE\u82F1 ${r.tier}</span></b>
-        <span class="pd-muted pd-num">\u5DF2\u901A ${r.best}/5 \xB7 ${r.wins}/${r.attempts} \u80DC</span>
+      <div class="pd-row pd-muted pd-num">
+        <span>\u56DB\u5929\u738B\u4E0E\u51A0\u519B\u7CBE\u82F1\u4EE3\u8868</span>
+        <span>\u5DF2\u901A ${r.best}/5 \xB7 ${r.wins}/${r.attempts} \u80DC</span>
       </div>
-      <div class="pd-row-wrap">${teamBadges}</div>
+      ${acesHtml}
       ${chainHtml}
+      <details class="pd-details">
+        <summary><span class="pd-muted">\u67E5\u770B\u672C\u573A\u51FA\u6218 6 \u5BA0\u9635\u5BB9</span><span class="pd-muted">\u5C55\u5F00 \u25BE</span></summary>
+        <div class="pd-details-body">${teamMini}</div>
+      </details>
       ${launched ? `<div class="pd-alert pd-alert-good">\u2713 \u5DF2\u81EA\u52A8\u914D\u961F\u5207\u53BB\u6253 ${escHtml(r.name)} \u7CBE\u82F1 ${r.tier}\uFF01</div>` : ""}
     </div>`;
     }).join("") : '<div class="pd-empty">\u5F53\u524D\u7B5B\u9009\u4E0B\u6682\u65E0\u5339\u914D\u5730\u533A\u8054\u76DF</div>';
@@ -12620,14 +14467,15 @@
     const perDay = typeof CR?.perDay === "function" ? Number(CR.perDay()) : 1;
     const runsToday = typeof CR?.runsToday === "function" ? Number(CR.runsToday()) : 0;
     const leftRuns = Math.max(0, perDay - runsToday);
-    const todayType = typeof CR?.today === "function" ? CR.today()?.type || "normal" : "normal";
+    const todayObj = resolveCandyToday(T);
+    const todayType = todayObj?.type || null;
     const busy = !!state.candyRunning;
     const res = state.candyRes;
     const ctrl = `<div class="pd-card">
     <div class="pd-row">
       <div>
         <div class="pd-card-title">\u7CD6\u679C\u5DE5\u5382\u6700\u4F18\u914D\u961F\u4E0E\u51B2\u5C42\u9884\u6D4B</div>
-        <div class="pd-muted">\u4ECA\u65E5\u5C5E\u6027\uFF1A<b class="pd-t-accent">${escHtml(typeName(todayType))}</b> \xB7 \u5386\u53F2\u6700\u9AD8 <b class="pd-num">${best}F</b>\uFF086 \u5BA0\u4E0D\u9650\u4F20\u8BF4 \xB7 \u7981\u501F\u5BA0\uFF09</div>
+        <div class="pd-muted">\u4ECA\u65E5\u5C5E\u6027\uFF1A${todayType ? `<b class="pd-t-accent">${escHtml(typeName(todayType))}</b>` : '<b class="pd-t-warn">\u6B63\u5728\u540C\u6B65\u4ECA\u65E5\u5C5E\u6027\u2026</b>'} \xB7 \u5386\u53F2\u6700\u9AD8 <b class="pd-num">${best}F</b>\uFF086 \u5BA0\u4E0D\u9650\u4F20\u8BF4 \xB7 \u7981\u501F\u5BA0\uFF09</div>
       </div>
       <span class="pd-badge ${leftRuns > 0 ? "pd-badge-warn" : "pd-badge-good"} pd-num">${leftRuns > 0 ? `\u4ECA\u65E5\u4F59 ${leftRuns}/${perDay}` : "\u4ECA\u65E5\u5DF2\u5B8C\u6210"}</span>
     </div>
@@ -12637,15 +14485,23 @@
       </button>
       <button class="pd-btn" data-pd-act="go-tab" data-pd-group="growth" data-pd-tab="ban">\u7981\u62DB \u2197</button>
     </div>
-    ${state.candyToast ? `<div class="pd-alert pd-alert-good">${escHtml(state.candyToast)}</div>` : ""}
+    ${res && !res.error && res.team?.length ? '<button class="pd-btn pd-btn-accent pd-btn-block" data-pd-act="candy-apply" title="\u5199\u5165\u63A8\u8350 6 \u5BA0\u5E76\u5207\u81F3\u7CD6\u679C\u5DE5\u5382\uFF0C\u4E0D\u81EA\u52A8\u5F00\u6253">\u4E00\u952E\u4E0A\u9635 \u2197</button>' : ""}
+    ${state.candyToast ? `<div class="pd-alert ${toastAlertCls(state.candyToast)}">${escHtml(state.candyToast)}</div>` : ""}
   </div>`;
     if (!res) return ctrl + '<div class="pd-empty">\u70B9\u51FB\u4E0A\u65B9\u6309\u94AE\uFF0C\u6309\u4ECA\u65E5\u5C5E\u6027\u65E5\u96F6\u8BEF\u5DEE\u6A21\u62DF\u6700\u4F18 6 \u5BA0\u914D\u961F\u4E0E\u9884\u8BA1\u53EF\u8FBE\u5C42\u6570</div>';
     if (res.error) return ctrl + `<div class="pd-alert pd-alert-danger">${escHtml(res.error)}</div>`;
-    const rows = (res.team || []).map((m) => `<div class="pd-muted-row">
-    <span><b>#${m.slot} ${escHtml(m.name)}</b>${m.shiny ? " \u2726" : ""}</span>
-    <span class="pd-muted pd-num">Lv.${m.level} \xB7 R${m.rank}</span>
-  </div>`).join("");
+    const rows = `<div class="pd-team-grid">${(res.team || []).map((m) => `<div class="pd-team-card ${m.shiny ? "is-shiny" : ""}">
+    <div class="pd-team-top">
+      <span class="pd-team-idx pd-num">#${m.slot}</span>
+      ${m.shiny ? '<span class="pd-team-star">\u2726</span>' : ""}
+      <span class="pd-team-rk pd-num">R${m.rank}</span>
+    </div>
+    <div class="pd-team-sprite">${monSpriteImg(T, m.id, !!m.shiny, "pd-team-sp", m.name)}</div>
+    <div class="pd-team-name">${escHtml(m.name)}</div>
+    <div class="pd-team-lv pd-num">Lv.${m.level}${m.level >= 100 ? " <b>MAX</b>" : ""}</div>
+  </div>`).join("")}</div>`;
     return ctrl + `<div class="pd-card pd-card-accent">
+    ${res.typeUnknown ? '<div class="pd-alert pd-alert-warn">\u26A0 \u5C1A\u672A\u83B7\u53D6\u5230\u4ECA\u65E5\u4E91\u7AEF\u7CD6\u679C\u5C5E\u6027\uFF0C\u5F53\u524D\u6682\u6309\u4E00\u822C\u7CFB\u63A8\u6F14\uFF1B\u8BF7\u70B9\u8FDB\u6E38\u620F\u5185\u300C\u6D3B\u52A8 \u2192 \u7CD6\u679C\u5DE5\u5382\u300D\u540C\u6B65\u540E\u518D\u91CD\u7B97</div>' : ""}
     <div class="pd-kpi-grid pd-kpi-grid-3">
       <div class="pd-kpi"><span class="pd-kpi-label">\u9884\u6D4B\u51B2\u5C42</span><span class="pd-kpi-val pd-t-accent">${res.predFloor}F</span></div>
       <div class="pd-kpi"><span class="pd-kpi-label">\u9886\u7CD6\u7AD9\u6B21</span><span class="pd-kpi-val pd-t-good">${res.candyStops} \u6B21</span></div>
@@ -12654,10 +14510,6 @@
     ${rows}
     <div class="pd-row">
       <span class="pd-muted pd-num">\u8017\u65F6 ${res.ms}ms\uFF08\u6BCF 5 \u5C42\u8425\u5730\u56DE\u8840\uFF09</span>
-      <div class="pd-row-wrap">
-        <button class="pd-btn pd-btn-sm" data-pd-act="candy-apply">\u4E00\u952E\u4E0A\u9635</button>
-        <button class="pd-btn pd-btn-sm pd-btn-pri" data-pd-act="candy-go">\u5207\u53BB\u6253 \u2197</button>
-      </div>
     </div>
   </div>`;
   }
@@ -12666,27 +14518,32 @@
     const perDay = typeof BB?.perDay === "function" ? Number(BB.perDay()) : 2;
     const runsToday = typeof BB?.runsToday === "function" ? Number(BB.runsToday()) : 0;
     const leftRuns = Math.max(0, perDay - runsToday);
+    const blocToday = resolveBlocToday(T);
+    const blocTodayName = blocToday?.boss ? monName(T, blocToday.boss) : "";
     const busy = !!state.blocRunning;
     const res = state.blocRes;
     const ctrl = `<div class="pd-card">
     <div class="pd-row">
       <div>
         <div class="pd-card-title">\u65B9\u5757\u9996\u9886 10 \u5BA0\u6700\u4F18\u6392\u9635\u4E0E\u9636\u4F4D\u9884\u6D4B</div>
-        <div class="pd-muted">\u76F4\u8C03\u5B98\u670D\u96F6\u8BEF\u5DEE\u6A21\u62DF\u5F15\u64CE \xB7 \u4E0D\u9650\u4F20\u8BF4 \xB7 \u7981\u501F\u5BA0 \xB7 10 \u69FD\u5148\u624B\u9012\u8FDB\u6392\u9635</div>
+        <div class="pd-muted">${blocTodayName ? `\u4ECA\u65E5\u9996\u9886\uFF1A<b class="pd-t-accent">${escHtml(blocTodayName)}</b> \xB7 ` : ""}\u76F4\u8C03\u5B98\u670D\u96F6\u8BEF\u5DEE\u6A21\u62DF\u5F15\u64CE \xB7 \u4E0D\u9650\u4F20\u8BF4 \xB7 \u7981\u501F\u5BA0 \xB7 10 \u69FD\u5148\u624B\u9012\u8FDB\u6392\u9635</div>
       </div>
       <span class="pd-badge ${leftRuns > 0 ? "pd-badge-warn" : "pd-badge-good"} pd-num">${leftRuns > 0 ? `\u4ECA\u65E5\u4F59 ${leftRuns}/${perDay}` : `\u4ECA\u65E5\u5DF2\u5B8C\u6210 (${runsToday}/${perDay})`}</span>
     </div>
     <button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="bloc-run" ${busy ? "disabled" : ""}>
       ${escHtml(busy ? state.blocProgress || "\u6B63\u5728 10 \u5BA0\u5BFB\u4F18\u6392\u9635\u2026" : "\u8BA1\u7B97\u6700\u4F18 10 \u5BA0\u6392\u9635\u4E0E\u5B9E\u6218\u9884\u6D4B")}
     </button>
-    ${state.blocToast ? `<div class="pd-alert pd-alert-good">${escHtml(state.blocToast)}</div>` : ""}
+    ${res && !res.error && res.team?.length ? '<button class="pd-btn pd-btn-accent pd-btn-block" data-pd-act="bloc-apply" title="\u5199\u5165\u63A8\u8350 10 \u5BA0\u5E76\u5207\u81F3\u65B9\u5757\u9996\u9886\uFF0C\u4E0D\u81EA\u52A8\u5F00\u6253">\u4E00\u952E\u4E0A\u9635 \u2197</button>' : ""}
+    ${state.blocToast ? `<div class="pd-alert ${toastAlertCls(state.blocToast)}">${escHtml(state.blocToast)}</div>` : ""}
   </div>`;
     if (!res) return ctrl + '<div class="pd-empty">\u70B9\u51FB\u4E0A\u65B9\u6309\u94AE\uFF0C\u81EA\u52A8\u4E3A\u4ECA\u65E5\u65B9\u5757\u9996\u9886\u5BFB\u4F18 10 \u5BA0\u987A\u4F4D\u5E76\u9884\u6D4B\u901A\u5173\u9636\u4F4D\u4E0E\u65B9\u5757\u7CD6\u6536\u76CA</div>';
     if (res.error) return ctrl + `<div class="pd-alert pd-alert-danger">${escHtml(res.error)}</div>`;
-    const rows = (res.team || []).map((m) => `<div class="pd-muted-row">
-    <span><b>#${m.slot} ${escHtml(m.name)}</b>${m.shiny ? " \u2726" : ""} <span class="pd-muted pd-num">Lv.${m.level}\xB7R${m.rank}</span></span>
-    <span class="pd-badge ${m.slot <= 3 ? "pd-badge-warn" : ""} pd-num">\u9996\u5927\u62DB ${m.spSec}s</span>
-  </div>`).join("");
+    const rows = `<div class="pd-bloc-queue">${(res.team || []).map((m) => `<div class="pd-bloc-row ${m.slot <= 3 ? "is-burst" : ""}">
+    <span class="pd-bloc-idx pd-num">#${m.slot}</span>
+    ${monSpriteImg(T, m.id, !!m.shiny, "pd-mon-ic", m.name)}
+    <span class="pd-bloc-name"><b>${escHtml(m.name)}</b>${m.shiny ? "\u2726" : ""} <span class="pd-muted pd-num">Lv.${m.level}\xB7R${m.rank}</span></span>
+    <span class="pd-badge ${m.slot <= 3 ? "pd-badge-danger" : "pd-badge-accent"} pd-num pd-bloc-sec">\u9996\u62DB ${m.spSec}s</span>
+  </div>`).join("")}</div>`;
     return ctrl + `<div class="pd-card pd-card-accent">
     <div class="pd-row">
       <b>\u76EE\u6807\uFF1A${escHtml(res.bossName)}${res.isMulti ? "\uFF08\u5F69\u8679\u591A\u53E3\u5473\uFF09" : ""}</b>
@@ -12700,10 +14557,6 @@
     ${rows}
     <div class="pd-row">
       <span class="pd-muted pd-num">\u5DF2\u5BF9\u6BD4 ${res.tested} \u5957 10 \u5BA0\u6392\u9635</span>
-      <div class="pd-row-wrap">
-        <button class="pd-btn pd-btn-sm" data-pd-act="bloc-apply">\u4E00\u952E\u4E0A\u9635</button>
-        <button class="pd-btn pd-btn-sm pd-btn-pri" data-pd-act="bloc-go">\u5207\u53BB\u6253 \u2197</button>
-      </div>
     </div>
   </div>`;
   }
@@ -12754,25 +14607,42 @@
       ${rRows}
     </div>`;
     }
-    const picksHtml = plan.picks && plan.picks.length ? plan.picks.map((p, idx) => {
+    const top2Picks = (plan.picks || []).slice(0, 2);
+    const restPicks = (plan.picks || []).slice(2);
+    const picksHtml = top2Picks.length ? `<div class="pd-card">
+        <div class="pd-row">
+          <span class="pd-card-title">\u63A8\u8350\u7ACB\u5373\u5347\u9636 \xB7 Top ${top2Picks.length} \u7CBE\u9009</span>
+          <span class="pd-badge pd-badge-accent">CRN \u5B9E\u6D4B</span>
+        </div>
+        <div class="pd-top2-grid">
+          ${top2Picks.map((p) => {
       const tierCls = p.tierRank === "T0" ? "pd-tier-4" : p.tierRank === "T0.5" ? "pd-badge-accent" : "";
-      return `<div class="pd-card ${p.tierRank === "T1" ? "" : "pd-card-accent"}">
-          <div class="pd-row">
-            <div class="pd-row-wrap">
-              <b>${idx + 1}. ${escHtml(p.name)}${p.shiny ? " \u2726" : ""}</b>
-              <span class="pd-badge ${tierCls}">${escHtml(p.tierRank)}</span>
-              <span class="pd-badge pd-num">Lv.${p.lv}</span>
-              ${p.tags.filter((t) => t !== p.tierRank).slice(0, 2).map((t) => `<span class="pd-badge">${escHtml(t)}</span>`).join("")}
+      return `<div class="pd-pick-card ${p.tierRank === "T0" ? "is-t0" : ""}">
+              <div class="pd-row">
+                <span class="pd-badge ${tierCls}">${escHtml(p.tierRank)}</span>
+                <span class="pd-t-good pd-num"><b>R${p.cost.rk}\u2192R${p.cost.nextRk}</b></span>
+              </div>
+              <div class="pd-pick-art">${monSpriteImg(T, p.id, !!p.shiny, "pd-pick-sp", p.name)}</div>
+              <div class="pd-pick-name"><b>${escHtml(p.name)}${p.shiny ? "\u2726" : ""}</b></div>
+              <div class="pd-pick-sub">${escHtml(p.costLabel)}</div>
+              <div class="pd-pick-reason">${escHtml(p.reasons.slice(0, 2).join(" \xB7 "))}</div>
+              <button class="pd-btn pd-btn-sm pd-btn-pri pd-btn-block" data-pd-act="open-mon-card" data-pd-uid="${escHtml(p.uid)}">\u53BB\u5347\u9636 \u2197</button>
+            </div>`;
+    }).join("")}
+        </div>
+      </div>` + (restPicks.length ? `<div class="pd-card">
+        <div class="pd-card-title">\u5176\u4F59\u5347\u9636\u5907\u9009</div>
+        ${restPicks.map((p) => `<div class="pd-muted-row">
+          <div class="pd-inline-mon">
+            ${monSpriteImg(T, p.id, !!p.shiny, "pd-mon-ic", p.name)}
+            <div>
+              <b>${escHtml(p.name)}${p.shiny ? "\u2726" : ""}</b> <span class="pd-t-accent pd-num">R${p.cost.rk}\u2192R${p.cost.nextRk}</span>
+              <div class="pd-muted" style="font-size:11px">${escHtml(p.costLabel)} \xB7 ${escHtml(p.reasons[0] || "")}</div>
             </div>
-            <span class="pd-t-good pd-num"><b>R${p.cost.rk} \u2192 R${p.cost.nextRk}</b></span>
           </div>
-          <div class="pd-row">
-            <span class="pd-muted">\u6D88\u8017\uFF1A<b>${escHtml(p.costLabel)}</b></span>
-            ${`<button class="pd-btn pd-btn-sm" data-pd-act="open-mon-card" data-pd-uid="${escHtml(p.uid)}">\u53BB\u5347\u9636 \u2197</button>`}
-          </div>
-          <div class="pd-muted">\u5B9E\u6D4B\u4F9D\u636E\uFF1A${p.reasons.map((r) => `<b class="pd-t-accent">${escHtml(r)}</b>`).join(" \xB7 ")}</div>
-        </div>`;
-    }).join("") : '<div class="pd-empty">\u5F53\u524D\u5B58\u91CF\u6676\u77F3\u6682\u4E0D\u8DB3\u4EE5\u6267\u884C\u6838\u5FC3\u5347\u9636\uFF0C\u8BF7\u5148\u6512\u77F3\u6216 3 \u5408 1 \u5408\u6210</div>';
+          <button class="pd-btn pd-btn-sm" data-pd-act="open-mon-card" data-pd-uid="${escHtml(p.uid)}">\u5347\u9636 \u2197</button>
+        </div>`).join("")}
+      </div>` : "") : '<div class="pd-empty">\u5F53\u524D\u5B58\u91CF\u6676\u77F3\u6682\u4E0D\u8DB3\u4EE5\u6267\u884C\u6838\u5FC3\u5347\u9636\uFF0C\u8BF7\u5148\u6512\u77F3\u6216 3 \u5408 1 \u5408\u6210</div>';
     return topHtml + reserveHtml + picksHtml;
   }
   function renderMegaPrepView(T, state) {
@@ -12842,15 +14712,16 @@
     }
     const memHtml = (res.members || []).map((m, idx) => {
       const pctStr = `${(m.dmgShare * 100).toFixed(1)}%`;
+      const ic = monSpriteImg(T, m.id, !!m.shiny, "pd-mon-ic", m.name);
       if (m.maxed && !m.lent) {
         return `<div class="pd-muted-row">
-        <span><b>${idx + 1}. ${escHtml(m.name)}</b>${m.shiny ? "\u2726" : ""} <span class="pd-muted pd-num">Lv.${m.lv}\xB7R${m.rk} \xB7 \u7CD6 ${m.tasteCount}/25 \xB7 \u8F93\u51FA ${pctStr}</span></span>
+        <span class="pd-inline-mon">${ic}<b>${idx + 1}. ${escHtml(m.name)}</b>${m.shiny ? "\u2726" : ""} <span class="pd-muted pd-num">Lv.${m.lv}\xB7R${m.rk} \xB7 \u8F93\u51FA ${pctStr}</span></span>
         <span class="pd-t-good">\u2713 \u5DF2\u6EE1\u914D</span>
       </div>`;
       }
       return `<div class="pd-card ${m.lent ? "" : "pd-card-accent"}">
       <div class="pd-row">
-        <span><b>${idx + 1}. ${escHtml(m.name)}</b>${m.shiny ? " \u2726" : ""}${m.lent ? ` <span class="pd-badge pd-badge-accent">\u501F\u81EA ${escHtml(m.friendName || "\u597D\u53CB")}</span>` : ""}</span>
+        <span class="pd-inline-mon">${ic}<b>${idx + 1}. ${escHtml(m.name)}</b>${m.shiny ? " \u2726" : ""}${m.lent ? ` <span class="pd-badge pd-badge-accent">\u501F\u81EA ${escHtml(m.friendName || "\u597D\u53CB")}</span>` : ""}</span>
         <span class="pd-badge pd-badge-accent pd-num">${m.isCarry ? "\u4E3BC " : ""}\u8F93\u51FA ${pctStr}</span>
       </div>
       <div class="pd-row pd-muted pd-num">
@@ -12859,7 +14730,45 @@
       </div>
     </div>`;
     }).join("");
-    return ctrlHtml + summaryHtml + memHtml;
+    let adviceHtml = "";
+    const adv = res.upgradeAdvice;
+    if (adv && (adv.boxPicks?.length || adv.acquirePicks?.length || adv.combo)) {
+      const basePct = fmtPct(adv.baseWinRate);
+      const renderPickRow = (p, kind) => {
+        const wrCls = p.newWinRate >= 0.9 ? "pd-t-good" : p.newWinRate >= 0.7 ? "pd-t-warn" : "pd-t-accent";
+        const gainStr = `+${Math.round(p.gain * 100)}%`;
+        const tag = kind === "box" ? `\u76D2\u5185\u57F9\u517B (\u73B0 Lv.${p.curLv}\xB7R${p.curRk})` : p.isMega ? "\u5EFA\u8BAE\u83B7\u53D6/\u501F Mega" : p.isLegend ? "\u5EFA\u8BAE\u83B7\u53D6/\u501F\u4F20\u8BF4" : "\u5EFA\u8BAE\u83B7\u53D6/\u4EA4\u6613\u57F9\u517B";
+        const tagCls = kind === "box" ? "pd-badge-accent" : "pd-badge-warn";
+        return `<div class="pd-mp-adv-row">
+        ${monSpriteImg(T, p.id, !!p.shiny, "pd-mp-adv-sp", p.name)}
+        <div class="pd-mp-adv-info">
+          <div class="pd-row-wrap">
+            <b>${escHtml(p.name)}${p.shiny ? "\u2726" : ""}</b>
+            <span class="pd-badge ${tagCls}">${escHtml(tag)}</span>
+          </div>
+          <div class="pd-muted">${p.replaceName === p.name ? "\u81EA\u8EAB\u5347\u6EE1 Lv.100\xB7R5\xB7\u6EE1\u4E3B\u653B\u65B9\u5757\u7CD6" : `\u6EE1\u914D(Lv.100\xB7R5\xB7\u6EE1\u7CD6) \u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>`}</div>
+        </div>
+        <div class="pd-mp-adv-delta pd-num">
+          <b class="${wrCls}" style="font-size:14px">${fmtPct(p.newWinRate)}</b>
+          <span class="pd-badge pd-badge-good">${escHtml(gainStr)}</span>
+        </div>
+      </div>`;
+      };
+      const comboBanner = adv.combo ? `<div class="pd-alert ${adv.combo.winRate >= 0.9 ? "pd-alert-good" : "pd-alert-warn"}">
+          <b>\u2605 ${adv.combo.names.length} \u5BA0\u7EC4\u5408\u76F4\u51B2 ${fmtPct(adv.combo.winRate)}\uFF08+${Math.round(adv.combo.gain * 100)}%\uFF09</b>
+          <span>\u4F9D\u6B21\u8865\u9F50 <b>${adv.combo.names.map((n) => escHtml(n)).join(" + ")}</b>\uFF08\u6EE1\u914D Lv.100\xB7R5\uFF09\u53EF\u5C06\u80DC\u7387\u4ECE ${basePct} \u63A8\u5347\u81F3 <b>${fmtPct(adv.combo.winRate)}</b>\uFF01</span>
+        </div>` : "";
+      adviceHtml = `<div class="pd-card pd-card-warn pd-mp-adv-card">
+      <div class="pd-row">
+        <span class="pd-card-title">\u{1F3AF} \u51B2 90%+ \u80DC\u7387 \xB7 \u57F9\u517B\u4E0E\u83B7\u53D6\u6307\u5357</span>
+        <span class="pd-badge pd-badge-warn pd-num">\u5F53\u524D\u6700\u9AD8 ${basePct}</span>
+      </div>
+      ${comboBanner}
+      ${adv.boxPicks?.length ? `<div class="pd-muted"><b>\u4F18\u5148\u57F9\u517B\u76D2\u5185\u5DF2\u6709\u6F5C\u529B\u5BA0\uFF08\u5347\u6EE1 Lv.100\xB7R5\xB7\u6EE1\u4E3B\u653B\u65B9\u5757\u7CD6\uFF09</b></div><div class="pd-mp-adv-list">${adv.boxPicks.map((p) => renderPickRow(p, "box")).join("")}</div>` : ""}
+      ${adv.acquirePicks?.length ? `<div class="pd-muted"><b>\u63A8\u8350\u83B7\u53D6 / \u5F02\u8272\u4EA4\u6613 / \u597D\u53CB\u501F\u7528\u738B\u724C\uFF08\u6EE1\u914D\u5B9E\u6D4B\u80DC\u7387\uFF09</b></div><div class="pd-mp-adv-list">${adv.acquirePicks.map((p) => renderPickRow(p, "acq")).join("")}</div>` : ""}
+    </div>`;
+    }
+    return ctrlHtml + summaryHtml + adviceHtml + memHtml;
   }
   function renderTradeView(T) {
     const data = analyzeShinyTrade(T);
@@ -12937,27 +14846,39 @@
       const src = useDex ? t.dexList : t.list;
       const blockTitle = useDex ? `${t.dexTitle}\uFF08\u6838\u5FC3\u5DF2\u6BD5\u4E1A\uFF09` : t.title;
       const showTop = isExhausted ? src.slice(0, 6) : src.slice(0, Math.max(t.rem, 3));
-      const more = isExhausted ? [] : src.slice(showTop.length, 10);
+      const more = isExhausted ? src.slice(6) : src.slice(showTop.length);
       const chipHtml = (x, hi) => {
         const lbl = x.isPreEvo ? `${x.askName}\u2726 \u2192${x.finalName}` : `${x.askName}\u2726`;
         return `<span class="pd-badge ${hi ? t.tierCls : ""}" title="${escHtml(x.tag)}">${escHtml(lbl)}</span>`;
       };
       if (isExhausted) {
-        return `<details class="pd-details"><summary><span class="pd-muted">${escHtml(blockTitle)}\uFF08\u4ECA\u65E5\u6B21\u6570\u5DF2\u7528\u5B8C \xB7 \u4F9B\u660E\u65E5\u53C2\u8003\uFF09</span><span class="pd-badge">0 \u6B21</span></summary>
-        <div class="pd-details-body pd-row-wrap">${showTop.map((x) => chipHtml(x, false)).join("")}</div></details>`;
+        return `<details class="pd-details"><summary><span class="pd-muted">${escHtml(blockTitle)}\uFF08\u4ECA\u65E5\u6B21\u6570\u5DF2\u7528\u5B8C \xB7 \u5171 ${src.length} \u53EA\u4F9B\u660E\u65E5\u53C2\u8003\uFF09</span><span class="pd-badge">0 \u6B21</span></summary>
+        <div class="pd-details-body pd-row-wrap">${src.map((x) => chipHtml(x, false)).join("")}</div></details>`;
       }
       return `<div style="display:flex;flex-direction:column;gap:5px">
       <div class="pd-row">
         <b>${escHtml(blockTitle)}</b>
-        <span class="pd-badge pd-badge-good pd-num">\u4ECA\u65E5\u53EF\u6362 ${t.rem} \u6B21 \xB7 \u4F18\u5148\u6362\u524D ${Math.min(t.rem, showTop.length)} \u53EA</span>
+        <span class="pd-badge pd-badge-good pd-num">\u4ECA\u65E5\u53EF\u6362 ${t.rem} \u6B21 \xB7 \u5171 ${src.length} \u53EA</span>
       </div>
       <div class="pd-row-wrap">${showTop.map((x) => chipHtml(x, true)).join("")}</div>
-      ${more.length ? `<details class="pd-details"><summary>\u66F4\u591A\u5907\u9009 (${more.length})</summary><div class="pd-details-body pd-row-wrap">${more.map((x) => chipHtml(x, false)).join("")}</div></details>` : ""}
+      ${more.length ? `<details class="pd-details"><summary>\u5C55\u5F00\u5176\u4F59\u5168\u90E8\u5907\u9009 (${more.length} \u53EA)</summary><div class="pd-details-body pd-row-wrap">${more.map((x) => chipHtml(x, false)).join("")}</div></details>` : ""}
     </div>`;
     };
+    const top3Want = [];
+    for (const t of activeTiers) {
+      const src = t.list.length ? t.list : t.dexList;
+      if (src[0]) top3Want.push({ item: src[0], tier: t });
+    }
+    const top3CardsHtml = top3Want.length ? `<div class="pd-top3-grid">${top3Want.slice(0, 3).map(({ item, tier }) => `<div class="pd-trade-mini">
+        <span class="pd-badge ${tier.tierCls}">${escHtml(tier.key === "rare" ? "\u7A00\u6709" : tier.key === "uncommon" ? "\u5C11\u89C1" : "\u5E38\u89C1")}</span>
+        <div class="pd-trade-mini-art">${item.askId ? monSpriteImg(T, item.askId, true, "pd-pick-sp", item.askName) : ""}</div>
+        <div class="pd-trade-mini-nm"><b>${escHtml(item.askName)}\u2726</b></div>
+        <div class="pd-muted pd-num" style="font-size:10.5px">\u4F59 ${tier.rem} \u6B21</div>
+      </div>`).join("")}</div>` : "";
     const wantHtml = `<div class="pd-card pd-card-accent">
-    <div class="pd-card-title">${allCoreDone ? "\u4ECA\u65E5\u56FE\u9274\u8865\u95EA\u63A8\u8350\uFF08\u6838\u5FC3\u6C60\u5F02\u8272\u5DF2\u5168\u6BD5\u4E1A\uFF09" : "\u4ECA\u65E5\u6700\u4F18\u5148\u6C42\u6362\uFF08\u4EC5\u672A\u5F00\u95EA\u6838\u5FC3 \xB7 \u76F4\u7CFB\u6700\u524D\u7AEF\uFF09"}</div>
+    <div class="pd-card-title">${allCoreDone ? "\u4ECA\u65E5\u56FE\u9274\u8865\u95EA\u63A8\u8350\uFF08\u6838\u5FC3\u6C60\u5F02\u8272\u5DF2\u5168\u6BD5\u4E1A\uFF09" : "\u4ECA\u65E5\u6700\u4F18\u5148\u6C42\u6362 \xB7 Top 3 \u6838\u5FC3\u672A\u95EA"}</div>
     ${allCoreDone ? '<div class="pd-alert pd-alert-good"><span>\u2713 \u6838\u5FC3\u57F9\u517B\u6C60\u7EC8\u6001\u5F02\u8272\u5DF2\u5168\u90E8\u62E5\u6709\uFF01\u4EE5\u4E0B\u81EA\u52A8\u8854\u63A5\u672A\u5F00\u95EA\u56FE\u9274\uFF08\u4F18\u5148 1 \u6362\u591A\u5F00\u6574\u6761\u8FDB\u5316\u94FE\uFF09\u3002</span></div>' : ""}
+    ${top3CardsHtml}
     ${activeTiers.length ? activeTiers.map((t) => renderWantBlock(t, false)).join("") : '<div class="pd-muted">\u4ECA\u65E5\u6709\u4F59\u989D\u7A00\u6709\u5EA6\u7684\u672A\u5F00\u95EA\u76EE\u6807\u5DF2\u5168\u9F50\uFF08\u6216\u4ECA\u65E5\u4EA4\u6613\u6B21\u6570\u5DF2\u7528\u5C3D\uFF09</div>'}
     ${doneTiers.map((t) => renderWantBlock(t, true)).join("")}
   </div>`;
@@ -12992,12 +14913,21 @@
       ${sugHtml}
     </div>`;
     };
+    const totalOfferable = offerGroups.reduce((s, g) => s + g.list.length, 0);
     const offerHtml = `<div class="pd-card">
-    <div class="pd-card-title">\u5B89\u5168\u53EF\u51FA\u91CD\u590D\u95EA\uFF08\u542B\u5B98\u670D\u4EF7\u503C\u5206 \xB7 \u9AD8\u6210\u7387\u6C42\u6362\u5EFA\u8BAE\uFF09</div>
-    ${offerGroups.length ? offerGroups.map((g) => `<div style="display:flex;flex-direction:column;gap:5px">
-          <div class="pd-muted"><b>${escHtml(g.title)}</b>\uFF08${g.list.length} \u53EA\uFF09</div>
-          ${g.list.map((o) => renderOfferCard(o, g.cls)).join("")}
-        </div>`).join("") : '<div class="pd-muted">\u6682\u65E0\u591A\u4F59\u53EF\u5B89\u5168\u51FA\u624B\u7684\u91CD\u590D\u95EA\u5149\uFF08\u672A\u5F00\u9F50\u8FDB\u5316\u94FE\u6216\u5DF2\u5347\u9636\u6838\u5FC3\u5DF2\u81EA\u52A8\u4FDD\u62A4\uFF09</div>'}
+    <div class="pd-row">
+      <span class="pd-card-title">\u5B89\u5168\u53EF\u51FA\u91CD\u590D\u95EA\uFF08\u542B\u5B98\u670D\u4EF7\u503C\u5206 \xB7 \u9AD8\u6210\u7387\u6C42\u6362\u5EFA\u8BAE\uFF09</span>
+      <span class="pd-badge pd-badge-accent pd-num">\u5171 ${totalOfferable} \u53EA</span>
+    </div>
+    ${offerGroups.length ? offerGroups.map((g) => {
+      const head = g.list.slice(0, 12);
+      const rest = g.list.slice(12);
+      return `<div style="display:flex;flex-direction:column;gap:5px">
+            <div class="pd-muted"><b>${escHtml(g.title)}</b>\uFF08${g.list.length} \u53EA\uFF09</div>
+            ${head.map((o) => renderOfferCard(o, g.cls)).join("")}
+            ${rest.length ? `<details class="pd-details"><summary>\u5C55\u5F00\u5176\u4F59 ${rest.length} \u53EA${escHtml(g.title)}</summary><div class="pd-details-body" style="gap:5px">${rest.map((o) => renderOfferCard(o, g.cls)).join("")}</div></details>` : ""}
+          </div>`;
+    }).join("") : '<div class="pd-muted">\u6682\u65E0\u591A\u4F59\u53EF\u5B89\u5168\u51FA\u624B\u7684\u91CD\u590D\u95EA\u5149\uFF08\u5F85\u5411\u4E0B\u8FDB\u5316\u5F00\u95EA\u56FE\u9274\u6216\u5DF2\u5347\u9636/\u6536\u85CF\u6838\u5FC3\u5DF2\u81EA\u52A8\u4FDD\u62A4\uFF09</div>'}
   </div>`;
     return quotaHtml + activeHtml + todayShinyHtml + wantHtml + offerHtml;
   }
@@ -13005,6 +14935,18 @@
     const mode = state.sellMode || "evo";
     const keepEach = Number(state.sellKeepEach ?? (mode === "berry" ? 20 : 1));
     const plan = buildOneClickSellPlan(T, mode, keepEach);
+    const previewTiles = [
+      ...plan.sell.slice(0, 8).map((x) => `<div class="pd-sell-tile is-sell">
+      <span class="pd-sell-tile-nm">${escHtml(x.name)}</span>
+      ${itemSpriteImg(T, x.key, "pd-item-ic", x.name)}
+      <span class="pd-sell-tile-sub pd-num">\u5356${x.sellCount}\xB7\u7559${x.keepCount}</span>
+    </div>`),
+      ...(mode === "berry" ? [{ k: "starf-berry", n: "\u661F\u6843\u679C" }, { k: "belue-berry", n: "\u975B\u8393\u679C" }, { k: "berry-oran", n: "\u6A59\u6A59\u679C" }, { k: "berry-sitrus", n: "\u6587\u67DA\u679C" }] : [{ k: "starf-berry", n: "\u661F\u6843\u679C" }, { k: "belue-berry", n: "\u975B\u8393\u679C" }, { k: "berry-oran", n: "\u6A59\u6A59\u679C" }, { k: "rare-candy", n: "\u795E\u5947\u7CD6" }]).map((p) => `<div class="pd-sell-tile is-shield">
+      <span class="pd-sell-tile-nm">${escHtml(p.n)} <b class="pd-t-good">\u4FDD</b></span>
+      ${itemSpriteImg(T, p.k, "pd-item-ic", p.n)}
+      <span class="pd-sell-tile-sub">\u6C38\u4E0D\u5356</span>
+    </div>`)
+    ].join("");
     return `<div class="pd-card">
     <div class="pd-row">
       <span class="pd-card-title">\u4E00\u952E\u5B89\u5168\u51FA\u552E</span>
@@ -13019,9 +14961,10 @@
         ${(mode === "berry" ? [10, 20, 50] : [1, 2, 3]).map((k) => `<button class="${keepEach === k ? "is-active" : ""}" data-pd-act="sell-keep" data-pd-val="${k}">\u7559 ${k} \u4E2A</button>`).join("")}
       </div>
     </div>
+    <div class="pd-sell-matrix">${previewTiles}</div>
     <div class="pd-alert">
       <b>\u9632\u8BEF\u5356\u4FDD\u62A4\u89C4\u5219</b>
-      <span>${mode === "berry" ? "\u81EA\u52A8\u6C38\u4E45\u4FDD\u62A4\u57F9\u80B2\u5C4B\u6811\u679C\uFF08\u6A59\u6A59/\u6843\u6843/\u6587\u67DA\u679C\uFF09\u3001\u8C1C\u829D\u679C\uFF08\u5F15\u95EA\uFF09\u4E0E\u975B\u8393\u679C\uFF08\u5B75\u95EA\uFF09\uFF0C\u7EDD\u4E0D\u8BEF\u5356\u3002" : "\u4EC5\u51FA\u552E\u8D85\u51FA\u5B89\u5168\u4FDD\u7559\u6570\u7684\u591A\u4F59\u8FDB\u5316\u77F3/\u8FDB\u5316\u9053\u5177\uFF1B\u6BCF\u79CD\u81F3\u5C11\u4FDD\u7559\u6307\u5B9A\u6570\u91CF\u3002"}</span>
+      <span>${mode === "berry" ? "\u81EA\u52A8\u6C38\u4E45\u4FDD\u62A4\u57F9\u80B2\u5C4B\u6811\u679C\uFF08\u6A59\u6A59/\u6843\u6843/\u6587\u67DA/\u82F9\u91CE\u679C\uFF09\u3001\u661F\u6843\u679C\uFF08\u9047\u95EA\xD72\uFF09\u4E0E\u975B\u8393\u679C\uFF08\u5B75\u95EA\xD72\uFF09\uFF0C\u7EDD\u4E0D\u8BEF\u5356\uFF1B\u8C1C\u829D\u679C\uFF08\u672A\u6355\u83B7\xD73\uFF09\u7B49\u5E38\u89C4\u679C\u53EF\u6309\u4FDD\u7559\u7EBF\u4E00\u952E\u51FA\u552E\u3002" : "\u4EC5\u51FA\u552E\u8D85\u51FA\u5B89\u5168\u4FDD\u7559\u6570\u7684\u591A\u4F59\u8FDB\u5316\u77F3/\u8FDB\u5316\u9053\u5177\uFF1B\u6BCF\u79CD\u81F3\u5C11\u4FDD\u7559\u6307\u5B9A\u6570\u91CF\u3002"}</span>
     </div>
     <div class="pd-kpi-grid">
       <div class="pd-kpi"><span class="pd-kpi-label">\u672C\u6B21\u53EF\u51FA\u552E</span><span class="pd-kpi-val pd-t-warn">${plan.sell.length} \u79CD \xB7 ${plan.totalItems} \u4EF6</span></div>
@@ -13090,10 +15033,12 @@
       for (const [atLv, key] of learn) {
         if (atLv > (m.level || 1) || seen.has(key) || !MV?.[key]) continue;
         seen.add(key);
-        moves.push({ key, name: moveName(T, key), pow: Number(G.movePower?.(key, m)) || 0, banned: banned.has(key) });
+        const rawPow = Number(G.movePower?.(key, m)) || 0;
+        const cleanPow = rawPow > 0 ? Math.round(rawPow * 10) / 10 : 0;
+        moves.push({ key, name: moveName(T, key), pow: cleanPow, banned: banned.has(key) });
       }
       return `<div class="pd-card">
-      <div class="pd-row"><b>${escHtml(monName(T, m.id))}</b><span class="pd-muted pd-num">\u5DF2\u7981 ${banned.size} \u62DB</span></div>
+      <div class="pd-row"><span class="pd-inline-mon">${monSpriteImg(T, m.id, !!m.shiny, "pd-mon-ic", monName(T, m.id))}<b>${escHtml(monName(T, m.id))}${m.shiny ? "\u2726" : ""}</b></span><span class="pd-badge pd-badge-danger pd-num">\u5DF2\u7981 ${banned.size} \u62DB</span></div>
       <div class="pd-row-wrap">
         ${moves.slice(0, 14).map((mv) => `<button class="pd-chip ${mv.banned ? "is-active" : ""}" data-pd-act="ban-toggle" data-pd-uid="${escHtml(m.uid)}" data-pd-move="${escHtml(mv.key)}" ${isIsolatedMode() ? "disabled" : ""}>${mv.banned ? "\u2715 " : ""}${escHtml(mv.name)}${mv.pow > 0 ? " " + mv.pow : "\xB7\u53D8\u5316"}</button>`).join("")}
       </div>
@@ -13127,6 +15072,13 @@
       </div>
       <input type="checkbox" data-pd-act="set-mega-2h" ${settings.megaForecast2h ? "checked" : ""}>
     </div>
+    <div class="pd-row">
+      <div>
+        <b>\u9996\u6B21\u6253\u5F00\u663E\u793A\u5927\u6C34\u7BAD\u9F9F\u6F2B\u753B\u4E3B\u5C4F</b>
+        <div class="pd-muted">\u8FDB\u5165\u529F\u80FD\u9875\u540E\u5173\u95ED\u518D\u6253\u5F00\u5C06\u81EA\u52A8\u505C\u7559\u5728\u4E0A\u6B21\u754C\u9762\uFF0C\u70B9\u9876\u680F \u2302 \u53EF\u968F\u65F6\u56DE\u4E3B\u5C4F</div>
+      </div>
+      <input type="checkbox" data-pd-act="set-home-cover" ${settings.showHomeCover !== false ? "checked" : ""}>
+    </div>
     <div class="pd-muted" style="font-size:11.5px">\u60AC\u6D6E\u7403\u7EA2\u70B9\u4EC5\u5728\u68C0\u6D4B\u5230\u63D2\u4EF6\u65B0\u7248\u672C\u65F6\u4EAE\u8D77\uFF0C\u65E5\u5E38\u4E0D\u5E72\u6270\u6E38\u620F\u89C6\u91CE\u3002</div>
   </div>`;
     const gistFields = `<div style="display:flex;flex-direction:column;gap:8px">
@@ -13157,7 +15109,7 @@
     const updCard = `<div class="pd-card">
     <div class="pd-row">
       <div>
-        <b>\u8DD1\u7237\u7684Diao V${PLUGIN_VERSION}</b>
+        <b>\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION}</b>
         <div class="pd-muted">\u901A\u9053\uFF1A${escHtml(cap.label)}</div>
       </div>
       <button class="pd-btn pd-btn-sm" data-pd-act="check-update" ${state.updateBusy ? "disabled" : ""}>${state.updateBusy ? "\u68C0\u67E5\u4E2D\u2026" : "\u68C0\u67E5\u66F4\u65B0"}</button>
@@ -13631,14 +15583,16 @@
     }
     return null;
   }
-  function candyNow(T, w) {
+  function candyNow(T, w, row = null) {
     if (!T?.Game) return null;
     const m = resolveCandyMon(T, w);
     if (!m) return null;
     _cardMon = { id: Number(m.id), uid: m.uid };
     const top = typeof T.Game.capFor === "function" ? Number(T.Game.capFor(m)) || 100 : 100;
+    const mLv = Number(m.level) || 1;
     const curAt = Number(settings.candyAt) || CANDY_AT_DEF;
-    const at = candyLevel(T, m, top, curAt);
+    const directLv = row && row.dataset && row.dataset.atLv ? Number(row.dataset.atLv) : NaN;
+    const at = Number.isFinite(directLv) && directLv >= mLv && directLv <= top ? Math.round(directLv) : candyLevel(T, m, top, curAt);
     const bigEl = w.querySelector('.cmax-seg [data-big="1"]');
     const bigOverride = bigEl ? bigEl.classList.contains("on") : void 0;
     return Object.assign({ m, top, at }, candyPlan(T, m, top, at, bigOverride));
@@ -13742,20 +15696,24 @@
     }
   }
   function paintCandies(T, w, row) {
-    const p = candyNow(T, w);
+    const p = candyNow(T, w, row);
     const put = (el, s) => {
       if (el && el.textContent !== s) el.textContent = s;
     };
     const rangeRow = row.querySelector(".paoye-cm-r");
     if (rangeRow) rangeRow.hidden = !p;
     const curAt = Number(settings.candyAt) || CANDY_AT_DEF;
+    const rareCnt = p ? Number(p.use?.[RARE_CANDY]) || 0 : 0;
+    const effAt = p ? p.from > p.at && rareCnt > 0 ? p.from : p.at : 1;
     put(
       row.querySelector(".paoye-cm-title"),
-      !p ? "\u795E\u5947\u7CD6\u679C\u6700\u4F18\u8D77\u5582\u7EBF" : p.at < p.top ? `\u667A\u80FD\u6DF7\u5582 \xB7 Lv.${p.at} \u8D77\u5207\u795E\u5947\u7CD6` : "\u5F53\u524D\u5168\u90E8\u7528\u7ECF\u9A8C\u7CD6\u66F4\u5212\u7B97"
+      !p ? "\u795E\u5947\u7CD6\u679C\u6700\u4F18\u8D77\u5582\u7EBF" : effAt < p.top ? `\u667A\u80FD\u6DF7\u5582 \xB7 Lv.${effAt} \u8D77\u5207\u795E\u5947\u7CD6${rareCnt > 0 ? `\uFF08\xD7${rareCnt}\uFF09` : ""}` : "\u5F53\u524D\u5168\u90E8\u7528\u7ECF\u9A8C\u7CD6\uFF08\u4E0D\u8017\u795E\u5947\u7CD6\uFF09"
     );
+    const hasDirect = !!(row.dataset && row.dataset.atLv);
     row.querySelectorAll("[data-pd-preset]").forEach((btn) => {
       const v = Number(btn.dataset.pdPreset);
-      btn.classList.toggle("is-active", Math.abs(curAt - v) < 0.05);
+      const active = v >= 999 ? !!(p && effAt >= p.top) : !hasDirect && Math.abs(curAt - v) < 0.05;
+      btn.classList.toggle("is-active", active);
     });
     const note = row.querySelector(".paoye-cm-note");
     const sz = candySizes(T);
@@ -13766,14 +15724,14 @@
       html = "\u8BF7\u4ECE\u5B9D\u53EF\u68A6\u8BE6\u60C5\u5361\u8FDB\u5165\u4EE5\u542F\u7528\u6700\u4F18\u6DF7\u5582\u3002";
     } else if (p.start < p.at) {
       html = `\u7ECF\u9A8C\u7CD6\u5E93\u5B58\u4E0D\u8DB3\uFF0C\u4EC5\u591F\u5148\u5582\u5230 Lv.${p.start}\uFF08\u6682\u4E0D\u52A8\u795E\u5947\u7CD6\u679C\uFF09\u3002`;
-    } else if (p.use[RARE_CANDY] && p.from > p.at) {
-      html = `\u795E\u5947\u7CD6\u679C\u4EC5\u591F\u6700\u540E ${p.use[RARE_CANDY]} \u7EA7\uFF0C\u5C06\u5148\u7528\u7ECF\u9A8C\u7CD6\u5582\u5230 Lv.${p.start}\u3002`;
-    } else if (p.at === p.top) {
-      html = `\u6BCF\u7EA7\u6D88\u8017\u5747\u4F4E\u4E8E ${nTxt} \u9897 ${bigImg}\uFF0C\u5168\u90E8\u7528\u7ECF\u9A8C\u7CD6\u66F4\u5212\u7B97\u3002`;
-    } else if (p.at === Number(p.m.level)) {
-      html = `Lv.${p.m.level}\u2192${p.to} \u5168\u5582\u795E\u5947\u7CD6 \xD7${p.use[RARE_CANDY] || 0} \u6700\u7701\u7ECF\u9A8C\u7CD6\u3002`;
+    } else if (rareCnt > 0 && p.from > p.at) {
+      html = `\u795E\u5947\u7CD6\u679C\u4EC5\u591F\u6700\u540E <b>${rareCnt}</b> \u7EA7\uFF0C\u5C06\u5148\u7528\u7ECF\u9A8C\u7CD6\u5582\u5230 Lv.${p.start}\uFF08\u70B9 + \u6216\u53F3\u62D6\u53EF\u51CF\u81F3 ${Math.max(0, rareCnt - 1)} \u9897\uFF09\u3002`;
+    } else if (effAt >= p.top) {
+      html = `\u5168\u90E8\u7528\u7ECF\u9A8C\u7CD6\u5582\u81F3 Lv.${p.to}\uFF08\u4E0D\u6D88\u8017\u795E\u5947\u7CD6\u679C\uFF09\u3002`;
+    } else if (effAt === Number(p.m.level)) {
+      html = `Lv.${p.m.level}\u2192${p.to} \u5168\u5582\u795E\u5947\u7CD6 \xD7<b>${rareCnt}</b> \u6700\u7701\u7ECF\u9A8C\u7CD6\u3002`;
     } else {
-      html = `Lv.${p.m.level}\u2192${p.start} \u7ECF\u9A8C\u7CD6 \xB7 Lv.${p.start}\u2192${p.to} \u795E\u5947\u7CD6 \xD7<b>${p.use[RARE_CANDY] || 0}</b>\uFF08\u5355\u7EA7 \u2265${nTxt} \u9897 ${bigImg} \u5207\u795E\u5947\u7CD6\uFF0C\u7EFF\u533A 3~8 \u9897\u6700\u5212\u7B97\uFF09`;
+      html = `Lv.${p.m.level}\u2192${p.start} \u7ECF\u9A8C\u7CD6 \xB7 Lv.${p.start}\u2192${p.to} \u795E\u5947\u7CD6 \xD7<b>${rareCnt}</b>\uFF08\u5355\u7EA7 \u2265${nTxt} \u9897 ${bigImg} \u5207\u795E\u5947\u7CD6\uFF0C\u7EFF\u533A 3~8 \u9897\u6700\u5212\u7B97\uFF09`;
     }
     if (isIsolatedMode() && p) {
       const totClicks = Object.values(p.use || {}).reduce((s, v) => s + (Number(v) || 0), 0);
@@ -13784,14 +15742,14 @@
       note.innerHTML = html;
     }
     if (!p) return;
-    const { m, top, at, to, use } = p;
+    const { m, top, to, use } = p;
     const mLv = Number(m.level) || 1;
     const pos = (l) => `${(100 * (l - mLv) / Math.max(1, top - mLv)).toFixed(2)}%`;
     const bar = row.querySelector(".paoye-cm-t");
     const input = row.querySelector(".paoye-cm-range");
     const best = candyLevel(T, m, top, CANDY_AT_DEF);
     if (bar) {
-      bar.style.setProperty("--pm-at", pos(at));
+      bar.style.setProperty("--pm-at", pos(effAt));
       bar.style.setProperty("--pm-best", pos(best));
       bar.style.setProperty("--pm-lo", pos(candyLevel(T, m, top, CANDY_ZONE[0])));
       bar.style.setProperty("--pm-hi", pos(candyLevel(T, m, top, CANDY_ZONE[1])));
@@ -13799,8 +15757,11 @@
     if (input) {
       input.min = String(mLv);
       input.max = String(top);
-      if (Number(input.value) !== at) input.value = String(at);
+      if (row.dataset.dragging !== "1" && Number(input.value) !== effAt) {
+        input.value = String(effAt);
+      }
     }
+    row.dataset.effAt = String(effAt);
     const allIds = sz.concat([RARE_CANDY]);
     w.querySelectorAll(".cmax-list .dc-candy").forEach((cell) => {
       const src = cell.querySelector("img")?.getAttribute("src") || "";
@@ -13819,47 +15780,71 @@
   function buildCandyRow(T, w, sw) {
     const row = document.createElement("div");
     row.className = "pd-nw-root paoye-cm";
+    row.dataset.pdVer = "3.3";
     row.setAttribute("data-pd-theme", resolveEffectiveTheme());
     row.innerHTML = `
     <div class="paoye-cm-h">
       <b class="paoye-cm-title"></b>
       <div class="pd-seg paoye-cm-presets">
-        <button type="button" data-pd-preset="3">\u6025\u51B2(3XL)</button>
-        <button type="button" data-pd-preset="5">\u63A8\u8350(5XL)</button>
-        <button type="button" data-pd-preset="8">\u7701\u7CD6(8XL)</button>
+        <button type="button" data-pd-preset="3">\u6025\u51B2(3)</button>
+        <button type="button" data-pd-preset="5">\u63A8\u8350(5)</button>
+        <button type="button" data-pd-preset="8">\u7701\u7CD6(8)</button>
+        <button type="button" data-pd-preset="999">\u5168\u7ECF\u9A8C</button>
       </div>
     </div>
     <div class="paoye-cm-r">
       <button type="button" class="paoye-cm-step" data-pd-step="-1" aria-label="\u51CF\u4E00\u7EA7">\u2212</button>
       <div class="paoye-cm-t">
         <div class="paoye-cm-bar"><i class="paoye-cm-zone"></i><i class="paoye-cm-rare"></i><i class="paoye-cm-best"></i></div>
-        <input class="paoye-cm-range" type="range">
+        <input class="paoye-cm-range" type="range" step="1">
       </div>
       <button type="button" class="paoye-cm-step" data-pd-step="1" aria-label="\u52A0\u4E00\u7EA7">+</button>
     </div>
     <small class="paoye-cm-note"></small>`;
     const input = row.querySelector(".paoye-cm-range");
     const applyAtLevel = (nextLv, persist) => {
-      const p = candyNow(T, w);
+      const p = candyNow(T, w, row);
       if (!p) return;
-      const clamped = Math.max(Number(p.m.level) || 1, Math.min(p.top, nextLv));
-      const nextAt = candyDrag(T, p.m, p.top, clamped);
+      const mLv = Number(p.m.level) || 1;
+      const rareHave = typeof T.Game?.itemCount === "function" ? Number(T.Game.itemCount(RARE_CANDY)) || 0 : 0;
+      const minEffLv = rareHave > 0 ? Math.max(mLv, p.top - rareHave) : mLv;
+      let clamped = Math.max(mLv, Math.min(p.top, Math.round(nextLv)));
+      if (persist && rareHave > 0 && clamped < minEffLv) clamped = minEffLv;
+      row.dataset.atLv = String(clamped);
+      const nextAt = clamped >= p.top ? 999 : candyDrag(T, p.m, p.top, clamped);
       if (persist) updateSettings({ candyAt: nextAt });
       else settings.candyAt = nextAt;
       paintCandies(T, w, row);
     };
+    const startDrag = () => {
+      row.dataset.dragging = "1";
+    };
+    const endDrag = () => {
+      delete row.dataset.dragging;
+    };
+    input.addEventListener("pointerdown", startDrag);
+    input.addEventListener("touchstart", startDrag, { passive: true });
+    input.addEventListener("pointerup", endDrag);
+    input.addEventListener("pointercancel", endDrag);
+    input.addEventListener("touchend", endDrag);
     input.addEventListener("input", () => applyAtLevel(Number(input.value) || 1, false));
-    input.addEventListener("change", () => updateSettings({ candyAt: Number(settings.candyAt) || CANDY_AT_DEF }));
+    input.addEventListener("change", () => {
+      endDrag();
+      applyAtLevel(Number(input.value) || 1, true);
+    });
     row.querySelectorAll("[data-pd-step]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        const p = candyNow(T, w);
+        const p = candyNow(T, w, row);
         if (!p) return;
-        applyAtLevel(p.at + Number(btn.dataset.pdStep), true);
+        const baseLv = Number(row.dataset.effAt) || p.at;
+        applyAtLevel(baseLv + Number(btn.dataset.pdStep), true);
       });
     });
     row.querySelectorAll("[data-pd-preset]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        updateSettings({ candyAt: Number(btn.dataset.pdPreset) || CANDY_AT_DEF });
+        const v = Number(btn.dataset.pdPreset) || CANDY_AT_DEF;
+        delete row.dataset.atLv;
+        updateSettings({ candyAt: v });
         paintCandies(T, w, row);
       });
     });
@@ -13883,7 +15868,7 @@
     w.addEventListener("click", (e) => {
       const okEl = e.target && e.target.closest && e.target.closest(".modal-actions .gold");
       if (!okEl || okEl.getAttribute("data-paoye-pass") === "1") return;
-      const p = !row.hidden && candyNow(T, w);
+      const p = !row.hidden && candyNow(T, w, row);
       if (!p) return;
       e.stopPropagation();
       e.preventDefault();
@@ -13901,13 +15886,18 @@
     if (!T?.Game || !modal) return;
     const sw = modal.querySelector(".cmax-rare");
     const on = !sw || sw.getAttribute("aria-checked") === "true";
-    let row = modal.querySelector(".paoye-cm");
+    const allRows = Array.from(modal.querySelectorAll(".paoye-cm"));
+    let row = null;
+    for (const r of allRows) {
+      if (r.dataset.pdVer === "3.3" && !row) row = r;
+      else r.remove();
+    }
     if (!row) {
       if (!on) return;
       row = buildCandyRow(T, modal, sw);
     }
     row.hidden = !on;
-    if (on) paintCandies(T, modal, row);
+    if (on && row.dataset.dragging !== "1") paintCandies(T, modal, row);
   }
   function resolveTasteTarget(T, modal) {
     const all = ownMons(T);
@@ -14014,8 +16004,10 @@
         if (Array.isArray(evT[k1]) && evT[k1].length) uids = evT[k1];
         else if (k2 && Array.isArray(evT[k2]) && evT[k2].length) uids = evT[k2];
       } else if (v && v.raid) {
+        const rk0 = typeof T.Raids?.teamKey === "function" ? T.Raids.teamKey(v.reg) : "";
         const rk1 = "raid:" + v.reg, rk2 = "raid:" + v.id;
-        if (Array.isArray(evT[rk1]) && evT[rk1].length) uids = evT[rk1];
+        if (rk0 && Array.isArray(evT[rk0]) && evT[rk0].length) uids = evT[rk0];
+        else if (Array.isArray(evT[rk1]) && evT[rk1].length) uids = evT[rk1];
         else if (Array.isArray(evT[rk2]) && evT[rk2].length) uids = evT[rk2];
       } else if (tw) {
         const tk = tw.kind || "tower";
@@ -14073,23 +16065,49 @@
       return {
         kind: "catch",
         id: rid,
+        shiny: true,
         unverifiedLend,
         label: `${monName(T, rid)} \u2726\u56E2\u6218`,
-        ends: T.Raids?.nextDay ? T.Raids.nextDay() : Infinity
+        ends: T.Raids?.dateKey && v.date === T.Raids.dateKey() && T.Raids?.nextDay ? T.Raids.nextDay() : Infinity
       };
     }
-    if (adv.battle?.roam && adv.battle?.foe?.id) {
-      return {
-        kind: "catch",
-        id: adv.battle.foe.id,
-        unverifiedLend,
-        label: `${monName(T, adv.battle.foe.id)} \u6E38\u8D70\u6355\u83B7`,
-        ends: Infinity
-      };
+    if (!z) {
+      const metRoam = adv.battle?.roam ? adv.battle?.foe?.id || Number(adv.battle.roam) || 0 : 0;
+      const nodeRoam = !metRoam && Array.isArray(adv.nodes) ? adv.nodes.find((n) => n?.roamer && !(S.roam?.caught || []).includes(n.roamer))?.roamer || 0 : 0;
+      const roamId = metRoam || nodeRoam;
+      if (roamId) {
+        return {
+          kind: metRoam ? "catch" : "roam",
+          id: roamId,
+          shut: true,
+          unverifiedLend,
+          label: `${monName(T, roamId)} \u6E38\u8D70\u6355\u83B7`,
+          ends: Infinity
+        };
+      }
+      return null;
     }
-    const zone = z && T.LegendZones?.get ? T.LegendZones.get(z.id) : null;
+    const zone = T.LegendZones?.get ? T.LegendZones.get(z.id) : null;
     if (!zone || z.won || z.riddle) return null;
-    if (zone.mega && typeof T.MegaRaid?.open === "function" && !T.MegaRaid.open(z.id)) return null;
+    let megaWeekRolled = false;
+    if (zone.mega) {
+      const MR = T.MegaRaid;
+      if (MR && typeof MR.closed === "function" && MR.closed()) return null;
+      if (z.mcap && MR && typeof MR.capDone === "function" && MR.capDone(z.id)) return null;
+      if (!z.mcap && z.chroma && T.LegendZones?.chromaStage?.(z.id) !== 2) return null;
+      if (MR && typeof MR.weekKey === "function" && S.lastTick) {
+        try {
+          if (MR.weekKey() !== MR.weekKey(S.lastTick)) megaWeekRolled = true;
+        } catch {
+        }
+      }
+      const curBoss = resolveMegaRaidBoss(T);
+      if (curBoss && curBoss !== Number(z.id)) megaWeekRolled = true;
+      if (!curBoss && MR && typeof MR.loadWeek === "function") {
+        hydrateDailyCloudMeta(T).catch(() => {
+        });
+      }
+    }
     if (z.mch) {
       return {
         kind: "gem",
@@ -14102,12 +16120,26 @@
     const star = (Number(z.chroma) || 0) >= 1;
     if (z.elite && !star && !z.mcap) return null;
     const fid = z.foe || z.id;
+    const labelSuffix = star ? " \u2726\u5F02\u8272" : z.mcap ? " \u8D85\u7EA7\u56E2\u6218\u6293\u6355" : " \u6355\u83B7";
+    let ends = Infinity;
+    if (zone.mega && T.MegaRaid?.weekEnds) ends = T.MegaRaid.weekEnds();
+    else if (zone.wb) {
+      try {
+        const ws = T.WorldBoss?.state?.();
+        if (ws?.phase === "capture" && ws.captureEnd) ends = Number(ws.captureEnd);
+      } catch {
+      }
+    } else if (Array.isArray(zone.forms) && fid !== zone.forms[0] && T.Tower?.weekEnds) {
+      ends = T.Tower.weekEnds();
+    }
     return {
       kind: "catch",
       id: fid,
+      shiny: star,
+      shut: megaWeekRolled,
       unverifiedLend,
-      label: `${monName(T, fid)}${star ? " \u2726\u5F02\u8272" : " \u6355\u83B7"}`,
-      ends: zone.mega && T.MegaRaid?.weekEnds ? T.MegaRaid.weekEnds() : Infinity
+      label: `${monName(T, fid)}${labelSuffix}`,
+      ends
     };
   }
   function floorRest(T, kind, state) {
@@ -14208,7 +16240,7 @@
     const at = last > 0 && C && T.Adventure ? castTargetOf(T) : null;
     const wild = predictWildShiny(T);
     if (!at && (!wild || wild.curNext == null)) return;
-    let targetHtml = "";
+    let targetMeta = null;
     if (at) {
       const every = (C.ACTION_MS || 900) / Math.max(
         typeof T.Adventure.speed === "function" ? T.Adventure.speed() : 1,
@@ -14217,7 +16249,20 @@
       const now = T.Clock && typeof T.Clock.steady === "function" && clockReady ? Number(T.Clock.steady()) : getClockNow(T);
       const maxOff = Number(C.OFFLINE_MAX_MS) || 432e5;
       const late = Math.max(0, now - last - maxOff);
-      const key = JSON.stringify([last, at.kind, at.id || at.run, at.unverifiedLend ? 1 : 0, S.adv?.battle?.turn || 0, late > 0 ? 1 : 0, clockReady ? 1 : 0, cloudBusy ? 1 : 0]);
+      const raidJoinUids = S.adv?.event?.raid && typeof T.Raids?.teamKey === "function" ? (S.eventTeams?.[T.Raids.teamKey(S.adv.event.reg)] || []).filter((u) => typeof u === "string" && u.startsWith("f:")) : [];
+      const key = JSON.stringify([
+        last,
+        at.kind,
+        at.id || at.run,
+        at.shut ? 1 : 0,
+        at.unverifiedLend ? 1 : 0,
+        S.adv?.battle?.turn || 0,
+        raidJoinUids,
+        S.roam?.at || null,
+        late > 0 ? 1 : 0,
+        clockReady ? 1 : 0,
+        cloudBusy ? 1 : 0
+      ]);
       if (!cloudBusy && clockReady && (!_castState || _castState.key !== key)) {
         _castState = Object.assign({}, at, {
           key,
@@ -14226,9 +16271,9 @@
           from: last + late,
           every,
           until: Math.min(late ? Infinity : last + maxOff - CAST_SPARE, at.ends),
-          out: at.unverifiedLend ? { end: "lend-skip", steps: 0 } : null
+          out: at.shut ? { end: "shut", steps: 0 } : at.unverifiedLend ? { end: "lend-skip", steps: 0 } : null
         });
-        if (!at.unverifiedLend) {
+        if (!at.shut && !at.unverifiedLend) {
           try {
             const saveClone = JSON.parse(JSON.stringify(S));
             if (at.run === "tower" && saveClone.tower?.run) {
@@ -14303,22 +16348,12 @@
         }
       }
       if (mainTxt) {
-        targetHtml = `
-        <div class="paoye-cm-h">
-          <b>\u{1F3AF} ${escHtml(c.label)}</b>
-          <span class="pd-badge ${badgeCls} pd-num">${escHtml(badgeTxt)}</span>
-        </div>
-        <div style="font-size:12.5px;font-weight:700;margin-top:2px">${escHtml(mainTxt)}</div>
-        <small class="paoye-cm-note">${escHtml(subTxt)}</small>`;
+        targetMeta = { id: c.id || 0, shiny: !!c.shiny, label: c.label || "", badgeCls, badgeTxt, mainTxt, subTxt };
       }
     }
-    const wildHtml = wild && wild.curNext != null ? `<div class="paoye-cm-h" ${targetHtml ? 'style="margin-top:6px;padding-top:6px;border-top:1px dashed var(--pd-border-soft)"' : ""}>
-        <b>\u{1F52E} \u8DD1\u7237\u79BB\u7EBF\u51FA\u8D27\u9884\u62A5</b>
-        <span class="pd-badge pd-badge-warn pd-num">\u4E0B\u6B21\u9047\u95EA\uFF1A\u518D ${wild.curNext} \u53EA</span>
-      </div>
-      <small class="paoye-cm-note">${escHtml(wild.advice)}</small>` : "";
-    const fullHtml = targetHtml + wildHtml;
-    if (!fullHtml) return;
+    const hasTarget = !!(at && targetMeta && targetMeta.mainTxt);
+    const hasWild = !!(wild && wild.curNext != null);
+    if (!hasTarget && !hasWild) return;
     let box = host.querySelector(".pd-nw-title");
     if (!box) {
       box = document.createElement("div");
@@ -14329,10 +16364,48 @@
       if (goBtn && goBtn.parentElement) goBtn.after(box);
       else host.appendChild(box);
     }
-    box.setAttribute("data-pd-theme", resolveEffectiveTheme());
-    if (box.dataset.state !== fullHtml) {
-      box.dataset.state = fullHtml;
-      box.innerHTML = fullHtml;
+    const curTheme = resolveEffectiveTheme();
+    if (box.getAttribute("data-pd-theme") !== curTheme) box.setAttribute("data-pd-theme", curTheme);
+    const structSig = JSON.stringify([
+      hasTarget ? targetMeta.id || 0 : 0,
+      hasTarget ? targetMeta.shiny ? 1 : 0 : 0,
+      hasTarget ? targetMeta.label || "" : "",
+      hasTarget ? 1 : 0,
+      hasWild ? 1 : 0
+    ]);
+    if (box.dataset.structSig !== structSig) {
+      box.dataset.structSig = structSig;
+      const spHtml = hasTarget && targetMeta.id ? monSpriteImg(T, targetMeta.id, !!targetMeta.shiny, "pd-mon-ic", targetMeta.label) : "";
+      const tDom = hasTarget ? `<div class="paoye-cm-h">
+          <b class="pd-inline-mon">${spHtml}\u{1F3AF} ${escHtml(targetMeta.label)}</b>
+          <span class="pd-badge pd-num" data-pd-t="badge"></span>
+        </div>
+        <div style="font-size:12.5px;font-weight:700;margin-top:2px" data-pd-t="main"></div>
+        <small class="paoye-cm-note pd-num" data-pd-t="sub"></small>` : "";
+      const wDom = hasWild ? `<div class="paoye-cm-h" ${hasTarget ? 'style="margin-top:6px;padding-top:6px;border-top:1px dashed var(--pd-border-soft)"' : ""}>
+          <b>\u{1F52E} \u8DD1\u7237\u79BB\u7EBF\u51FA\u8D27\u9884\u62A5</b>
+          <span class="pd-badge pd-badge-warn pd-num" data-pd-w="badge"></span>
+        </div>
+        <small class="paoye-cm-note" data-pd-w="sub"></small>` : "";
+      box.innerHTML = tDom + wDom;
+    }
+    const setTxt = (sel, txt) => {
+      const el = box.querySelector(sel);
+      if (el && el.textContent !== txt) el.textContent = txt;
+    };
+    if (hasTarget) {
+      const badgeEl = box.querySelector('[data-pd-t="badge"]');
+      const wantCls = `pd-badge ${targetMeta.badgeCls} pd-num`;
+      if (badgeEl) {
+        if (badgeEl.className !== wantCls) badgeEl.className = wantCls;
+        if (badgeEl.textContent !== targetMeta.badgeTxt) badgeEl.textContent = targetMeta.badgeTxt;
+      }
+      setTxt('[data-pd-t="main"]', targetMeta.mainTxt);
+      setTxt('[data-pd-t="sub"]', targetMeta.subTxt);
+    }
+    if (hasWild) {
+      setTxt('[data-pd-w="badge"]', `\u4E0B\u6B21\u9047\u95EA\uFF1A\u518D ${wild.curNext} \u53EA`);
+      setTxt('[data-pd-w="sub"]', String(wild.advice || ""));
     }
   }
   function refreshNativeTradeOverlay() {
@@ -14436,8 +16509,9 @@
           nextTxt = `\u26A0 \u9884\u8BA1 ${fmtClockHM(eta.endAt, now)} \u5339\u914D\uFF0C\u4F46\u4ECA\u65E5\u989D\u5EA6\u5DF2\u6EE1\uFF0C\u9884\u8BA1\u5230\u8FBE\u65F6\u9000\u56DE`;
         } else if (eta.kind === "match") {
           const leftM = Math.max(0, eta.endAt - now);
+          const mystPick = eta.myst && eta.anyId ? ` \u2192 ${monName(T, eta.anyId)}\u2726` : "";
           nextCls = "pd-nw-root paoye-wt-badge ok";
-          nextTxt = leftM <= 0 ? "\u2713 \u5373\u5C06\u6210\u4EA4\u7ED3\u7B97" : `\u2713 \u9884\u8BA1 ${fmtClockHM(eta.endAt, now)} \u6210\u4EA4\uFF08\u5269 ${fmtCdShort(leftM)}${eta.myst ? " \xB7 \u795E\u79D8\u968F\u5F02\u8272\u6570\u53D8" : ""}\uFF09`;
+          nextTxt = leftM <= 0 ? `\u2713 \u5373\u5C06\u6210\u4EA4\u7ED3\u7B97${mystPick}` : `\u2713 \u9884\u8BA1 ${fmtClockHM(eta.endAt, now)} \u6210\u4EA4\uFF08\u5269 ${fmtCdShort(leftM)}${mystPick || (eta.myst ? " \xB7 \u795E\u79D8\u968F\u5F02\u8272\u6570\u53D8" : "")}\uFF09`;
         } else if (eta.kind === "expire") {
           const leftE = Math.max(0, eta.expiresAt - now);
           const paidN = estimateTradeFee(T, c);
@@ -14484,6 +16558,116 @@
       el.appendChild(tag);
     });
   }
+  function enhanceUndergroundNativeBays() {
+    const ugScreen = document.querySelector("#screen-underground.active");
+    if (!ugScreen) return;
+    const T = getApi();
+    if (!T?.Game?.S) return;
+    const cached = readCache("ug_plan", null);
+    const live = cached ? deriveLiveUgPlan(T, cached) : null;
+    const theme = resolveEffectiveTheme();
+    const bays = ugScreen.querySelectorAll("#ug-root .ug-bay[data-bay]");
+    if (!bays.length) return;
+    const stepByBay = /* @__PURE__ */ new Map();
+    if (live && !live.error && Array.isArray(live.steps) && !live.isTomorrowPreview && !live.isNextWavePreview) {
+      live.steps.forEach((st, idx) => stepByBay.set(Number(st.bay), { st, order: idx + 1 }));
+    }
+    bays.forEach((bayEl) => {
+      const bayIdx = Number(bayEl.dataset.bay);
+      const oldBadge = bayEl.querySelector(".pd-nw-ug-pill");
+      const info = stepByBay.get(bayIdx);
+      if (!info) {
+        if (oldBadge) oldBadge.remove();
+        return;
+      }
+      const { st, order } = info;
+      const cls = live.seedMismatch ? "is-danger" : st.willReroll ? "is-warn" : st.isFilled ? "is-good" : "is-accent";
+      const txt = live.seedMismatch ? `\u26A0 \u5E8F\u53F7\u5DF2\u53D8 \xB7 \u70B9\u6B64\u91CD\u7B97` : `\u987A\u53D1 #${order} \xB7 ${st.start}F\u2192${st.floors}F${st.willReroll ? " \xB7 \u26A0\u91CD\u62BD" : st.isFilled ? " \xB7 \u2713\u5DF2\u586B" : ""}`;
+      const sig = `${cls}|${txt}`;
+      if (oldBadge && oldBadge.dataset.sig === sig) return;
+      const pill = oldBadge || document.createElement("button");
+      pill.type = "button";
+      pill.className = `pd-nw-root pd-nw-ug-pill ${cls}`;
+      pill.dataset.sig = sig;
+      pill.setAttribute("data-pd-theme", theme);
+      pill.textContent = txt;
+      if (!oldBadge) {
+        pill.addEventListener("click", (ev) => {
+          ev.stopPropagation();
+          emitEvent("open-tab", { group: "explore", tab: "underground" });
+        });
+        bayEl.insertBefore(pill, bayEl.firstChild);
+      }
+    });
+  }
+  function enhancePensionNativeBanner() {
+    const penScreen = document.querySelector("#screen-pension.active");
+    if (!penScreen) return;
+    const T = getApi();
+    if (!T?.Game?.S) return;
+    const eggPred = predictNurseryEggs(T);
+    if (!eggPred) return;
+    const theme = resolveEffectiveTheme();
+    const nextOn = eggPred.hitsOn?.[0];
+    const nextOff = eggPred.hitsOff?.[0];
+    const txt = nextOn != null ? `\u{1F95A} \u6D1B\u6258\u59C6\u5B75\u95EA\u9884\u6D4B\uFF1A\u5F00\u975B\u8393\xD72 \u7B2C ${nextOn} \u9897\u5FC5\u95EA${nextOff != null ? `\uFF08\u65E0\u679C \u7B2C ${nextOff} \u9897\uFF09` : ""} \xB7 \u8BE6\u60C5 \u2197` : eggPred.serverEgg ? "\u{1F95A} \u57F9\u80B2\u5C4B\u95EA\u5149\u86CB\uFF1A\u4E91\u7AEF\u5224\u5B9A \xB7 \u67E5\u770B \u2197" : "\u{1F95A} \u57F9\u80B2\u5C4B\u95EA\u5149\u86CB\u5206\u6790 \u2197";
+    let bar = penScreen.querySelector('.pd-nw-rotom-strip[data-kind="pension"]');
+    if (bar && bar.dataset.sig === txt) return;
+    if (!bar) {
+      bar = document.createElement("button");
+      bar.type = "button";
+      bar.className = "pd-nw-root pd-nw-rotom-strip";
+      bar.dataset.kind = "pension";
+      bar.addEventListener("click", () => emitEvent("open-tab", { group: "monitor", tab: "nursery" }));
+      penScreen.insertBefore(bar, penScreen.firstChild);
+    }
+    bar.dataset.sig = txt;
+    bar.setAttribute("data-pd-theme", theme);
+    bar.innerHTML = `<span class="pd-nw-strip-tag">ROTOM</span><span>${escHtml(txt)}</span>`;
+  }
+  function enhanceAdventureRotomHud() {
+    const advScreen = document.querySelector("#screen-adventure.active");
+    if (!advScreen) return;
+    const T = getApi();
+    if (!T?.Game?.S) return;
+    const theme = resolveEffectiveTheme();
+    let shinyTxt = "";
+    let megaCnt = 0;
+    let ugClaim = 0;
+    let ugLeft = 0;
+    try {
+      const sp = predictWildShiny(T);
+      const nxt = sp ? sp.starfActive ? sp.nextOn : sp.nextOff : null;
+      if (nxt != null) shinyTxt = `\u2726 \u518D\u9047${nxt}\u5FC5\u95EA`;
+      megaCnt = analyzeMegaStones(T).readyNow.length;
+      const occ = getUndergroundOccupancy(T);
+      ugClaim = occ.claimableSlots.length;
+      ugLeft = typeof T.Underground?.left === "function" ? Math.max(0, Number(T.Underground.left()) || 0) : 0;
+    } catch {
+    }
+    const sig = `${shinyTxt}|${megaCnt}|${ugClaim}|${ugLeft}`;
+    let hud = advScreen.querySelector(".pd-nw-adv-hud");
+    if (hud && hud.dataset.sig === sig) return;
+    if (!hud) {
+      hud = document.createElement("div");
+      hud.className = "pd-nw-root pd-nw-adv-hud";
+      hud.addEventListener("click", (ev) => {
+        const btn = ev.target.closest("[data-jump-group]");
+        if (!btn) return;
+        emitEvent("open-tab", { group: btn.dataset.jumpGroup, tab: btn.dataset.jumpTab });
+      });
+      advScreen.insertBefore(hud, advScreen.firstChild);
+    }
+    hud.dataset.sig = sig;
+    hud.setAttribute("data-pd-theme", theme);
+    const pills = [
+      shinyTxt ? `<button type="button" class="pd-nw-hud-pill is-warn" data-jump-group="monitor" data-jump-tab="shiny">${escHtml(shinyTxt)}</button>` : "",
+      `<button type="button" class="pd-nw-hud-pill ${megaCnt > 0 ? "is-hot" : ""}" data-jump-group="explore" data-jump-tab="mega">Mega\u53EF\u5237 ${megaCnt}</button>`,
+      `<button type="button" class="pd-nw-hud-pill ${ugClaim > 0 ? "is-good" : ""}" data-jump-group="explore" data-jump-tab="underground">${ugClaim > 0 ? `\u5730\u4E0B ${ugClaim}\u53EF\u9886` : `\u5730\u4E0B\u4F59${ugLeft}`}</button>`,
+      `<button type="button" class="pd-nw-hud-pill" data-jump-group="combat" data-jump-tab="hub">\u4F5C\u6218\u4E2D\u67A2 \u2197</button>`
+    ].filter(Boolean).join("");
+    hud.innerHTML = `<span class="pd-nw-strip-tag">\u6C34\u7BAD\u9F9F</span>${pills}`;
+  }
   function syncNativeWidgetThemes() {
     const th = resolveEffectiveTheme();
     document.querySelectorAll(".pd-nw-root").forEach((el) => el.setAttribute("data-pd-theme", th));
@@ -14522,8 +16706,37 @@
       if (document.querySelector("#screen-team.active, #screen-pc.active")) {
         enhanceMineAndLoanBadges();
       }
+      if (document.querySelector("#screen-underground.active")) {
+        enhanceUndergroundNativeBays();
+      }
+      if (document.querySelector("#screen-pension.active")) {
+        enhancePensionNativeBanner();
+      }
+      if (document.querySelector("#screen-adventure.active")) {
+        enhanceAdventureRotomHud();
+      }
     };
-    _observer = new MutationObserver(() => {
+    let tradeRaf = 0;
+    _observer = new MutationObserver((mutations) => {
+      let hasExternal = false;
+      for (let i = 0; i < mutations.length; i++) {
+        const t = mutations[i].target;
+        if (!t || !t.closest || !t.closest(".pd-nw-root, #pd-app, #pd-fab")) {
+          hasExternal = true;
+          break;
+        }
+      }
+      if (!hasExternal) return;
+      if (!tradeRaf && document.querySelector("#screen-trade.active")) {
+        const wdBtn = document.querySelector("[data-wd], #ot-withdraw");
+        const card = wdBtn && (wdBtn.closest(".ot-link") || wdBtn.parentElement);
+        if (card && !card.querySelector(".paoye-wt-badge")) {
+          tradeRaf = requestAnimationFrame(() => {
+            tradeRaf = 0;
+            refreshNativeTradeOverlay();
+          });
+        }
+      }
       if (!scheduled) {
         scheduled = true;
         setTimeout(scan, 220);
@@ -14545,6 +16758,12 @@
     onEvent("save-refreshed", () => {
       setTimeout(scan, 0);
     });
+    onEvent("ug-plan-updated", () => {
+      setTimeout(scan, 0);
+    });
+    onEvent("daily-meta-ready", () => {
+      setTimeout(enhanceTitleForecast, 0);
+    });
     scan();
   }
 
@@ -14553,48 +16772,56 @@
     {
       key: "monitor",
       label: "\u76D1\u63A7",
+      tag: "MONITOR",
       icon: ICONS.monitor,
       tabs: [
-        { key: "daily", label: "\u6BCF\u65E5\u603B\u89C8" },
-        { key: "train", label: "\u7EC3\u7EA7\u8FDB\u5EA6" },
-        { key: "shiny", label: "\u91CE\u751F\u95EA\u5149" },
-        { key: "nursery", label: "\u57F9\u80B2\u5C4B" }
+        { key: "daily", label: "\u6BCF\u65E5\u603B\u89C8", tag: "OVERVIEW", orb: "crimson" },
+        { key: "train", label: "\u7EC3\u7EA7\u8FDB\u5EA6", tag: "TRAINING", orb: "cyan" },
+        { key: "shiny", label: "\u91CE\u751F\u95EA\u5149", tag: "SHINY PRNG", orb: "amber" },
+        { key: "nursery", label: "\u57F9\u80B2\u5C4B", tag: "NURSERY", orb: "emerald" }
       ]
     },
     {
       key: "explore",
       label: "\u63A2\u7D22",
+      tag: "EXPLORE",
       icon: ICONS.explore,
       tabs: [
-        { key: "underground", label: "\u5730\u4E0B\u63A2\u9669" },
-        { key: "mega", label: "Mega \u77F3" }
+        { key: "underground", label: "\u5730\u4E0B\u63A2\u9669", tag: "UNDERGROUND", orb: "orange" },
+        { key: "mega", label: "Mega \u77F3", tag: "MEGA 42", orb: "violet" }
       ]
     },
     {
       key: "combat",
       label: "\u4F5C\u6218",
+      tag: "BATTLE",
       icon: ICONS.combat,
       tabs: [
-        { key: "raid", label: "\u56E2\u6218\u6A21\u62DF" },
-        { key: "tower", label: "\u5854\u5C42\u9884\u6D4B" },
-        { key: "candy", label: "\u7CD6\u679C\u5DE5\u5382" },
-        { key: "bloc", label: "\u65B9\u5757\u9996\u9886" }
+        { key: "hub", label: "\u4E2D\u67A2", tag: "BATTLE HUB", orb: "crimson" },
+        { key: "raid", label: "\u56E2\u6218", tag: "RAID 60", orb: "crimson" },
+        { key: "tower", label: "\u5854\u5C42", tag: "TOWER", orb: "indigo" },
+        { key: "candy", label: "\u7CD6\u679C", tag: "CANDY", orb: "pink" },
+        { key: "bloc", label: "\u65B9\u5757", tag: "BLOC BOSS", orb: "teal" }
       ]
     },
     {
       key: "growth",
       label: "\u517B\u6210",
+      tag: "GROWTH",
       icon: ICONS.growth,
       tabs: [
-        { key: "cult", label: "\u6676\u77F3\u57F9\u517B" },
-        { key: "mega_prep", label: "\u8D85\u56E2\u5907\u6218" },
-        { key: "trade", label: "\u5F02\u8272\u4EA4\u6613" },
-        { key: "sell", label: "\u4E00\u952E\u51FA\u552E" },
-        { key: "ban", label: "\u7981\u62DB\u603B\u7BA1" }
+        { key: "cult", label: "\u6676\u77F3", tag: "CRYSTAL", orb: "sky" },
+        { key: "mega_prep", label: "\u8D85\u56E2\u5907\u6218", tag: "MEGA PREP", orb: "rose" },
+        { key: "trade", label: "\u4EA4\u6613", tag: "SHINY TRADE", orb: "gold" },
+        { key: "sell", label: "\u51FA\u552E", tag: "SAFE SELL", orb: "lime" },
+        { key: "ban", label: "\u7981\u62DB", tag: "MOVE BAN", orb: "slate" }
       ]
     }
   ];
   var uiState = {
+    onHome: settings.showHomeCover !== false && settings.onHome !== false,
+    lastScrollTop: 0,
+    menuOpen: false,
     ugRunning: false,
     ugProgress: "",
     ugPct: 0,
@@ -14687,6 +16914,8 @@
         return renderUndergroundView(T, uiState);
       case "mega":
         return renderMegaStonesView(T);
+      case "hub":
+        return renderCombatHubView(T, uiState);
       case "raid":
         return renderRaidView(T, uiState);
       case "tower":
@@ -14749,6 +16978,11 @@
         if (typeof T.App?.show === "function") T.App.show("team");
         return;
       }
+      if (typeof T.UI?.monDetail === "function") {
+        const teamList = Array.isArray(S.team) && S.team.includes(uidStr) ? S.team : [uidStr];
+        T.UI.monDetail(uidStr, teamList);
+        return;
+      }
       if (typeof T.UI?.openMon === "function") {
         T.UI.openMon(mon);
         return;
@@ -14767,62 +17001,307 @@
     } catch {
     }
   }
+  function getActiveTabMeta(grp) {
+    if (grp.key === "settings") {
+      return { key: "settings", label: "\u7CFB\u7EDF\u8BBE\u7F6E", tag: "SYSTEM", orb: "slate" };
+    }
+    return grp.tabs.find((t) => t.key === settings.tab) || grp.tabs[0] || { key: "daily", label: "\u6BCF\u65E5\u603B\u89C8", tag: "OVERVIEW", orb: "crimson" };
+  }
+  function renderHomeCover(T) {
+    const G = T?.Game, S = G?.S;
+    const dexObj = S?.dex || {};
+    const dexKeys = Object.keys(dexObj);
+    const dexTotal = Math.max(dexKeys.length, (T?.POKEDEX && typeof T.POKEDEX === "object" ? Object.keys(T.POKEDEX).length : 721) || 721);
+    const dexGot = dexKeys.filter((k) => (dexObj[k]?.n || 0) > 0 || dexObj[k]?.seen || dexObj[k]?.shiny || dexObj[k]?.s).length;
+    const shinyGot = dexKeys.filter((k) => dexObj[k]?.shiny || dexObj[k]?.s).length;
+    const dexPct = Math.min(100, Math.round(dexGot / Math.max(1, dexTotal) * 100));
+    let megaReady = 0, ugClaim = 0, ugLeft = 0, tradeRem = 0, candyLeft = 0, blocLeft = 0, shinyNext = null;
+    let megaHotLabel = "";
+    try {
+      if (T && S) {
+        const mega = analyzeMegaStones(T);
+        megaReady = mega.readyNow.length;
+        if (mega.readyNow[0]) megaHotLabel = `${mega.readyNow[0].monName}\xB7${mega.readyNow[0].condLabel}`;
+        const occ = getUndergroundOccupancy(T);
+        ugClaim = occ.claimableSlots.length;
+        ugLeft = typeof T.Underground?.left === "function" ? Math.max(0, Number(T.Underground.left()) || 0) : 0;
+        const tr = analyzeShinyTrade(T);
+        tradeRem = (tr.rem || [0, 0, 0]).reduce((a, b) => a + (Number(b) || 0), 0);
+        candyLeft = Math.max(0, (Number(T.CandyRun?.perDay?.()) || 1) - (Number(T.CandyRun?.runsToday?.()) || 0));
+        blocLeft = Math.max(0, (Number(T.BlocBoss?.perDay?.()) || 2) - (Number(T.BlocBoss?.runsToday?.()) || 0));
+        const sp = predictWildShiny(T);
+        shinyNext = sp ? sp.starfActive ? sp.nextOn : sp.nextOff : null;
+      }
+    } catch {
+    }
+    const todoMonitor = (candyLeft > 0 ? 1 : 0) + (blocLeft > 0 ? 1 : 0) + (ugLeft > 0 ? 1 : 0) + (megaReady > 0 ? 1 : 0) + (tradeRem > 0 ? 1 : 0);
+    const cards = [
+      { key: "monitor", no: "NO.01 // MONITOR", title: "\u76D1\u63A7", sub: "\u603B\u89C8 \xB7 \u7EC3\u7EA7 \xB7 \u95EA\u5149 \xB7 \u57F9\u80B2", badgeTop: "TODO", badgeVal: `${todoMonitor} \u9879`, tone: "crimson", icon: ICONS.monitor },
+      { key: "explore", no: "NO.02 // EXPLORE", title: "\u63A2\u7D22", sub: "\u5730\u4E0B 4 \u69FD \xB7 Mega \u77F3 42", badgeTop: "READY", badgeVal: `${ugClaim}\u9886 ${megaReady}\u8FBE`, tone: "amber", icon: ICONS.explore },
+      { key: "combat", no: "NO.03 // BATTLE", title: "\u4F5C\u6218", sub: "60\u5173\u56E2\u6218 \xB7 \u8054\u76DF \xB7 \u5854\u7CD6\u5757", badgeTop: "PLAY", badgeVal: `\u7CD6${candyLeft} \u5757${blocLeft}`, tone: "cyan", icon: ICONS.combat },
+      { key: "growth", no: "NO.04 // GROWTH", title: "\u517B\u6210", sub: "\u6676\u77F3 \xB7 \u8D85\u56E2 \xB7 \u4EA4\u6613 \xB7 \u7981\u62DB", badgeTop: "TRADE", badgeVal: `${tradeRem} \u53EF\u6362`, tone: "emerald", icon: ICONS.growth }
+    ];
+    const quickPills = [];
+    if (megaHotLabel) quickPills.push(`<button class="pd-home-qpill is-hot" type="button" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="mega">${escHtml(megaHotLabel)}</button>`);
+    if (ugClaim > 0) quickPills.push(`<button class="pd-home-qpill is-warn" type="button" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="underground">\u5730\u4E0B ${ugClaim} \u69FD\u53EF\u9886</button>`);
+    else if (ugLeft > 0) quickPills.push(`<button class="pd-home-qpill" type="button" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="underground">\u5730\u4E0B\u4F59 ${ugLeft} \u8D9F</button>`);
+    if (candyLeft > 0 || blocLeft > 0) quickPills.push(`<button class="pd-home-qpill" type="button" data-pd-act="go-tab" data-pd-group="combat" data-pd-tab="hub">\u7CD6\u679C${candyLeft}/\u65B9\u5757${blocLeft}</button>`);
+    if (shinyNext != null) quickPills.push(`<button class="pd-home-qpill is-good" type="button" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="shiny">\u9047\u95EA\u5012\u6570 #${shinyNext}</button>`);
+    const titleChars = [
+      { ch: "\u8DD1", cls: "" },
+      { ch: "\u7237", cls: "" },
+      { ch: "\u7684", cls: "" },
+      { ch: "\u6C34", cls: "is-cyan" },
+      { ch: "\u7BAD", cls: "is-red" },
+      { ch: "\u9F9F", cls: "is-amber" }
+    ];
+    return `<div class="pd-home">
+    <div class="pd-home-slash" aria-hidden="true"></div>
+    <div class="pd-home-bg-ball" aria-hidden="true"></div>
+    <div class="pd-home-trainer">
+      <div class="pd-home-tr-top">
+        <div>
+          <div class="pd-home-tr-name">${escHtml(S?.trainer?.name || "\u7CBE\u82F1\u8BAD\u7EC3\u5BB6")}</div>
+          <div class="pd-home-tr-sub pd-num">\u56FE\u9274 ${dexGot}/${dexTotal} \xB7 \u5F02\u8272 ${shinyGot}</div>
+        </div>
+        <div class="pd-home-ring pd-num">${dexPct}%</div>
+      </div>
+      <div class="pd-home-rotom-tag">ROTOM \u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION} \u25B6</div>
+    </div>
+
+    <div class="pd-home-stage">
+      <div class="pd-home-cards">
+        ${cards.map((c) => `<button class="pd-home-card pd-hc-${c.tone}" type="button" data-pd-act="nav-group" data-pd-group="${c.key}">
+          <span class="pd-hc-no">${c.no}</span>
+          <div class="pd-hc-body">
+            <span class="pd-hc-ic">${c.icon}</span>
+            <div class="pd-hc-copy">
+              <b>${c.title}</b>
+              <span>${c.sub}</span>
+            </div>
+            <div class="pd-hc-stat">
+              <small>${c.badgeTop}</small>
+              <b class="pd-num">${escHtml(c.badgeVal)}</b>
+            </div>
+          </div>
+        </button>`).join("")}
+      </div>
+      <div class="pd-home-hero" aria-hidden="true">
+        ${monSpriteImg(T, 9, false, "pd-home-blastoise", "\u6C34\u7BAD\u9F9F")}
+      </div>
+    </div>
+
+    <div class="pd-home-brand-row">
+      <div class="pd-home-tiles">${titleChars.map((t) => `<span class="pd-home-tile ${t.cls}">${t.ch}</span>`).join("")}</div>
+      <span class="pd-home-hint">\u70B9\u5DE6\u4FA7\u4EFB\u610F\u5206\u533A\u8FDB\u5165 \u25B6</span>
+    </div>
+
+    <div class="pd-home-quick">
+      <div class="pd-home-qhead">
+        <span>\u26A1 \u6B64\u523B\u6700\u503C\u5F97\u7ACB\u523B\u505A</span>
+        ${shinyNext != null ? `<span class="pd-badge pd-badge-warn pd-num">\u518D\u9047 ${shinyNext} \u5FC5\u95EA</span>` : ""}
+      </div>
+      <div class="pd-row-wrap">${quickPills.length ? quickPills.join("") : '<span class="pd-muted">\u4ECA\u65E5\u6838\u5FC3\u76EE\u6807\u5747\u5DF2\u5C31\u7EEA\uFF0C\u70B9\u51FB\u4EFB\u610F\u5206\u533A\u67E5\u770B\u8BE6\u60C5</span>'}</div>
+    </div>
+
+    <div class="pd-home-foot">
+      <button class="pd-home-fbtn" type="button" data-pd-act="toggle-menu">${ICONS.menuGrid}<span>16 \u5927\u529F\u80FD\u5168\u5F69\u83DC\u5355</span></button>
+      <button class="pd-home-fbtn" type="button" data-pd-act="nav-group" data-pd-group="settings">${ICONS.settings}<span>\u7CFB\u7EDF\u8BBE\u7F6E / \u4E91\u540C\u6B65</span></button>
+    </div>
+  </div>`;
+  }
+  function renderFeatureDrawer() {
+    if (!uiState.menuOpen) return "";
+    const allItems = [];
+    for (const g of NAV_GROUPS) {
+      for (const t of g.tabs) {
+        if (t.key === "hub") continue;
+        allItems.push({
+          group: g.key,
+          tab: t.key,
+          label: t.label === "\u56E2\u6218" ? "\u56E2\u6218\u6A21\u62DF" : t.label === "\u5854\u5C42" ? "\u5854\u5C42\u9884\u6D4B" : t.label === "\u7CD6\u679C" ? "\u7CD6\u679C\u5DE5\u5382" : t.label === "\u65B9\u5757" ? "\u65B9\u5757\u9996\u9886" : t.label === "\u6676\u77F3" ? "\u6676\u77F3\u57F9\u517B" : t.label === "\u4EA4\u6613" ? "\u5F02\u8272\u4EA4\u6613" : t.label === "\u51FA\u552E" ? "\u4E00\u952E\u51FA\u552E" : t.label === "\u7981\u62DB" ? "\u7981\u62DB\u603B\u7BA1" : t.label,
+          orb: t.orb || "crimson",
+          icon: FEATURE_ICONS[t.key] || g.icon,
+          active: !uiState.onHome && settings.group === g.key && settings.tab === t.key
+        });
+      }
+    }
+    allItems.push({
+      group: "settings",
+      tab: "settings",
+      label: "\u7CFB\u7EDF\u8BBE\u7F6E",
+      orb: "slate",
+      icon: FEATURE_ICONS.settings,
+      active: !uiState.onHome && settings.group === "settings"
+    });
+    const tiles = allItems.map((it) => {
+      const actAttrs = it.group === "settings" ? 'data-pd-act="nav-group" data-pd-group="settings"' : `data-pd-act="go-tab" data-pd-group="${it.group}" data-pd-tab="${it.tab}"`;
+      return `<button class="pd-app-tile ${it.active ? "is-active" : ""}" ${actAttrs} type="button">
+      <span class="pd-app-orb pd-orb-${it.orb}">${it.icon}</span>
+      <span class="pd-app-lbl">${escHtml(it.label)}</span>
+    </button>`;
+    }).join("");
+    return `<div class="pd-drawer-mask" data-pd-act="close-menu">
+    <div class="pd-drawer" role="dialog" aria-label="\u5168\u90E8\u529F\u80FD\u83DC\u5355">
+      <div class="pd-drawer-handle"></div>
+      <div class="pd-drawer-head">
+        <span class="pd-drawer-title">\u529F\u80FD\u83DC\u5355</span>
+        <span class="pd-drawer-tag">ALL 16 APPS</span>
+        <div class="pd-head-spacer"></div>
+        <button class="pd-btn pd-btn-sm pd-drawer-home" data-pd-act="go-home" type="button">\u56DE\u6C34\u7BAD\u9F9F\u4E3B\u5C4F \u2302</button>
+        <button class="pd-icon-btn" data-pd-act="close-menu" title="\u5173\u95ED\u83DC\u5355" type="button">${ICONS.close}</button>
+      </div>
+      <div class="pd-drawer-grid">${tiles}</div>
+    </div>
+  </div>`;
+  }
   function renderShell(preserveScroll = true) {
     if (!_root) return;
     applyThemeAttr();
     const prevBody = _root.querySelector(".pd-body");
     const prevScrollTop = preserveScroll && prevBody ? prevBody.scrollTop : 0;
+    const T = getApi();
+    const chIdx = Number(T?.Game?.S?.adv?.chapter);
+    const chCtx = Number.isFinite(chIdx) && T?.STORY?.CHAPTERS?.[chIdx] ? chapterName(T, chIdx) : "";
+    const onHome = !!uiState.onHome;
     const grp = getActiveGroup();
-    const railBtns = NAV_GROUPS.map((g) => `<button class="pd-rail-btn ${settings.group === g.key ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="${g.key}" type="button">${g.icon}<span>${g.label}</span></button>`).join("");
-    const dockBtns = NAV_GROUPS.map((g) => `<button class="pd-dock-btn ${settings.group === g.key ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="${g.key}" type="button">${g.icon}<span>${g.label}</span></button>`).join("");
-    const tabsHtml = grp.tabs.length ? `<div class="pd-tabs">${grp.tabs.map((t) => `<button class="pd-tab ${settings.tab === t.key ? "is-active" : ""}" data-pd-act="nav-tab" data-pd-tab="${t.key}" type="button">${t.label}</button>`).join("")}</div>` : "";
+    const activeTab = getActiveTabMeta(grp);
+    const railBtns = NAV_GROUPS.map((g) => `<button class="pd-rail-btn ${!onHome && settings.group === g.key ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="${g.key}" type="button">${g.icon}<span>${g.label}</span></button>`).join("");
+    const dockBtns = NAV_GROUPS.map((g) => `<button class="pd-dock-btn ${!onHome && !uiState.menuOpen && settings.group === g.key ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="${g.key}" type="button">${g.icon}<span>${g.label}</span></button>`).join("");
+    const menuBtn = `<button class="pd-dock-btn pd-dock-menu ${uiState.menuOpen ? "is-active" : ""}" data-pd-act="toggle-menu" type="button">${ICONS.menuGrid}<span>\u5168\u90E8\u529F\u80FD</span></button>`;
+    const tabsHtml = !onHome && grp.tabs.length ? `<div class="pd-tabs">${grp.tabs.map((t) => `<button class="pd-tab ${settings.tab === t.key ? "is-active" : ""}" data-pd-act="nav-tab" data-pd-tab="${t.key}" type="button">${t.label}</button>`).join("")}</div>` : "";
+    const bannerIcon = FEATURE_ICONS[activeTab.key] || ICONS.monitor;
+    const bannerHtml = !onHome ? `<div class="pd-banner pd-banner-${activeTab.orb || "crimson"}">
+    <div class="pd-banner-left">
+      <span class="pd-banner-title">${escHtml(activeTab.label === "\u4E2D\u67A2" ? "\u4F5C\u6218\u4E2D\u67A2" : activeTab.label === "\u56E2\u6218" ? "\u56E2\u6218\u6A21\u62DF" : activeTab.label === "\u5854\u5C42" ? "\u5854\u5C42\u9884\u6D4B" : activeTab.label === "\u7CD6\u679C" ? "\u7CD6\u679C\u5DE5\u5382" : activeTab.label === "\u65B9\u5757" ? "\u65B9\u5757\u9996\u9886" : activeTab.label === "\u6676\u77F3" ? "\u6676\u77F3\u57F9\u517B" : activeTab.label === "\u4EA4\u6613" ? "\u5F02\u8272\u4EA4\u6613" : activeTab.label === "\u51FA\u552E" ? "\u4E00\u952E\u51FA\u552E" : activeTab.label === "\u7981\u62DB" ? "\u7981\u62DB\u603B\u7BA1" : activeTab.label)}</span>
+      <span class="pd-banner-tag">${escHtml(activeTab.tag || "ROTOM")}</span>
+    </div>
+    <div class="pd-banner-stripes" aria-hidden="true"></div>
+    <span class="pd-banner-emblem pd-orb-${activeTab.orb || "crimson"}" aria-hidden="true">${bannerIcon}</span>
+  </div>` : "";
     _root.innerHTML = `
-    <nav class="pd-rail" aria-label="\u4E3B\u5BFC\u822A">
-      ${railBtns}
-      <div class="pd-rail-spacer"></div>
-      <button class="pd-rail-btn ${settings.group === "settings" ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="settings" type="button">${ICONS.settings}<span>\u8BBE\u7F6E</span></button>
-    </nav>
-    <div class="pd-main">
+    <div class="pd-main ${onHome ? "is-home" : ""}">
       <header class="pd-head" data-pd-drag="panel" title="\u62D6\u52A8\u79FB\u52A8\u7A97\u53E3 \xB7 \u53CC\u51FB\u590D\u4F4D">
-        <span class="pd-head-title">\u8DD1\u7237\u7684Diao</span>
+        <span class="pd-head-dot" aria-hidden="true"></span>
+        <span class="pd-head-title">\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F</span>
         <span class="pd-head-ver">V${PLUGIN_VERSION}</span>
+        ${chCtx ? `<span class="pd-head-ctx">${escHtml(chCtx)}</span>` : ""}
         <div class="pd-head-spacer"></div>
+        ${!onHome ? `<button class="pd-icon-btn" data-pd-act="go-home" title="\u8FD4\u56DE\u5927\u6C34\u7BAD\u9F9F\u4E3B\u5C4F" type="button">${ICONS.home}</button>` : ""}
         <button class="pd-icon-btn" data-pd-act="refresh" title="\u5237\u65B0\u5F53\u524D\u6570\u636E" type="button">${ICONS.refresh}</button>
-        <button class="pd-icon-btn pd-head-gear" data-pd-act="nav-group" data-pd-group="settings" title="\u8BBE\u7F6E" type="button">${ICONS.settings}</button>
         <button class="pd-icon-btn" data-pd-act="close" title="\u6536\u8D77\u9762\u677F" type="button">${ICONS.close}</button>
       </header>
+      ${bannerHtml}
       ${tabsHtml}
-      <main class="pd-body">${renderActiveContent()}</main>
-      <nav class="pd-dock" aria-label="\u5E95\u90E8\u5BFC\u822A">${dockBtns}</nav>
-    </div>`;
+      <main class="pd-body ${onHome ? "is-home-body" : ""}">${onHome ? renderHomeCover(T) : renderActiveContent()}</main>
+      ${renderFeatureDrawer()}
+      ${!onHome ? `<nav class="pd-dock" aria-label="\u5E95\u90E8\u5BFC\u822A">${dockBtns}${menuBtn}</nav>` : ""}
+    </div>
+    <nav class="pd-rail" aria-label="\u4E3B\u5BFC\u822A" aria-hidden="true">
+      ${railBtns}
+      <div class="pd-rail-spacer"></div>
+      <button class="pd-rail-btn ${!onHome && settings.group === "settings" ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="settings" type="button">${ICONS.settings}<span>\u8BBE\u7F6E</span></button>
+    </nav>`;
     const nextBody = _root.querySelector(".pd-body");
-    if (nextBody && prevScrollTop > 0) nextBody.scrollTop = prevScrollTop;
+    if (nextBody && prevScrollTop > 0 && !onHome) nextBody.scrollTop = prevScrollTop;
     if (_modalHost) {
       _modalHost.innerHTML = uiState.sellModalPlan ? renderSellConfirmModal(uiState.sellModalPlan) : "";
     }
     updateFabAlert();
   }
-  function setOpen(flag) {
+  var _fabIdleTimer = null;
+  function scheduleFabPeek() {
+    if (_fabIdleTimer) clearTimeout(_fabIdleTimer);
+    if (!_fab) return;
+    _fab.classList.remove("is-peek");
+    if (!settings.open) {
+      _fabIdleTimer = setTimeout(() => {
+        if (_fab && !settings.open) _fab.classList.add("is-peek");
+      }, 3200);
+    }
+  }
+  function syncMobileTopOffset() {
+    if (!_root || typeof window === "undefined") return;
+    if (window.innerWidth > 680) {
+      _root.style.removeProperty("--pd-mobile-top");
+      return;
+    }
+    let topPx = 0;
+    try {
+      const tb = document.querySelector("#topbar, .topbar, header.topbar");
+      if (tb) {
+        const r = tb.getBoundingClientRect();
+        if (r && r.height > 16 && r.bottom >= 28 && r.bottom <= 130) {
+          topPx = Math.round(r.bottom);
+        }
+      }
+    } catch {
+    }
+    if (topPx >= 28) {
+      _root.style.setProperty("--pd-mobile-top", `${Math.max(40, Math.min(110, topPx))}px`);
+    } else {
+      _root.style.removeProperty("--pd-mobile-top");
+    }
+  }
+  function setOpen(flag, opts = {}) {
+    if (!flag) {
+      const curBody = _root?.querySelector(".pd-body");
+      if (curBody) uiState.lastScrollTop = curBody.scrollTop;
+      uiState.menuOpen = false;
+    } else {
+      if (opts.skipHome) {
+        uiState.onHome = false;
+        updateSettings({ onHome: false });
+      } else if (settings.showHomeCover === false) {
+        uiState.onHome = false;
+      } else {
+        uiState.onHome = settings.onHome === true;
+      }
+    }
     updateSettings({ open: !!flag });
-    if (_root) _root.classList.toggle("is-open", !!flag);
-    if (_fab) _fab.classList.toggle("is-panel-open", !!flag);
+    if (_root) {
+      if (flag && window.innerWidth <= 680) {
+        _root.style.top = "";
+        _root.style.height = "";
+        syncMobileTopOffset();
+      }
+      _root.classList.toggle("is-open", !!flag);
+    }
+    if (_fab) {
+      _fab.classList.toggle("is-panel-open", !!flag);
+      _fab.classList.remove("is-peek");
+    }
     if (flag) {
+      const staleCss = document.getElementById("pd3-style");
+      if (staleCss && staleCss.dataset.ver !== PLUGIN_VERSION) staleCss.remove();
       refreshIsolatedSaveIfNeeded();
       renderShell(false);
+      if (!uiState.onHome && uiState.lastScrollTop > 0) {
+        const nextBody = _root?.querySelector(".pd-body");
+        if (nextBody) nextBody.scrollTop = uiState.lastScrollTop;
+      }
       startLiveRefresh();
     } else {
       stopLiveRefresh();
+      scheduleFabPeek();
     }
   }
   function startLiveRefresh() {
     stopLiveRefresh();
     _liveTimer = setInterval(() => {
       if (!settings.open) return;
+      const T = getApi();
+      const body = _root?.querySelector(".pd-body");
+      if (T?.Game?.S && body && body.textContent.includes("\u6B63\u5728\u8FDE\u63A5\u6E38\u620F\u6570\u636E")) {
+        renderShell(false);
+        return;
+      }
+      if (uiState.onHome) return;
       const isMonitorLive = settings.group === "monitor" && (settings.tab === "daily" || settings.tab === "train");
       const isUgLive = settings.group === "explore" && settings.tab === "underground" && !uiState.ugRunning;
-      if (isMonitorLive || isUgLive) {
+      const isMegaLive = settings.group === "explore" && settings.tab === "mega";
+      if (isMonitorLive || isUgLive || isMegaLive) {
         refreshIsolatedSaveIfNeeded();
-        const body = _root?.querySelector(".pd-body");
         if (body) {
           const st = body.scrollTop;
           const openDetails = Array.from(body.querySelectorAll("details")).map((d) => d.open);
@@ -14834,7 +17313,7 @@
         }
         updateFabAlert();
       }
-    }, 4e3);
+    }, 3e3);
   }
   function stopLiveRefresh() {
     if (_liveTimer) {
@@ -14848,30 +17327,79 @@
     if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
     const T = getApi();
     if (act === "close") {
+      uiState.menuOpen = false;
       setOpen(false);
       return;
     }
     if (act === "refresh") {
       refreshIsolatedSaveIfNeeded(true);
+      if (T) hydrateDailyCloudMeta(T, { force: true }).catch(() => {
+      });
       renderShell(true);
+      return;
+    }
+    if (act === "toggle-menu") {
+      uiState.menuOpen = !uiState.menuOpen;
+      renderShell(true);
+      return;
+    }
+    if (act === "close-menu") {
+      uiState.menuOpen = false;
+      renderShell(true);
+      return;
+    }
+    if (act === "go-home") {
+      uiState.onHome = true;
+      uiState.menuOpen = false;
+      uiState.lastScrollTop = 0;
+      updateSettings({ onHome: true });
+      renderShell(false);
       return;
     }
     if (act === "nav-group") {
       const gKey = el.dataset.pdGroup;
       const gObj = NAV_GROUPS.find((x) => x.key === gKey);
-      const nextTab = gObj ? gObj.tabs[0].key : "settings";
-      updateSettings({ group: gKey, tab: nextTab });
+      const nextTab = gKey === "combat" ? "raid" : gObj ? gObj.tabs[0].key : "settings";
+      uiState.onHome = false;
+      uiState.menuOpen = false;
+      uiState.lastScrollTop = 0;
+      updateSettings({ group: gKey, tab: nextTab, onHome: false });
+      if (T && (gKey === "combat" || gKey === "growth" || gKey === "monitor")) hydrateDailyCloudMeta(T).catch(() => {
+      });
       renderShell(false);
       return;
     }
     if (act === "nav-tab") {
-      updateSettings({ tab: el.dataset.pdTab });
+      uiState.onHome = false;
+      uiState.menuOpen = false;
+      uiState.lastScrollTop = 0;
+      const nextTab = el.dataset.pdTab;
+      updateSettings({ tab: nextTab, onHome: false });
+      if (T && (nextTab === "candy" || nextTab === "bloc" || nextTab === "mega_prep" || nextTab === "hub" || nextTab === "daily")) {
+        hydrateDailyCloudMeta(T).catch(() => {
+        });
+      }
       renderShell(false);
       return;
     }
     if (act === "go-tab") {
-      updateSettings({ group: el.dataset.pdGroup, tab: el.dataset.pdTab });
+      uiState.onHome = false;
+      uiState.menuOpen = false;
+      uiState.lastScrollTop = 0;
+      const patch = { group: el.dataset.pdGroup, tab: el.dataset.pdTab, onHome: false };
+      if (el.dataset.pdRaidMode) patch.raidMode = el.dataset.pdRaidMode === "league" ? "league" : "elite";
+      updateSettings(patch);
+      if (T && (patch.tab === "candy" || patch.tab === "bloc" || patch.tab === "mega_prep" || patch.tab === "hub" || patch.tab === "daily")) {
+        hydrateDailyCloudMeta(T).catch(() => {
+        });
+      }
       renderShell(false);
+      return;
+    }
+    if (act === "set-home-cover") {
+      const checked = !!el.checked;
+      updateSettings({ showHomeCover: checked, ...checked ? {} : { onHome: false } });
+      renderShell(true);
       return;
     }
     if (act === "set-theme") {
@@ -14948,7 +17476,10 @@
             patchProgressUi("ug", msg, pct);
           }
         }));
-        if (uiState.ugPlan && !uiState.ugPlan.error) writeCache("ug_plan", uiState.ugPlan);
+        if (uiState.ugPlan && !uiState.ugPlan.error) {
+          writeCache("ug_plan", uiState.ugPlan);
+          emitEvent("ug-plan-updated", uiState.ugPlan);
+        }
       } catch (e) {
         if (e?.name !== "AbortError") uiState.ugPlan = { error: e?.message || "\u5730\u4E0B\u8BA1\u7B97\u5931\u8D25" };
       } finally {
@@ -15030,7 +17561,7 @@
         pillsHost.querySelectorAll('[data-pd-act="raid-filter"]').forEach((btn) => {
           btn.classList.toggle("is-active", btn.dataset.pdVal === val);
         });
-        listHost.innerHTML = renderEliteRowsHtml(uiState.raidScan.rows, val, uiState, getMineStatusMap(T));
+        listHost.innerHTML = renderEliteRowsHtml(uiState.raidScan.rows, val, uiState, getMineStatusMap(T), T);
       } else {
         renderShell(true);
       }
@@ -15523,14 +18054,15 @@
       _fab.style.bottom = "auto";
     }
     if (_root) {
+      syncMobileTopOffset();
       if (window.innerWidth <= 820) {
         _root.style.left = "";
         _root.style.top = "";
         _root.style.right = "";
-        if (window.innerWidth > 680) _root.style.height = "";
+        _root.style.height = "";
       } else if (settings.panelX != null && settings.panelY != null) {
         _root.style.height = "";
-        const nx = Math.max(8, Math.min(window.innerWidth - 520, settings.panelX));
+        const nx = Math.max(8, Math.min(window.innerWidth - 440, settings.panelX));
         const ny = Math.max(8, Math.min(window.innerHeight - 120, settings.panelY));
         _root.style.left = `${nx}px`;
         _root.style.top = `${ny}px`;
@@ -15542,12 +18074,18 @@
   }
   function mountShell(iconDataUri) {
     if (_root) return;
+    document.querySelectorAll("#pd-fab, #pd-app, #pd-modal-host").forEach((el) => el.remove());
+    const oldCss = document.getElementById("pd3-style");
+    if (oldCss && oldCss.dataset.ver !== PLUGIN_VERSION) oldCss.remove();
     installScrollGuard();
     _fab = document.createElement("button");
     _fab.id = "pd-fab";
     _fab.type = "button";
-    _fab.title = `\u8DD1\u7237\u7684Diao V${PLUGIN_VERSION}\uFF08\u53EF\u81EA\u7531\u62D6\u52A8\uFF09`;
-    _fab.innerHTML = `${iconDataUri ? `<img src="${iconDataUri}" alt="\u8DD1\u7237">` : "<span>\u8DD1</span>"}<i class="pd-fab-dot"></i>`;
+    _fab.title = `\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION}\uFF08\u6D1B\u6258\u59C6\u6F2B\u753B\u5F15\u64CE \xB7 \u53EF\u81EA\u7531\u62D6\u52A8\uFF09`;
+    _fab.innerHTML = `${ROTOM_FAB_SVG}<i class="pd-fab-dot"></i>`;
+    void iconDataUri;
+    _fab.addEventListener("pointerenter", () => _fab.classList.remove("is-peek"));
+    _fab.addEventListener("pointerleave", scheduleFabPeek);
     _fab.addEventListener("click", () => {
       if (_fabDragged) return;
       setOpen(!settings.open);
@@ -15556,7 +18094,7 @@
     document.body.appendChild(_fab);
     _root = document.createElement("section");
     _root.id = "pd-app";
-    _root.setAttribute("aria-label", "\u8DD1\u7237\u7684Diao \u9762\u677F");
+    _root.setAttribute("aria-label", "\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F \u6D1B\u6258\u59C6\u6F2B\u753B\u5F15\u64CE\u9762\u677F");
     document.body.appendChild(_root);
     clampFloatingPositions();
     _modalHost = document.createElement("div");
@@ -15566,6 +18104,7 @@
     const onEventTrigger = (ev) => {
       const el = ev.target.closest("[data-pd-act]");
       if (!el) return;
+      if (el.classList.contains("pd-drawer-mask") && ev.target !== el) return;
       if (ev.type === "change" && !["INPUT", "SELECT", "TEXTAREA"].includes(el.tagName)) return;
       if (ev.type === "click" && ["INPUT", "SELECT", "TEXTAREA"].includes(el.tagName) && el.type !== "checkbox") return;
       if (el.dataset.pdAct === "input-gist-token") {
@@ -15580,6 +18119,16 @@
     };
     _root.addEventListener("click", onEventTrigger);
     _root.addEventListener("change", onEventTrigger);
+    const onImgErr = (ev) => {
+      const img = ev && ev.target;
+      if (!img || img.tagName !== "IMG") return;
+      img.style.display = "none";
+      if (img.classList.contains("pd-fab-sp") && img.nextElementSibling) {
+        img.nextElementSibling.style.display = "block";
+      }
+    };
+    _root.addEventListener("error", onImgErr, true);
+    _fab.addEventListener("error", onImgErr, true);
     _root.addEventListener("input", (ev) => {
       const el = ev.target.closest("[data-pd-act]");
       if (!el) return;
@@ -15609,7 +18158,8 @@
       const head = e.target.closest('[data-pd-drag="panel"]');
       const t = e.touches && e.touches[0];
       if (!head || !t || e.target.closest("button")) return;
-      _sheetDrag = { sy: t.clientY, oh: _root.getBoundingClientRect().height, dy: 0 };
+      const rect = _root.getBoundingClientRect();
+      _sheetDrag = { sy: t.clientY, ot: rect.top, dy: 0 };
     }, { passive: true });
     _root.addEventListener("touchmove", (e) => {
       if (!_sheetDrag) return;
@@ -15618,16 +18168,18 @@
       const dy = t.clientY - _sheetDrag.sy;
       _sheetDrag.dy = dy;
       if (Math.abs(dy) > 4 && e.cancelable) e.preventDefault();
-      const minH = Math.round(window.innerHeight * 0.42);
-      const maxH = Math.round(window.innerHeight * 0.92);
-      const nh = Math.max(minH, Math.min(maxH, Math.round(_sheetDrag.oh - dy)));
-      _root.style.height = `${nh}px`;
+      const minTop = 36;
+      const maxTop = Math.round(window.innerHeight * 0.58);
+      const nt = Math.max(minTop, Math.min(maxTop, Math.round(_sheetDrag.ot + dy)));
+      _root.style.top = `${nt}px`;
+      _root.style.height = "";
     }, { passive: false });
     const finishSheetDrag = () => {
       if (!_sheetDrag) return;
       const dy = _sheetDrag.dy;
       _sheetDrag = null;
       if (dy > 140) {
+        _root.style.top = "";
         _root.style.height = "";
         setOpen(false);
       }
@@ -15657,9 +18209,43 @@
       window.addEventListener("pointerup", onUp);
     });
     window.addEventListener("resize", clampFloatingPositions);
+    try {
+      window.visualViewport?.addEventListener?.("resize", syncMobileTopOffset);
+    } catch {
+    }
     onEvent("api-ready", () => {
+      const T = getApi();
+      if (T) {
+        hydrateDailyCloudMeta(T).catch(() => {
+        });
+        const spImg = _fab?.querySelector(".pd-fab-sp");
+        if (spImg && typeof T.UI?.monSrc === "function") {
+          const src = T.UI.monSrc(9, false);
+          if (src) spImg.src = src;
+        }
+      }
       if (settings.open) renderShell(false);
       else updateFabAlert();
+    });
+    onEvent("save-ready", () => {
+      const T = getApi();
+      if (T) hydrateDailyCloudMeta(T).catch(() => {
+      });
+      if (settings.open) renderShell(false);
+      else updateFabAlert();
+    });
+    onEvent("daily-meta-ready", () => {
+      if (settings.open) renderShell(true);
+    });
+    onEvent("open-tab", (d) => {
+      if (!d) return;
+      uiState.onHome = false;
+      uiState.menuOpen = false;
+      uiState.lastScrollTop = 0;
+      const patch = { group: d.group || "monitor", tab: d.tab || "daily", onHome: false };
+      if (d.raidMode) patch.raidMode = d.raidMode;
+      updateSettings(patch);
+      setOpen(true, { skipHome: true });
     });
     try {
       window.matchMedia?.("(prefers-color-scheme: dark)")?.addEventListener?.("change", applyThemeAttr);
@@ -15667,7 +18253,10 @@
     }
     applyThemeAttr();
     if (settings.open) setOpen(true);
-    else updateFabAlert();
+    else {
+      updateFabAlert();
+      scheduleFabPeek();
+    }
     try {
       if (getNetCapability().canBypassCsp) {
         setTimeout(() => {
@@ -15690,18 +18279,49 @@
   }
 
   // src/main.js
-  installEarlyCapture();
+  var MY_BUILD_TAG = `${PLUGIN_VERSION}.release`;
+  function claimCrossSandboxOwner() {
+    try {
+      const de = typeof document !== "undefined" && document.documentElement;
+      if (!de) return true;
+      const prevVer = de.dataset.pdOwnerVer || "";
+      const prevTag = de.dataset.pdOwnerTag || "";
+      if (prevVer) {
+        const cmp = compareVersion(PLUGIN_VERSION, prevVer);
+        if (cmp < 0 || cmp === 0 && prevTag === MY_BUILD_TAG) return false;
+      }
+      de.dataset.pdOwnerVer = PLUGIN_VERSION;
+      de.dataset.pdOwnerTag = MY_BUILD_TAG;
+    } catch {
+    }
+    return true;
+  }
+  var _isPrimaryOwner = claimCrossSandboxOwner();
+  if (_isPrimaryOwner) installEarlyCapture();
   function injectStyles() {
-    if (document.getElementById("pd3-style")) return;
-    const st = document.createElement("style");
-    st.id = "pd3-style";
-    st.textContent = true ? '#pd-app,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-bg: #f1f5f9;--pd-surface: #ffffff;--pd-surface-2: #f8fafc;--pd-surface-3: #e2e8f0;--pd-border: #cbd5e1;--pd-border-soft: #e2e8f0;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #2563eb;--pd-accent-hover: #1d4ed8;--pd-accent-soft: #eff6ff;--pd-on-accent: #ffffff;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #92400e;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-shadow: 0 12px 36px rgba(15, 23, 42, .22);--pd-radius: 12px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-bg: #0b1120;--pd-surface: #131c31;--pd-surface-2: #1b2742;--pd-surface-3: #243356;--pd-border: rgba(148, 163, 184, .26);--pd-border-soft: rgba(148, 163, 184, .14);--pd-text: #f1f5f9;--pd-text-sub: #cbd5e1;--pd-text-muted: #94a3b8;--pd-accent: #38bdf8;--pd-accent-hover: #0ea5e9;--pd-accent-soft: rgba(56, 189, 248, .14);--pd-on-accent: #082f49;--pd-good: #4ade80;--pd-good-bg: rgba(74, 222, 128, .14);--pd-good-bd: rgba(74, 222, 128, .38);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(251, 191, 36, .14);--pd-warn-bd: rgba(251, 191, 36, .42);--pd-danger: #f87171;--pd-danger-bg: rgba(248, 113, 113, .16);--pd-danger-bd: rgba(248, 113, 113, .44);--pd-on-danger: #450a0a;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .16);--pd-tier-4-bd: rgba(167, 139, 250, .42);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .16);--pd-tier-3-bd: rgba(251, 191, 36, .42);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .16);--pd-tier-2-bd: rgba(96, 165, 250, .42);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .14);--pd-tier-1-bd: rgba(74, 222, 128, .38);--pd-tier-0: #94a3b8;--pd-tier-0-bg: rgba(148, 163, 184, .14);--pd-tier-0-bd: rgba(148, 163, 184, .3);--pd-shadow: 0 16px 44px rgba(0, 0, 0, .55)}:where(#pd-app,#pd-app *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:46px;height:46px;border-radius:50%;border:2px solid var(--pd-accent);background:var(--pd-surface);color:var(--pd-text);box-shadow:0 6px 20px #0f172a52;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;user-select:none;touch-action:none;transition:transform .15s ease}#pd-fab:active{transform:scale(.93)}#pd-fab img{width:34px;height:34px;border-radius:50%;object-fit:cover;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:-2px;right:-2px;width:12px;height:12px;border-radius:50%;background:#ef4444;border:2px solid var(--pd-surface);display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-app{position:fixed;top:48px;right:18px;width:504px;max-width:calc(100vw - 24px);height:min(82vh,740px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:1px solid var(--pd-border);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:row}.pd-rail{width:60px;flex:0 0 60px;background:var(--pd-surface);border-right:1px solid var(--pd-border-soft);display:flex;flex-direction:column;align-items:center;padding:8px 4px;gap:6px}.pd-rail-btn{width:50px;min-height:48px;border:none;border-radius:10px;background:transparent;color:var(--pd-text-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:600;cursor:pointer;padding:4px 2px}.pd-rail-btn:hover{background:var(--pd-surface-2);color:var(--pd-text)}.pd-rail-btn.is-active{background:var(--pd-accent-soft);color:var(--pd-accent)}.pd-rail-btn svg{width:18px;height:18px;flex-shrink:0}.pd-rail-spacer{flex:1}.pd-main{flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:40px;flex:0 0 40px;display:flex;align-items:center;gap:8px;padding:0 12px;background:var(--pd-surface);border-bottom:1px solid var(--pd-border-soft);cursor:move;user-select:none}.pd-head-title{font-size:13.5px;font-weight:700;color:var(--pd-text);white-space:nowrap}.pd-head-ver{font-size:11px;font-weight:600;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-head-spacer{flex:1}.pd-icon-btn{width:30px;height:30px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--pd-text-sub);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0}.pd-icon-btn:hover{background:var(--pd-surface-2);color:var(--pd-text)}.pd-icon-btn svg{width:16px;height:16px}.pd-head-gear{display:none}.pd-tabs{display:flex;align-items:center;gap:4px;padding:6px 10px 0;background:var(--pd-surface);border-bottom:1px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}.pd-tab{position:relative;border:none;background:transparent;color:var(--pd-text-muted);font-size:12.5px;font-weight:600;padding:7px 10px 8px;white-space:nowrap;cursor:pointer;border-bottom:2px solid transparent}.pd-tab:hover{color:var(--pd-text)}.pd-tab.is-active{color:var(--pd-accent);border-bottom-color:var(--pd-accent)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 12px 18px;display:flex;flex-direction:column;gap:10px}.pd-body>*{flex-shrink:0}.pd-card{background:var(--pd-surface);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:11px 13px;display:flex;flex-direction:column;gap:8px}.pd-card-accent{border-left:3px solid var(--pd-accent)}.pd-card-warn{background:var(--pd-warn-bg);border:1px solid var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1px solid var(--pd-good-bd);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:700;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 12px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12.5px;font-weight:600;white-space:nowrap;cursor:pointer}.pd-btn:hover{background:var(--pd-surface-3)}.pd-btn:disabled{opacity:.5;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger)}.pd-btn-sm{min-height:28px;padding:3px 9px;font-size:12px}.pd-btn-block{width:100%;min-height:38px;font-size:13px}.pd-btn-link{border:none;background:transparent;color:var(--pd-accent);padding:2px 4px;min-height:24px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:999px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:600;white-space:nowrap;cursor:pointer}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent)}.pd-chip.is-muted{opacity:.55}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:6px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-accent);color:var(--pd-accent)}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:8px 10px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:600}.pd-kpi-val{font-size:15px;font-weight:800;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:11px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:6px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:999px;background:var(--pd-accent);transition:width .2s ease}.pd-bar-good>i{background:var(--pd-good)}.pd-bar-warn>i{background:var(--pd-warn-strong)}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1px solid var(--pd-border);border-radius:8px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:600;padding:4px 10px;border-radius:6px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:9px 11px;border-radius:var(--pd-radius-sm);font-size:12px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-accent);font-weight:700}.pd-empty{text-align:center;padding:20px 12px;color:var(--pd-text-muted);font-size:12.5px}.pd-details{border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);background:var(--pd-surface);overflow:hidden}.pd-details>summary{list-style:none;cursor:pointer;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:700;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 12px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#0f172a8f;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(440px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:1px solid var(--pd-border);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);padding:16px;display:flex;flex-direction:column;gap:12px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:240px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:8px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:7px 10px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-mega-row{display:flex;flex-direction:column;gap:5px;padding:8px 10px;border-radius:8px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text)}.pd-mega-row.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-dock{display:none}.pd-nw-cmax{margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--pd-surface);color:var(--pd-text);border:1px solid var(--pd-border);display:flex;flex-direction:column;gap:8px;font-size:12.5px}.pd-nw-slider-wrap{display:flex;align-items:center;gap:8px}.pd-nw-step-btn{width:32px;height:32px;border-radius:8px;border:1px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:16px;font-weight:700;cursor:pointer;flex-shrink:0}.pd-nw-track-box{position:relative;flex:1;height:28px;display:flex;align-items:center}.pd-nw-track{position:absolute;left:0;right:0;height:8px;border-radius:999px;overflow:hidden;display:flex;background:var(--pd-surface-3);pointer-events:none}.pd-nw-seg-exp{background:#64748b;height:100%}.pd-nw-seg-green{background:#22c55e;height:100%}.pd-nw-seg-rare{background:#f59e0b;height:100%}.pd-nw-range{position:relative;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;z-index:2}.pd-nw-range::-webkit-slider-runnable-track{height:8px;background:transparent}.pd-nw-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59;margin-top:-7px}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-surface);color:var(--pd-text);border:1.5px solid var(--pd-accent);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;white-space:nowrap}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,560px);height:min(84vh,760px);height:min(84dvh,760px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{inset:auto 0 0;transform:none;width:100vw;max-width:100vw;height:min(84vh,740px);height:min(84dvh,740px);max-height:calc(100vh - env(safe-area-inset-top) - 16px);max-height:calc(100dvh - env(safe-area-inset-top) - 16px);border-radius:16px 16px 0 0;border-left:none;border-right:none;border-bottom:none}#pd-app.is-open{flex-direction:column}.pd-rail{display:none}.pd-head{cursor:grab;height:44px;flex-basis:44px;touch-action:none}.pd-head-gear{display:inline-flex}.pd-dock{display:grid;grid-template-columns:repeat(4,1fr);background:var(--pd-surface);border-top:1px solid var(--pd-border-soft);padding:5px 6px max(10px,env(safe-area-inset-bottom));flex:0 0 auto;position:relative;z-index:3}.pd-dock-btn{border:none;background:transparent;color:var(--pd-text-muted);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:10px;font-size:11px;font-weight:700;cursor:pointer}.pd-dock-btn.is-active{background:var(--pd-accent-soft);color:var(--pd-accent)}.pd-dock-btn svg{width:18px;height:18px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:38px;padding:6px 12px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-accent-ink);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:4px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:3px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:7px 9px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .15s}#pd-app .pd-sum-box:hover{border-color:var(--pd-accent)}#pd-app .pd-sum-lbl{font-size:11px;color:var(--pd-text-muted)}#pd-app .pd-sum-val{font-size:13px;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);border-radius:var(--pd-radius-sm);padding:7px 10px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer}#pd-app .pd-sum-row:hover{border-color:var(--pd-accent)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-accent)}#pd-app .pd-train-card{gap:4px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:700;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:4px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:700;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:3px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:700;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-accent);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-accent)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:pan-y}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-accent);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--pd-accent)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border);border-left:3px solid var(--pd-accent);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:700;color:var(--pd-accent);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-accent);color:var(--pd-accent)}@media(max-width:680px){.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}}' : "";
+    const oldSt = document.getElementById("pd3-style");
+    if (oldSt && oldSt.dataset.ver !== PLUGIN_VERSION) oldSt.remove();
+    let st = document.getElementById("pd33-style");
+    if (!st) {
+      st = document.createElement("style");
+      st.id = "pd33-style";
+      st.dataset.ver = PLUGIN_VERSION;
+    } else {
+      st.dataset.ver = PLUGIN_VERSION;
+    }
+    st.textContent = true ? '#pd-app,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;user-select:none;touch-action:none;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,opacity .2s ease,box-shadow .16s ease}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1;transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-rotom-svg{width:54px;height:54px;display:block;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-head-coin{font-size:11px;font-weight:800;color:#facc15;background:#facc1524;border:1px solid rgba(250,204,21,.36);border-radius:999px;padding:2px 8px;white-space:nowrap}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-head-gear{display:inline-flex}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;border:1.5px solid var(--pd-border-soft);border-radius:6px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-bar-good>i{background:var(--pd-good)}.pd-bar-warn>i{background:var(--pd-warn-strong)}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-mega-row{display:flex;flex-direction:column;gap:5px;padding:8px 10px;border-radius:8px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text)}.pd-mega-row.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-nw-cmax{margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--pd-surface);color:var(--pd-text);border:1.5px solid var(--pd-border);display:flex;flex-direction:column;gap:8px;font-size:12.5px}.pd-nw-slider-wrap{display:flex;align-items:center;gap:8px}.pd-nw-step-btn{width:32px;height:32px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:16px;font-weight:700;cursor:pointer;flex-shrink:0}.pd-nw-track-box{position:relative;flex:1;height:28px;display:flex;align-items:center}.pd-nw-track{position:absolute;left:0;right:0;height:8px;border-radius:999px;overflow:hidden;display:flex;background:var(--pd-surface-3);pointer-events:none}.pd-nw-seg-exp{background:#64748b;height:100%}.pd-nw-seg-green{background:#22c55e;height:100%}.pd-nw-seg-rare{background:#f59e0b;height:100%}.pd-nw-range{position:relative;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;z-index:2}.pd-nw-range::-webkit-slider-runnable-track{height:8px;background:transparent}.pd-nw-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-7px}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-head-coin{display:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}' : "";
     (document.head || document.documentElement).appendChild(st);
   }
   function bootUI() {
-    if (window.__pd3Mounted) return;
-    window.__pd3Mounted = true;
+    if (!_isPrimaryOwner || window.__pd33Mounted) return;
+    try {
+      const de = document.documentElement;
+      if (de && de.dataset.pdOwnerTag && de.dataset.pdOwnerTag !== MY_BUILD_TAG) return;
+    } catch {
+    }
+    window.__pd33Mounted = true;
     injectStyles();
+    setTimeout(injectStyles, 350);
     installUgLaunchGuard();
     mountShell(true ? "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAQDAwQDAwQEAwQFBAQFBgoHBgYGBg0JCggKDw0QEA8NDw4RExgUERIXEg4PFRwVFxkZGxsbEBQdHx0aHxgaGxr/2wBDAQQFBQYFBgwHBwwaEQ8RGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhr/wAARCACAAIADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0F7RuBnsKjNo3v+ddI9mMjjsKjNn6Cvf5z5h0jm3s296gazf1JrpmtPamNZ57VamQ6RyzWjd9w/GomtGHrXUtZA9qiax9qrnM3SOWNoT3NQtZt2JrqjYA9VqNtP64FWpkOkcm1m3vULWbHua61rD1GKifT/QVSqGbpHHyWT+9Vns2HrXYPYH0qrJYeq1oqhk6RyT2jAHk1A9q31rq5LDjpVSSyx2/KrUzJ0l2OXe2PqRULW7dMkjBrpJLM+lVjZ8nKkcGrUzF0j6EeyGeB2H8qhaywOldG9ouenYfyqF7UjpyK+e5z7FwOce09qha29q6N7b1GDUDWntWikZumYBth6Uw2vtmtx7M9qhNqR2q+YzcDI+yj0pptAe1bItweoxQYQByKfMQ4GGbHPbNRtYZ7VuhVJ44pxgBFVzEciOZfTj6VXk031FdUbf2pDag9RTUyHTRxcumg9qpyabjOBXcvYBugqnLp3WtFMzdI4aTTv8AZqq1hyRjHBrt5dOPPy1UfTuT8vY1opmEqR7O9tyOOw/lUbW3tWw0IOCOhUHI+lRtDjtXh3PqOVGK9t7VC1t7VuGEelQvBiqUjNxMNrb0GageEDrxW1JCBzXKeNvEEXhLw5qWtXMD3MNjEJXhRwrONwGATxnnvWsXcykrFH/hJdFOrPpR1G3XUEnW38hmwzSmPzNij+IhPmOOgIzjNYvxQ8QXnhHwdfalpNqbq/GI4F2FlVjn52A7AAmvCvgNrk2sfFzVru703fc6sLm4Nz5Zma3GQdm/PyKehOOSFXgYr6d8VaLDq/hy/s7+5a1tJbeRZWC53AowxgfXtz6VopW1Zk43dj490aL4r36XPiWPX79Wtykpt2mLF0YnDeUPlCZUrg856gcV9HfDvx7D408OG+uIfst9aDZfQp821x1YAc4PUDrj6V8j+I/ipfXNvpcHh67uIJNNkkVL1GKGWM4GCnfO0ZDDHJGKg+HfxM1LwJr+oa3C6ajLe2zw3FpPKY4XPVXYgYBXnAx3PrW0qlO3ItXffyMVRq83M3pbbz/rufesYSVQ8bB0boynINVLa8W41m608eWTBCsnBO7kkH24NeE/C/8AaX02+SWz8d20Hh5LWJBbzxM8yS84I2quV7HPIPtW/Z/Eew1nXrKe2n/tHazRW80Y4Ybs8gjPAz156VGhXK/uPaDa/wCzTTZbuq0alrkGnKsqn7VHNAs0IAK7xuAfBxycEHFad1cQ22nPfqRJAsfmA5xlfWpuyuRGNJp/+zVZtOGenY/yrP8AB/j3/hJdeu9Lmtoo1SBriCVGJLIDzketdlaPa6jC81nIs0abgxUjggU+ZoTppnnumfE6/wBNm0wahu2pN5E8RzllMakcHvnJz2HavS/AGur4g8M21xLOJLhQRLk8jnIz+Bxn2r5KvdcndI42u5pIY2EqoWICPhQT78AD8uK9E+CfxC07w/c39tqM6rHeKoUkEskinAGOmDuJrnmk9EdUG1q2fSrKm3cWXbjOc8YrNn1axhhu5WmBS1VWlwDkBuhHrk5HHcGvEvF3xRbQUmsba5L/AGUmzmEeCkgV2G7rweMH169DXLeIfibcw+Exqwu7fztXb+z5bfaC7RpgCTHXhlb0zv471CiurNHJu1kfTcsJOeP0r59/aA1xpvButWmnPHc28hg3BXIdFDqXbHcDC8HHUntXWeA/jFpWt6M9ld3Ev22NGjEsy4yBGAD1PO7t2zXgmu6/Hq02raLbm4mNyJIkEfUFVI5AzwSEz2xyTVx90mS5rl79l28Sy8R6rh1MtwLeAxNgbkYvzn2YJ+de567qWoweHLm1uIRNdW2oCDzM4G5jlDz/AN8gZ5yPXFfGfh7XdS8Fa7HqNkq+bb5yu4EH8R3Hr2NN8b/FTxJ4yiWG71C4jsInV0txMWzIpO2Qt1LDI68cDGK2kmYwa3Ol+LPw98Ot4hMvh/U9F8MST2zTXlhdzkrHIueYmRWHz7eE/vZHBrxe3gt4Y8y759pwBtxgepFaK3U13ZIPOmdVZuGJIVict+Zyfqa0Y/DN7d6KdWkjjtdOEvlLPK+wTSYyURerkdyOBxk1FKnyqy19SpzvvoZH2JLpgbRk2sMAeh7fnWl4Z1B7G6glS6WKZj5RilH7uV8gbWOflyOjdjjPBJFNNO8tRJbOVkTnGeo+lQXGlXYSfWoFU2aTKLhM/Mrkc8eh65reV4rUyi03oe8WXjmfXNOuElvTNDBAwjWY4IHGY2I5PIXOCAQvejQ/jHrVvpVzok98kttOjWJnlfhIQTjbk8YBwCe2PSvD9L1F4LvahXyLkFOTgDcOD7V2fh7wRfeK79re1vY7Kcwh43mjPluwOGG7sQRjp1rCfO3aJvBwSvIWLxXPpGr2dzJdzyRxuGYQylSEBOUyhBB6Zx616V4O+Lo8MeIbZ7mWeLTppy1xGGLCWNhjB6k4z168V53418EappWpwW05W8luEVkNnbYWSQA71XgAsU5wueUrqfCPgC78T6TYX2o2d48MKyW6wFQoSRTtfJ6hcqeOxJ6cmlGNS/KOVSnbm6Ci0vNVdbaztzLO/wAiqRgsQobqeOldnoPwi8SX0LTT2klsrcfKVY7cjcTtJ7V9djQNEnIh0y0aMRKDGYoQsaYHABK89eBz14rCuNPsrKCeC4a9luotzMDCyxxq33WAUbm64HXBGT0qIzi3sEoSS3Pn2f4K6vql1fNJbtb2dxMrxrbo+IgG5wCpySB64ySavw/s/wBvc2FrZar/AGs5gZiZIkxuBJI4YHaQD269a9win06O3U6faajEQgXcqSp82Pfjn1xSRapqUk4+yWGqRR5ALy3DFR9OMVpv0I2t733Hn3hb4WWXhCN5ms44GSEm4ubsAqAF+Z/m4TjOa+Y/iH4m0qfU7+w8CRNaaG0pMtxvbzL988uxPIj/ALidB1PJ49Y+MX7Qs88Go+FvDDl4C0kF7eykMG7MsQA575c/gO9fNylZvlRgcfpWkfMiXkME+9HBPK9RVW2ksLS9im1S0a8s1fMsUcvll19jggH8DXqXgv4L6n438LanrmmXUIvbS6WJNOchTcJsViQ5OMjPTvk15z4h0C80W6ubbULaW2uLZiJo5YyhUZ7g+lU3cSSWxq+KPEPgHUYba3+HGjaxo02WN3aXoWdJumHWXcSjDnjGGyBxW/8AF7W4ppNC0CxIeLQ9NhhuHBU/6QyAugK8YjAVPchieTXGxWFz4KubK8vbN4tVljivbOOZcCOMndFI69TnG4KcZGCeDg5U11Lc3M090xklnkaSVj1Z2OS34kmnBWQpu7HRTlI1kADmJt2D3A5wfwr1L4IjTNS8YtoPiGzE+ma3A0DjCndJ83lrzzg+3ciuSfT7Ky0C1Gbe5u5gbqedM5jVhtWDnuAGZuOpHOBWFaeIJPCmoaXqVo5SSzuIZckdFWZGOT24GPxq5aLUiKu9C/8AFj4bap8NvE91p11bGPTZpHk065JyrQnlR/vAEAg19e/BZNO8afD3QNZ/sqKa8t4XtZpsKv71Xw7A9fmKqx9Sa88/aq0OLVmsNSOn392YrJ1tpYXRbeIb9zmRz8xOCCFGBUP7L3jOOTwfqeiyQLH/AGddrNH5n8SSj+77FD+dZK70RcrWuz6Lm0WAFWNnbB1OQ0mwMp6ZySecHtjqauW/hqMkhJIIUCnn7x/JVrIiuLjU0f7JaSuq5PyQttK+ucf1q9b6P4glGItOkVcEhnAUDj35pNNbuxKae0bnXR+GJF8u4h1m6uNo4VztVuPfp+Vcp8Sfi5b/AA30iKWS2+23UrhIY/OZsjOCzHAAAJ9eamtZdXkmktbe9eO7tcebFnLFCPvqDwRWD46+GafEhrL/AISG8ug1tGQklm4VWVjzvRgQ3PGeOlcTWvvHu/VrQUoNa+ev4/5mb4K+Nml+NPtGnajqkvhvVJ5Qxt5ZkVZWbgrCxwduR93g/N3rM+KXjvR/DPgbXBputJr+vzbraNWmRmgz8rNhSSNo5wa4bxZ+ypq0089zpfiS0uQ5+WK+tmiKjsNylh+grkJ/gj8QNNij83S476KKNVP2CdJd20nnGQxPPcZrSM4N2TscM6FWK5pRf9fgeGtIHHynIx1rpvBPhpdc1K3k1G9g0nR0kH2zULk4iiX0PqT6Dnmmad8OPFera7/Zg0K+024kMkpN9bvBHDEuWZ2dgAFUZJ/SvcvFOreFrHw1beGNCvYDpmmWSKWiUJ9uu2YCQsMZI5JGfQ49aTk1qKMFLQ948KWGiJ4b0628G6rp9xo5DmCWJQxnYcuxbqW7n0HsK5/x7pPhaC4i1TxLBaX2paXEt25YhY2iBwomLDBUkcL944Pavkjwf4xu/Cs1utvey2p0u+Mhh3ny3bBxuTODkFlz6HrTviH40uviBC8MkkVpCt20qRWpKxCZlX922eSoCqF7DFaXb2Y/ZRVL2j72t8jjPGPiO58W+KdV1jWbpL67vbgyvKv3cHoq+gAwAPassQMsbNa5LqN6qeQw9MVizTm2meOcGKSNirBxjmuq8F3IfX9DBtxeiS/t4zCBnzN0ijbjvnNdEXFnJJM09T1qxggtrKFyzRKDKDjPmY5H4dKzfBPg3UPil4qstCjV9P0+a5VtT1G4Xy4bW3B3OSzYGSBtA7nFfdmpfBPwxcaek2gWlodQjl2XFxPMGRWHX7o5Pt2xWbafBueyu5bm3tIPEq5KwAqiRwL1+4xwPqKnnjUWsrCanTekbmL8dJ7K+8JWvh3wSdN1e1uka2vJIpmnktdoGyYBSd2ACu3jrXmP7PWmeIPhF431u58TWyR2F1Z/ZfNt2S48xgwcOEYqduMjPXn0ya+g7j4Z6xcOrXl9o9lhdzQwEloxjgbsYz06V51qfgXWmvJoDAdSlAPEb5BGfVsFuvQVrTp0p6ORzVa1enqoHq1v+0DoHzpf2t8qKQEZYlJf1+UN8v5mpI/jx4buwGmtb+FnOFOArLnIJPoAPrXg194Y1rT1Y3mlXNgqjmR4H/mRiti1vdH/ALE8qe2L3ysdhU42jHr3HsTW7wlDdJv5nKsdidpNL1R9BrZXUpspNO06S2ubWLy1uZblZmkXqVfHU5zz2qzdatLYKXFk+1RvkcMPkbuCO6n1FbEdlY+FbFnRdo+UuqOTk46jJrnPFBTVNNmt45FVp1K7u/PQD2Arxk+Zn1VOXIlBk9t4nhvRHJMqNYzfIGYZaJ+hRvp6+mKuWsVsbmSAI0Lg5AByK8Rsvh7qv9tj+wvErwWbRF5oZRuSYKMsMdnHb2zUI+LepaZPBbajpU6/ZyBHcA7iydg2O4rlq058t3G9vmfS0cPRxMuTC1NX3dvTfTyZ7ff6RLcF5LC7ZSR8yBiAT9K4nWvhxpGtKx1zw7pd+7jBZ7UK3/faYP61u+H/AIg6JrtrFdwTos2cSIGwwPrjuK6yK7jLrJGwe3l4z6GuBQi5Xpza9H+hhVdfD/u8TSvb+Zdul/yPnPUv2cfBV7cXE1nBqGj3UkPklra9MgC+ySA8/jXFXX7LEltbX0eh+KLa4E+1okvrVoSjL0+ZNw7DsK+u7xbJ3ZLyDZ6SL/Osu58NqUMtjP5iHkZP9aHXxdH4WpJff92hkqOX4jWcXC/3fqfDXiX9mjxfq2sWMDpZWyXUginvo7pZYLdOSZGAIY8DgYyTgV6p8BP2aND8GeL5dSuvEDeKtXsl3WNoLZ7SCF+hmJJcsQDgDjGSeuMez6ppVx5h86JgQDnC5B/Gq+n28EMb7/k3jDEscj8fSnTzP2krSj+P6f8ABOyeQ05U1KlU+Vr/AI3/AEOmW78F+D5Vt9RvbK2vmy74lZVZgeRgseRnq1SH4gaZqFzcWum6nYW9gLckTSblUMTjrjB79K87vfhr4euzI401Y55AS0sbFCw9MqcH8qwpfhlY2LvJbS3WEYH95iUDHbsQK9BY3BRV60pL1V1+Fzw62T5lF2oqMl5Oz/Gx6Rp+t6D4Z1NpI/Ej3UF0M3Eawh0LL0IwSV/ImtW3+KHh8SXEge7jhA3s32cELgdFHXJ9SK8Q1PQ9VMjy6fFaXIbkrHIYm/JuP1rjtRvtVsHjivbK4tppDgo6kD8+h/CvVw6wmNV6VRS9GvyPnMU8dlztWouK807ffsfUdr488Oav5LX99d5jYMEuItinjjIXII+tWmfwPrUX2uaCxLMWyFQCQ9eoHr718evrt7NdGBVeN4z868g+4+leneDbywmtv9DkBuDCxIY7iCe1dFTBqmrps5KWYSqu0oo7/WtauNUka6tPtskOVV3ELMgcjgf4DnpW5Z+HdQvdHW4e+hRzCHMJ4YMeise2R+VUYfFGp+K54baF9r7x5PkZjYZGCMg/dx1qzrtxPpay6Bp8LLk5mnkyzTt257CuN8ytFaM9eNpe9e5yOo6Jd2l8gkcWgHK+TN5hPbK7fxqKPQdpElujyE/fJU7h+PauuttNaaLffu/m7du4HDKAMDB7Vr2tylha+Tb25kjQZZj/ADPrW31iSWhtGTicH/wgVrfxSTy2ZSfdkTQjym/Fh1/Kqsl34l8EJMYJv7U0rGXhnX94gHcHv+H5V3N/rN9YtlYdiMu4BVDYz3xWFf6pfaqiIlkZJGXdgDble5/OuKrhYYp3krPutH/Xqe1hc2r0Pcl78P5Zar5dvlYn8N/EzTPEsa2t65tbpfuMxyD7Guv025ks5cZWW1l/iRtwHvXnNl4A0cX0V5q1tFDKreaUiZgWbr857/SqPiOWfw9PFeeFLkxDLebbSsTFNzn/AICR2I/GvLeCq0pc1+e21tH6dn+Hqb1sbg6yapJwvunrFPye6+49bmkaObapDIx4zUE1nZXGfOiEUndk4z9a8u8PeNNe8TK32LTJomgUNKt1GY9gPTkjnPUYzkc12V+Nefwuuq2EB/tBIy8lm4yr4JBUN1BIHBrwnQqSnOdGDa3109UvQujWUFFSmk9tP1Nb+xY4zm1m2g849aDp5RDhULd8cA1zel63qb6NbajqWk3djDOnmFHGXi/3lHI/Wnw+KYrgf6NcLKCOCrZrKpiJUoL2kHG/c9ulGrWvyTUrGnF4ejG/MeQ38JxiqF/4XE6sqquw9Y3+ZT+BqeLW5WwRnPtT5NWmIIKk++Oa8apXo8vuqzXVf5nT/tSbUrNM838WfDdLGFtX02CINEMXcIJIeI/eIHYgc8V5G2vrpGrvLpJDRI37th0I9/WvpDUdVuY7Sd4I/OkEbFI24DHHAz79K+dL+3s7TVXmaBVsryIXMKn+AMMlPwOR+FffcM5vLFqWHrttrZvdrs/6/I/OOJMo+r2xVFKKb1S0Sfdfqf/Z" : "");
     installNativeWidgets();
