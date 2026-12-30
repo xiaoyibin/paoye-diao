@@ -4196,16 +4196,21 @@
   }
   function getLiveWeatherSig(T) {
     let slot = "";
-    let cur = "";
+    const parts = [];
     try {
       if (typeof T?.WEATHER?.slot === "function") slot = String(T.WEATHER.slot());
     } catch {
     }
     try {
-      if (typeof T?.WEATHER?.current === "function") cur = String(T.WEATHER.current() || "");
+      if (typeof T?.WEATHER?.current === "function") {
+        parts.push(String(T.WEATHER.current({}) || ""));
+        for (const climate of ["temperate", "arid", "volcanic", "mountain", "polar", "tropical", "coastal"]) {
+          parts.push(String(T.WEATHER.current({ climate }) || ""));
+        }
+      }
     } catch {
     }
-    return `${slot}|${cur}`;
+    return `${slot}|${parts.join(",")}`;
   }
   function buildChapterRouteSteps(T, ch) {
     const ST = T?.STORY, DT = T?.DAYTIME;
