@@ -4,10 +4,10 @@
 // @name:zh      跑爷的水箭龟
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.3.1
+// @version      3.3.2
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
-// @description  跑爷的水箭龟 V3.3.1 · PokeCatch 洛托姆漫画引擎全能辅助（零误差联盟/团战战斗核 · 防漏宠网关 · 全量BOX交易 · 定点冷却 · 手机满屏记忆）
+// @description  跑爷的水箭龟 V3.3.2 · PokeCatch 洛托姆漫画引擎全能辅助（极速无损团战/挖矿引擎 · 未开超团精准过滤 · 防漏宠网关 · 全量BOX交易 · 手机满屏记忆）
 // @icon         data:image/jpeg;base64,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
 // @match        https://pokecatch-online.app/*
 // @match        https://*.pokecatch-online.app/*
@@ -3439,7 +3439,7 @@
   }
 
   // src/core/net.js
-  var PLUGIN_VERSION = "3.3.1";
+  var PLUGIN_VERSION = "3.3.2";
   var UPDATE_MIRRORS = [
     "https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
     "https://cdn.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
@@ -3684,23 +3684,45 @@
   function installScrollGuard() {
     if (scrollHooked || typeof window === "undefined") return;
     scrollHooked = true;
-    const mark = () => {
-      activeScrollingUntil = performance.now() + 90;
+    const markScroll = () => {
+      activeScrollingUntil = performance.now() + 80;
     };
     try {
-      window.addEventListener("touchstart", mark, { passive: true, capture: true });
-      window.addEventListener("touchmove", mark, { passive: true, capture: true });
-      window.addEventListener("pointerdown", mark, { passive: true, capture: true });
-      window.addEventListener("keydown", mark, { passive: true, capture: true });
-      window.addEventListener("wheel", mark, { passive: true, capture: true });
+      window.addEventListener("touchmove", markScroll, { passive: true, capture: true });
+      window.addEventListener("wheel", markScroll, { passive: true, capture: true });
     } catch {
     }
+  }
+  var _mcQueue = [];
+  var _mcPort = null;
+  function initMessageChannel() {
+    if (_mcPort || typeof MessageChannel !== "function") return;
+    try {
+      const ch = new MessageChannel();
+      ch.port1.onmessage = () => {
+        const fn = _mcQueue.shift();
+        if (fn) fn();
+      };
+      _mcPort = ch.port2;
+    } catch {
+      _mcPort = null;
+    }
+  }
+  function yieldTask() {
+    initMessageChannel();
+    if (_mcPort) {
+      return new Promise((resolve) => {
+        _mcQueue.push(resolve);
+        _mcPort.postMessage(0);
+      });
+    }
+    return new Promise((resolve) => setTimeout(resolve, 0));
   }
   function yieldFrame(ms = 0) {
     return new Promise((resolve) => {
       const now = typeof performance !== "undefined" ? performance.now() : Date.now();
-      const wait = now < activeScrollingUntil ? Math.max(16, ms) : ms;
-      if (wait <= 0 && typeof requestAnimationFrame === "function") {
+      const wait = now < activeScrollingUntil ? Math.max(12, ms) : ms;
+      if (wait <= 0 && typeof requestAnimationFrame === "function" && (typeof document === "undefined" || !document.hidden)) {
         let done = false;
         const fin = () => {
           if (!done) {
@@ -3708,18 +3730,21 @@
             resolve();
           }
         };
-        const t = setTimeout(fin, 24);
+        const t = setTimeout(fin, 20);
         requestAnimationFrame(() => {
           clearTimeout(t);
           fin();
         });
+      } else if (wait <= 0) {
+        yieldTask().then(resolve);
       } else {
         setTimeout(resolve, Math.max(0, wait));
       }
     });
   }
-  function createBudget(budgetMs = 12) {
+  function createBudget(budgetMs = 24) {
     let sliceStart = performance.now();
+    let lastPaint = sliceStart;
     let cancelled = false;
     return {
       cancel() {
@@ -3734,23 +3759,35 @@
       async yieldFrame() {
         if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
         await yieldFrame(0);
-        sliceStart = performance.now();
+        const now = performance.now();
+        sliceStart = now;
+        lastPaint = now;
         if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
       },
       async maybeYield() {
         if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
         const now = performance.now();
-        if (now - sliceStart >= budgetMs || now < activeScrollingUntil) {
+        const scrolling = now < activeScrollingUntil;
+        const effBudget = scrolling ? Math.min(8, budgetMs) : budgetMs;
+        if (now - sliceStart < effBudget) return;
+        const visible = typeof document === "undefined" || !document.hidden;
+        if (visible && (scrolling || now - lastPaint >= 90)) {
           await yieldFrame(0);
-          sliceStart = performance.now();
-          if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
+          lastPaint = performance.now();
+        } else {
+          await yieldTask();
         }
+        sliceStart = performance.now();
+        if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
       }
     };
   }
   var TaskRunner = class {
     constructor() {
       this._jobs = /* @__PURE__ */ new Map();
+    }
+    isBusy() {
+      return this._jobs.size > 0;
     }
     cancel(channel) {
       const cur = this._jobs.get(channel);
@@ -3763,7 +3800,7 @@
       for (const cur of this._jobs.values()) cur.cancel();
       this._jobs.clear();
     }
-    async run(channel, fn, budgetMs = 12) {
+    async run(channel, fn, budgetMs = 24) {
       this.cancel(channel);
       const budget = createBudget(budgetMs);
       this._jobs.set(channel, budget);
@@ -3978,6 +4015,54 @@
         const MR = NS.MegaRaid;
         return z.mcap ? !!MR?.capDone(z.id) : z.chroma ? LZ.chromaStage(z.id) !== 2 : !!z.elite && (!MR?.capDone(z.id) || !LZ.eliteCan(z.id, z.elite));
       }
+      const dmvCache = /* @__PURE__ */ new Map();
+      const smvCache = /* @__PURE__ */ new Map();
+      function monLearnKey(a) {
+        const banStr = Array.isArray(a.ban) && a.ban.length ? a.ban.join(",") : "";
+        return `${a.id}|${a.level}|${a.learn ? 1 : 0}|${banStr}`;
+      }
+      function damagingMovesOf(a) {
+        const dk = monLearnKey(a);
+        let list = dmvCache.get(dk);
+        if (list) return list;
+        const ownTypes = G.DEX[a.id].types;
+        list = [];
+        for (const [lv, key] of G.learnOf(a)) {
+          if (lv > a.level || C.MOVE_BLACKLIST.includes(key)) continue;
+          const mv = MOVES[key], power = mv ? G.movePower(key, a) : 0;
+          if (power <= 0) continue;
+          const acc = G.moveAcc(key, a);
+          const minPower = G.minPower(key);
+          const stab = ownTypes.includes(mv.type) ? 1.5 : 1;
+          const mvObj = { key, name: mv.name, type: mv.type, cat: mv.cat, power, acc };
+          const minMvObj = minPower === power ? mvObj : { key, name: mv.name, type: mv.type, cat: mv.cat, power: minPower, acc };
+          list.push({
+            key,
+            type: mv.type,
+            phys: mv.cat === "phys",
+            power,
+            baseW: acc / 100 * stab,
+            mv: mvObj,
+            minMv: minMvObj
+          });
+        }
+        dmvCache.set(dk, list);
+        return list;
+      }
+      function statusMovesOf(a) {
+        const sk = monLearnKey(a);
+        let list = smvCache.get(sk);
+        if (list) return list;
+        list = [];
+        for (const [lv, key] of G.learnOf(a)) {
+          if (lv > a.level || G.movePower(key) > 0) continue;
+          const fx = ST.MOVES[key];
+          const mv = MOVES[key];
+          if (fx && mv) list.unshift({ key, type: mv.type, status: fx[0], chance: Math.min(mv.acc || fx[1], ST.capOf(key)) });
+        }
+        smvCache.set(sk, list);
+        return list;
+      }
       function world(adv, elite, fix = elite, gone = false, share = null) {
         const S = G.S, noMiss = runOf(adv).noMiss, ugFast = !!adv._ugFast;
         const ugAllMaxLv = !!adv._ugAllMaxLv && !S.buddy;
@@ -4121,13 +4206,21 @@
           }
         };
         const node = () => adv.nodes?.[adv.node];
+        const STAT_FX = C.STATUS_FX.STAT;
         function typeEff(type, defTypes, raw = false) {
+          const row = CHART[type];
           let m = 1;
-          for (const d of defTypes) m *= CHART[type]?.[d] ?? 1;
-          return raw ? m : Math.min(C.TYPE_EFF_MAX, Math.max(C.TYPE_EFF_MIN, m));
+          if (row) {
+            const len = defTypes.length;
+            if (len === 1) m = row[defTypes[0]] ?? 1;
+            else if (len === 2) m = (row[defTypes[0]] ?? 1) * (row[defTypes[1]] ?? 1);
+            else for (let i = 0; i < len; i++) m *= row[defTypes[i]] ?? 1;
+          }
+          return raw ? m : m > C.TYPE_EFF_MAX ? C.TYPE_EFF_MAX : m < C.TYPE_EFF_MIN ? C.TYPE_EFF_MIN : m;
         }
         const statMult = (mon, stat) => {
-          const x = C.STATUS_FX.STAT[mon.status];
+          if (!mon.status) return 1;
+          const x = STAT_FX[mon.status];
           return x && x[0] === stat ? x[1] : 1;
         };
         function struggle() {
@@ -4183,29 +4276,33 @@
         }
         const pickOne = (att, def) => pickMove(att, [def]);
         function pickMove(att, targets) {
-          const types = G.DEX[att.id].types, st = statsOf(att);
+          const st = statsOf(att);
           const defs = targets.map((d) => {
             const s = statsOf(d);
             return { types: G.DEX[d.id].types, def: s.def * statMult(d, "def"), spd: s.spd * statMult(d, "spd") };
           });
-          let best = null, top = 0, any = false;
-          for (const [lv, key] of G.learnOf(att)) {
-            if (lv > att.level || C.MOVE_BLACKLIST.includes(key)) continue;
-            const mv = MOVES[key], power = mv ? G.movePower(key, att) : 0;
-            if (power <= 0) continue;
-            any = true;
-            const phys = mv.cat === "phys", a = phys ? st.atk * statMult(att, "atk") : st.spa * statMult(att, "spa");
-            const w = G.moveAcc(key, att) / 100 * (types.includes(mv.type) ? 1.5 : 1) * weatherMult(mv.type);
+          const dmvs = damagingMovesOf(att);
+          if (!dmvs.length) return G.bestMoveAgainst(att, defs[0].types);
+          const atkVal = st.atk * statMult(att, "atk");
+          const spaVal = st.spa * statMult(att, "spa");
+          const lvFactor = 2 * lvl(att) / 5 + 2;
+          let best = null, top = 0;
+          for (let i = 0; i < dmvs.length; i++) {
+            const mv = dmvs[i];
+            const a = mv.phys ? atkVal : spaVal;
+            const w = mv.baseW * weatherMult(mv.type);
             let sum = 0;
-            for (const { types: dt, def, spd } of defs) sum += ((2 * lvl(att) / 5 + 2) * power * a / Math.max(1, phys ? def : spd) / 50 + 2) * w * typeEff(mv.type, dt);
+            for (let j = 0; j < defs.length; j++) {
+              const d = defs[j];
+              sum += (lvFactor * mv.power * a / Math.max(1, mv.phys ? d.def : d.spd) / 50 + 2) * w * typeEff(mv.type, d.types);
+            }
             if (sum > top) {
               top = sum;
-              best = key;
+              best = mv;
             }
           }
-          if (!best) return any ? struggle() : G.bestMoveAgainst(att, defs[0].types);
-          const m = MOVES[best];
-          return { key: best, name: m.name, type: m.type, cat: m.cat, power: G.movePower(best, att), acc: G.moveAcc(best, att) };
+          if (!best) return struggle();
+          return best.mv;
         }
         function roll(att, def, move = null, by = att) {
           if (!move && att.id === DITTO && def.id !== DITTO) att = { ...att, id: def.id };
@@ -4270,12 +4367,13 @@
         }
         function knocks(a, def) {
           const types = G.DEX[def.id].types, list = [];
-          for (const [lv, mk] of G.learnOf(a)) {
-            if (lv > a.level || C.MOVE_BLACKLIST.includes(mk)) continue;
-            const mv = MOVES[mk], power = mv ? G.movePower(mk, a) : 0;
-            if (power <= 0) continue;
-            const m = { key: mk, name: mv.name, type: mv.type, cat: mv.cat, power, acc: G.moveAcc(mk, a) }, eff = typeEff(mv.type, types);
-            if (eff !== 0) list.push([m, damage(a, def, { ...m, power: G.minPower(mk) }, eff, false, 0.85)]);
+          const dmvs = damagingMovesOf(a);
+          for (let i = 0; i < dmvs.length; i++) {
+            const dmv = dmvs[i];
+            const eff = typeEff(dmv.type, types);
+            if (eff !== 0) {
+              list.push([dmv.mv, damage(a, def, dmv.minMv, eff, false, 0.85)]);
+            }
           }
           let top = 0;
           return list.sort(([x], [y]) => y.acc - x.acc || y.power - x.power).filter(([, dmg]) => dmg > top && (top = dmg));
@@ -4784,15 +4882,27 @@
           return ev;
         }
         function ailing(att, def) {
-          const types = G.DEX[def.id].types, list = [];
-          for (const [lv, key] of G.learnOf(att)) {
-            if (lv > att.level || G.movePower(key) > 0) continue;
-            const fx = ST.MOVES[key];
-            if (fx && MOVES[key] && typeEff(MOVES[key].type, types, true) !== 0) list.unshift({ key, status: fx[0], chance: Math.min(MOVES[key].acc || fx[1], ST.capOf(key)) });
+          const smvs = statusMovesOf(att);
+          if (!smvs.length) return EMPTY_ARR;
+          const types = G.DEX[def.id].types;
+          const list = [];
+          for (let i = 0; i < smvs.length; i++) {
+            const x = smvs[i];
+            if (typeEff(x.type, types, true) !== 0) list.push(x);
           }
           return list;
         }
-        const statusMove = (att, def) => inFight(ails, "ail", att, def, ailing).find((x) => ST.canGet(def, x.status));
+        function statusMove(att, def) {
+          const ak = monLearnKey(att);
+          let by = ails.get(ak);
+          if (!by) ails.set(ak, by = /* @__PURE__ */ new Map());
+          let list = by.get(def.id);
+          if (!list) by.set(def.id, list = ailing(att, def));
+          for (let i = 0; i < list.length; i++) {
+            if (ST.canGet(def, list[i].status)) return list[i];
+          }
+          return void 0;
+        }
         function landEffect(b, def, r) {
           if (def.status === "freeze" && r.move.type === "fire") {
             unstatus(def);
@@ -5280,11 +5390,12 @@
         const hi = Math.floor(x) + 1;
         return { low: hi - 1, high: hi, p: x % 1 };
       }
-      function ugPlan(pools, start, r) {
+      function ugPlan(pools, start, r, floorLimit = UC.FLOORS) {
+        const lim = Math.min(UC.FLOORS, Math.max(start, Number(floorLimit) || UC.FLOORS));
         const nodes = [], floorAt = [], foes = [], gfoes = {}, camps = [], ranks = {}, granks = {}, extra = {};
         const base = { name: UC.PLACE, scene: UC.SCENE, bg: "cave" }, one = (list) => list[Math.floor(r() * list.length)];
         const entry = (id, f, rk) => rk ? [id, UG.levelOf(f), rk] : [id, UG.levelOf(f)];
-        for (let f = 1; f <= UC.FLOORS; f++) {
+        for (let f = 1; f <= lim; f++) {
           if (f < start) {
             foes.push(null);
             continue;
@@ -5474,7 +5585,8 @@
           if (hit) return hit;
         }
         if (!(job.share?.size < UG_KNOWN)) job.share = /* @__PURE__ */ new Map();
-        const dice = G.awayDice(`under|${seed}|fight`), _pk = `${theme.key}|${start}|${seed}`, plan = (_c = job.plans || (job.plans = {}))[_pk] || (_c[_pk] = ugPlan((_a = job.pools || (job.pools = {}))[_b = theme.key] || (_a[_b] = ugPools(theme)), start, G.awayDice(`under|${seed}|plan`)));
+        const fLim = fast && job.maxFloors ? Math.min(UC.FLOORS, Math.max(420, Number(job.maxFloors) + 20)) : UC.FLOORS;
+        const dice = G.awayDice(`under|${seed}|fight`), _pk = `${theme.key}|${start}|${seed}|${fLim}`, plan = (_c = job.plans || (job.plans = {}))[_pk] || (_c[_pk] = ugPlan((_a = job.pools || (job.pools = {}))[_b = theme.key] || (_a[_b] = ugPools(theme)), start, G.awayDice(`under|${seed}|plan`), fLim));
         const real = G.S, fresh = G.freshState();
         const cloneMonFast = (m) => {
           const c = Object.assign({}, m);
@@ -5498,8 +5610,8 @@
         fresh.muted = true;
         const uids = fresh.team, from = real.adv, link = fresh.link && (fast ? fresh.link : JSON.parse(JSON.stringify(fresh.link)));
         const allMaxLv = fast && team.every((m) => (Number(m.level) || 0) >= C.MAX_LEVEL);
-        if (fast && !(job.foeFig?.size < 2e4)) job.foeFig = /* @__PURE__ */ new Map();
-        if (fast && (!job.ugCaches || job.ugCaches.memo.size > 4e4 || job.ugCaches.picks.size > 5e3)) {
+        if (fast && !(job.foeFig?.size < 5e4)) job.foeFig = /* @__PURE__ */ new Map();
+        if (fast && (!job.ugCaches || job.ugCaches.memo.size > 16e4 || job.ugCaches.picks.size > 28e3)) {
           job.ugCaches = { memo: /* @__PURE__ */ new Map(), picks: /* @__PURE__ */ new Map(), sure: /* @__PURE__ */ new Map(), ails: /* @__PURE__ */ new Map() };
         }
         const xp = fast ? null : Object.fromEntries(uids.map((u) => [u, []]));
@@ -5524,7 +5636,7 @@
           NS.Adventure.ensure();
           G.setDice(dice);
           try {
-            const S = G.S, w = world(adv, false, false, false, job.share);
+            const S = G.S, w = world(adv, false, false, false, fast ? null : job.share);
             const mark = fast ? null : (n) => {
               for (; at.length < n; ) {
                 if (at.length + 1 < start) {
@@ -5589,18 +5701,22 @@
           const outRes = { floors, loot: skipLoot ? null : ugLoot(floors, theme, start, seed, job), steps, lost };
           if (!ugParityChecked && !lent.length && !job.ties && typeof UG?.simulate === "function" && typeof window !== "undefined") {
             ugParityChecked = true;
-            try {
-              const p = UG.simulate(team, theme, start, seed);
-              if (p && typeof p.then === "function") {
-                p.then((off) => {
-                  if (off && Number.isFinite(Number(off.floors)) && Number(off.floors) !== Number(floors)) {
-                    ugParityFailed = true;
-                  }
-                }).catch(() => {
-                });
+            const snapTeam = team.slice();
+            const snapFloors = floors;
+            setTimeout(() => {
+              try {
+                const p = UG.simulate(snapTeam, theme, start, seed);
+                if (p && typeof p.then === "function") {
+                  p.then((off) => {
+                    if (off && Number.isFinite(Number(off.floors)) && Number(off.floors) !== Number(snapFloors)) {
+                      ugParityFailed = true;
+                    }
+                  }).catch(() => {
+                  });
+                }
+              } catch {
               }
-            } catch {
-            }
+            }, 1800);
           }
           if (memoKey && job?.simMemo && !ugParityFailed) {
             if (job.simMemo.size > 3e4) job.simMemo.clear();
@@ -5658,8 +5774,15 @@
     }
     return Number(slot?.res?.floors) || 0;
   }
+  var _simPortByT = /* @__PURE__ */ new WeakMap();
   function createSimPort(T) {
-    return paoyeMakeBattlePort(T);
+    if (!T || typeof T !== "object") return paoyeMakeBattlePort(T);
+    let p = _simPortByT.get(T);
+    if (!p) {
+      p = paoyeMakeBattlePort(T);
+      if (p) _simPortByT.set(T, p);
+    }
+    return p;
   }
 
   // src/engine/ug-solver.js
@@ -5877,7 +6000,7 @@
     return best / Math.sqrt(Math.max(0.45, defAvg));
   }
   var _themeRepCache = /* @__PURE__ */ new Map();
-  var _counterScoreCache = /* @__PURE__ */ new WeakMap();
+  var _counterScoreCache = /* @__PURE__ */ new Map();
   function buildThemeCounterPool(T, themeObj, portOverride = null) {
     const cached = _themeRepCache.get(themeObj?.key);
     if (cached) return cached;
@@ -5937,11 +6060,11 @@
   }
   function getThemeCounterScore(T, mon, themeObj, poolCache, powerMap) {
     const friendBias = mon.lent ? 1 + ((Number(mon.lent.lootMult) || 1) - 1) * 0.35 + ((Number(mon.lent.fpLv) || 0) === 0 ? 0.01 : 0) : 1;
-    let monCache = _counterScoreCache.get(mon);
     const banStr = Array.isArray(mon.ban) && mon.ban.length ? mon.ban.join(",") : "";
     const tasteStr = mon.taste ? `${mon.taste.h || ""}:${mon.taste.n || 0}` : "";
-    const ck = `${themeObj.key}|${mon.level}|${mon.rank || 0}|${mon.shiny ? 1 : 0}|${banStr}|${tasteStr}`;
-    if (monCache && monCache.has(ck)) return monCache.get(ck) * friendBias;
+    const ck = `${mon.id}|${themeObj.key}|${mon.level}|${mon.rank || 0}|${mon.shiny ? mon.sb ?? 1 : 0}|${banStr}|${tasteStr}`;
+    const cachedScore = _counterScoreCache.get(ck);
+    if (cachedScore !== void 0) return cachedScore * friendBias;
     const cp = T?.Adventure?.counterParts;
     if (typeof cp === "function") {
       try {
@@ -5963,11 +6086,8 @@
         const gVal = evalList(rep.guard, 4);
         const combined = wVal * 0.82 + gVal * 0.18;
         if (combined > 0) {
-          if (!monCache) {
-            monCache = /* @__PURE__ */ new Map();
-            _counterScoreCache.set(mon, monCache);
-          }
-          monCache.set(ck, combined);
+          if (_counterScoreCache.size > 24e3) _counterScoreCache.clear();
+          _counterScoreCache.set(ck, combined);
           return combined * friendBias;
         }
       } catch {
@@ -6038,9 +6158,32 @@
     const G = T?.Game, UC = T?.CONFIG?.UNDERGROUND;
     const themes = UC?.THEMES || [];
     if (!G || !themes.length) return { byTheme: {}, monCoverage: /* @__PURE__ */ new Map(), weakThemes: [], avgScore: 0 };
-    const mons = Array.isArray(ownedMons) ? ownedMons : getAllOwnedMons(T).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 40);
+    const rawMons = Array.isArray(ownedMons) ? ownedMons : getAllOwnedMons(T).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 40);
     const powerMap = /* @__PURE__ */ new Map();
-    for (const m of mons) powerMap.set(m.uid, getMonPower(T, m));
+    for (const m of rawMons) powerMap.set(m.uid, getMonPower(T, m));
+    let mons = rawMons;
+    if (rawMons.length > 96) {
+      const sortedPow = rawMons.slice().sort((a, b) => (powerMap.get(b.uid) || 0) - (powerMap.get(a.uid) || 0));
+      const sel = [];
+      const seen = /* @__PURE__ */ new Set();
+      const tpCnt = /* @__PURE__ */ Object.create(null);
+      for (let i = 0; i < sortedPow.length; i++) {
+        const m = sortedPow[i];
+        if (i < 72) {
+          sel.push(m);
+          seen.add(m.uid);
+          for (const tp of G.DEX?.[m.id]?.types || []) tpCnt[tp] = (tpCnt[tp] || 0) + 1;
+        } else {
+          const tps = G.DEX?.[m.id]?.types || [];
+          if (tps.some((tp) => (tpCnt[tp] || 0) < 6) && !seen.has(m.uid)) {
+            sel.push(m);
+            seen.add(m.uid);
+            for (const tp of tps) tpCnt[tp] = (tpCnt[tp] || 0) + 1;
+          }
+        }
+      }
+      mons = sel;
+    }
     const poolCache = /* @__PURE__ */ new Map();
     const byTheme = /* @__PURE__ */ Object.create(null);
     const monCoverage = /* @__PURE__ */ new Map();
@@ -6400,7 +6543,7 @@
     for (const m of effectiveOwn) powerMap.set(m.uid, getMonPower(T, m));
     for (const m of eligLend) powerMap.set(m.uid, getMonPower(T, m));
     const poolCache = /* @__PURE__ */ new Map();
-    const job = { simMemo: /* @__PURE__ */ new Map() };
+    const job = { simMemo: /* @__PURE__ */ new Map(), maxFloors };
     let simCount = 0;
     const atlas = serverSeeded ? compute12ThemeAtlas(T, effectiveOwn) : { byTheme: {}, monCoverage: /* @__PURE__ */ new Map(), weakThemes: [], avgScore: 0 };
     if (serverSeeded) {
@@ -6958,15 +7101,18 @@
     function evalAllStarts(team, themeObj, seed, prefixes, startsOrder = null) {
       const list = startsOrder || descStarts;
       let best = null;
+      let bestFloorSeen = 0;
       for (let i = 0; i < list.length; i++) {
         const st = list[i];
         const pfx = prefixes[st];
         if (best) {
-          const maxHi = pfx.hiWorth[maxFloors];
+          const cap = bestFloorSeen > 0 ? Math.min(maxFloors, Math.max(st + 60, bestFloorSeen + 70)) : maxFloors;
+          const maxHi = pfx.hiWorth[cap];
           if (maxHi < best.hiWorth - 1) continue;
-          if (Math.abs(maxHi - best.hiWorth) <= 1 && pfx.worth[maxFloors] + maxFriendWorthBoost < best.worth - 1) continue;
+          if (Math.abs(maxHi - best.hiWorth) <= 1 && pfx.worth[cap] + maxFriendWorthBoost < best.worth - 1) continue;
         }
         const ev = evalSingleStart(team, themeObj, seed, st, prefixes);
+        if (ev && ev.floors > bestFloorSeen) bestFloorSeen = ev.floors;
         if (isBetterEv(ev, best)) best = ev;
       }
       return best;
@@ -7235,14 +7381,19 @@
           }
         }
       }
-      for (const r of activeRuns) {
+      for (let ri = 0; ri < activeRuns.length; ri++) {
+        const r = activeRuns[ri];
         const cur = assign.get(r);
         if (!cur) continue;
+        if (onProgress) onProgress(`\u7CBE\u51C6\u590D\u6838\u8D77\u8DF3\u5C42 (${ri + 1}/${activeRuns.length})\u2026`, 0.8 + 0.08 * ((ri + 1) / Math.max(1, activeRuns.length)));
+        if (budget) await budget.maybeYield();
         const full0 = evalAllStarts(cur.team, r.theme, r.seed, r.prefixes, r.candStarts);
         if (isBetterEv(full0, cur)) assign.set(r, full0);
       }
       const freeAll = [...effectiveOwn, ...eligLend];
-      for (const r of activeRuns) {
+      for (let ri = 0; ri < activeRuns.length; ri++) {
+        const r = activeRuns[ri];
+        if (onProgress) onProgress(`\u5269\u4F59\u6C60\u6DF1\u641C\u4F18\u5316 (${ri + 1}/${activeRuns.length})\u2026`, 0.88 + 0.1 * ((ri + 1) / Math.max(1, activeRuns.length)));
         if (budget) await budget.maybeYield();
         let cur = assign.get(r);
         if (!cur) continue;
@@ -8596,6 +8747,27 @@
     };
     return zoneCtx ? withZoneContext(T, zoneCtx, run) : run();
   }
+  function fastTasteKey(t) {
+    if (!t) return "";
+    const up = t.up;
+    if (!up) return `${t.h || ""}:${t.n || 0}`;
+    return `${t.h || ""}:${t.n || 0}:${up.atk || 0},${up.def || 0},${up.spa || 0},${up.spd || 0},${up.spe || 0}`;
+  }
+  function mergeEvalParts(p1, p2) {
+    const wins = p1.wins + p2.wins;
+    const attempts = p1.attempts + p2.attempts;
+    const losses = attempts - wins;
+    return {
+      wins,
+      attempts,
+      winRate: wins / attempts,
+      avgHpLeft: wins ? (p1.avgHpLeft * p1.wins + p2.avgHpLeft * p2.wins) / wins : 0,
+      avgFar: losses ? (p1.avgFar * (p1.attempts - p1.wins) + p2.avgFar * (p2.attempts - p2.wins)) / losses : 1,
+      avgSteps: (p1.avgSteps * p1.attempts + p2.avgSteps * p2.attempts) / attempts,
+      tally: null,
+      fighters: p1.fighters
+    };
+  }
   function makeDicePool(G, keyPrefix, offset, count) {
     const d = new Int32Array(count * 4);
     for (let r = 0; r < count; r++) {
@@ -8699,8 +8871,18 @@
       nodes: 1
     };
     const dittoCache = /* @__PURE__ */ new Map();
+    const diceCache = /* @__PURE__ */ new Map();
     const foeIds = [foeF.id];
     const ctxKey = `ft:${fightTier}|zm:${zoneMode}|lc:${levelCap}`;
+    function getDice(seedBase, offset, runs) {
+      const dk = `${seedBase}|${offset}|${runs}`;
+      let d = diceCache.get(dk);
+      if (!d) {
+        d = makeDicePool(G, `pd3|${zoneId}|${foeId}|${tier}|${seedBase}`, offset, runs);
+        diceCache.set(dk, d);
+      }
+      return d;
+    }
     function fighterOf(mon) {
       if (!mon || !mon.id) return null;
       const isDitto = mon.id === 132;
@@ -8715,7 +8897,7 @@
         mon.sb != null ? mon.sb : "",
         mon.statMult || 1,
         mon.lent ? 1 : 0,
-        mon.taste ? JSON.stringify(mon.taste) : "",
+        fastTasteKey(mon.taste),
         Array.isArray(mon.ban) && mon.ban.length ? mon.ban.join(",") : ""
       ].join("|");
       const hit = cache.get(key);
@@ -8739,7 +8921,7 @@
         if (f) fighters.push(f);
       }
       if (!fighters.length) return { wins: 0, attempts: runs, winRate: 0, avgHpLeft: 0, avgFar: 0, avgSteps: 0, tally: null };
-      const dice = makeDicePool(G, `pd3|${zoneId}|${foeId}|${tier}|${seedBase}`, offset, runs);
+      const dice = getDice(seedBase, offset, runs);
       const out = new Float64Array(runs * 5);
       const sums = wantTally ? new Float64Array(fighters.length * 3) : null;
       core.runs(fighters, course, dice, runs, out, 0, sums);
@@ -8763,25 +8945,38 @@
         fighters
       };
     }
-    function evaluateAdaptive(teamMons, { minRuns = 12, maxRuns = 48, seedBase = "v3", wantTally = false } = {}) {
+    function evaluateAdaptive(teamMons, {
+      minRuns = 12,
+      maxRuns = 48,
+      seedBase = "v3",
+      wantTally = false,
+      beatWinRate = -1,
+      beatFar = -1
+    } = {}) {
       if (wantTally || maxRuns <= minRuns) return evaluate(teamMons, maxRuns, seedBase, 0, wantTally);
-      const p1 = evaluate(teamMons, minRuns, seedBase, 0, false);
+      let p1;
+      if (beatWinRate >= 0 && minRuns >= 10 && maxRuns >= 16) {
+        const p0 = evaluate(teamMons, 6, seedBase, 0, false);
+        if (beatWinRate >= 0.8 && p0.wins <= 3) return p0;
+        if (beatWinRate >= 0.5 && p0.wins === 0) return p0;
+        if (p0.wins === 0 && p0.avgFar <= 0.62 && (beatWinRate > 0 || beatFar >= 0 && p0.avgFar < beatFar - 0.1)) return p0;
+        if (beatWinRate === 0 && p0.wins === 0 && beatFar >= 0 && p0.avgFar < beatFar - 0.14) return p0;
+        const p0b = evaluate(teamMons, minRuns - 6, seedBase, 6, false);
+        p1 = mergeEvalParts(p0, p0b);
+      } else {
+        p1 = evaluate(teamMons, minRuns, seedBase, 0, false);
+      }
       if (p1.wins === minRuns && p1.avgHpLeft >= 0.25) return p1;
       if (p1.wins === 0 && p1.avgFar <= 0.68) return p1;
       const rem = maxRuns - minRuns;
+      if (beatWinRate >= 0) {
+        const optimisticMax = (p1.wins + rem * 0.92) / maxRuns;
+        if (beatWinRate > 0.05 && optimisticMax < beatWinRate - 0.01) return p1;
+        if (beatWinRate >= 0.25 && p1.winRate < beatWinRate - 0.22) return p1;
+        if (beatWinRate === 0 && p1.wins === 0 && beatFar >= 0 && p1.avgFar < beatFar - 0.04) return p1;
+      }
       const p2 = evaluate(teamMons, rem, seedBase, minRuns, false);
-      const wins = p1.wins + p2.wins;
-      const attempts = minRuns + rem;
-      return {
-        wins,
-        attempts,
-        winRate: wins / attempts,
-        avgHpLeft: wins ? (p1.avgHpLeft * p1.wins + p2.avgHpLeft * p2.wins) / wins : 0,
-        avgFar: attempts - wins ? (p1.avgFar * (minRuns - p1.wins) + p2.avgFar * (rem - p2.wins)) / (attempts - wins) : 1,
-        avgSteps: (p1.avgSteps * minRuns + p2.avgSteps * rem) / attempts,
-        tally: null,
-        fighters: p1.fighters
-      };
+      return mergeEvalParts(p1, p2);
     }
     return {
       z,
@@ -8912,7 +9107,17 @@
     if (!stages.length) return null;
     const course = { stages, skies, nodes: stages.length };
     const dittoCache = /* @__PURE__ */ new Map();
+    const diceCache = /* @__PURE__ */ new Map();
     const ctxKey = `lg:${reg}|t:${tier}|lc:${maxLv}`;
+    function getDice(seedBase, offset, runs) {
+      const dk = `${seedBase}|${offset}|${runs}`;
+      let d = diceCache.get(dk);
+      if (!d) {
+        d = makeDicePool(G, `pd3_lg|${reg}|${tier}|${seedBase}`, offset, runs);
+        diceCache.set(dk, d);
+      }
+      return d;
+    }
     function fighterOf(mon) {
       if (!mon || !mon.id) return null;
       const isDitto = mon.id === 132;
@@ -8927,7 +9132,7 @@
         mon.sb != null ? mon.sb : "",
         mon.statMult || 1,
         mon.lent ? 1 : 0,
-        mon.taste ? JSON.stringify(mon.taste) : "",
+        fastTasteKey(mon.taste),
         Array.isArray(mon.ban) && mon.ban.length ? mon.ban.join(",") : ""
       ].join("|");
       const hit = cache.get(key);
@@ -8951,7 +9156,7 @@
         if (f) fighters.push(f);
       }
       if (!fighters.length) return { wins: 0, attempts: runs, winRate: 0, avgHpLeft: 0, avgFar: 0, avgSteps: 0 };
-      const dice = makeDicePool(G, `pd3_lg|${reg}|${tier}|${seedBase}`, offset, runs);
+      const dice = getDice(seedBase, offset, runs);
       const out = new Float64Array(runs * 5);
       core.runs(fighters, course, dice, runs, out, 0, null);
       let wins = 0, hpSum = 0, farSum = 0, stepSum = 0;
@@ -8973,24 +9178,30 @@
         fighters
       };
     }
-    function evaluateAdaptive(teamMons, { minRuns = 10, maxRuns = 36, seedBase = "lg" } = {}) {
+    function evaluateAdaptive(teamMons, { minRuns = 10, maxRuns = 36, seedBase = "lg", beatWinRate = -1, beatFar = -1 } = {}) {
       if (maxRuns <= minRuns) return evaluate(teamMons, maxRuns, seedBase, 0);
-      const p1 = evaluate(teamMons, minRuns, seedBase, 0);
+      let p1;
+      if (beatWinRate >= 0 && minRuns >= 10 && maxRuns >= 16) {
+        const p0 = evaluate(teamMons, 6, seedBase, 0);
+        if (beatWinRate >= 0.8 && p0.wins <= 3) return p0;
+        if (beatWinRate >= 0.5 && p0.wins === 0) return p0;
+        if (p0.wins === 0 && p0.avgFar <= 0.6 && (beatWinRate > 0 || beatFar >= 0 && p0.avgFar < beatFar - 0.1)) return p0;
+        const p0b = evaluate(teamMons, minRuns - 6, seedBase, 6);
+        p1 = mergeEvalParts(p0, p0b);
+      } else {
+        p1 = evaluate(teamMons, minRuns, seedBase, 0);
+      }
       if (p1.wins === minRuns && p1.avgHpLeft >= 0.25) return p1;
       if (p1.wins === 0 && p1.avgFar <= 0.65) return p1;
       const rem = maxRuns - minRuns;
+      if (beatWinRate >= 0) {
+        const optimisticMax = (p1.wins + rem * 0.92) / maxRuns;
+        if (beatWinRate > 0.05 && optimisticMax < beatWinRate - 0.01) return p1;
+        if (beatWinRate >= 0.25 && p1.winRate < beatWinRate - 0.22) return p1;
+        if (beatWinRate === 0 && p1.wins === 0 && beatFar >= 0 && p1.avgFar < beatFar - 0.04) return p1;
+      }
       const p2 = evaluate(teamMons, rem, seedBase, minRuns);
-      const wins = p1.wins + p2.wins;
-      const attempts = minRuns + rem;
-      return {
-        wins,
-        attempts,
-        winRate: wins / attempts,
-        avgHpLeft: wins ? (p1.avgHpLeft * p1.wins + p2.avgHpLeft * p2.wins) / wins : 0,
-        avgFar: attempts - wins ? (p1.avgFar * (minRuns - p1.wins) + p2.avgFar * (rem - p2.wins)) / (attempts - wins) : 1,
-        avgSteps: (p1.avgSteps * minRuns + p2.avgSteps * rem) / attempts,
-        fighters: p1.fighters
-      };
+      return mergeEvalParts(p1, p2);
     }
     const sampleFoes = stages.flatMap((st) => st.foes);
     return {
@@ -9148,15 +9359,7 @@
           }
         }
       }
-      let cpDotPara = 0;
-      if (A && typeof A.counterParts === "function" && foes.length <= 2) {
-        try {
-          const cp = A.counterParts(m, { id: foe.id, level: foe.lv || 100, foe: true });
-          if (cp) cpDotPara = Math.max(0, (Number(cp.dot) || 0) + (Number(cp.para) || 0));
-        } catch {
-        }
-      }
-      const effAil = Math.max(pureAil, secAil, Math.min(1.2, cpDotPara * 0.8));
+      const effAil = Math.max(pureAil, secAil);
       totalBal += bestOff * Math.pow(Math.max(1, bulk), 0.52) * (1 + effAil * 0.28);
       totalTank += bestOff * Math.pow(Math.max(1, bulk), 0.78) * (1 + effAil * 0.45);
       if (effAil > 0.15) totalAil += effAil * Math.pow(Math.max(1, bulk), 0.65) * Math.max(1, f.spe * 0.01);
@@ -9166,6 +9369,95 @@
       tankScore: totalTank / foes.length,
       ailScore: totalAil / foes.length
     };
+  }
+  function pruneBattlePool(T, rawList, { maxOverall = 68, perType = 6, maxLegend = 24, maxMega = 20, maxStatus = 16 } = {}) {
+    if (!Array.isArray(rawList) || rawList.length <= 160) return rawList || [];
+    const G = T.Game;
+    const ST_MOVES = T.STATUS?.MOVES || {};
+    const powerOf = (m) => {
+      const d = G.DEX?.[m.id];
+      const st = d?.stats;
+      const bst = st ? (st.hp || 0) + (st.atk || 0) + (st.def || 0) + (st.spa || 0) + (st.spd || 0) + (st.spe || 0) : 300;
+      const lv = Math.max(1, Number(m.level) || 1);
+      const rk = G.rankOf ? Number(G.rankOf(m)) || 0 : Number(m.rank) || 0;
+      const tasteBonus = m.taste?.n ? 1 + Math.min(0.18, Number(m.taste.n) * 8e-3) : 1;
+      return bst * (lv / 100) * Math.pow(1.16, rk) * (m.shiny ? 1.15 : 1) * tasteBonus;
+    };
+    const hasPureStatus = (m) => {
+      try {
+        const lv = Number(m.level) || 1;
+        const learn = G.learnOf?.(m) || [];
+        for (let i = 0; i < learn.length; i++) {
+          if (learn[i][0] <= lv && ST_MOVES[learn[i][1]]) return true;
+        }
+      } catch {
+      }
+      return false;
+    };
+    const bestBySp = /* @__PURE__ */ new Map();
+    for (const m of rawList) {
+      if (!m || !m.id) continue;
+      const sp = speciesKeyOf(T, m);
+      const banKey = Array.isArray(m.ban) && m.ban.length ? m.ban.slice().sort().join(",") : "";
+      const k = `${sp}|${banKey}`;
+      const p = powerOf(m);
+      const cur = bestBySp.get(k);
+      if (!cur || p > cur.p) bestBySp.set(k, { m, p });
+    }
+    const deduped = Array.from(bestBySp.values()).sort((a, b) => b.p - a.p);
+    if (deduped.length <= 160) return deduped.map((x) => x.m);
+    const picked = [];
+    const seenUid = /* @__PURE__ */ new Set();
+    const add = (m) => {
+      if (!m || seenUid.has(m.uid)) return;
+      seenUid.add(m.uid);
+      picked.push(m);
+    };
+    let legN = 0, megN = 0, regN = 0, statusN = 0;
+    const typeCount = /* @__PURE__ */ Object.create(null);
+    for (const it of deduped) {
+      const m = it.m;
+      const mg = isMega(T, m);
+      const lg = !mg && isLegend(T, m);
+      if (mg) {
+        if (megN < maxMega) {
+          add(m);
+          megN++;
+        }
+        continue;
+      }
+      if (lg) {
+        if (legN < maxLegend) {
+          add(m);
+          legN++;
+        }
+        continue;
+      }
+      if (regN < maxOverall) {
+        add(m);
+        regN++;
+        for (const tp of G.DEX?.[m.id]?.types || []) typeCount[tp] = (typeCount[tp] || 0) + 1;
+        continue;
+      }
+      const tps = G.DEX?.[m.id]?.types || [];
+      let needType = false;
+      for (const tp of tps) {
+        if ((typeCount[tp] || 0) < perType) {
+          needType = true;
+          break;
+        }
+      }
+      if (needType) {
+        add(m);
+        for (const tp of tps) typeCount[tp] = (typeCount[tp] || 0) + 1;
+        continue;
+      }
+      if (statusN < maxStatus && hasPureStatus(m)) {
+        add(m);
+        statusN++;
+      }
+    }
+    return picked;
   }
   function preScoreMonAgainstFoes(T, m, fighterFn, foes, sky) {
     return preScoreMonMetrics(T, m, fighterFn, foes, sky).score;
@@ -9243,7 +9535,8 @@
       const rawOwned = Array.isArray(ownedPool) ? ownedPool : getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent);
       const zoneOwned = rawOwned.filter(canInZone);
       const highOwned = zoneOwned.filter((m) => (Number(m.level) || 1) >= 60);
-      const owned = highOwned.length >= 6 ? highOwned : zoneOwned;
+      const ownedBase = highOwned.length >= 6 ? highOwned : zoneOwned;
+      const owned = ownedBase.length > 160 ? pruneBattlePool(T, ownedBase) : ownedBase;
       const lends = includeLend ? (Array.isArray(lendPool) ? lendPool : getFriendLends(T, { region: reg, zoneId, mode: "raid" })).filter((m) => m && m.id && (Number(m.level) || 1) >= 80 && canInZone(m)) : [];
       pool = lends.length ? [...owned, ...lends] : owned;
     }
@@ -9275,18 +9568,8 @@
     } else {
       pushSeed(buildSeedTeam(T, tankScored, teamRules));
     }
-    if (T.Adventure && typeof T.Adventure.counterTeam === "function") {
-      try {
-        const poolByUid = new Map(pool.map((m) => [String(m.uid), m]));
-        const ct = T.Adventure.counterTeam({ id: foeId, level: arena.foeF.lv || 100, foe: true }, pool, 6);
-        if (Array.isArray(ct) && ct.length) {
-          const mapped = ct.map((x) => x && x.uid ? poolByUid.get(String(x.uid)) : null).filter(Boolean);
-          if (mapped.length) {
-            pushSeed(buildSeedTeam(T, [...mapped.map((mon) => ({ mon })), ...scored], teamRules));
-          }
-        }
-      } catch {
-      }
+    if (buckets.ailmenters.length) {
+      pushSeed(buildSeedTeam(T, tankScored, teamRules));
     }
     if (!candidateSeeds.length) return null;
     const evalOpts = quick ? { minRuns: 12, maxRuns: 24 } : { minRuns: 16, maxRuns: 40 };
@@ -9295,10 +9578,14 @@
       if (a.winRate >= 0.98 && b.winRate >= 0.98) return a.avgHpLeft - b.avgHpLeft || b.avgSteps - a.avgSteps;
       return a.avgFar - b.avgFar;
     };
+    const teamSig = (tm) => tm.map((m) => m.uid).sort().join("|");
+    const testedSigs = /* @__PURE__ */ new Set();
     let bestTeam = candidateSeeds[0];
+    testedSigs.add(teamSig(bestTeam));
     let bestRes = arena.evaluateAdaptive(bestTeam, evalOpts);
     for (let si = 1; si < candidateSeeds.length; si++) {
-      const res = arena.evaluateAdaptive(candidateSeeds[si], evalOpts);
+      testedSigs.add(teamSig(candidateSeeds[si]));
+      const res = arena.evaluateAdaptive(candidateSeeds[si], Object.assign({}, evalOpts, { beatWinRate: bestRes.winRate, beatFar: bestRes.avgFar }));
       if (cmpRes(res, bestRes) > 0) {
         bestTeam = candidateSeeds[si];
         bestRes = res;
@@ -9312,18 +9599,23 @@
           if (budget) await budget.maybeYield();
           if (quick && bestRes.winRate >= 0.96 && bestRes.avgHpLeft >= 0.25) break;
           const slotCands = candidatesForSlot(T, bestTeam, slot, buckets);
-          const slotLimit = quick ? 22 : 34;
+          const isHopeless = quick && bestRes.winRate === 0 && bestRes.avgFar < 0.35;
+          let slotLimit = quick ? isHopeless ? 8 : 20 : 34;
           for (let ci = 0; ci < Math.min(slotCands.length, slotLimit); ci++) {
             const cand = slotCands[ci];
             if (bestTeam.some((x) => x.uid === cand.uid)) continue;
             const trial = bestTeam.slice();
             trial[slot] = cand;
             if (!isValidEventTeam(T, trial, teamRules)) continue;
-            const res = arena.evaluateAdaptive(trial, evalOpts);
+            const sig = teamSig(trial);
+            if (testedSigs.has(sig)) continue;
+            testedSigs.add(sig);
+            const res = arena.evaluateAdaptive(trial, Object.assign({}, evalOpts, { beatWinRate: bestRes.winRate, beatFar: bestRes.avgFar }));
             if (cmpRes(res, bestRes) > 0) {
               bestTeam = trial;
               bestRes = res;
               changed = true;
+              if (bestRes.winRate > 0 || bestRes.avgFar >= 0.45) slotLimit = quick ? 20 : 34;
               if (quick && bestRes.winRate >= 0.96 && bestRes.avgHpLeft >= 0.25) break;
             }
           }
@@ -9589,6 +9881,18 @@
     for (const z of zones) {
       if (seen.has(z.id)) continue;
       seen.add(z.id);
+      if (z.mega) {
+        const MR = T.MegaRaid;
+        let isOpenMega = false;
+        try {
+          if (MR) {
+            if (typeof MR.open === "function") isOpenMega = !!MR.open(z.id);
+            else isOpenMega = !(typeof MR.closed === "function" && MR.closed()) && !(typeof MR.gone === "function" && MR.gone(z.id));
+          }
+        } catch {
+        }
+        if (!isOpenMega) continue;
+      }
       const foeId = typeof LZ.eliteFoe === "function" ? LZ.eliteFoe(z) || z.id : z.id;
       const best = typeof LZ.eliteBest === "function" ? Number(LZ.eliteBest(z.id)) || 0 : 0;
       const chromaDone = !!G.S?.elite?.[z.id]?.cx?.caught;
@@ -9601,7 +9905,8 @@
       targets.push({ z, zoneId: z.id, foeId, tier: nextTier, best, isMega: !!z.mega });
     }
     const allOwnedAvail = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent);
-    const ownedPool = allOwnedAvail;
+    const ownedHigh = allOwnedAvail.filter((m) => (Number(m.level) || 1) >= 60);
+    const ownedPool = pruneBattlePool(T, ownedHigh.length >= 6 ? ownedHigh : allOwnedAvail);
     const lendPoolByZone = /* @__PURE__ */ new Map();
     const getZoneLends = (regKey, zId) => {
       const k = `${regKey || ""}:${zId}`;
@@ -9631,7 +9936,7 @@
       if (!res) continue;
       const chain = [];
       let shinyWinRate = tg.tier === 6 ? res.winRate : null;
-      if (res.winRate >= 0.5 && tg.tier >= 1 && tg.tier <= 5) {
+      if (res.winRate >= 0.55 && tg.tier >= 1 && tg.tier <= 5) {
         for (let nt = tg.tier + 1; nt <= 6; nt++) {
           const na = buildZoneArena(ctx, tg.zoneId, tg.foeId, nt);
           if (!na) break;
@@ -9642,9 +9947,9 @@
         }
       }
       let trainableWinRate = null;
-      if (res.winRate < 0.5 && res.team.some((m) => (Number(m.level) || 1) < 100)) {
+      if (res.winRate < 0.55 && res.team.some((m) => (Number(m.level) || 1) < 100)) {
         const lv100Team = res.team.map((m) => Object.assign({}, m, { level: 100 }));
-        const tr = res.arena.evaluateAdaptive(lv100Team, { minRuns: 10, maxRuns: 24 });
+        const tr = res.arena.evaluateAdaptive(lv100Team, { minRuns: 8, maxRuns: 16 });
         trainableWinRate = tr.winRate;
       }
       const row = {
@@ -9717,7 +10022,8 @@
         }
       });
       const regOwnHigh = regOwnAll.filter((m) => (Number(m.level) || 1) >= 60);
-      const regOwn = regOwnHigh.length >= 6 ? regOwnHigh : regOwnAll;
+      const regOwnBase = regOwnHigh.length >= 6 ? regOwnHigh : regOwnAll;
+      const regOwn = regOwnBase.length > 140 ? pruneBattlePool(T, regOwnBase) : regOwnBase;
       const regLends = includeLend ? getFriendLends(T, { region: tg.reg, mode: "league" }).filter((m) => m && m.id && (Number(m.level) || 1) >= 80) : [];
       const pool = [...regOwn, ...regLends];
       if (!pool.length) continue;
@@ -9743,10 +10049,14 @@
       addSeed(buildSeedTeam(T, scored.slice().sort((a, b) => b.tankScore - a.tankScore), rules));
       if (!seeds.length) continue;
       const cmpRes = (a, b) => Math.abs(a.winRate - b.winRate) > 0.015 ? a.winRate - b.winRate : a.winRate >= 0.95 ? a.avgHpLeft - b.avgHpLeft : a.avgFar - b.avgFar;
+      const lgSig = (tm) => tm.map((m) => m.uid).sort().join("|");
+      const lgTested = /* @__PURE__ */ new Set();
       let bestTeam = seeds[0];
+      lgTested.add(lgSig(bestTeam));
       let bestRes = arena.evaluateAdaptive(bestTeam, { minRuns: 12, maxRuns: 24 });
       for (let si = 1; si < seeds.length; si++) {
-        const r = arena.evaluateAdaptive(seeds[si], { minRuns: 12, maxRuns: 24 });
+        lgTested.add(lgSig(seeds[si]));
+        const r = arena.evaluateAdaptive(seeds[si], { minRuns: 12, maxRuns: 24, beatWinRate: bestRes.winRate, beatFar: bestRes.avgFar });
         if (cmpRes(r, bestRes) > 0) {
           bestTeam = seeds[si];
           bestRes = r;
@@ -9756,13 +10066,16 @@
         for (let slot = 0; slot < bestTeam.length; slot++) {
           if (budget) await budget.maybeYield();
           const slotCands = candidatesForSlot(T, bestTeam, slot, buckets);
-          for (let ci = 0; ci < Math.min(slotCands.length, 22); ci++) {
+          for (let ci = 0; ci < Math.min(slotCands.length, 20); ci++) {
             const cand = slotCands[ci];
             if (bestTeam.some((x) => x.uid === cand.uid)) continue;
             const trial = bestTeam.slice();
             trial[slot] = cand;
             if (!isValidEventTeam(T, trial, rules)) continue;
-            const res = arena.evaluateAdaptive(trial, { minRuns: 12, maxRuns: 24 });
+            const sig = lgSig(trial);
+            if (lgTested.has(sig)) continue;
+            lgTested.add(sig);
+            const res = arena.evaluateAdaptive(trial, { minRuns: 12, maxRuns: 24, beatWinRate: bestRes.winRate, beatFar: bestRes.avgFar });
             if (cmpRes(res, bestRes) > 0) {
               bestTeam = trial;
               bestRes = res;
@@ -12911,6 +13224,7 @@
   }
 
   // src/engine/shiny-predict.js
+  var _wildShinyCache = /* @__PURE__ */ new WeakMap();
   function predictWildShiny(T) {
     const G = T?.Game, C = T?.CONFIG || {}, ST = T?.STORY;
     if (!G || !G.S || typeof G.fixedRoll !== "function") return null;
@@ -12935,16 +13249,27 @@
     const buffOn = buffUntil > now;
     const buffLeftMs = buffOn ? Math.max(0, buffUntil - now) : 0;
     const buffRate = Math.min(1, baseRate * (Number(C.SHINY_BERRY_MULT) || 2));
-    const scanHits = (rate, maxNeed = 5) => {
-      const out = [];
-      const limit = Math.min(2e5, Math.ceil(14 / Math.max(1e-6, rate)));
-      for (let k = start; k < start + limit && out.length < maxNeed; k++) {
-        if (G.fixedRoll("wild", k, 0) < rate) out.push(k - start + 1);
+    const starfCnt = Number(G.itemCount?.("starf-berry")) || Number(S.items?.["starf-berry"]) || 0;
+    const cacheKey = `${start}|${regKey}|${baseRate}|${buffRate}`;
+    const prev = _wildShinyCache.get(T);
+    let hitsOff, hitsOn;
+    if (prev && prev.key === cacheKey) {
+      hitsOff = prev.hitsOff;
+      hitsOn = prev.hitsOn;
+    } else {
+      hitsOff = [];
+      hitsOn = [];
+      const maxNeed = 5;
+      const limitOff = Math.min(2e5, Math.ceil(14 / Math.max(1e-6, baseRate)));
+      const limitOn = Math.min(2e5, Math.ceil(14 / Math.max(1e-6, buffRate)));
+      const maxLim = Math.max(limitOff, limitOn);
+      for (let i = 0; i < maxLim && (hitsOff.length < maxNeed || hitsOn.length < maxNeed); i++) {
+        const r = G.fixedRoll("wild", start + i, 0);
+        if (hitsOff.length < maxNeed && i < limitOff && r < baseRate) hitsOff.push(i + 1);
+        if (hitsOn.length < maxNeed && i < limitOn && r < buffRate) hitsOn.push(i + 1);
       }
-      return out;
-    };
-    const hitsOff = scanHits(baseRate, 5);
-    const hitsOn = scanHits(buffRate, 5);
+      _wildShinyCache.set(T, { key: cacheKey, hitsOff, hitsOn });
+    }
     const nextOff = hitsOff[0] ?? null;
     const nextOn = hitsOn[0] ?? null;
     const curNext = buffOn ? nextOn : nextOff;
@@ -12977,7 +13302,7 @@
       nextOff,
       nextOn,
       curNext,
-      starfCnt: Number(G.itemCount?.("starf-berry")) || Number(S.items?.["starf-berry"]) || 0,
+      starfCnt,
       advice,
       adviceTone
     };
@@ -14288,9 +14613,12 @@
         <div class="pd-muted">${scan ? `\u5DF2\u626B\u63CF ${scan.rows.length} \u5173 \xB7 \u8017\u65F6 ${scan.ms}ms` : "\u81EA\u52A8\u7EB3\u5165\u5408\u6CD5\u597D\u53CB\u501F\u5BA0 \xB7 \u96F6\u8BEF\u5DEE\u5BF9\u62CD\u5185\u6838"}</div>
       </div>
     </div>
-    <button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="raid-scan" ${busy ? "disabled" : ""}>
-      ${escHtml(busy ? state.raidProgress || "\u6B63\u5728\u9AD8\u901F\u626B\u63CF\u5168\u5173\u5361\u2026" : "\u5F00\u59CB\u4E00\u952E\u6279\u91CF\u626B\u63CF")}
-    </button>
+    <div class="pd-row">
+      <button class="pd-btn pd-btn-pri" style="flex:1" data-pd-act="raid-scan" ${busy ? "disabled" : ""}>
+        <span data-pd-role="raid-prog-txt">${escHtml(busy ? state.raidProgress || "\u6B63\u5728\u9AD8\u901F\u626B\u63CF\u5168\u5173\u5361\u2026" : "\u5F00\u59CB\u4E00\u952E\u6279\u91CF\u626B\u63CF")}</span>
+      </button>
+      ${busy ? '<button class="pd-btn pd-btn-danger" data-pd-act="raid-stop">\u505C\u6B62</button>' : ""}
+    </div>
     ${busy ? `<div class="pd-bar"><i data-pd-role="raid-prog-bar" style="width:${Math.round((state.raidPct || 0) * 100)}%"></i></div>` : ""}
     ${state.raidToast ? `<div class="pd-alert ${toastAlertCls(state.raidToast)}">${escHtml(state.raidToast)}</div>` : ""}
   </div>`;
@@ -14355,7 +14683,7 @@
     <div class="pd-card-title">\u5730\u533A\u8054\u76DF\u6218\u72EC\u7ACB\u626B\u63CF\uFF086 \u5927\u5730\u533A 5 \u573A\u8FDE\u6218\uFF09</div>
     <div class="pd-muted">${scan ? `\u5DF2\u626B\u63CF ${scan.rows.length} \u4E2A\u672A\u6EE1\u901A\u5730\u533A \xB7 \u8017\u65F6 ${scan.ms}ms` : "\u81EA\u52A8\u6309\u672C\u5730\u533A\u56FE\u9274\u9650\u5236 + \u5408\u6CD5\u597D\u53CB\u501F\u5BA0\u63A8\u6F14\u56DB\u5929\u738B\u4E0E\u51A0\u519B\u8FDE\u6218"}</div>
     <button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="league-scan" ${busy ? "disabled" : ""}>
-      ${escHtml(busy ? state.leagueProgress || "\u6B63\u5728\u626B\u63CF\u5404\u5730\u533A\u8054\u76DF\u6218\u2026" : "\u626B\u63CF\u53EF\u6253\u901A\u7684\u5730\u533A\u8054\u76DF\u6218")}
+      <span data-pd-role="league-prog-txt">${escHtml(busy ? state.leagueProgress || "\u6B63\u5728\u626B\u63CF\u5404\u5730\u533A\u8054\u76DF\u6218\u2026" : "\u626B\u63CF\u53EF\u6253\u901A\u7684\u5730\u533A\u8054\u76DF\u6218")}</span>
     </button>
     ${state.leagueToast ? `<div class="pd-alert ${toastAlertCls(state.leagueToast)}">${escHtml(state.leagueToast)}</div>` : ""}
   </div>`;
@@ -14481,7 +14809,7 @@
     </div>
     <div class="pd-row">
       <button class="pd-btn pd-btn-pri" style="flex:1" data-pd-act="candy-run" ${busy ? "disabled" : ""}>
-        ${escHtml(busy ? state.candyProgress || "\u6B63\u5728\u6A21\u62DF\u6BCF\u65E5\u51B2\u5C42\u2026" : "\u8BA1\u7B97\u6700\u4F18 6 \u5BA0\u914D\u961F\u4E0E\u5C42\u6570\u9884\u6D4B")}
+        <span data-pd-role="candy-prog-txt">${escHtml(busy ? state.candyProgress || "\u6B63\u5728\u6A21\u62DF\u6BCF\u65E5\u51B2\u5C42\u2026" : "\u8BA1\u7B97\u6700\u4F18 6 \u5BA0\u914D\u961F\u4E0E\u5C42\u6570\u9884\u6D4B")}</span>
       </button>
       <button class="pd-btn" data-pd-act="go-tab" data-pd-group="growth" data-pd-tab="ban">\u7981\u62DB \u2197</button>
     </div>
@@ -14531,7 +14859,7 @@
       <span class="pd-badge ${leftRuns > 0 ? "pd-badge-warn" : "pd-badge-good"} pd-num">${leftRuns > 0 ? `\u4ECA\u65E5\u4F59 ${leftRuns}/${perDay}` : `\u4ECA\u65E5\u5DF2\u5B8C\u6210 (${runsToday}/${perDay})`}</span>
     </div>
     <button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="bloc-run" ${busy ? "disabled" : ""}>
-      ${escHtml(busy ? state.blocProgress || "\u6B63\u5728 10 \u5BA0\u5BFB\u4F18\u6392\u9635\u2026" : "\u8BA1\u7B97\u6700\u4F18 10 \u5BA0\u6392\u9635\u4E0E\u5B9E\u6218\u9884\u6D4B")}
+      <span data-pd-role="bloc-prog-txt">${escHtml(busy ? state.blocProgress || "\u6B63\u5728 10 \u5BA0\u5BFB\u4F18\u6392\u9635\u2026" : "\u8BA1\u7B97\u6700\u4F18 10 \u5BA0\u6392\u9635\u4E0E\u5B9E\u6218\u9884\u6D4B")}</span>
     </button>
     ${res && !res.error && res.team?.length ? '<button class="pd-btn pd-btn-accent pd-btn-block" data-pd-act="bloc-apply" title="\u5199\u5165\u63A8\u8350 10 \u5BA0\u5E76\u5207\u81F3\u65B9\u5757\u9996\u9886\uFF0C\u4E0D\u81EA\u52A8\u5F00\u6253">\u4E00\u952E\u4E0A\u9635 \u2197</button>' : ""}
     ${state.blocToast ? `<div class="pd-alert ${toastAlertCls(state.blocToast)}">${escHtml(state.blocToast)}</div>` : ""}
@@ -16625,6 +16953,7 @@
     bar.setAttribute("data-pd-theme", theme);
     bar.innerHTML = `<span class="pd-nw-strip-tag">ROTOM</span><span>${escHtml(txt)}</span>`;
   }
+  var _hudMegaCache = { key: "", at: 0, cnt: 0 };
   function enhanceAdventureRotomHud() {
     const advScreen = document.querySelector("#screen-adventure.active");
     if (!advScreen) return;
@@ -16637,9 +16966,16 @@
     let ugLeft = 0;
     try {
       const sp = predictWildShiny(T);
-      const nxt = sp ? sp.starfActive ? sp.nextOn : sp.nextOff : null;
+      const nxt = sp ? sp.buffOn ? sp.nextOn : sp.nextOff : null;
       if (nxt != null) shinyTxt = `\u2726 \u518D\u9047${nxt}\u5FC5\u95EA`;
-      megaCnt = analyzeMegaStones(T).readyNow.length;
+      const now = Date.now();
+      const megaKey = `${T.Game.S.stats?.battles || 0}|${Object.keys(T.Game.S.mega?.g || {}).length}|${Object.keys(T.Game.S.mega?.s || {}).length}`;
+      if (_hudMegaCache.key === megaKey && now - _hudMegaCache.at < 1e4) {
+        megaCnt = _hudMegaCache.cnt;
+      } else {
+        megaCnt = analyzeMegaStones(T).readyNow.length;
+        _hudMegaCache = { key: megaKey, at: now, cnt: megaCnt };
+      }
       const occ = getUndergroundOccupancy(T);
       ugClaim = occ.claimableSlots.length;
       ugLeft = typeof T.Underground?.left === "function" ? Math.max(0, Number(T.Underground.left()) || 0) : 0;
@@ -16679,6 +17015,7 @@
     const scan = () => {
       scheduled = false;
       if (typeof document !== "undefined" && document.hidden) return;
+      if (taskRunner.isBusy()) return;
       const T = getApi();
       if (T?.Game) {
         const card = document.querySelector(".mon-card:not([data-paoye-seen])");
@@ -17030,7 +17367,7 @@
         candyLeft = Math.max(0, (Number(T.CandyRun?.perDay?.()) || 1) - (Number(T.CandyRun?.runsToday?.()) || 0));
         blocLeft = Math.max(0, (Number(T.BlocBoss?.perDay?.()) || 2) - (Number(T.BlocBoss?.runsToday?.()) || 0));
         const sp = predictWildShiny(T);
-        shinyNext = sp ? sp.starfActive ? sp.nextOn : sp.nextOff : null;
+        shinyNext = sp ? sp.buffOn ? sp.nextOn : sp.nextOff : null;
       }
     } catch {
     }
@@ -17461,12 +17798,12 @@
     }
     if (act === "ug-run" && T) {
       uiState.ugRunning = true;
-      uiState.ugProgress = "\u6B63\u5728\u540C\u6B65\u597D\u53CB\u6C60\u5E76\u6478\u5E95\u5168\u90E8\u7A7A\u95F2\u77FF\u6D1E\u2026";
+      uiState.ugProgress = "\u6B63\u5728\u6478\u5E95\u5168\u90E8\u7A7A\u95F2\u77FF\u6D1E\u2026";
       uiState.ugPct = 0.05;
       uiState.ugToast = "";
       renderShell(true);
       try {
-        await refreshFriendsPool(T, { timeoutMs: 2e3, cooldownMs: 15e3 }).catch(() => {
+        refreshFriendsPool(T, { timeoutMs: 2e3, cooldownMs: 15e3 }).catch(() => {
         });
         uiState.ugPlan = await taskRunner.run("ug", (budget) => solveUndergroundGlobal(T, {
           budget,
@@ -17524,6 +17861,10 @@
     if (act === "raid-mode") {
       updateSettings({ raidMode: el.dataset.pdVal === "league" ? "league" : "elite" });
       renderShell(false);
+      return;
+    }
+    if (act === "raid-stop") {
+      taskRunner.cancel("raid");
       return;
     }
     if (act === "raid-scan" && T) {
@@ -17592,9 +17933,9 @@
         uiState.leagueScan = await taskRunner.run("league", (budget) => scanLeagueBatch(T, {
           includeLend: true,
           budget,
-          onProgress: (msg) => {
+          onProgress: (msg, pct) => {
             uiState.leagueProgress = msg;
-            renderShell(true);
+            patchProgressUi("league", msg, pct);
           }
         }));
       } catch (e) {
@@ -17671,7 +18012,7 @@
           budget,
           onProgress: (msg) => {
             uiState.candyProgress = msg;
-            renderShell(true);
+            patchProgressUi("candy", msg, null);
           }
         }));
       } catch (e) {
@@ -17707,7 +18048,7 @@
           budget,
           onProgress: (msg) => {
             uiState.blocProgress = msg;
-            renderShell(true);
+            patchProgressUi("bloc", msg, null);
           }
         }));
       } catch (e) {
@@ -17799,7 +18140,7 @@
           budget,
           onProgress: (msg) => {
             uiState.megaPrepProgress = msg;
-            renderShell(true);
+            patchProgressUi("mp", msg, null);
           }
         }));
       } catch (e) {
