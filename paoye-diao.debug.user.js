@@ -4,10 +4,10 @@
 // @name:zh      跑爷的水箭龟
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.3.2
+// @version      3.3.3
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
-// @description  跑爷的水箭龟 V3.3.2 · PokeCatch 洛托姆漫画引擎全能辅助（极速无损团战/挖矿引擎 · 未开超团精准过滤 · 防漏宠网关 · 全量BOX交易 · 手机满屏记忆）
+// @description  跑爷的水箭龟 V3.3.3 · PokeCatch 洛托姆漫画引擎全能辅助（刻画要的一键刷 MEGA 石全自动 · 悬浮图标实时提示 · 极速无损团战/挖矿引擎 · 防漏宠网关 · 手机满屏记忆）
 // @icon         data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAQDAwQDAwQEAwQFBAQFBgoHBgYGBg0JCggKDw0QEA8NDw4RExgUERIXEg4PFRwVFxkZGxsbEBQdHx0aHxgaGxr/2wBDAQQFBQYFBgwHBwwaEQ8RGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhr/wAARCACAAIADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0F7RuBnsKjNo3v+ddI9mMjjsKjNn6Cvf5z5h0jm3s296gazf1JrpmtPamNZ57VamQ6RyzWjd9w/GomtGHrXUtZA9qiax9qrnM3SOWNoT3NQtZt2JrqjYA9VqNtP64FWpkOkcm1m3vULWbHua61rD1GKifT/QVSqGbpHHyWT+9Vns2HrXYPYH0qrJYeq1oqhk6RyT2jAHk1A9q31rq5LDjpVSSyx2/KrUzJ0l2OXe2PqRULW7dMkjBrpJLM+lVjZ8nKkcGrUzF0j6EeyGeB2H8qhaywOldG9ouenYfyqF7UjpyK+e5z7FwOce09qha29q6N7b1GDUDWntWikZumYBth6Uw2vtmtx7M9qhNqR2q+YzcDI+yj0pptAe1bItweoxQYQByKfMQ4GGbHPbNRtYZ7VuhVJ44pxgBFVzEciOZfTj6VXk031FdUbf2pDag9RTUyHTRxcumg9qpyabjOBXcvYBugqnLp3WtFMzdI4aTTv8AZqq1hyRjHBrt5dOPPy1UfTuT8vY1opmEqR7O9tyOOw/lUbW3tWw0IOCOhUHI+lRtDjtXh3PqOVGK9t7VC1t7VuGEelQvBiqUjNxMNrb0GageEDrxW1JCBzXKeNvEEXhLw5qWtXMD3MNjEJXhRwrONwGATxnnvWsXcykrFH/hJdFOrPpR1G3XUEnW38hmwzSmPzNij+IhPmOOgIzjNYvxQ8QXnhHwdfalpNqbq/GI4F2FlVjn52A7AAmvCvgNrk2sfFzVru703fc6sLm4Nz5Zma3GQdm/PyKehOOSFXgYr6d8VaLDq/hy/s7+5a1tJbeRZWC53AowxgfXtz6VopW1Zk43dj490aL4r36XPiWPX79Wtykpt2mLF0YnDeUPlCZUrg856gcV9HfDvx7D408OG+uIfst9aDZfQp821x1YAc4PUDrj6V8j+I/ipfXNvpcHh67uIJNNkkVL1GKGWM4GCnfO0ZDDHJGKg+HfxM1LwJr+oa3C6ajLe2zw3FpPKY4XPVXYgYBXnAx3PrW0qlO3ItXffyMVRq83M3pbbz/rufesYSVQ8bB0boynINVLa8W41m608eWTBCsnBO7kkH24NeE/C/8AaX02+SWz8d20Hh5LWJBbzxM8yS84I2quV7HPIPtW/Z/Eew1nXrKe2n/tHazRW80Y4Ybs8gjPAz156VGhXK/uPaDa/wCzTTZbuq0alrkGnKsqn7VHNAs0IAK7xuAfBxycEHFad1cQ22nPfqRJAsfmA5xlfWpuyuRGNJp/+zVZtOGenY/yrP8AB/j3/hJdeu9Lmtoo1SBriCVGJLIDzketdlaPa6jC81nIs0abgxUjggU+ZoTppnnumfE6/wBNm0wahu2pN5E8RzllMakcHvnJz2HavS/AGur4g8M21xLOJLhQRLk8jnIz+Bxn2r5KvdcndI42u5pIY2EqoWICPhQT78AD8uK9E+CfxC07w/c39tqM6rHeKoUkEskinAGOmDuJrnmk9EdUG1q2fSrKm3cWXbjOc8YrNn1axhhu5WmBS1VWlwDkBuhHrk5HHcGvEvF3xRbQUmsba5L/AGUmzmEeCkgV2G7rweMH169DXLeIfibcw+Exqwu7fztXb+z5bfaC7RpgCTHXhlb0zv471CiurNHJu1kfTcsJOeP0r59/aA1xpvButWmnPHc28hg3BXIdFDqXbHcDC8HHUntXWeA/jFpWt6M9ld3Ev22NGjEsy4yBGAD1PO7t2zXgmu6/Hq02raLbm4mNyJIkEfUFVI5AzwSEz2xyTVx90mS5rl79l28Sy8R6rh1MtwLeAxNgbkYvzn2YJ+de567qWoweHLm1uIRNdW2oCDzM4G5jlDz/AN8gZ5yPXFfGfh7XdS8Fa7HqNkq+bb5yu4EH8R3Hr2NN8b/FTxJ4yiWG71C4jsInV0txMWzIpO2Qt1LDI68cDGK2kmYwa3Ol+LPw98Ot4hMvh/U9F8MST2zTXlhdzkrHIueYmRWHz7eE/vZHBrxe3gt4Y8y759pwBtxgepFaK3U13ZIPOmdVZuGJIVict+Zyfqa0Y/DN7d6KdWkjjtdOEvlLPK+wTSYyURerkdyOBxk1FKnyqy19SpzvvoZH2JLpgbRk2sMAeh7fnWl4Z1B7G6glS6WKZj5RilH7uV8gbWOflyOjdjjPBJFNNO8tRJbOVkTnGeo+lQXGlXYSfWoFU2aTKLhM/Mrkc8eh65reV4rUyi03oe8WXjmfXNOuElvTNDBAwjWY4IHGY2I5PIXOCAQvejQ/jHrVvpVzok98kttOjWJnlfhIQTjbk8YBwCe2PSvD9L1F4LvahXyLkFOTgDcOD7V2fh7wRfeK79re1vY7Kcwh43mjPluwOGG7sQRjp1rCfO3aJvBwSvIWLxXPpGr2dzJdzyRxuGYQylSEBOUyhBB6Zx616V4O+Lo8MeIbZ7mWeLTppy1xGGLCWNhjB6k4z168V53418EappWpwW05W8luEVkNnbYWSQA71XgAsU5wueUrqfCPgC78T6TYX2o2d48MKyW6wFQoSRTtfJ6hcqeOxJ6cmlGNS/KOVSnbm6Ci0vNVdbaztzLO/wAiqRgsQobqeOldnoPwi8SX0LTT2klsrcfKVY7cjcTtJ7V9djQNEnIh0y0aMRKDGYoQsaYHABK89eBz14rCuNPsrKCeC4a9luotzMDCyxxq33WAUbm64HXBGT0qIzi3sEoSS3Pn2f4K6vql1fNJbtb2dxMrxrbo+IgG5wCpySB64ySavw/s/wBvc2FrZar/AGs5gZiZIkxuBJI4YHaQD269a9win06O3U6faajEQgXcqSp82Pfjn1xSRapqUk4+yWGqRR5ALy3DFR9OMVpv0I2t733Hn3hb4WWXhCN5ms44GSEm4ubsAqAF+Z/m4TjOa+Y/iH4m0qfU7+w8CRNaaG0pMtxvbzL988uxPIj/ALidB1PJ49Y+MX7Qs88Go+FvDDl4C0kF7eykMG7MsQA575c/gO9fNylZvlRgcfpWkfMiXkME+9HBPK9RVW2ksLS9im1S0a8s1fMsUcvll19jggH8DXqXgv4L6n438LanrmmXUIvbS6WJNOchTcJsViQ5OMjPTvk15z4h0C80W6ubbULaW2uLZiJo5YyhUZ7g+lU3cSSWxq+KPEPgHUYba3+HGjaxo02WN3aXoWdJumHWXcSjDnjGGyBxW/8AF7W4ppNC0CxIeLQ9NhhuHBU/6QyAugK8YjAVPchieTXGxWFz4KubK8vbN4tVljivbOOZcCOMndFI69TnG4KcZGCeDg5U11Lc3M090xklnkaSVj1Z2OS34kmnBWQpu7HRTlI1kADmJt2D3A5wfwr1L4IjTNS8YtoPiGzE+ma3A0DjCndJ83lrzzg+3ciuSfT7Ky0C1Gbe5u5gbqedM5jVhtWDnuAGZuOpHOBWFaeIJPCmoaXqVo5SSzuIZckdFWZGOT24GPxq5aLUiKu9C/8AFj4bap8NvE91p11bGPTZpHk065JyrQnlR/vAEAg19e/BZNO8afD3QNZ/sqKa8t4XtZpsKv71Xw7A9fmKqx9Sa88/aq0OLVmsNSOn392YrJ1tpYXRbeIb9zmRz8xOCCFGBUP7L3jOOTwfqeiyQLH/AGddrNH5n8SSj+77FD+dZK70RcrWuz6Lm0WAFWNnbB1OQ0mwMp6ZySecHtjqauW/hqMkhJIIUCnn7x/JVrIiuLjU0f7JaSuq5PyQttK+ucf1q9b6P4glGItOkVcEhnAUDj35pNNbuxKae0bnXR+GJF8u4h1m6uNo4VztVuPfp+Vcp8Sfi5b/AA30iKWS2+23UrhIY/OZsjOCzHAAAJ9eamtZdXkmktbe9eO7tcebFnLFCPvqDwRWD46+GafEhrL/AISG8ug1tGQklm4VWVjzvRgQ3PGeOlcTWvvHu/VrQUoNa+ev4/5mb4K+Nml+NPtGnajqkvhvVJ5Qxt5ZkVZWbgrCxwduR93g/N3rM+KXjvR/DPgbXBputJr+vzbraNWmRmgz8rNhSSNo5wa4bxZ+ypq0089zpfiS0uQ5+WK+tmiKjsNylh+grkJ/gj8QNNij83S476KKNVP2CdJd20nnGQxPPcZrSM4N2TscM6FWK5pRf9fgeGtIHHynIx1rpvBPhpdc1K3k1G9g0nR0kH2zULk4iiX0PqT6Dnmmad8OPFera7/Zg0K+024kMkpN9bvBHDEuWZ2dgAFUZJ/SvcvFOreFrHw1beGNCvYDpmmWSKWiUJ9uu2YCQsMZI5JGfQ49aTk1qKMFLQ948KWGiJ4b0628G6rp9xo5DmCWJQxnYcuxbqW7n0HsK5/x7pPhaC4i1TxLBaX2paXEt25YhY2iBwomLDBUkcL944Pavkjwf4xu/Cs1utvey2p0u+Mhh3ny3bBxuTODkFlz6HrTviH40uviBC8MkkVpCt20qRWpKxCZlX922eSoCqF7DFaXb2Y/ZRVL2j72t8jjPGPiO58W+KdV1jWbpL67vbgyvKv3cHoq+gAwAPassQMsbNa5LqN6qeQw9MVizTm2meOcGKSNirBxjmuq8F3IfX9DBtxeiS/t4zCBnzN0ijbjvnNdEXFnJJM09T1qxggtrKFyzRKDKDjPmY5H4dKzfBPg3UPil4qstCjV9P0+a5VtT1G4Xy4bW3B3OSzYGSBtA7nFfdmpfBPwxcaek2gWlodQjl2XFxPMGRWHX7o5Pt2xWbafBueyu5bm3tIPEq5KwAqiRwL1+4xwPqKnnjUWsrCanTekbmL8dJ7K+8JWvh3wSdN1e1uka2vJIpmnktdoGyYBSd2ACu3jrXmP7PWmeIPhF431u58TWyR2F1Z/ZfNt2S48xgwcOEYqduMjPXn0ya+g7j4Z6xcOrXl9o9lhdzQwEloxjgbsYz06V51qfgXWmvJoDAdSlAPEb5BGfVsFuvQVrTp0p6ORzVa1enqoHq1v+0DoHzpf2t8qKQEZYlJf1+UN8v5mpI/jx4buwGmtb+FnOFOArLnIJPoAPrXg194Y1rT1Y3mlXNgqjmR4H/mRiti1vdH/ALE8qe2L3ysdhU42jHr3HsTW7wlDdJv5nKsdidpNL1R9BrZXUpspNO06S2ubWLy1uZblZmkXqVfHU5zz2qzdatLYKXFk+1RvkcMPkbuCO6n1FbEdlY+FbFnRdo+UuqOTk46jJrnPFBTVNNmt45FVp1K7u/PQD2Arxk+Zn1VOXIlBk9t4nhvRHJMqNYzfIGYZaJ+hRvp6+mKuWsVsbmSAI0Lg5AByK8Rsvh7qv9tj+wvErwWbRF5oZRuSYKMsMdnHb2zUI+LepaZPBbajpU6/ZyBHcA7iydg2O4rlq058t3G9vmfS0cPRxMuTC1NX3dvTfTyZ7ff6RLcF5LC7ZSR8yBiAT9K4nWvhxpGtKx1zw7pd+7jBZ7UK3/faYP61u+H/AIg6JrtrFdwTos2cSIGwwPrjuK6yK7jLrJGwe3l4z6GuBQi5Xpza9H+hhVdfD/u8TSvb+Zdul/yPnPUv2cfBV7cXE1nBqGj3UkPklra9MgC+ySA8/jXFXX7LEltbX0eh+KLa4E+1okvrVoSjL0+ZNw7DsK+u7xbJ3ZLyDZ6SL/Osu58NqUMtjP5iHkZP9aHXxdH4WpJff92hkqOX4jWcXC/3fqfDXiX9mjxfq2sWMDpZWyXUginvo7pZYLdOSZGAIY8DgYyTgV6p8BP2aND8GeL5dSuvEDeKtXsl3WNoLZ7SCF+hmJJcsQDgDjGSeuMez6ppVx5h86JgQDnC5B/Gq+n28EMb7/k3jDEscj8fSnTzP2krSj+P6f8ABOyeQ05U1KlU+Vr/AI3/AEOmW78F+D5Vt9RvbK2vmy74lZVZgeRgseRnq1SH4gaZqFzcWum6nYW9gLckTSblUMTjrjB79K87vfhr4euzI401Y55AS0sbFCw9MqcH8qwpfhlY2LvJbS3WEYH95iUDHbsQK9BY3BRV60pL1V1+Fzw62T5lF2oqMl5Oz/Gx6Rp+t6D4Z1NpI/Ej3UF0M3Eawh0LL0IwSV/ImtW3+KHh8SXEge7jhA3s32cELgdFHXJ9SK8Q1PQ9VMjy6fFaXIbkrHIYm/JuP1rjtRvtVsHjivbK4tppDgo6kD8+h/CvVw6wmNV6VRS9GvyPnMU8dlztWouK807ffsfUdr488Oav5LX99d5jYMEuItinjjIXII+tWmfwPrUX2uaCxLMWyFQCQ9eoHr718evrt7NdGBVeN4z868g+4+leneDbywmtv9DkBuDCxIY7iCe1dFTBqmrps5KWYSqu0oo7/WtauNUka6tPtskOVV3ELMgcjgf4DnpW5Z+HdQvdHW4e+hRzCHMJ4YMeise2R+VUYfFGp+K54baF9r7x5PkZjYZGCMg/dx1qzrtxPpay6Bp8LLk5mnkyzTt257CuN8ytFaM9eNpe9e5yOo6Jd2l8gkcWgHK+TN5hPbK7fxqKPQdpElujyE/fJU7h+PauuttNaaLffu/m7du4HDKAMDB7Vr2tylha+Tb25kjQZZj/ADPrW31iSWhtGTicH/wgVrfxSTy2ZSfdkTQjym/Fh1/Kqsl34l8EJMYJv7U0rGXhnX94gHcHv+H5V3N/rN9YtlYdiMu4BVDYz3xWFf6pfaqiIlkZJGXdgDble5/OuKrhYYp3krPutH/Xqe1hc2r0Pcl78P5Zar5dvlYn8N/EzTPEsa2t65tbpfuMxyD7Guv025ks5cZWW1l/iRtwHvXnNl4A0cX0V5q1tFDKreaUiZgWbr857/SqPiOWfw9PFeeFLkxDLebbSsTFNzn/AICR2I/GvLeCq0pc1+e21tH6dn+Hqb1sbg6yapJwvunrFPye6+49bmkaObapDIx4zUE1nZXGfOiEUndk4z9a8u8PeNNe8TK32LTJomgUNKt1GY9gPTkjnPUYzkc12V+Nefwuuq2EB/tBIy8lm4yr4JBUN1BIHBrwnQqSnOdGDa3109UvQujWUFFSmk9tP1Nb+xY4zm1m2g849aDp5RDhULd8cA1zel63qb6NbajqWk3djDOnmFHGXi/3lHI/Wnw+KYrgf6NcLKCOCrZrKpiJUoL2kHG/c9ulGrWvyTUrGnF4ejG/MeQ38JxiqF/4XE6sqquw9Y3+ZT+BqeLW5WwRnPtT5NWmIIKk++Oa8apXo8vuqzXVf5nT/tSbUrNM838WfDdLGFtX02CINEMXcIJIeI/eIHYgc8V5G2vrpGrvLpJDRI37th0I9/WvpDUdVuY7Sd4I/OkEbFI24DHHAz79K+dL+3s7TVXmaBVsryIXMKn+AMMlPwOR+FffcM5vLFqWHrttrZvdrs/6/I/OOJMo+r2xVFKKb1S0Sfdfqf/Z
 // @match        https://pokecatch-online.app/*
 // @match        https://*.pokecatch-online.app/*
@@ -574,6 +574,25 @@
     raidTypeFilter: "all",
     megaForecast2h: true,
     megaOnlyMissing: true,
+    megaAutoEnabled: false,
+    megaAutoTargetMode: "both",
+    // 'both'(普通+闪光全刷，缺普通优先) | 'normal-only' | 'shiny-only'
+    megaAutoWildCount: 2,
+    // 1 | 2（每轮互补野生章数）
+    megaAutoMaxSpots: 4,
+    // 0..6（每轮联动定点上限）
+    megaAutoRareBerry: true,
+    // 自动吃稀有度果（樱/墨/蕉）
+    megaAutoRareReserve: 10,
+    // 稀有果库存保留线
+    megaAutoHordeBerry: true,
+    // 默认开启自动吃榴石果（群体战×2，独立槽位）
+    megaAutoHordeReserve: 10,
+    // 榴石果库存保留线
+    megaAutoPaceMode: "safe",
+    // 'safe'(省果安全档：2.5~4.5s防抖 + 仅旧果0%或剩≤2分才覆盖) | 'fast'(效率优先档)
+    megaAutoSilentSwitch: true,
+    // 非冒险页静默切章不抢焦点
     mpIncludeLend: true,
     gistToken: "",
     gistId: "",
@@ -703,6 +722,13 @@
     mapZoneRow: (zoneId) => `.mp-row[data-ch="Z${zoneId}"]`,
     mapLeagueRow: '.mp-row[data-ch="L"]',
     mapGoBtn: "#screen-map .mp-act .mp-go:not([disabled]), .mp-act .mp-go:not([disabled])",
+    mapChapterTab: '#screen-map [data-ch-tab="chapter"], [data-ch-tab="chapter"]',
+    mapChapterGoBtn: (ch) => `.mp-go[data-go="${ch}"]:not([disabled])`,
+    mapRestartBtn: (ch) => `.mp-restart[data-restart="${ch}"]:not([disabled])`,
+    // 冒险背包吃果（iOS 隔离模式）
+    bagPanel: "#bag-panel",
+    bagBerryCell: (key) => `#bag-panel .bag-cell[data-k="${key}"]:not(.empty)`,
+    berryReplaceConfirm: ".dexcard-modal.ot-dlg button.primary",
     // 传说区详情与编队（必须先保活 data-lz-view="zone"，绝不误点普通阶）
     lzViewZone: '[data-lz-view="zone"]',
     lzTeamChroma: (zoneId) => `button[data-lz-team="${zoneId}"][data-lz-chroma="1"]`,
@@ -1799,6 +1825,10 @@
       removeEventListener() {
       },
       dispatchEvent() {
+      },
+      scrollTo() {
+      },
+      scrollBy() {
       },
       setTimeout: () => 0,
       clearTimeout() {
@@ -3261,31 +3291,154 @@
   async function prepareUndergroundBay(T, { bay, teamUids, start }) {
     return prepareAllUndergroundBays(T, [{ bay, teamUids, start }]);
   }
+  async function switchOrRestartChapter(T, ch, { restart = false, silent = true, notify = false } = {}) {
+    const targetCh = Number(ch);
+    const G = T?.Game, A = T?.Adventure, ST = T?.STORY;
+    if (!Number.isFinite(targetCh) || targetCh < 0) return { ok: false, msg: "\u672A\u627E\u5230\u76EE\u6807\u7AE0\u8282" };
+    const chapters = ST?.CHAPTERS;
+    if (Array.isArray(chapters) && targetCh >= chapters.length) return { ok: false, msg: "\u7AE0\u8282\u7F16\u53F7\u8D85\u51FA\u8303\u56F4" };
+    const unlocked = Number(G?.S?.adv?.unlocked);
+    if (Number.isFinite(unlocked) && targetCh > unlocked) return { ok: false, msg: "\u76EE\u6807\u7AE0\u8282\u5C1A\u672A\u89E3\u9501" };
+    const chTitle = chapters?.[targetCh]?.name || `\u7B2C ${targetCh + 1} \u7AE0`;
+    if (_isolated) {
+      try {
+        await domDismissOfflineModal();
+        const mapEl = await domOpenMapScreen();
+        if (!mapEl) return { ok: false, isolated: true, msg: "\u672A\u80FD\u6253\u5F00\u5730\u56FE\u9875\u9762" };
+        let row = mapEl.querySelector(OFFICIAL_DOM.mapChapterRow(targetCh));
+        if (!row && ST?.regionOf) {
+          const reg = ST.regionOf(targetCh);
+          if (reg?.key) {
+            const rgBtn = mapEl.querySelector(OFFICIAL_DOM.mapRegionBtn(domEscAttr(reg.key)));
+            if (rgBtn && !rgBtn.classList.contains("active")) {
+              rgBtn.click();
+              await domSleep(150);
+            }
+          }
+          row = await domWaitFor(() => mapEl.querySelector(OFFICIAL_DOM.mapChapterRow(targetCh)), 900);
+        }
+        if (!row) return { ok: false, isolated: true, msg: `\u5730\u56FE\u4E2D\u672A\u627E\u5230\u7B2C ${targetCh + 1} \u7AE0` };
+        row.click();
+        await domSleep(140);
+        const chapTab = document.querySelector(OFFICIAL_DOM.mapChapterTab);
+        if (chapTab && !chapTab.classList.contains("on")) {
+          chapTab.click();
+          await domSleep(120);
+        }
+        const curCh = Number(G?.S?.adv?.chapter);
+        const isSameCh = curCh === targetCh && !G?.S?.adv?.zone && !G?.S?.adv?.event && !G?.S?.adv?.tower && !G?.S?.adv?.league;
+        const actBtn = await domWaitFor(() => {
+          if (restart && isSameCh) return document.querySelector(OFFICIAL_DOM.mapRestartBtn(targetCh));
+          if (restart) return document.querySelector(OFFICIAL_DOM.mapRestartBtn(targetCh)) || document.querySelector(OFFICIAL_DOM.mapChapterGoBtn(targetCh));
+          return document.querySelector(OFFICIAL_DOM.mapChapterGoBtn(targetCh));
+        }, 1e3);
+        if (actBtn) {
+          actBtn.click();
+          await domSleep(180);
+          refreshIsolatedSaveIfNeeded(true);
+          if (notify) showGuardNotice(`\u2713 \u5DF2${restart ? "\u91CD\u5F00" : "\u5207\u81F3"}\u7B2C ${targetCh + 1} \u7AE0`, false);
+          return { ok: true, isolated: true, restarted: !!restart, msg: `\u5DF2${restart ? "\u91CD\u5F00" : "\u8DF3\u8F6C\u81F3"}\u7B2C ${targetCh + 1} \u7AE0` };
+        }
+        if (!restart && isSameCh) {
+          domClickScreen("adventure");
+          await domSleep(120);
+          refreshIsolatedSaveIfNeeded(true);
+          if (notify) showGuardNotice(`\u2713 \u5F53\u524D\u5DF2\u5728\u7B2C ${targetCh + 1} \u7AE0`, false);
+          return { ok: true, isolated: true, alreadyThere: true, msg: `\u5F53\u524D\u5DF2\u5728\u7B2C ${targetCh + 1} \u7AE0` };
+        }
+        return { ok: false, isolated: true, msg: `\u672A\u627E\u5230\u7B2C ${targetCh + 1} \u7AE0\u7684${restart ? "\u91CD\u5F00" : "\u51FA\u53D1"}\u6309\u94AE` };
+      } catch (e) {
+        return { ok: false, isolated: true, msg: e?.message || "\u624B\u673A\u7AEF\u5207\u7AE0\u5931\u8D25" };
+      }
+    }
+    try {
+      const adv = G?.S?.adv;
+      const alreadyThere = Number(adv?.chapter) === targetCh && !adv?.zone && !adv?.event && !adv?.tower && !adv?.league;
+      const onAdv = !T?.App || T.App.current === "adventure";
+      const wantSilent = !!silent && !onAdv;
+      if (wantSilent && typeof A?.setChapter === "function") {
+        const ok = !!A.setChapter(targetCh);
+        if (!ok) return { ok: false, msg: `\u9759\u9ED8\u5207\u81F3\u7B2C ${targetCh + 1} \u7AE0\u5931\u8D25` };
+        try {
+          T.App?.refreshHeader?.();
+        } catch {
+        }
+        if (notify) showGuardNotice(`\u2713 \u5DF2\u540E\u53F0${restart ? "\u91CD\u5F00" : "\u5207\u81F3"}\u7B2C ${targetCh + 1} \u7AE0`, false);
+        return { ok: true, silent: true, restarted: !!restart, msg: `\u5DF2\u540E\u53F0${restart ? "\u91CD\u5F00" : "\u5207\u6362\u81F3"} ${chTitle}` };
+      }
+      if (restart) {
+        if (typeof T?.Screens?.adventure?.restartChapter === "function") {
+          try {
+            T.Screens.adventure.restartChapter(targetCh);
+          } catch {
+            if (typeof A?.setChapter === "function") A.setChapter(targetCh);
+          }
+          if (Number(G?.S?.adv?.chapter) === targetCh) {
+            if (!wantSilent && typeof T.App?.show === "function" && !onAdv) {
+              try {
+                T.App.show("adventure");
+              } catch {
+              }
+            }
+            if (notify) showGuardNotice(`\u2713 \u5DF2\u91CD\u5F00\u7B2C ${targetCh + 1} \u7AE0`, false);
+            return { ok: true, restarted: true, msg: `\u5DF2\u91CD\u5F00 ${chTitle}` };
+          }
+        }
+        if (typeof A?.setChapter === "function") {
+          const ok = !!A.setChapter(targetCh);
+          if (ok && !wantSilent && typeof T.App?.show === "function") {
+            try {
+              T.App.show("adventure");
+            } catch {
+            }
+          }
+          if (notify && ok) showGuardNotice(`\u2713 \u5DF2\u91CD\u5F00\u7B2C ${targetCh + 1} \u7AE0`, false);
+          return { ok, restarted: true, msg: ok ? `\u5DF2\u91CD\u5F00 ${chTitle}` : "\u91CD\u5F00\u7AE0\u8282\u5931\u8D25" };
+        }
+      }
+      if (typeof T?.Screens?.adventure?.goChapter === "function") {
+        try {
+          T.Screens.adventure.goChapter(targetCh);
+        } catch {
+          if (typeof A?.setChapter === "function" && Number(G?.S?.adv?.chapter) !== targetCh) A.setChapter(targetCh);
+        }
+        if (Number(G?.S?.adv?.chapter) === targetCh) {
+          if (!wantSilent && typeof T.App?.show === "function" && !onAdv) {
+            try {
+              T.App.show("adventure");
+            } catch {
+            }
+          }
+          if (notify) showGuardNotice(alreadyThere ? `\u2713 \u5F53\u524D\u5DF2\u5728\u76EE\u6807\u7AE0\u8282\uFF08\u7B2C ${targetCh + 1} \u7AE0\uFF09\uFF0C\u76F4\u63A5\u6302\u673A\u5373\u53EF` : `\u2713 \u5DF2\u5207\u81F3\u76EE\u6807\u7AE0\u8282\uFF08\u7B2C ${targetCh + 1} \u7AE0\uFF09`, false);
+          return { ok: true, alreadyThere, msg: alreadyThere ? `\u5F53\u524D\u5DF2\u5728\u76EE\u6807\u7AE0\u8282\uFF08${chTitle}\uFF09` : `\u5DF2\u8DF3\u8F6C\u81F3 ${chTitle}` };
+        }
+      }
+      if (typeof A?.setChapter === "function") {
+        const ok = !!A.setChapter(targetCh);
+        if (ok && !wantSilent && typeof T.App?.show === "function") {
+          try {
+            T.App.show("adventure");
+          } catch {
+          }
+        }
+        if (notify && ok) showGuardNotice(`\u2713 \u5DF2\u5207\u81F3\u76EE\u6807\u7AE0\u8282\uFF08\u7B2C ${targetCh + 1} \u7AE0\uFF09`, false);
+        return { ok, msg: ok ? `\u5DF2\u5207\u6362\u81F3 ${chTitle}` : "\u5207\u7AE0\u5931\u8D25" };
+      }
+      return { ok: false, msg: "\u5207\u7AE0\u63A5\u53E3\u4E0D\u53EF\u7528" };
+    } catch (e) {
+      return { ok: false, msg: e?.message || "\u8DF3\u8F6C\u5931\u8D25" };
+    }
+  }
   function goAdventureChapter(T, ch) {
     const targetCh = Number(ch);
     if (!Number.isFinite(targetCh) || targetCh < 0) return { ok: false, msg: "\u672A\u627E\u5230\u76EE\u6807\u7AE0\u8282" };
-    const chTitle = T?.STORY?.CHAPTERS?.[targetCh]?.name || `\u7B2C ${targetCh + 1} \u7AE0`;
     if (_isolated) {
-      (async () => {
-        const mapEl = await domOpenMapScreen();
-        if (!mapEl) return;
-        let row = mapEl.querySelector(`.mp-row[data-ch="${targetCh}"]`);
-        if (!row && T?.STORY?.regionOf) {
-          const reg = T.STORY.regionOf(targetCh);
-          if (reg?.key) {
-            const rgBtn = mapEl.querySelector(`.rg[data-rg="${domEscAttr(reg.key)}"]`);
-            if (rgBtn && !rgBtn.classList.contains("active")) {
-              rgBtn.click();
-              await domSleep(140);
-            }
-          }
-          row = mapEl.querySelector(`.mp-row[data-ch="${targetCh}"]`);
-        }
-        if (row) row.click();
-      })();
+      switchOrRestartChapter(T, targetCh, { restart: false, silent: false, notify: true }).catch(() => {
+      });
       showGuardNotice(`\u2713 \u6B63\u5728\u524D\u5F80\u7B2C ${targetCh + 1} \u7AE0`, false);
       return { ok: true, isolated: true, msg: `\u5DF2\u901A\u8FC7\u5730\u56FE\u8DF3\u8F6C\u81F3\u7B2C ${targetCh + 1} \u7AE0` };
     }
+    const chTitle = T?.STORY?.CHAPTERS?.[targetCh]?.name || `\u7B2C ${targetCh + 1} \u7AE0`;
     try {
       const alreadyThere = Number(T.Game?.S?.adv?.chapter) === targetCh && !T.Game?.S?.adv?.zone && !T.Game?.S?.adv?.event && !T.Game?.S?.adv?.tower;
       if (typeof T.Screens?.adventure?.goChapter === "function") {
@@ -3303,6 +3456,186 @@
       return { ok: false, msg: "\u5207\u7AE0\u63A5\u53E3\u4E0D\u53EF\u7528" };
     } catch (e) {
       return { ok: false, msg: e?.message || "\u8DF3\u8F6C\u5931\u8D25" };
+    }
+  }
+  var MEGA_TEAM_BACKUP_KEY = "paoye_v3_mega_team_backup";
+  function getMainTeamBackup() {
+    try {
+      if (typeof localStorage === "undefined") return null;
+      const raw = localStorage.getItem(MEGA_TEAM_BACKUP_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed && Array.isArray(parsed.team) && parsed.team.length) return parsed;
+    } catch {
+    }
+    return null;
+  }
+  function clearMainTeamBackup() {
+    try {
+      if (typeof localStorage !== "undefined") localStorage.removeItem(MEGA_TEAM_BACKUP_KEY);
+    } catch {
+    }
+  }
+  function saveMainTeamBackup(obj) {
+    try {
+      if (typeof localStorage !== "undefined") localStorage.setItem(MEGA_TEAM_BACKUP_KEY, JSON.stringify(obj));
+    } catch {
+    }
+  }
+  function swapMainTeamSafely(T, nextUids) {
+    if (_isolated) {
+      return { ok: false, isolated: true, msg: "iOS \u9694\u79BB\u6A21\u5F0F\u6682\u4E0D\u652F\u6301\u81EA\u52A8\u6539\u5199\u4E3B\u7EBF\u961F\u4F0D\uFF0C\u8BF7\u624B\u52A8\u4E0A\u9635\u5B9A\u70B9\u5B9D\u53EF\u68A6" };
+    }
+    const G = T?.Game;
+    if (!G || !G.S) return { ok: false, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+    const guard = assertLaunchableTeam(T, nextUids, { mode: "battle", maxLen: 6, checkElite: false, allowMultiLegend: true });
+    if (!guard.ok) return { ok: false, msg: guard.reason };
+    const advValid = [];
+    for (const u of guard.valid) {
+      if (/^f[l]?:/.test(u)) continue;
+      const mon = typeof G.getMon === "function" ? G.getMon(u) : (G.S.mons || []).find((m) => m && String(m.uid) === u);
+      if (!mon) return { ok: false, msg: `\u5B9D\u53EF\u68A6 ${u} \u4E0D\u5728\u7535\u8111\u76D2\u5185` };
+      if (typeof G.can === "function") {
+        try {
+          const why = G.can(mon, "adventure");
+          if (why) return { ok: false, msg: `\u5B9D\u53EF\u68A6\u4E0D\u53EF\u5728\u5F53\u524D\u533A\u57DF\u4E3B\u7EBF\u51FA\u6218\uFF1A${why}` };
+        } catch {
+        }
+      }
+      advValid.push(u);
+    }
+    if (!advValid.length) return { ok: false, msg: "\u65E0\u6709\u6548\u7684\u4E3B\u7EBF\u81EA\u5BA0\u53EF\u4E0A\u9635" };
+    try {
+      if (!getMainTeamBackup()) {
+        const prevTeam = Array.isArray(G.S.team) ? G.S.team.map(String) : [];
+        saveMainTeamBackup({
+          team: prevTeam,
+          hadTeamSets: !!(G.S.teamSets && typeof G.S.teamSets === "object"),
+          teamSetsOn: G.S.teamSets ? G.S.teamSets.on ?? null : null,
+          side: G.S.link?.side || null,
+          at: Date.now()
+        });
+      }
+      if (G.S.teamSets && typeof G.S.teamSets === "object") {
+        G.S.teamSets.on = null;
+      }
+      G.S.team = advValid.slice(0, 6);
+      G.S.road = null;
+      if (typeof G.healTeam === "function") G.healTeam();
+      if (typeof G.save === "function") G.save();
+      try {
+        T.Screens?.adventure?.refreshTeam?.();
+      } catch {
+      }
+      return { ok: true, team: G.S.team.slice(), msg: `\u5DF2\u5B89\u5168\u4E0A\u9635 ${advValid.length} \u5BA0\u5B9A\u70B9\u961F` };
+    } catch (e) {
+      return { ok: false, msg: e?.message || "\u5207\u6362\u5B9A\u70B9\u961F\u5931\u8D25" };
+    }
+  }
+  function restoreMainTeamSafely(T) {
+    const backup = getMainTeamBackup();
+    if (!backup) return { ok: true, restored: false, msg: "\u65E0\u5F85\u6062\u590D\u7684\u4E3B\u529B\u961F\u5907\u4EFD" };
+    if (_isolated) return { ok: false, isolated: true, restored: false, msg: "\u9694\u79BB\u6A21\u5F0F\u65E0\u9700\u8FD8\u539F" };
+    const G = T?.Game;
+    if (!G || !G.S) return { ok: false, restored: false, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+    const curSide = G.S.link?.side || null;
+    if (backup.side && curSide && backup.side !== curSide) {
+      return { ok: false, restored: false, wrongSide: true, msg: "\u5F53\u524D\u5904\u4E8E\u4E0D\u540C\u8DE8\u533A\u4FA7\u8FB9\uFF0C\u6682\u7F13\u6062\u590D\u4E3B\u529B\u961F" };
+    }
+    try {
+      const validBack = (backup.team || []).map(String).filter((u) => {
+        const m = typeof G.getMon === "function" ? G.getMon(u) : (G.S.mons || []).find((x) => x && String(x.uid) === u);
+        if (!m) return false;
+        if (typeof G.can === "function") {
+          try {
+            if (G.can(m, "adventure")) return false;
+          } catch {
+          }
+        }
+        return true;
+      });
+      if (validBack.length) {
+        G.S.team = validBack.slice(0, 6);
+      }
+      if (G.S.teamSets && typeof G.S.teamSets === "object") {
+        if (!backup.hadTeamSets && G.S.teamSets.on === 0 && Array.isArray(G.S.teamSets.list) && validBack.length) {
+          G.S.teamSets.list[0] = validBack.slice(0, 6);
+        }
+        const wantOn = backup.teamSetsOn ?? null;
+        if (wantOn != null && Array.isArray(G.S.teamSets.list) && Array.isArray(G.S.teamSets.list[wantOn]) && G.S.teamSets.list[wantOn].length) {
+          G.S.teamSets.on = wantOn;
+        } else {
+          G.S.teamSets.on = null;
+        }
+      }
+      G.S.road = null;
+      if (typeof G.healTeam === "function") G.healTeam();
+      if (typeof G.save === "function") G.save();
+      try {
+        T.Screens?.adventure?.refreshTeam?.();
+      } catch {
+      }
+      clearMainTeamBackup();
+      return { ok: true, restored: true, team: G.S.team.slice(), msg: "\u5DF2\u5B89\u5168\u6062\u590D\u539F\u4E3B\u529B\u961F\u4F0D" };
+    } catch (e) {
+      return { ok: false, restored: false, msg: e?.message || "\u6062\u590D\u4E3B\u529B\u961F\u5931\u8D25" };
+    }
+  }
+  async function eatBuffBerrySafely(T, berryKey, { allowReplace = false } = {}) {
+    const G = T?.Game;
+    const spec = T?.CONFIG?.BUFF_BERRIES?.[berryKey];
+    if (!G || !G.S || !spec) return { ok: false, msg: "\u65E0\u6548\u7684\u589E\u76CA\u6811\u679C" };
+    const stock = typeof G.itemCount === "function" ? Number(G.itemCount(berryKey)) || 0 : Number(G.S.items?.[berryKey]) || 0;
+    if (stock <= 0) return { ok: false, msg: "\u6811\u679C\u5E93\u5B58\u4E0D\u8DB3" };
+    const now = typeof G.time === "function" ? G.time() : getClockNow(T);
+    const curBuff = typeof G.buff === "function" ? G.buff(spec.family, now) : null;
+    if (curBuff && curBuff.key === berryKey && typeof G.buffFull === "function" && G.buffFull(curBuff)) {
+      return { ok: false, full: true, msg: "\u5F53\u524D\u6811\u679C\u6301\u7EED\u65F6\u95F4\u5DF2\u6EE1" };
+    }
+    if (curBuff && curBuff.key !== berryKey && !allowReplace) {
+      return { ok: false, blockedByExisting: true, existing: curBuff.key, msg: "\u5DF2\u6709\u540C\u69FD\u6811\u679C\u751F\u6548\uFF0C\u672A\u5141\u8BB8\u8986\u76D6" };
+    }
+    if (_isolated) {
+      try {
+        await domDismissOfflineModal();
+        let cell = document.querySelector(OFFICIAL_DOM.bagBerryCell(domEscAttr(berryKey)));
+        if (!cell) {
+          domClickScreen("adventure");
+          cell = await domWaitFor(() => document.querySelector(OFFICIAL_DOM.bagBerryCell(domEscAttr(berryKey))), 1600);
+        }
+        if (!cell) return { ok: false, isolated: true, msg: "\u672A\u5728\u5192\u9669\u80CC\u5305\u4E2D\u627E\u5230\u8BE5\u6811\u679C" };
+        cell.click();
+        await domSleep(140);
+        const confirmBtn = document.querySelector(OFFICIAL_DOM.berryReplaceConfirm);
+        if (confirmBtn) {
+          if (allowReplace) {
+            confirmBtn.click();
+            await domSleep(100);
+          } else {
+            const closeBtn = document.querySelector(".dexcard-modal.ot-dlg .dc-x, .dexcard-modal.ot-dlg button.ghost");
+            if (closeBtn) closeBtn.click();
+            return { ok: false, isolated: true, blockedByExisting: true, msg: "\u5DF2\u53D6\u6D88\u8986\u76D6\u73B0\u6709\u6811\u679C" };
+          }
+        }
+        await domSleep(180);
+        refreshIsolatedSaveIfNeeded(true);
+        return { ok: true, isolated: true, berryKey, msg: `\u624B\u673A\u7AEF\u5DF2\u81EA\u52A8\u98DF\u7528 ${berryKey}` };
+      } catch (e) {
+        return { ok: false, isolated: true, msg: e?.message || "\u624B\u673A\u7AEF\u5403\u679C\u5931\u8D25" };
+      }
+    }
+    try {
+      if (typeof G.useBuffBerry !== "function") return { ok: false, msg: "\u5B98\u670D\u5403\u679C\u63A5\u53E3\u4E0D\u53EF\u7528" };
+      const res = G.useBuffBerry(berryKey);
+      if (!res) return { ok: false, msg: "\u5403\u679C\u672A\u751F\u6548\uFF08\u53EF\u80FD\u5DF2\u6EE1\u6216\u5E93\u5B58\u4E0D\u8DB3\uFF09" };
+      if (typeof G.save === "function") G.save();
+      try {
+        T.App?.refreshHeader?.();
+      } catch {
+      }
+      return { ok: true, berryKey, result: res, msg: `\u5DF2\u98DF\u7528 ${berryKey}` };
+    } catch (e) {
+      return { ok: false, msg: e?.message || "\u5403\u679C\u5F02\u5E38" };
     }
   }
   async function applyEventTeamAndShow(T, { teamKey, teamUids, subPage = null, screen = "raid", maxLen = 6, autoStart = false }) {
@@ -3439,7 +3772,7 @@
   }
 
   // src/core/net.js
-  var PLUGIN_VERSION = "3.3.2";
+  var PLUGIN_VERSION = "3.3.3";
   var UPDATE_MIRRORS = [
     "https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
     "https://cdn.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
@@ -3677,6 +4010,1735 @@
     updateSettings({ lastSyncAt: Date.now(), syncMsg: "\u5DF2\u4ECE\u4E91\u7AEF\u62C9\u53D6\u5E76\u5408\u5E76" });
     return payload;
   }
+
+  // src/engine/mega-autofarm.js
+  var RARE_WEATHERS = /* @__PURE__ */ new Set([
+    "rain",
+    "storm",
+    "fog",
+    "sun",
+    "snow",
+    "blizzard",
+    "sand",
+    "sandstorm",
+    "wind",
+    "gale"
+  ]);
+  var RARE_BERRIES = ["cheri-berry", "bluk-berry", "nanab-berry"];
+  var HORDE_BERRY = "pomeg-berry";
+  var SPOT_MUTUAL_EXCLUSIONS = {
+    medichamite: [354],
+    banettite: [308]
+  };
+  function normalizeConfig(raw = {}) {
+    const targetMode = ["both", "normal-only", "shiny-only"].includes(raw.targetMode) ? raw.targetMode : "both";
+    const wildCount = Number(raw.wildCount) === 1 ? 1 : 2;
+    const maxSpots = Math.max(0, Math.min(6, Number.isFinite(Number(raw.maxSpots)) ? Number(raw.maxSpots) : 4));
+    const rareReserve = Math.max(0, Math.floor(Number.isFinite(Number(raw.rareReserve)) ? Number(raw.rareReserve) : 10));
+    const hordeReserve = Math.max(0, Math.floor(Number.isFinite(Number(raw.hordeReserve)) ? Number(raw.hordeReserve) : 10));
+    const paceMode = raw.paceMode === "fast" ? "fast" : "safe";
+    return {
+      targetMode,
+      wildCount,
+      maxSpots,
+      autoRareBerry: raw.autoRareBerry !== false,
+      rareReserve,
+      autoHordeBerry: raw.autoHordeBerry !== false,
+      hordeReserve,
+      paceMode,
+      silentSwitch: raw.silentSwitch !== false
+    };
+  }
+  function isKalosMegaOpen(T) {
+    const G = T?.Game, M = T?.Mega;
+    if (!G || !G.S || !M) return false;
+    try {
+      if (typeof M.open === "function" && !M.open()) return false;
+    } catch {
+    }
+    try {
+      if (typeof G.regionDone === "function" && !G.regionDone("kalos")) return false;
+    } catch {
+    }
+    return true;
+  }
+  function isChapterAccessible(T, ch) {
+    const G = T?.Game, ST = T?.STORY;
+    if (!G?.S || !ST || !Array.isArray(ST.CHAPTERS)) return false;
+    const idx = Number(ch);
+    if (!Number.isInteger(idx) || idx < 0 || idx >= ST.CHAPTERS.length) return false;
+    const unlocked = Number(G.S.adv?.unlocked ?? -1);
+    if (idx > unlocked) return false;
+    const reg = typeof ST.regionOf === "function" ? ST.regionOf(idx) : null;
+    if (reg && reg.open === false) {
+      const openBySave = !!(G.S.adv?.open && Number(G.S.adv.open[reg.key]) >= idx || Array.isArray(G.S.travel?.to) && G.S.travel.to.includes(reg.key) || typeof G.regionDone === "function" && G.regionDone(reg.key));
+      if (!openBySave) return false;
+    }
+    if (G.S.link && reg?.key && typeof G.groupOf === "function") {
+      try {
+        const grp = G.groupOf(reg.key);
+        if (grp !== "all" && grp !== G.S.link.side) return false;
+      } catch {
+      }
+    }
+    return true;
+  }
+  function getStock(T, itemKey) {
+    const G = T?.Game;
+    if (!G?.S) return 0;
+    try {
+      if (typeof G.itemCount === "function") return Math.max(0, Number(G.itemCount(itemKey)) || 0);
+    } catch {
+    }
+    return Math.max(0, Number(G.S.items?.[itemKey]) || 0);
+  }
+  function baseSpeciesOf(T, id) {
+    const n = Number(id) || 0;
+    if (!n) return 0;
+    try {
+      const b = T?.FORMS?.baseOf?.(n);
+      if (b) return Number(b);
+    } catch {
+    }
+    return n;
+  }
+  function hasGem(T, key, shiny) {
+    const M = T?.Mega, G = T?.Game;
+    try {
+      if (typeof M?.found === "function") return !!M.found(key, !!shiny);
+    } catch {
+    }
+    if (shiny) return !!G?.S?.mega?.s?.[key];
+    return !!(G?.S?.mega?.g?.[key] || G?.S?.mega?.stones?.[key]);
+  }
+  function needsStone(hasN, hasS, targetMode) {
+    if (targetMode === "normal-only") return !hasN;
+    if (targetMode === "shiny-only") return !hasS;
+    return !hasN || !hasS;
+  }
+  function getDayPhaseInfo(T, now) {
+    const DT = T?.DAYTIME;
+    let phaseKey = "day";
+    let phaseUntil = now + 36e5;
+    try {
+      if (typeof DT?.phase === "function") phaseKey = DT.phase()?.key || "day";
+      if (typeof DT?.until === "function") phaseUntil = Number(DT.until()) || now + 36e5;
+    } catch {
+    }
+    const dayNorm = phaseKey === "morning" ? "day" : phaseKey;
+    return { phaseKey, dayNorm, phaseUntil };
+  }
+  function getWeatherEndsAt(T, now) {
+    try {
+      if (typeof T?.WEATHER?.endsAt === "function") return Number(T.WEATHER.endsAt()) || now + 36e5;
+    } catch {
+    }
+    return now + 36e5;
+  }
+  function buildChapterRouteSteps(T, ch) {
+    const ST = T?.STORY, DT = T?.DAYTIME;
+    const chObj = ST?.CHAPTERS?.[ch];
+    if (!chObj || !Array.isArray(chObj.steps)) return [];
+    const regKey = typeof ST.regionOf === "function" ? ST.regionOf(ch)?.key || "" : "";
+    const allRoutes = chObj.steps.filter((h) => h && h.kind === "route");
+    const isNight = (() => {
+      try {
+        return DT && typeof DT.phase === "function" && DT.phase()?.key === "night";
+      } catch {
+        return false;
+      }
+    })();
+    const isLowTide = (() => {
+      try {
+        return typeof ST.lowTide === "function" ? !!ST.lowTide() : true;
+      } catch {
+        return true;
+      }
+    })();
+    const gymTrainers = Number(T?.CONFIG?.GYM_TRAINERS) || 2;
+    const out = [];
+    for (let rawIdx = 0; rawIdx < chObj.steps.length; rawIdx++) {
+      const h = chObj.steps[rawIdx];
+      if (!h) continue;
+      if (h.tide && h.tide === "low" !== isLowTide) continue;
+      if (h.kind === "route" && (h.night || h.day) && isNight !== !!h.night) continue;
+      let lv = h.lv || null;
+      if (h.kind === "route" && !lv && typeof ST.routeBand === "function") {
+        const rIdx = allRoutes.indexOf(h);
+        if (rIdx >= 0) {
+          try {
+            lv = ST.routeBand(ch, rIdx, allRoutes.length);
+          } catch {
+          }
+        }
+      }
+      const wild = h.kind === "route" ? Math.max(0, Number(h.wild) || 0) : 0;
+      const trainers = h.kind === "route" ? Math.max(0, Number(h.trainers) || 0) : 0;
+      let battleCost = wild + trainers;
+      if (h.kind === "gym") battleCost = gymTrainers + 1;
+      else if (h.kind === "static") battleCost = 1;
+      else if (h.kind === "route" && chObj.league) battleCost = Math.max(1, Number(T?.CONFIG?.LEAGUE_TRAINERS) || 5);
+      out.push({
+        stepIdx: out.length,
+        rawStepIdx: rawIdx,
+        ch,
+        regKey,
+        kind: h.kind,
+        name: h.name || "",
+        bg: h.bg,
+        fallback: h.fallback,
+        scene: h.scene,
+        indoor: !!h.indoor,
+        climate: h.climate,
+        habitat: h.habitat,
+        loot: h.loot,
+        areas: h.areas,
+        species: h.species,
+        pool: h.pool,
+        special: h.special,
+        tides: !!(h.tides || h.tide),
+        lv,
+        wild,
+        trainers,
+        battleCost
+      });
+    }
+    return out;
+  }
+  function evalPoolWithHypotheticalBerry(T, stepObj, ch, rareBerryKey) {
+    const G = T?.Game, A = T?.Adventure;
+    if (!G?.S || typeof A?.zonePool !== "function") return [];
+    const hadBuffsObj = !!(G.S.buffs && typeof G.S.buffs === "object");
+    if (!hadBuffsObj) G.S.buffs = {};
+    const hadPrevRare = Object.prototype.hasOwnProperty.call(G.S.buffs, "rare");
+    const prevRare = G.S.buffs.rare;
+    const adv = G.S.adv;
+    const prevEvent = adv ? adv.event : void 0;
+    const prevZone = adv ? adv.zone : void 0;
+    const prevLeague = adv ? adv.league : void 0;
+    try {
+      const now = Math.max(
+        typeof G.time === "function" ? Number(G.time()) || 0 : 0,
+        typeof G.now === "function" ? Number(G.now()) || 0 : 0,
+        getClockNow(T)
+      );
+      if (adv) {
+        if (prevEvent) adv.event = null;
+        if (prevZone) adv.zone = null;
+        if (prevLeague) adv.league = null;
+      }
+      if (rareBerryKey) {
+        G.S.buffs.rare = { key: rareBerryKey, until: now + 36e5, side: G.S.link?.side };
+      } else {
+        delete G.S.buffs.rare;
+      }
+      const pool = A.zonePool(stepObj, ch, false, null, true, true);
+      return Array.isArray(pool) ? pool : [];
+    } catch {
+      return [];
+    } finally {
+      if (adv) {
+        if (prevEvent) adv.event = prevEvent;
+        if (prevZone) adv.zone = prevZone;
+        if (prevLeague) adv.league = prevLeague;
+      }
+      if (hadPrevRare) G.S.buffs.rare = prevRare;
+      else delete G.S.buffs.rare;
+      if (!hadBuffsObj && Object.keys(G.S.buffs || {}).length === 0) delete G.S.buffs;
+    }
+  }
+  function matchDropOnStep(drop, step, regKey, conds, dayNorm) {
+    const placeOk = !drop.at || drop.at.some((p) => p === step.name || p === `${regKey}:${step.name}` || p === `${regKey}:*`);
+    if (!placeOk) return false;
+    if (!drop.when) return true;
+    if (conds && conds.has(drop.when)) return true;
+    if (drop.inside && (!conds || !conds.has("day")) && dayNorm === drop.when) return true;
+    return false;
+  }
+  function buildSpotTeam(T, spot) {
+    const G = T?.Game;
+    if (!G?.S || !spot) return { teamReady: false, missingTeamIds: [], spotTeamUids: [], spotTeamNames: [] };
+    const reqIds = Array.isArray(spot.team) ? spot.team.map(Number).filter(Boolean) : [];
+    const excludeIds = new Set(SPOT_MUTUAL_EXCLUSIONS[spot.gem] || []);
+    const avail = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => {
+      if (!m || m.lent) return false;
+      if (typeof G.can === "function") {
+        try {
+          if (G.can(m, "adventure")) return false;
+        } catch {
+        }
+      }
+      return true;
+    });
+    const chosen = [];
+    const missingTeamIds = [];
+    const rankScore = (m) => (isMegaMon(T, m) ? -500 : 0) + (Number(m.level) || 1) * 10 + (Number(m.rank) || 0) * 15 + (m.shiny ? 2 : 0);
+    for (const reqBase of reqIds) {
+      const cands = avail.filter((m) => baseSpeciesOf(T, m.id) === reqBase).filter((m) => !chosen.some((c) => isMonPairConflict(T, c, m))).sort((a, b) => rankScore(b) - rankScore(a));
+      let picked = null;
+      for (const c of cands) {
+        const megaCnt = chosen.filter((x) => isMegaMon(T, x)).length + (isMegaMon(T, c) ? 1 : 0);
+        if (megaCnt <= 1) {
+          picked = c;
+          break;
+        }
+      }
+      if (!picked) {
+        missingTeamIds.push(reqBase);
+      } else {
+        chosen.push(picked);
+      }
+    }
+    if (missingTeamIds.length) {
+      return {
+        teamReady: false,
+        missingTeamIds,
+        spotTeamUids: [],
+        spotTeamNames: reqIds.map((id) => monName(T, id))
+      };
+    }
+    const curTeamUids = Array.isArray(G.S.team) ? G.S.team.map(String) : [];
+    const availByUid = new Map(avail.map((m) => [String(m.uid), m]));
+    const fillerPool = [];
+    for (const u of curTeamUids) {
+      const m = availByUid.get(u);
+      if (m) fillerPool.push(m);
+    }
+    const restAvail = avail.filter((m) => !curTeamUids.includes(String(m.uid))).sort((a, b) => (Number(b.level) || 1) * 10 + (Number(b.rank) || 0) * 20 - ((Number(a.level) || 1) * 10 + (Number(a.rank) || 0) * 20));
+    fillerPool.push(...restAvail);
+    for (const m of fillerPool) {
+      if (chosen.length >= 6) break;
+      const base = baseSpeciesOf(T, m.id);
+      if (excludeIds.has(base)) continue;
+      if (chosen.some((c) => isMonPairConflict(T, c, m))) continue;
+      const megaCnt = chosen.filter((x) => isMegaMon(T, x)).length + (isMegaMon(T, m) ? 1 : 0);
+      if (megaCnt > 1) continue;
+      chosen.push(m);
+    }
+    return {
+      teamReady: true,
+      missingTeamIds: [],
+      spotTeamUids: chosen.map((m) => String(m.uid)),
+      spotTeamNames: reqIds.map((id) => monName(T, id))
+    };
+  }
+  function isCurrentTeamValidForSpot(T, spot) {
+    const G = T?.Game;
+    if (!G?.S || !spot) return false;
+    const reqIds = Array.isArray(spot.team) ? spot.team.map(Number).filter(Boolean) : [];
+    const excludeIds = new Set(SPOT_MUTUAL_EXCLUSIONS[spot.gem] || []);
+    const teamMons = typeof G.teamMons === "function" ? G.teamMons() : (G.S.team || []).map((u) => G.getMon?.(u)).filter(Boolean);
+    const baseSet = new Set(teamMons.map((m) => baseSpeciesOf(T, m.id)));
+    for (const ex of excludeIds) {
+      if (baseSet.has(ex)) return false;
+    }
+    return reqIds.every((id) => baseSet.has(id));
+  }
+  function locateSpotChapter(T, spot) {
+    const ST = T?.STORY;
+    if (!ST || !Array.isArray(ST.CHAPTERS)) return null;
+    const raw = String(spot.at || "");
+    const parts = raw.split(":");
+    const regWanted = parts.length > 1 ? parts[0] : "";
+    const placeWanted = parts.length > 1 ? parts.slice(1).join(":") : raw;
+    for (let ch = 0; ch < ST.CHAPTERS.length; ch++) {
+      const reg = typeof ST.regionOf === "function" ? ST.regionOf(ch) : null;
+      if (regWanted && reg?.key !== regWanted) continue;
+      const steps = buildChapterRouteSteps(T, ch);
+      let preBattles = 0;
+      for (const s of steps) {
+        if (s.name === placeWanted && s.kind === "route") {
+          const totalBattles = steps.reduce((acc, x) => acc + x.battleCost, 0);
+          return {
+            ch,
+            regKey: reg?.key || regWanted,
+            step: s,
+            stepIdx: s.stepIdx,
+            preBattles,
+            stepBattles: s.battleCost,
+            totalBattles
+          };
+        }
+        preBattles += s.battleCost;
+      }
+    }
+    return null;
+  }
+  function evaluateAllMegaTargets(T, rawConfig = {}) {
+    const cfg = normalizeConfig(rawConfig);
+    const G = T?.Game, M = T?.Mega, MC = T?.MegaChapters, ST = T?.STORY, WX = T?.WEATHER;
+    const now = getClockNow(T);
+    const { phaseKey, dayNorm, phaseUntil } = getDayPhaseInfo(T, now);
+    const weatherEndsAt = getWeatherEndsAt(T, now);
+    if (!G?.S || !M || !ST?.CHAPTERS) {
+      return {
+        kalosOpen: false,
+        now,
+        phaseKey,
+        dayNorm,
+        weatherEndsAt,
+        phaseUntil,
+        spots: [],
+        blockedSpots: [],
+        wildChapters: [],
+        activeBossAlerts: [],
+        allDone: false
+      };
+    }
+    const kalosOpen = isKalosMegaOpen(T);
+    const spotGap = Math.max(1, Number(M.SPOT_GAP) || 15);
+    const curBattles = Math.max(0, Math.floor(Number(G.S.stats?.battles) || 0));
+    const waitObj = G.S.mega?.wait && typeof G.S.mega.wait === "object" ? G.S.mega.wait : {};
+    const spots = [];
+    const blockedSpots = [];
+    let remainingSpotCount = 0;
+    for (const sp of M.SPOTS || []) {
+      const gemKey = sp.gem;
+      if (!gemKey) continue;
+      const hasN = hasGem(T, gemKey, false);
+      const hasS = hasGem(T, gemKey, true);
+      if (!needsStone(hasN, hasS, cfg.targetMode)) continue;
+      remainingSpotCount++;
+      const loc = locateSpotChapter(T, sp);
+      if (!loc || !isChapterAccessible(T, loc.ch)) continue;
+      const waiting = Object.prototype.hasOwnProperty.call(waitObj, gemKey) || G.S.mega?.spot?.key === gemKey;
+      let condMet = !sp.when;
+      let tier = 3;
+      let condLabel = "\u5168\u5929\u5E38\u9A7B";
+      let endsAt = null;
+      if (sp.when) {
+        const spotConds = typeof T.Adventure?.condsNow === "function" ? T.Adventure.condsNow(loc.step) : null;
+        if (sp.when === "day" || sp.when === "night") {
+          condMet = spotConds ? spotConds.has(sp.when) : dayNorm === sp.when;
+          tier = 2;
+          condLabel = sp.when === "day" ? "\u767D\u5929" : "\u591C\u665A";
+          endsAt = phaseUntil;
+        } else {
+          const curWx = typeof WX?.current === "function" ? WX.current(loc.step) : null;
+          condMet = spotConds ? spotConds.has(sp.when) : curWx === sp.when;
+          tier = RARE_WEATHERS.has(sp.when) ? 1 : 2;
+          condLabel = weatherName(sp.when);
+          endsAt = weatherEndsAt;
+        }
+      }
+      const lastB = Number(G.S.mega?.qb?.[gemKey]);
+      const cooldownLeft = Number.isFinite(lastB) && curBattles >= lastB && curBattles - lastB < spotGap ? spotGap - (curBattles - lastB) : 0;
+      const teamInfo = buildSpotTeam(T, sp);
+      const curTeamValid = isCurrentTeamValidForSpot(T, sp);
+      let spotChance = Number(M.SPOT_RATE) || 0.01;
+      try {
+        if (typeof M.spotChance === "function") spotChance = Number(M.spotChance(gemKey)) || spotChance;
+      } catch {
+      }
+      let status = "inactive";
+      if (waiting) status = "waiting";
+      else if (condMet) {
+        if (!teamInfo.teamReady) status = "blocked-team";
+        else if (cooldownLeft <= 0) status = "ready";
+        else status = "cooldown";
+      }
+      const item = {
+        type: "spot",
+        gem: gemKey,
+        gemName: itemName(T, gemKey),
+        monId: Number(sp.team?.[0]) || 0,
+        monName: sp.team?.[0] ? monName(T, sp.team[0]) : itemName(T, gemKey),
+        ch: loc.ch,
+        chapterLabel: chapterName(T, loc.ch),
+        placeName: placeName(T, loc.step.name, loc.ch),
+        rawPlaceName: loc.step.name,
+        stepIdx: loc.stepIdx,
+        preBattles: loc.preBattles,
+        stepBattles: loc.stepBattles,
+        totalBattles: loc.totalBattles,
+        when: sp.when || null,
+        condLabel,
+        tier: waiting ? 0 : tier,
+        condMet,
+        waiting,
+        cooldownLeft,
+        spotGap,
+        spotChance,
+        missingN: !hasN,
+        missingS: !hasS,
+        endsAt,
+        status,
+        reqTeamIds: (sp.team || []).map(Number),
+        teamReady: teamInfo.teamReady,
+        curTeamValid,
+        missingTeamIds: teamInfo.missingTeamIds,
+        missingTeamNames: teamInfo.missingTeamIds.map((id) => monName(T, id)),
+        spotTeamUids: teamInfo.spotTeamUids,
+        spotTeamNames: teamInfo.spotTeamNames
+      };
+      if (status === "waiting" || status === "ready" || status === "cooldown") {
+        spots.push(item);
+      } else if (status === "blocked-team") {
+        blockedSpots.push(item);
+      }
+    }
+    const statusRank = { waiting: 0, ready: 1, cooldown: 2 };
+    spots.sort((a, b) => a.tier - b.tier || (statusRank[a.status] ?? 9) - (statusRank[b.status] ?? 9) || (cfg.targetMode === "both" && a.missingN !== b.missingN ? a.missingN ? -1 : 1 : 0) || a.cooldownLeft - b.cooldownLeft || b.spotChance - a.spotChance);
+    const activeDrops = [];
+    let remainingWildCount = 0;
+    for (const d of M.DROPS || []) {
+      const keys = Array.isArray(d.gem) ? d.gem : [d.gem];
+      const neededKeys = keys.filter((k) => needsStone(hasGem(T, k, false), hasGem(T, k, true), cfg.targetMode));
+      if (!neededKeys.length) continue;
+      remainingWildCount += neededKeys.length;
+      const missingN = neededKeys.some((k) => !hasGem(T, k, false));
+      const missingS = neededKeys.some((k) => !hasGem(T, k, true));
+      let dropChance = Number(d.rate) || 0.01;
+      try {
+        if (typeof M.dropChance === "function") dropChance = Number(M.dropChance(d)) || dropChance;
+      } catch {
+      }
+      let tier = 3;
+      let condLabel = "\u5168\u5929\u5E38\u9A7B";
+      let endsAt = null;
+      if (d.when === "day" || d.when === "night") {
+        tier = 2;
+        condLabel = d.when === "day" ? "\u767D\u5929" : "\u591C\u665A";
+        endsAt = phaseUntil;
+      } else if (d.when) {
+        tier = RARE_WEATHERS.has(d.when) ? 1 : 2;
+        condLabel = weatherName(d.when);
+        endsAt = weatherEndsAt;
+      }
+      const baseId = Array.isArray(d.fam) ? d.fam[d.fam.length - 1] : 0;
+      activeDrops.push({
+        raw: d,
+        tag: d.tag || keys[0],
+        keys,
+        neededKeys,
+        famSet: new Set((d.fam || []).map(Number)),
+        rate: Number(d.rate) || 0.01,
+        dropChance,
+        pityMult: dropChance / Math.max(1e-3, Number(d.rate) || 0.01),
+        missingN,
+        missingS,
+        tier,
+        when: d.when || null,
+        condLabel,
+        endsAt,
+        monId: Number(baseId) || 0,
+        monName: baseId ? monName(T, baseId) : itemName(T, neededKeys[0]),
+        gemNames: neededKeys.map((k) => itemName(T, k))
+      });
+    }
+    const weightOfDrop = (drop, isDiurnalOnly = false) => {
+      const effTier = drop.tier < 3 ? drop.tier : isDiurnalOnly ? 2 : 3;
+      const tierMul = effTier === 1 ? 14 : effTier === 2 ? 2.4 : 1;
+      const normalMul = cfg.targetMode === "both" ? drop.missingN ? 1.65 : 1 : 1;
+      const urgencyMul = drop.endsAt && drop.endsAt > now && drop.endsAt - now <= 20 * 6e4 ? 1.35 : 1;
+      const multiMul = drop.neededKeys.length > 1 ? 1.2 : 1;
+      return tierMul * normalMul * urgencyMul * multiMul;
+    };
+    const wildChapters = [];
+    if (activeDrops.length) {
+      const berryOpts = [null, ...RARE_BERRIES];
+      for (let ch = 0; ch < ST.CHAPTERS.length; ch++) {
+        if (!isChapterAccessible(T, ch)) continue;
+        const regKey = typeof ST.regionOf === "function" ? ST.regionOf(ch)?.key || "" : "";
+        const steps = buildChapterRouteSteps(T, ch);
+        if (!steps.length) continue;
+        const stepMatches = [];
+        let anyMatchInChapter = false;
+        for (const s of steps) {
+          if (s.kind !== "route" || s.wild <= 0) {
+            stepMatches.push([]);
+            continue;
+          }
+          const conds = typeof T.Adventure?.condsNow === "function" ? T.Adventure.condsNow(s) : /* @__PURE__ */ new Set();
+          const matched = activeDrops.filter((ad) => matchDropOnStep(ad.raw, s, regKey, conds, dayNorm));
+          stepMatches.push(matched);
+          if (matched.length) anyMatchInChapter = true;
+        }
+        if (!anyMatchInChapter) continue;
+        const stepPoolsByBerry = /* @__PURE__ */ new Map();
+        for (const bk of berryOpts) stepPoolsByBerry.set(bk, new Array(steps.length).fill(null));
+        for (let i = 0; i < steps.length; i++) {
+          if (!stepMatches[i].length) continue;
+          for (const bk of berryOpts) {
+            stepPoolsByBerry.get(bk)[i] = evalPoolWithHypotheticalBerry(T, steps[i], ch, bk);
+          }
+        }
+        const totalChapterBattles = Math.max(1, steps.reduce((acc, s) => acc + s.battleCost, 0));
+        const perBerry = {};
+        for (const bk of berryOpts) {
+          const bKey = bk || "none";
+          const pools = stepPoolsByBerry.get(bk);
+          let cumCost = 0;
+          let cumWeightedVal = 0;
+          let cumRawEff = 0;
+          let bestRate = 0;
+          let bestCut2 = null;
+          const dropYieldAcc = /* @__PURE__ */ new Map();
+          for (let i = 0; i < steps.length; i++) {
+            const s = steps[i];
+            cumCost += s.battleCost;
+            const matched = stepMatches[i];
+            const pool = pools[i];
+            let stepVal = 0;
+            let stepRawEff = 0;
+            if (matched.length && Array.isArray(pool) && pool.length) {
+              for (const ad of matched) {
+                let pct = 0;
+                let hasDiurnal = false;
+                for (const ent of pool) {
+                  if (ad.famSet.has(Number(ent.id))) {
+                    pct += Number(ent.pct) || 0;
+                    if (ent.when === "day" || ent.when === "night") hasDiurnal = true;
+                  }
+                }
+                if (pct > 1e-9) {
+                  const isDiurnalOnly = !ad.when && (hasDiurnal || ad.tag === "venusaurite" || ad.tag === "sceptilite");
+                  const w = weightOfDrop(ad, isDiurnalOnly);
+                  const expectedEnc = s.wild * pct;
+                  stepRawEff += expectedEnc;
+                  stepVal += expectedEnc * ad.dropChance * w;
+                  const prevY = dropYieldAcc.get(ad.tag) || { ad, enc: 0, isDiurnalOnly };
+                  prevY.enc += expectedEnc;
+                  dropYieldAcc.set(ad.tag, prevY);
+                }
+              }
+            }
+            cumWeightedVal += stepVal;
+            cumRawEff += stepRawEff;
+            if (stepVal > 0 && cumCost > 0) {
+              const rate = cumWeightedVal / cumCost;
+              if (rate > bestRate * 1.0001) {
+                bestRate = rate;
+                const covered = Array.from(dropYieldAcc.values()).map((x) => ({
+                  tag: x.ad.tag,
+                  keys: x.ad.neededKeys,
+                  monName: x.ad.monName,
+                  gemNames: x.ad.gemNames,
+                  tier: x.ad.tier < 3 ? x.ad.tier : x.isDiurnalOnly ? 2 : 3,
+                  condLabel: x.ad.when ? x.ad.condLabel : x.isDiurnalOnly ? "\u4EC5\u663C\u5237\u65B0" : "\u5168\u5929\u5E38\u9A7B",
+                  missingN: x.ad.missingN,
+                  missingS: x.ad.missingS,
+                  dropChance: x.ad.dropChance,
+                  endsAt: x.ad.endsAt || (x.isDiurnalOnly ? phaseUntil : null),
+                  encPerRun: x.enc,
+                  effPerBat: x.enc / cumCost
+                }));
+                bestCut2 = {
+                  berryKey: bk,
+                  cutoffStepIdx: s.stepIdx,
+                  cutoffRawStepIdx: s.rawStepIdx,
+                  cutoffStepName: s.name,
+                  cutoffStepPlaceZh: placeName(T, s.name, ch),
+                  cutoffIndoor: !!s.indoor,
+                  cumBattles: cumCost,
+                  totalChapterBattles,
+                  weightedRate: rate,
+                  weightedVal: cumWeightedVal,
+                  effPerBattle: cumRawEff / cumCost,
+                  rawEncPerRun: cumRawEff,
+                  covered
+                };
+              }
+            }
+          }
+          perBerry[bKey] = bestCut2;
+        }
+        const validCuts = Object.values(perBerry).filter(Boolean);
+        if (!validCuts.length) continue;
+        const noneCut = perBerry.none;
+        const baseRate = noneCut?.weightedRate || 0;
+        let bestBerry = null;
+        let bestCut = noneCut || validCuts[0];
+        for (const bk of RARE_BERRIES) {
+          const cut = perBerry[bk];
+          if (!cut) continue;
+          if (cut.weightedRate > (bestCut?.weightedRate || 0) && (baseRate <= 1e-12 || cut.weightedRate >= baseRate * 1.1)) {
+            bestCut = cut;
+            bestBerry = bk;
+          }
+        }
+        const gainMult = baseRate > 1e-12 ? bestCut.weightedRate / baseRate : 1;
+        const highestTier = Math.min(...bestCut.covered.map((c) => c.tier));
+        const hasMissingNormal = bestCut.covered.some((c) => c.tier === highestTier && c.missingN);
+        const minEndsAt = bestCut.covered.map((c) => c.endsAt).filter((x) => x && x > now).sort((a, b) => a - b)[0] || null;
+        wildChapters.push({
+          type: "wild",
+          ch,
+          regKey,
+          chapterLabel: chapterName(T, ch),
+          highestTier,
+          hasMissingNormal,
+          endsAt: minEndsAt,
+          bestBerry,
+          gainMult,
+          cutoffStepIdx: bestCut.cutoffStepIdx,
+          cutoffRawStepIdx: bestCut.cutoffRawStepIdx,
+          cutoffStepName: bestCut.cutoffStepName,
+          cutoffStepPlaceZh: bestCut.cutoffStepPlaceZh,
+          cutoffIndoor: bestCut.cutoffIndoor,
+          cumBattles: bestCut.cumBattles,
+          totalChapterBattles: bestCut.totalChapterBattles,
+          weightedRate: bestCut.weightedRate,
+          effPerBattle: bestCut.effPerBattle,
+          covered: bestCut.covered,
+          perBerry
+        });
+      }
+    }
+    wildChapters.sort((a, b) => a.highestTier - b.highestTier || (cfg.targetMode === "both" && a.hasMissingNormal !== b.hasMissingNormal ? a.hasMissingNormal ? -1 : 1 : 0) || b.weightedRate - a.weightedRate);
+    const activeBossAlerts = [];
+    for (const r of MC?.RAIDS || []) {
+      const key = r.key || r.gem;
+      if (!key) continue;
+      const hasN = hasGem(T, key, false);
+      const hasS = hasGem(T, key, true);
+      if (!needsStone(hasN, hasS, cfg.targetMode)) continue;
+      let active = false;
+      let ch = null;
+      let until = null;
+      try {
+        if (typeof MC.chapterOf === "function") ch = MC.chapterOf(key);
+        if (typeof MC.active === "function") active = !!MC.active(key);
+        const here = ch != null && typeof MC.here === "function" ? MC.here(ch) : null;
+        if (here && here.key === key) {
+          active = true;
+          until = here.until || null;
+        }
+      } catch {
+      }
+      if (active) {
+        activeBossAlerts.push({
+          gem: key,
+          gemName: itemName(T, key),
+          monId: Number(r.mega) || 0,
+          monName: r.mega ? monName(T, r.mega) : itemName(T, key),
+          ch,
+          when: r.when || null,
+          condLabel: r.when ? `\u8D85Boss\xB7${weatherName(r.when)}` : "\u7AE0\u8282\u8D85\u7EA7Boss",
+          endsAt: until ?? (r.when ? weatherEndsAt : null),
+          missingN: !hasN,
+          missingS: !hasS
+        });
+      }
+    }
+    const allDone = kalosOpen && remainingSpotCount === 0 && remainingWildCount === 0;
+    return {
+      kalosOpen,
+      now,
+      phaseKey,
+      dayNorm,
+      weatherEndsAt,
+      phaseUntil,
+      spots,
+      blockedSpots,
+      wildChapters,
+      activeBossAlerts,
+      remainingSpotCount,
+      remainingWildCount,
+      allDone
+    };
+  }
+  function planMegaAutoFarm(T, rawConfig = {}) {
+    const cfg = normalizeConfig(rawConfig);
+    const evalRes = evaluateAllMegaTargets(T, cfg);
+    const selectedSpots = evalRes.spots.slice(0, cfg.maxSpots);
+    const wilds = [];
+    if (evalRes.wildChapters.length) {
+      const primary = evalRes.wildChapters[0];
+      wilds.push(primary);
+      if (cfg.wildCount >= 2 && evalRes.wildChapters.length >= 2) {
+        const primaryTags = new Set(primary.covered.map((c) => c.tag));
+        const berryKeysAll = ["none", ...RARE_BERRIES];
+        let bestSecond = null;
+        let bestSecondScore = -1;
+        for (let i = 1; i < evalRes.wildChapters.length; i++) {
+          const cand = evalRes.wildChapters[i];
+          if (cand.ch === primary.ch) continue;
+          const newDrops = cand.covered.filter((c) => !primaryTags.has(c.tag));
+          if (!newDrops.length) continue;
+          const newBestTier = Math.min(...newDrops.map((c) => c.tier));
+          if (primary.highestTier === 1 && newBestTier > 1) continue;
+          const idealSum = primary.weightedRate + 0.7 * cand.weightedRate;
+          let bestSharedSum = 0;
+          let bestSharedKey = "none";
+          for (const bk of berryKeysAll) {
+            const pRate = primary.perBerry?.[bk]?.weightedRate || 0;
+            const cRate = cand.perBerry?.[bk]?.weightedRate || 0;
+            if (pRate <= 1e-12 || cRate <= 1e-12) continue;
+            const jSum = pRate + 0.7 * cRate;
+            if (jSum > bestSharedSum) {
+              bestSharedSum = jSum;
+              bestSharedKey = bk;
+            }
+          }
+          const sharedRatio = idealSum > 1e-12 ? bestSharedSum / idealSum : 0;
+          let affinity = 0.25;
+          if (primary.bestBerry && cand.bestBerry && primary.bestBerry === cand.bestBerry) {
+            affinity = 1.35;
+          } else if (sharedRatio >= 0.88 && bestSharedKey !== "none") {
+            affinity = 1.2;
+          } else if (sharedRatio >= 0.72) {
+            affinity = 0.95;
+          } else if (sharedRatio > 0) {
+            affinity = 0.65;
+          }
+          const tierPenalty = newBestTier === primary.highestTier ? 1 : newBestTier < primary.highestTier ? 1.15 : 0.45;
+          const normalBonus = cfg.targetMode === "both" && newDrops.some((c) => c.missingN) ? 1.3 : 1;
+          const score = cand.weightedRate * affinity * tierPenalty * normalBonus;
+          if (score > bestSecondScore) {
+            bestSecondScore = score;
+            bestSecond = cand;
+          }
+        }
+        if (bestSecond) wilds.push(bestSecond);
+      }
+    }
+    const berryDecision = decideBerryActions(T, { wilds }, cfg);
+    const activeBerryKey = berryDecision.rareAction?.key || berryDecision.currentRare?.key || (cfg.autoRareBerry && berryDecision.recommendedRare && berryDecision.rareStock > cfg.rareReserve ? berryDecision.recommendedRare : "none");
+    const alignedWilds = wilds.map((w) => {
+      const cut = w.perBerry?.[activeBerryKey];
+      if (!cut || cut.weightedRate <= 1e-12) return w;
+      return Object.assign({}, w, {
+        cutoffStepIdx: cut.cutoffStepIdx,
+        cutoffRawStepIdx: cut.cutoffRawStepIdx,
+        cutoffStepName: cut.cutoffStepName,
+        cutoffStepPlaceZh: cut.cutoffStepPlaceZh,
+        cutoffIndoor: cut.cutoffIndoor,
+        cumBattles: cut.cumBattles,
+        weightedRate: cut.weightedRate,
+        effPerBattle: cut.effPerBattle,
+        covered: cut.covered
+      });
+    });
+    return {
+      config: cfg,
+      kalosOpen: evalRes.kalosOpen,
+      now: evalRes.now,
+      phaseKey: evalRes.phaseKey,
+      dayNorm: evalRes.dayNorm,
+      weatherEndsAt: evalRes.weatherEndsAt,
+      phaseUntil: evalRes.phaseUntil,
+      spots: selectedSpots,
+      blockedSpots: evalRes.blockedSpots,
+      wilds: alignedWilds,
+      activeBossAlerts: evalRes.activeBossAlerts,
+      berryDecision,
+      allDone: evalRes.allDone,
+      remainingSpotCount: evalRes.remainingSpotCount,
+      remainingWildCount: evalRes.remainingWildCount
+    };
+  }
+  function decideBerryActions(T, plan, rawConfig = {}) {
+    const cfg = normalizeConfig(rawConfig);
+    const G = T?.Game;
+    const now = typeof G?.time === "function" ? G.time() : getClockNow(T);
+    const wilds = Array.isArray(plan?.wilds) ? plan.wilds : [];
+    const curRare = typeof G?.buff === "function" ? G.buff("rare", now) : null;
+    const curHorde = typeof G?.buff === "function" ? G.buff("horde", now) : null;
+    const curRareLeftMs = curRare ? Math.max(0, Number(curRare.until) - now) : 0;
+    const curHordeLeftMs = curHorde ? Math.max(0, Number(curHorde.until) - now) : 0;
+    let recommendedRare = null;
+    let rareGainMult = 1;
+    let rareAction = null;
+    if (wilds.length) {
+      const evalJoint = (bKey) => {
+        let sum = 0;
+        let primaryRate = 0;
+        wilds.forEach((w, idx) => {
+          const r = w.perBerry?.[bKey]?.weightedRate || 0;
+          if (idx === 0) primaryRate = r;
+          sum += r * (idx === 0 ? 1 : 0.7);
+        });
+        return { sum, primaryRate };
+      };
+      const baseJoint = evalJoint("none");
+      let bestKey = null;
+      let bestJoint = baseJoint;
+      for (const bk of RARE_BERRIES) {
+        const j = evalJoint(bk);
+        if (baseJoint.primaryRate > 1e-12 && j.primaryRate <= 1e-12) continue;
+        if (j.sum > bestJoint.sum && (baseJoint.sum <= 1e-12 || j.sum >= baseJoint.sum * 1.1)) {
+          bestJoint = j;
+          bestKey = bk;
+        }
+      }
+      recommendedRare = bestKey;
+      rareGainMult = baseJoint.sum > 1e-12 ? bestJoint.sum / baseJoint.sum : 1;
+      if (cfg.autoRareBerry && recommendedRare) {
+        const stock = getStock(T, recommendedRare);
+        if (stock > cfg.rareReserve) {
+          const isFull = !!(curRare && curRare.key === recommendedRare && typeof G?.buffFull === "function" && G.buffFull(curRare));
+          if (!curRare) {
+            rareAction = {
+              key: recommendedRare,
+              name: itemName(T, recommendedRare),
+              allowReplace: false,
+              reason: `\u5F00\u542F ${itemName(T, recommendedRare)}\uFF08\u63D0\u6548 \xD7${rareGainMult.toFixed(2)}\uFF09`
+            };
+          } else if (curRare.key === recommendedRare) {
+            if (!isFull && curRareLeftMs <= 5 * 6e4) {
+              rareAction = {
+                key: recommendedRare,
+                name: itemName(T, recommendedRare),
+                allowReplace: false,
+                reason: `\u7EED\u676F ${itemName(T, recommendedRare)}\uFF08\u5269\u4F59\u4E0D\u8DB3 5 \u5206\u949F\uFF09`
+              };
+            }
+          } else {
+            const curJoint = evalJoint(curRare.key);
+            const primary = wilds[0];
+            const primaryTopTags = new Set(primary.covered.filter((c) => c.tier === primary.highestTier).map((c) => c.tag));
+            const curPrimaryCut = primary.perBerry?.[curRare.key];
+            const curPrimaryTags = new Set((curPrimaryCut?.covered || []).map((c) => c.tag));
+            const zeroesPrimary = baseJoint.primaryRate > 1e-12 && curJoint.primaryRate <= 1e-12 || primaryTopTags.size > 0 && Array.from(primaryTopTags).some((t) => !curPrimaryTags.has(t));
+            const nearExpire = curRareLeftMs <= 2 * 6e4;
+            const bigJump = curJoint.sum > 1e-12 && bestJoint.sum >= curJoint.sum * 1.25;
+            const shouldReplace = cfg.paceMode === "fast" ? zeroesPrimary || nearExpire || bigJump : zeroesPrimary || nearExpire;
+            if (shouldReplace) {
+              const why = zeroesPrimary ? `\u65E7\u679C ${itemName(T, curRare.key)} \u4F1A\u4EE4\u4E3B\u76EE\u6807\u5F52\u96F6\uFF0C\u7ACB\u5373\u6362\u4E3A ${itemName(T, recommendedRare)}` : nearExpire ? `\u65E7\u679C\u5373\u5C06\u5230\u671F\uFF0C\u5207\u6362\u4E3A ${itemName(T, recommendedRare)}` : `\u6548\u7387\u4F18\u5148\uFF1A\u6362\u4E3A ${itemName(T, recommendedRare)}\uFF08\u63D0\u6548 \xD7${(bestJoint.sum / Math.max(1e-12, curJoint.sum)).toFixed(2)}\uFF09`;
+              rareAction = {
+                key: recommendedRare,
+                name: itemName(T, recommendedRare),
+                allowReplace: true,
+                reason: why
+              };
+            }
+          }
+        }
+      } else if (cfg.autoRareBerry && !recommendedRare && curRare) {
+        const curJoint = evalJoint(curRare.key);
+        if (baseJoint.primaryRate > 1e-12 && curJoint.primaryRate <= 1e-12) {
+          let rescueKey = null;
+          let rescueSum = 0;
+          for (const bk of RARE_BERRIES) {
+            if (bk === curRare.key || getStock(T, bk) <= cfg.rareReserve) continue;
+            const j = evalJoint(bk);
+            if (j.primaryRate > 1e-12 && j.sum > rescueSum) {
+              rescueSum = j.sum;
+              rescueKey = bk;
+            }
+          }
+          if (rescueKey) {
+            rareAction = {
+              key: rescueKey,
+              name: itemName(T, rescueKey),
+              allowReplace: true,
+              reason: `\u65E7\u679C ${itemName(T, curRare.key)} \u4F1A\u4EE4\u4E3B\u76EE\u6807\u5F52\u96F6\uFF0C\u5207\u6362\u4E3A ${itemName(T, rescueKey)} \u89E3\u9664\u5C4F\u853D`
+            };
+          }
+        }
+      }
+    }
+    let hordeAction = null;
+    const hordeStock = getStock(T, HORDE_BERRY);
+    if (cfg.autoHordeBerry && wilds.length && hordeStock > cfg.hordeReserve) {
+      const hordeFull = !!(curHorde && curHorde.key === HORDE_BERRY && typeof G?.buffFull === "function" && G.buffFull(curHorde));
+      if (!curHorde) {
+        hordeAction = {
+          key: HORDE_BERRY,
+          name: itemName(T, HORDE_BERRY),
+          allowReplace: false,
+          reason: `\u5F00\u542F ${itemName(T, HORDE_BERRY)}\uFF08\u7FA4\u4F53\u6218\xD72\uFF0C\u989D\u5916\u63D0\u6548 +9.1%\uFF09`
+        };
+      } else if (!hordeFull && curHordeLeftMs <= 5 * 6e4) {
+        hordeAction = {
+          key: HORDE_BERRY,
+          name: itemName(T, HORDE_BERRY),
+          allowReplace: false,
+          reason: `\u7EED\u676F ${itemName(T, HORDE_BERRY)}\uFF08\u5269\u4F59\u4E0D\u8DB3 5 \u5206\u949F\uFF09`
+        };
+      }
+    }
+    return {
+      recommendedRare,
+      recommendedRareName: recommendedRare ? itemName(T, recommendedRare) : "\u65E0\u9700\u7A00\u6709\u679C",
+      rareGainMult,
+      rareAction,
+      hordeAction,
+      currentRare: curRare ? { key: curRare.key, name: itemName(T, curRare.key), leftMs: curRareLeftMs } : null,
+      currentHorde: curHorde ? { key: curHorde.key, name: itemName(T, curHorde.key), leftMs: curHordeLeftMs } : null,
+      hordeStock,
+      rareStock: recommendedRare ? getStock(T, recommendedRare) : 0
+    };
+  }
+  function computeLiveNodeCutoff(T, ch, wildPlan) {
+    const nodes = T?.Game?.S?.adv?.nodes;
+    if (!Array.isArray(nodes) || !nodes.length || !wildPlan) {
+      return { cutoffNodeIdx: -1, lastUsefulWildIdx: -1, totalNodes: 0, matched: false };
+    }
+    const steps = buildChapterRouteSteps(T, ch);
+    if (!steps.length) {
+      return { cutoffNodeIdx: nodes.length - 1, lastUsefulWildIdx: nodes.length - 1, totalNodes: nodes.length, matched: false };
+    }
+    const nodeFitsStep = (node, step) => {
+      if (!node || !step) return false;
+      if (node.name !== step.name) return false;
+      if (step.kind === "route") return node.type === "wild" || node.type === "trainer" || node.type === "item";
+      if (step.kind === "heal") return node.type === "heal";
+      if (step.kind === "gift") return node.type === "gift";
+      if (step.kind === "static") return node.type === "static";
+      if (step.kind === "gym") return node.type === "gym" || node.type === "trainer";
+      return true;
+    };
+    let si = 0;
+    let wildsInStep = 0;
+    let lastUsefulWildIdx = -1;
+    let lastUsefulNodeIdx = -1;
+    for (let ni = 0; ni < nodes.length; ni++) {
+      const nd = nodes[ni];
+      if (si < steps.length && steps[si].kind === "route" && nd.type === "wild" && wildsInStep >= steps[si].wild) {
+        if (si + 1 < steps.length && nodeFitsStep(nd, steps[si + 1])) {
+          si++;
+          wildsInStep = 0;
+        }
+      }
+      if (si < steps.length && !nodeFitsStep(nd, steps[si])) {
+        for (let probe = si + 1; probe < steps.length; probe++) {
+          if (nodeFitsStep(nd, steps[probe])) {
+            si = probe;
+            wildsInStep = 0;
+            break;
+          }
+        }
+      }
+      if (si < steps.length && nodeFitsStep(nd, steps[si])) {
+        if (nd.type === "wild") wildsInStep++;
+        if (si <= wildPlan.cutoffStepIdx) {
+          lastUsefulNodeIdx = ni;
+          if (nd.type === "wild") lastUsefulWildIdx = ni;
+        }
+      }
+    }
+    const cutoffNodeIdx = lastUsefulWildIdx >= 0 ? lastUsefulWildIdx : lastUsefulNodeIdx;
+    return {
+      cutoffNodeIdx,
+      lastUsefulWildIdx,
+      totalNodes: nodes.length,
+      matched: cutoffNodeIdx >= 0
+    };
+  }
+  function checkSafetyGuards(T, { ignoreHidden = false } = {}) {
+    const G = T?.Game;
+    if (!G || !G.S || !G.S.adv) return { ok: false, code: "not-ready", reason: "\u6E38\u620F\u5B58\u6863\u5C1A\u672A\u5C31\u7EEA" };
+    if (!isKalosMegaOpen(T)) return { ok: false, code: "kalos-locked", reason: "\u9700\u5148\u901A\u5173\u5361\u6D1B\u65AF\u5730\u533A\u89E3\u9501 Mega \u77F3\u6389\u843D" };
+    const now = getClockNow(T);
+    if (T.CatchUp?.busy || T.CatchUp?.pending || T.CatchUp?.held) {
+      return { ok: false, code: "catchup", reason: "\u79BB\u7EBF\u8FFD\u8D76\u7ED3\u7B97\u4E2D\uFF0C\u81EA\u52A8\u8BA9\u8DEF" };
+    }
+    if (G.S.lastTick && Number.isFinite(Number(G.S.lastTick)) && now - Number(G.S.lastTick) > 6e4 && !T.Adventure?.simulating) {
+      if (typeof document !== "undefined") {
+        return { ok: false, code: "catchup-gap", reason: "\u68C0\u6D4B\u5230\u79BB\u7EBF\u8FFD\u8D76\u5F85\u7ED3\u7B97\uFF0C\u7B49\u5F85\u7ED3\u7B97\u5B8C\u6210" };
+      }
+    }
+    if (T.TabLock?.lost) return { ok: false, code: "tablock", reason: "\u68C0\u6D4B\u5230\u591A\u5F00\u9875\u7B7E\uFF0C\u5DF2\u81EA\u52A8\u6302\u8D77\u9632\u51B2\u7A81" };
+    if (T.Sleep?.on) return { ok: false, code: "sleep", reason: "\u6E38\u620F\u5904\u4E8E\u4F11\u7720\u72B6\u6001\uFF0C\u5DF2\u6302\u8D77" };
+    if (!ignoreHidden && typeof document !== "undefined" && document.hidden) {
+      return { ok: false, code: "hidden", reason: "\u9875\u9762\u5904\u4E8E\u540E\u53F0\u4F11\u7720\uFF0C\u5207\u56DE\u524D\u53F0\u81EA\u52A8\u7EE7\u7EED" };
+    }
+    const adv = G.S.adv;
+    if (adv.paused) return { ok: false, code: "paused", reason: "\u5192\u9669\u5DF2\u624B\u52A8\u6682\u505C\uFF0C\u6062\u590D\u540E\u81EA\u52A8\u7EE7\u7EED" };
+    if (adv.zone || adv.league || adv.tower || adv.event) {
+      return { ok: false, code: "manual-mode", reason: "\u5F53\u524D\u5904\u4E8E\u4F20\u8BF4\u533A/\u8054\u76DF/\u5854/\u6D3B\u52A8\uFF0C\u81EA\u52A8\u6302\u8D77\u8BA9\u8DEF" };
+    }
+    if (adv.battle) {
+      if (adv.battle.horde) return { ok: false, code: "in-horde", reason: "\u7FA4\u4F53\u6218\u8FDB\u884C\u4E2D\uFF0C\u7B49\u5F85 5 \u6B21\u5224\u5B9A\u7ED3\u7B97\u5B8C\u518D\u64CD\u4F5C", softWait: true };
+      if (adv.battle.roam) return { ok: false, code: "in-roam", reason: "\u6E38\u8D70\u5B9D\u53EF\u68A6\u906D\u9047\u4E2D\uFF0C\u7B49\u5F85\u7ED3\u675F", softWait: true };
+      if (Array.isArray(adv.battle.enemies) && adv.battle.enemies.some((e) => e?.shiny)) {
+        return { ok: false, code: "in-shiny", reason: "\u5F02\u8272\u5B9D\u53EF\u68A6\u6218\u6597\u4E2D\uFF0C\u7EDD\u4E0D\u6253\u65AD", softWait: true };
+      }
+      return { ok: false, code: "in-battle", reason: "\u5F53\u524D\u6218\u6597\u8FDB\u884C\u4E2D\uFF0C\u7B49\u5F85\u672C\u573A\u7ED3\u675F", softWait: true };
+    }
+    if (adv.pending || typeof T.Screens?.adventure?.isCatching === "function" && T.Screens.adventure.isCatching()) {
+      return { ok: false, code: "catching", reason: "\u6355\u83B7\u52A8\u753B\u8FDB\u884C\u4E2D\uFF0C\u7B49\u5F85\u5B8C\u6210", softWait: true };
+    }
+    return { ok: true, code: "ok", reason: "" };
+  }
+  function msUntilNextHourRefresh(T) {
+    const now = getClockNow(T);
+    const nextHour = (Math.floor(now / 36e5) + 1) * 36e5 + 2500;
+    return Math.max(1e3, nextHour - now);
+  }
+  function decideNextAction(T, runtimeState = {}, rawConfig = {}, opts = {}) {
+    const cfg = normalizeConfig(rawConfig);
+    const now = getClockNow(T);
+    const isIso = !!opts.isolated;
+    const hasBackup = !!opts.hasMainTeamBackup;
+    const guard = checkSafetyGuards(T, { ignoreHidden: !!opts.ignoreHidden });
+    if (!guard.ok) {
+      return { type: "guard-wait", guard, plan: runtimeState.lastPlan || null };
+    }
+    const hourSlot = Math.floor(now / 36e5);
+    const { phaseKey } = getDayPhaseInfo(T, now);
+    const wxSlot = typeof T?.WEATHER?.slot === "function" ? T.WEATHER.slot() : hourSlot;
+    const hourChanged = runtimeState.lastHourSlot != null && (runtimeState.lastHourSlot !== hourSlot || runtimeState.lastPhaseKey !== phaseKey || runtimeState.lastWxSlot !== wxSlot);
+    const plan = planMegaAutoFarm(T, cfg);
+    const meta = { hourSlot, phaseKey, wxSlot, hourChanged, plan };
+    if (plan.allDone) {
+      if (hasBackup && !isIso) {
+        return Object.assign({ type: "restore-team", reason: "\u5168\u90E8\u76EE\u6807\u5DF2\u5B8C\u6210\uFF0C\u6062\u590D\u4E3B\u529B\u961F\u4F0D" }, meta);
+      }
+      return Object.assign({ type: "all-done", reason: "\u5168\u90E8\u53EF\u81EA\u52A8\u5237\u53D6\u7684\u91CE\u751F\u4E0E\u5B9A\u70B9 Mega \u77F3\u5747\u5DF2\u8FBE\u6210\u76EE\u6807\uFF01" }, meta);
+    }
+    const adv = T.Game.S.adv;
+    const curCh = Number(adv.chapter);
+    const waitingSpot = plan.spots.find((s) => s.status === "waiting");
+    if (waitingSpot) {
+      if (hasBackup && !isIso) {
+        return Object.assign({ type: "restore-team", reason: `\u5B9A\u70B9\u300C${waitingSpot.gemName}\u300D\u5DF2\u89E6\u53D1\uFF0C\u5148\u6062\u590D\u4E3B\u529B\u961F\u53BB\u62FE\u53D6` }, meta);
+      }
+      if (curCh !== waitingSpot.ch) {
+        return Object.assign({
+          type: "switch-chapter",
+          ch: waitingSpot.ch,
+          restart: false,
+          silent: cfg.silentSwitch,
+          spot: waitingSpot,
+          reason: `\u524D\u5F80 ${waitingSpot.chapterLabel} \u62FE\u53D6\u5DF2\u89E6\u53D1\u7684 ${waitingSpot.gemName}`
+        }, meta);
+      }
+      const nodes = Array.isArray(adv.nodes) ? adv.nodes : [];
+      const gemNodeIdx = nodes.findIndex((n) => n && n.type === "item" && n.find?.gem === waitingSpot.gem);
+      if (gemNodeIdx < 0) {
+        return Object.assign({
+          type: "switch-chapter",
+          ch: waitingSpot.ch,
+          restart: true,
+          silent: cfg.silentSwitch,
+          spot: waitingSpot,
+          reason: `\u91CD\u5F00 ${waitingSpot.chapterLabel} \u4EE5\u751F\u6210\u5F85\u62FE\u53D6\u7684 ${waitingSpot.gemName}`
+        }, meta);
+      }
+      return Object.assign({
+        type: "pickup-spot",
+        spot: waitingSpot,
+        gemNodeIdx,
+        curNodeIdx: Number(adv.node) || 0,
+        reason: `\u6B63\u5728 ${waitingSpot.chapterLabel} \u524D\u5F80\u62FE\u53D6 ${waitingSpot.gemName}\uFF08\u8282\u70B9 ${(Number(adv.node) || 0) + 1}/${gemNodeIdx + 1}\uFF09`
+      }, meta);
+    }
+    const backoffMap = runtimeState.spotBackoffUntil && typeof runtimeState.spotBackoffUntil === "object" ? runtimeState.spotBackoffUntil : null;
+    const readySpot = plan.spots.find((s) => s.status === "ready" && !(backoffMap && Number(backoffMap[s.gem]) > now));
+    if (readySpot) {
+      const debounceMs = opts.spotDebounceMs != null ? Number(opts.spotDebounceMs) : cfg.paceMode === "fast" ? 1100 : 3200;
+      const elapsed = now - (Number(runtimeState.lastSpotSwitchAt) || 0);
+      if (runtimeState.lastSpotSwitchAt && elapsed < debounceMs) {
+        return Object.assign({
+          type: "wait-debounce",
+          waitMs: debounceMs - elapsed,
+          spot: readySpot,
+          reason: `\u5B9A\u70B9\u5207\u6362\u5B89\u5168\u9632\u6296\u4E2D\uFF08\u51C6\u5907\u68C0\u9A8C ${readySpot.gemName}\uFF09`
+        }, meta);
+      }
+      if (!isIso) {
+        return Object.assign({
+          type: "roll-spot",
+          spot: readySpot,
+          restart: curCh === readySpot.ch,
+          silent: cfg.silentSwitch,
+          reason: `\u81EA\u52A8\u4E0A\u9635 ${readySpot.spotTeamNames.join("+")} \u5E76\u524D\u5F80 ${readySpot.chapterLabel} \u68C0\u9A8C ${readySpot.gemName}`
+        }, meta);
+      }
+      if (readySpot.curTeamValid) {
+        return Object.assign({
+          type: "roll-spot-iso",
+          spot: readySpot,
+          restart: curCh === readySpot.ch,
+          silent: false,
+          reason: `\u5F53\u524D\u961F\u4F0D\u5DF2\u542B ${readySpot.spotTeamNames.join("+")}\uFF0C\u5207\u5F80 ${readySpot.chapterLabel} \u68C0\u9A8C ${readySpot.gemName}`
+        }, meta);
+      }
+    }
+    if (hasBackup && !isIso) {
+      return Object.assign({ type: "restore-team", reason: "\u672C\u8F6E\u5B9A\u70B9\u68C0\u9A8C\u5B8C\u6BD5\uFF0C\u6062\u590D\u539F\u4E3B\u529B\u961F\u4F0D\u5237\u91CE\u751F\u56FE" }, meta);
+    }
+    if (plan.berryDecision?.rareAction) {
+      return Object.assign({
+        type: "eat-berry",
+        slot: "rare",
+        berryKey: plan.berryDecision.rareAction.key,
+        allowReplace: plan.berryDecision.rareAction.allowReplace,
+        reason: plan.berryDecision.rareAction.reason
+      }, meta);
+    }
+    if (plan.berryDecision?.hordeAction) {
+      return Object.assign({
+        type: "eat-berry",
+        slot: "horde",
+        berryKey: plan.berryDecision.hordeAction.key,
+        allowReplace: false,
+        reason: plan.berryDecision.hordeAction.reason
+      }, meta);
+    }
+    if (!plan.wilds.length) {
+      if (plan.spots.some((s) => s.status === "cooldown")) {
+        const fastCh = isChapterAccessible(T, 0) ? 0 : curCh;
+        if (curCh !== fastCh) {
+          return Object.assign({
+            type: "switch-chapter",
+            ch: fastCh,
+            restart: false,
+            silent: cfg.silentSwitch,
+            reason: "\u5F53\u524D\u65E0\u91CE\u751F\u77F3\u76EE\u6807\uFF0C\u524D\u5F80\u7B2C 1 \u7AE0\u5FEB\u901F\u5237\u573A\u6B21\u6D88\u5B9A\u70B9\u51B7\u5374"
+          }, meta);
+        }
+        return Object.assign({ type: "farming-cd", ch: curCh, reason: "\u6B63\u5728\u5237\u573A\u6B21\u6D88\u51CF\u5B9A\u70B9\u51B7\u5374" }, meta);
+      }
+      return Object.assign({ type: "idle-no-target", reason: "\u5F53\u524D\u65F6\u6BB5\u6682\u65E0\u53EF\u5237\u53D6\u7684 Mega \u77F3\u76EE\u6807\uFF08\u7B49\u5F85\u4E0B\u4E2A\u6574\u70B9\u6216\u5929\u6C14\uFF09" }, meta);
+    }
+    const wildIdx = plan.wilds.findIndex((w) => w.ch === curCh);
+    if (wildIdx < 0) {
+      const pickIdx = (Number(runtimeState.wildCursor) || 0) % plan.wilds.length;
+      const targetWild = plan.wilds[pickIdx];
+      return Object.assign({
+        type: "switch-chapter",
+        ch: targetWild.ch,
+        restart: false,
+        silent: cfg.silentSwitch,
+        wildIndex: pickIdx,
+        wild: targetWild,
+        reason: `${hourChanged ? "\u6574\u70B9\u91CD\u7B97\uFF1A" : ""}\u5207\u5F80 ${targetWild.chapterLabel}\uFF08\u76EE\u6807 ${targetWild.covered.map((c) => c.monName).join("/")}\uFF0C\u6253\u5B8C ${targetWild.cutoffStepPlaceZh} \u5373\u5207\uFF09`
+      }, meta);
+    }
+    const curWild = plan.wilds[wildIdx];
+    const cutoff = computeLiveNodeCutoff(T, curCh, curWild);
+    const curNodeIdx = Number(adv.node) || 0;
+    const wrappedFullLoop = plan.wilds.length >= 2 && Number(runtimeState.lastSeenCh) === curCh && Number(runtimeState.lastSeenNodeIdx) >= cutoff.cutoffNodeIdx && cutoff.matched && curNodeIdx < Number(runtimeState.lastSeenNodeIdx);
+    if (cutoff.matched && curNodeIdx > cutoff.cutoffNodeIdx || wrappedFullLoop) {
+      if (plan.wilds.length >= 2) {
+        const nextIdx = (wildIdx + 1) % plan.wilds.length;
+        const nextWild = plan.wilds[nextIdx];
+        return Object.assign({
+          type: "switch-chapter",
+          ch: nextWild.ch,
+          restart: false,
+          silent: cfg.silentSwitch,
+          wildIndex: nextIdx,
+          wild: nextWild,
+          reason: `${curWild.cutoffStepPlaceZh} \u5DF2\u5237\u5B8C\uFF0C\u7ACB\u523B\u5207\u5F80 ${nextWild.chapterLabel}`
+        }, meta);
+      }
+      return Object.assign({
+        type: "switch-chapter",
+        ch: curWild.ch,
+        restart: true,
+        silent: cfg.silentSwitch,
+        wildIndex: 0,
+        wild: curWild,
+        reason: `${curWild.cutoffStepPlaceZh} \u5DF2\u5237\u5B8C\uFF0C\u8DF3\u8FC7\u540E\u7EED\u5C0F\u5730\u56FE\u7ACB\u5373\u91CD\u5F00 ${curWild.chapterLabel}`
+      }, meta);
+    }
+    return Object.assign({
+      type: "farming",
+      wild: curWild,
+      wildIndex: wildIdx,
+      cutoff,
+      curNodeIdx,
+      reason: `\u6B63\u5728 ${curWild.chapterLabel} \u5237 ${curWild.covered.map((c) => c.monName).join("/")}\uFF08\u622A\u65AD\u4E8E ${curWild.cutoffStepPlaceZh}\uFF0C\u8FDB\u5EA6 ${Math.min(curNodeIdx + 1, cutoff.cutoffNodeIdx + 1)}/${Math.max(1, cutoff.cutoffNodeIdx + 1)}\uFF09`
+    }, meta);
+  }
+  function getCurrentFarmingInfo(T, snap = null) {
+    const s = snap || {};
+    const running = !!s.running;
+    if (!T || !T.Game || !T.Game.S) {
+      return {
+        running,
+        state: running ? "running" : "idle",
+        modeLabel: running ? "\u4E00\u952E\u5237\u4E2D" : "\u672A\u5F00\u542F",
+        statusHint: "\u7B49\u5F85\u6E38\u620F\u6570\u636E\u5C31\u7EEA\u2026",
+        chapterLabel: "",
+        stones: [],
+        fabText: "\u7B49\u5F85\u5C31\u7EEA\u2026",
+        plan: null
+      };
+    }
+    const cfg = normalizeConfig(s.config || {});
+    const plan = running && s.lastPlan ? s.lastPlan : planMegaAutoFarm(T, cfg);
+    if (!plan.kalosOpen) {
+      return {
+        running,
+        state: "locked",
+        modeLabel: "\u672A\u89E3\u9501",
+        statusHint: "\u9700\u5148\u901A\u5173\u5361\u6D1B\u65AF\u5730\u533A\u89E3\u9501 Mega \u77F3",
+        chapterLabel: "",
+        stones: [],
+        fabText: "\u672A\u89E3\u9501",
+        plan
+      };
+    }
+    if (plan.allDone) {
+      return {
+        running,
+        state: "done",
+        modeLabel: "\u5DF2\u96C6\u9F50",
+        statusHint: "\u53EF\u5237 Mega \u77F3\u5DF2\u5168\u90E8\u96C6\u9F50",
+        chapterLabel: "",
+        stones: [],
+        fabText: "\u5DF2\u5168\u90E8\u96C6\u9F50",
+        plan
+      };
+    }
+    const curCh = Number(T.Game.S.adv?.chapter);
+    const stones = [];
+    let chapterLabel = "";
+    let state = running ? "running" : "idle";
+    let modeLabel = running ? "\u4E00\u952E\u5237\u4E2D" : "\u5F53\u524D\u4F18\u5148\u76EE\u6807";
+    let statusHint = "";
+    const waitingSpot = (plan.spots || []).find((sp) => sp.status === "waiting");
+    const activeSpotAction = running && (s.lastActionType === "roll-spot" || s.lastActionType === "roll-spot-iso" || s.lastActionType === "pickup-spot");
+    if (waitingSpot) {
+      state = running ? "pickup" : "idle";
+      modeLabel = running ? "\u5F85\u62FE\u53D6" : "\u6709\u5B9A\u70B9\u5F85\u62FE\u53D6";
+      chapterLabel = waitingSpot.chapterLabel;
+      stones.push({
+        key: waitingSpot.gem,
+        gemName: waitingSpot.gemName,
+        monName: waitingSpot.monName,
+        missingN: waitingSpot.missingN,
+        missingS: waitingSpot.missingS,
+        kind: "spot",
+        tag: "\u5F85\u62FE\u53D6"
+      });
+    } else if (activeSpotAction && (plan.spots || []).length) {
+      const sp = (s.activeSpotGem ? plan.spots.find((x) => x.gem === s.activeSpotGem) : null) || plan.spots.find((x) => x.ch === curCh) || plan.spots.find((x) => x.status === "ready") || plan.spots[0];
+      chapterLabel = sp.chapterLabel;
+      modeLabel = "\u5B9A\u70B9\u5237\u77F3\u4E2D";
+      stones.push({
+        key: sp.gem,
+        gemName: sp.gemName,
+        monName: sp.monName,
+        missingN: sp.missingN,
+        missingS: sp.missingS,
+        kind: "spot",
+        tag: "\u5B9A\u70B9"
+      });
+    } else if ((plan.wilds || []).length) {
+      const activeWild = plan.wilds.find((w) => w.ch === curCh) || plan.wilds[(Number(s.wildCursor) || 0) % plan.wilds.length] || plan.wilds[0];
+      chapterLabel = activeWild.chapterLabel;
+      for (const c of activeWild.covered || []) {
+        const keys = Array.isArray(c.keys) ? c.keys : [];
+        const names = Array.isArray(c.gemNames) ? c.gemNames : [];
+        keys.forEach((k, idx) => {
+          const missN = !hasGem(T, k, false);
+          const missS = !hasGem(T, k, true);
+          stones.push({
+            key: k,
+            gemName: names[idx] || itemName(T, k),
+            monName: c.monName,
+            missingN: missN,
+            missingS: missS,
+            kind: "wild",
+            tag: missN ? "\u7F3A\u77F3" : "\u7F3A\u95EA"
+          });
+        });
+      }
+    } else if ((plan.spots || []).length) {
+      const sp = plan.spots[0];
+      chapterLabel = sp.chapterLabel;
+      stones.push({
+        key: sp.gem,
+        gemName: sp.gemName,
+        monName: sp.monName,
+        missingN: sp.missingN,
+        missingS: sp.missingS,
+        kind: "spot",
+        tag: sp.cooldownLeft > 0 ? `\u51B7\u5374${sp.cooldownLeft}\u573A` : "\u5B9A\u70B9"
+      });
+    }
+    if (running && s.guardReason) {
+      state = "paused";
+      modeLabel = "\u5DF2\u6682\u505C";
+      statusHint = s.guardReason;
+    } else if (!stones.length) {
+      statusHint = "\u5F53\u524D\u65F6\u6BB5\u6682\u65E0\u53EF\u5237\u76EE\u6807\uFF0C\u7B49\u5F85\u6574\u70B9\u5237\u65B0";
+    }
+    const fabText = stones.length ? stones.map((x) => x.gemName).join(" \xB7 ") : statusHint || "\u7B49\u5F85\u6574\u70B9\u5237\u65B0";
+    return {
+      running,
+      state,
+      modeLabel,
+      statusHint,
+      chapterLabel,
+      stones,
+      fabText,
+      plan
+    };
+  }
+
+  // src/core/mega-autofarm-runner.js
+  var MAX_LOGS = 30;
+  var HEARTBEAT_MS = 1500;
+  function readConfigFromSettings() {
+    return normalizeConfig({
+      targetMode: settings.megaAutoTargetMode,
+      wildCount: settings.megaAutoWildCount,
+      maxSpots: settings.megaAutoMaxSpots,
+      autoRareBerry: settings.megaAutoRareBerry,
+      rareReserve: settings.megaAutoRareReserve,
+      autoHordeBerry: settings.megaAutoHordeBerry,
+      hordeReserve: settings.megaAutoHordeReserve,
+      paceMode: settings.megaAutoPaceMode,
+      silentSwitch: settings.megaAutoSilentSwitch
+    });
+  }
+  function fmtHMS(ts) {
+    try {
+      const d = new Date(Number(ts) || Date.now());
+      const hh = String(d.getHours()).padStart(2, "0");
+      const mm = String(d.getMinutes()).padStart(2, "0");
+      const ss = String(d.getSeconds()).padStart(2, "0");
+      return `${hh}:${mm}:${ss}`;
+    } catch {
+      return "--:--:--";
+    }
+  }
+  function randomDebounceMs(paceMode) {
+    if (paceMode === "fast") return Math.round(800 + Math.random() * 700);
+    return Math.round(2500 + Math.random() * 2e3);
+  }
+  var MegaAutoFarmRunner = class {
+    constructor() {
+      this._running = false;
+      this._tickBusy = false;
+      this._hbTimer = null;
+      this._hourTimer = null;
+      this._booted = false;
+      this._nextDebounceMs = 3200;
+      this._state = {
+        statusText: "\u672A\u5F00\u542F",
+        guardReason: "",
+        lastActionType: "idle",
+        activeSpotGem: "",
+        lastPlan: null,
+        lastHourSlot: null,
+        lastPhaseKey: null,
+        lastWxSlot: null,
+        wildCursor: 0,
+        lastSeenCh: null,
+        lastSeenNodeIdx: -1,
+        spotBackoffUntil: {},
+        lastSpotSwitchAt: 0,
+        lastActionAt: 0,
+        nextHourRefreshAt: 0,
+        startedAt: 0,
+        stats: { switches: 0, spotRolls: 0, berriesEaten: 0, hourRefreshes: 0 },
+        logs: []
+      };
+    }
+    _pushLog(text, tone = "info") {
+      const T = getApi();
+      const ts = T ? getClockNow(T) : Date.now();
+      this._state.logs.unshift({ ts, time: fmtHMS(ts), text: String(text || ""), tone });
+      if (this._state.logs.length > MAX_LOGS) this._state.logs.length = MAX_LOGS;
+    }
+    _emit() {
+      emitEvent("mega-autofarm-update", this.getSnapshot());
+    }
+    isRunning() {
+      return this._running;
+    }
+    getSnapshot() {
+      return {
+        running: this._running,
+        hasTeamBackup: !!getMainTeamBackup(),
+        config: readConfigFromSettings(),
+        ...this._state,
+        stats: Object.assign({}, this._state.stats),
+        logs: this._state.logs.slice()
+      };
+    }
+    // 启动期自愈：挂载事件监听，若上次崩溃残留了定点队备份则安全恢复，若用户保留开启则延迟自启
+    initOnBoot() {
+      if (this._booted) return;
+      this._booted = true;
+      const onReady = () => {
+        const T = getApi();
+        if (!T?.Game?.S) return;
+        if (!this._running && !settings.megaAutoEnabled && getMainTeamBackup() && !isIsolatedMode()) {
+          const res = restoreMainTeamSafely(T);
+          if (res.restored) {
+            this._pushLog("\u68C0\u6D4B\u5230\u4E0A\u6B21\u4E2D\u65AD\u524D\u7684\u4E3B\u529B\u961F\u5907\u4EFD\uFF0C\u5DF2\u81EA\u52A8\u6062\u590D\u539F\u4E3B\u529B\u961F\u4F0D", "good");
+            this._emit();
+          }
+        }
+        if (settings.megaAutoEnabled && !this._running) {
+          this.start({ fromRestore: true });
+        }
+      };
+      onEvent("api-ready", onReady);
+      onEvent("save-ready", onReady);
+      if (getApi()?.Game?.S) onReady();
+    }
+    _scheduleHourTimer() {
+      if (this._hourTimer) {
+        clearTimeout(this._hourTimer);
+        this._hourTimer = null;
+      }
+      if (!this._running) return;
+      const T = getApi();
+      const waitMs = T ? msUntilNextHourRefresh(T) : 6e4;
+      const now = T ? getClockNow(T) : Date.now();
+      this._state.nextHourRefreshAt = now + waitMs;
+      this._hourTimer = setTimeout(() => {
+        this._hourTimer = null;
+        if (!this._running) return;
+        this.recalcNow("\u6574\u70B9\u7CBE\u786E\u5B9A\u65F6\u5668\u89E6\u53D1\u91CD\u7B97");
+        this._scheduleHourTimer();
+      }, waitMs);
+    }
+    start({ fromRestore = false } = {}) {
+      if (this._running) return this.getSnapshot();
+      this._running = true;
+      const T = getApi();
+      const cfg = readConfigFromSettings();
+      const now = T ? getClockNow(T) : Date.now();
+      this._state.startedAt = now;
+      this._state.guardReason = "";
+      this._state.spotBackoffUntil = {};
+      this._state.statusText = "\u6B63\u5728\u521D\u59CB\u5316\u6700\u4F18\u7EC4\u5408\u2026";
+      this._nextDebounceMs = randomDebounceMs(cfg.paceMode);
+      if (!fromRestore) updateSettings({ megaAutoEnabled: true });
+      this._pushLog(
+        `${fromRestore ? "\u5DF2\u81EA\u52A8\u6062\u590D" : "\u5DF2\u5F00\u542F"} MEGA \u77F3\u5168\u81EA\u52A8\uFF08${cfg.paceMode === "safe" ? "\u7701\u679C\u5B89\u5168\u6863" : "\u6548\u7387\u4F18\u5148\u6863"} \xB7 ${cfg.wildCount}\u91CE\u751F+${cfg.maxSpots}\u5B9A\u70B9${cfg.autoHordeBerry ? " \xB7 \u542B\u69B4\u77F3\u679C" : ""}\uFF09`,
+        "good"
+      );
+      this._scheduleHourTimer();
+      if (this._hbTimer) clearInterval(this._hbTimer);
+      this._hbTimer = setInterval(() => {
+        this.tick().catch(() => {
+        });
+      }, HEARTBEAT_MS);
+      this._emit();
+      this.tick().catch(() => {
+      });
+      return this.getSnapshot();
+    }
+    stop({ silent = false, reason = "" } = {}) {
+      if (this._hbTimer) {
+        clearInterval(this._hbTimer);
+        this._hbTimer = null;
+      }
+      if (this._hourTimer) {
+        clearTimeout(this._hourTimer);
+        this._hourTimer = null;
+      }
+      const wasRunning = this._running;
+      this._running = false;
+      updateSettings({ megaAutoEnabled: false });
+      const T = getApi();
+      if (T && !isIsolatedMode() && getMainTeamBackup()) {
+        const r = restoreMainTeamSafely(T);
+        if (r.restored) this._pushLog("\u505C\u6B62\u5168\u81EA\u52A8\uFF1A\u5DF2\u5B89\u5168\u6062\u590D\u539F\u4E3B\u529B\u961F\u4F0D\u4E0E\u9884\u8BBE\u961F\u72B6\u6001", "good");
+      }
+      this._state.guardReason = "";
+      this._state.activeSpotGem = "";
+      this._state.statusText = reason || "\u5DF2\u505C\u6B62";
+      this._state.lastActionType = "stopped";
+      if (wasRunning && !silent) {
+        this._pushLog(reason || "\u5DF2\u624B\u52A8\u505C\u6B62 MEGA \u77F3\u5168\u81EA\u52A8", "info");
+      }
+      this._emit();
+      return this.getSnapshot();
+    }
+    recalcNow(triggerLabel = "\u624B\u52A8\u91CD\u7B97") {
+      const T = getApi();
+      if (!T?.Game?.S) return null;
+      if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
+      this._state.spotBackoffUntil = {};
+      const cfg = readConfigFromSettings();
+      const plan = planMegaAutoFarm(T, cfg);
+      this._state.lastPlan = plan;
+      const now = getClockNow(T);
+      this._state.lastHourSlot = Math.floor(now / 36e5);
+      this._state.lastPhaseKey = plan.phaseKey;
+      this._state.lastWxSlot = typeof T?.WEATHER?.slot === "function" ? T.WEATHER.slot() : this._state.lastHourSlot;
+      if (triggerLabel.includes("\u6574\u70B9")) this._state.stats.hourRefreshes++;
+      const wildDesc = plan.wilds.length ? plan.wilds.map((w) => `${w.chapterLabel}[${w.covered.map((c) => c.monName).join("/")}]`).join(" + ") : "\u65E0\u91CE\u751F\u76EE\u6807";
+      const spotDesc = plan.spots.length ? `${plan.spots.length}\u4E2A\u5B9A\u70B9` : "0\u5B9A\u70B9";
+      this._pushLog(`${triggerLabel}\uFF1A${wildDesc} \xB7 ${spotDesc}`, "accent");
+      this._emit();
+      if (this._running) this.tick().catch(() => {
+      });
+      return plan;
+    }
+    async tick() {
+      if (!this._running || this._tickBusy) return null;
+      const T = getApi();
+      if (!T?.Game?.S) {
+        this._state.statusText = "\u7B49\u5F85\u6E38\u620F\u5B58\u6863\u5C31\u7EEA\u2026";
+        return null;
+      }
+      this._tickBusy = true;
+      try {
+        if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
+        const cfg = readConfigFromSettings();
+        const act = decideNextAction(T, this._state, cfg, {
+          isolated: isIsolatedMode(),
+          hasMainTeamBackup: !!getMainTeamBackup(),
+          spotDebounceMs: this._nextDebounceMs
+        });
+        if (act.plan) this._state.lastPlan = act.plan;
+        if (act.hourChanged) {
+          this._state.stats.hourRefreshes++;
+          this._pushLog(`\u6574\u70B9/\u5929\u6C14\u53D8\u52A8\u81EA\u52A8\u91CD\u7B97\uFF1A\u5DF2\u5207\u6362\u6700\u65B0\u6700\u4F18\u65B9\u6848`, "accent");
+          this._scheduleHourTimer();
+        }
+        if (act.hourSlot != null) {
+          this._state.lastHourSlot = act.hourSlot;
+          this._state.lastPhaseKey = act.phaseKey;
+          this._state.lastWxSlot = act.wxSlot;
+        }
+        this._state.lastActionType = act.type;
+        if (act.type === "guard-wait") {
+          this._state.guardReason = act.guard?.reason || "\u7B49\u5F85\u5B89\u5168\u62A4\u680F\u653E\u884C";
+          this._state.statusText = act.guard?.softWait ? `\u7B49\u5F85\u4E2D\uFF1A${this._state.guardReason}` : `\u5DF2\u6302\u8D77\uFF1A${this._state.guardReason}`;
+          this._emit();
+          return act;
+        }
+        this._state.guardReason = "";
+        if (act.type === "all-done") {
+          this._pushLog(act.reason, "good");
+          this.stop({ silent: true, reason: "\u2713 \u5168\u90E8\u76EE\u6807\u5DF2\u5B8C\u6210" });
+          return act;
+        }
+        if (act.type === "restore-team") {
+          const r = restoreMainTeamSafely(T);
+          this._state.statusText = r.restored ? "\u5DF2\u6062\u590D\u539F\u4E3B\u529B\u961F\u4F0D" : r.msg || "\u4E3B\u529B\u961F\u5DF2\u5C31\u4F4D";
+          if (r.restored) this._pushLog(act.reason || "\u5DF2\u6062\u590D\u539F\u4E3B\u529B\u961F\u4F0D", "good");
+          this._emit();
+          return act;
+        }
+        if (act.type === "wait-debounce") {
+          this._state.statusText = act.reason;
+          this._emit();
+          return act;
+        }
+        if (act.type === "roll-spot") {
+          const sp = act.spot;
+          this._state.activeSpotGem = sp.gem || "";
+          const nowTs = getClockNow(T);
+          const prevBattles = Math.max(0, Math.floor(Number(T.Game.S.stats?.battles) || 0));
+          const swapRes = swapMainTeamSafely(T, sp.spotTeamUids);
+          if (!swapRes.ok) {
+            this._state.spotBackoffUntil[sp.gem] = nowTs + 3e4;
+            this._pushLog(`\u5B9A\u70B9\u300C${sp.gemName}\u300D\u6362\u961F\u53D7\u963B\uFF08\u5DF2\u9000\u907F 30s\uFF09\uFF1A${swapRes.msg}`, "warn");
+            this._state.statusText = `\u6362\u961F\u53D7\u963B\uFF1A${swapRes.msg}`;
+            this._emit();
+            return act;
+          }
+          const swRes = await switchOrRestartChapter(T, sp.ch, { restart: !!act.restart, silent: !!act.silent });
+          this._state.lastSpotSwitchAt = getClockNow(T);
+          this._nextDebounceMs = randomDebounceMs(cfg.paceMode);
+          if (swRes.ok) {
+            const hitNow = !!(T.Game.S.mega?.wait && Object.prototype.hasOwnProperty.call(T.Game.S.mega.wait, sp.gem));
+            const qbNow = Number(T.Game.S.mega?.qb?.[sp.gem]);
+            const rolledNow = hitNow || Number.isFinite(qbNow) && qbNow >= prevBattles;
+            if (rolledNow) {
+              delete this._state.spotBackoffUntil[sp.gem];
+              this._state.stats.spotRolls++;
+              this._state.stats.switches++;
+              if (hitNow) {
+                this._pushLog(`\u2728 \u5B9A\u70B9\u300C${sp.gemName}\u300D\u547D\u4E2D\u89E6\u53D1\uFF01\u6B63\u5728\u5B89\u6392\u62FE\u53D6`, "good");
+                this._state.statusText = `\u2728 \u547D\u4E2D ${sp.gemName}\uFF0C\u51C6\u5907\u62FE\u53D6\uFF01`;
+              } else {
+                this._pushLog(`\u5DF2\u643A ${sp.spotTeamNames.join("+")} \u68C0\u9A8C ${sp.gemName}\uFF08\u672A\u4E2D\uFF0C\u8FDB\u5165 ${sp.spotGap} \u573A\u51B7\u5374\uFF09`, "info");
+                this._state.statusText = `\u5DF2\u68C0\u9A8C ${sp.gemName}\uFF0C\u7EE7\u7EED\u4E0B\u4E00\u76EE\u6807`;
+              }
+            } else {
+              this._state.spotBackoffUntil[sp.gem] = getClockNow(T) + 3e4;
+              this._pushLog(`\u5B9A\u70B9\u300C${sp.gemName}\u300D\u8FDB\u7AE0\u672A\u89E6\u53D1\u68C0\u9A8C\uFF08\u53EF\u80FD\u5929\u6C14\u521A\u53D8\u5316\uFF09\uFF0C\u6682\u9000\u907F 30s`, "warn");
+              this._state.statusText = `${sp.gemName} \u6682\u672A\u89E6\u53D1\uFF0C\u7EE7\u7EED\u5237\u91CE\u751F\u56FE`;
+            }
+          } else {
+            this._state.spotBackoffUntil[sp.gem] = getClockNow(T) + 3e4;
+            this._pushLog(`\u5B9A\u70B9\u5207\u7AE0\u5931\u8D25\uFF08\u5DF2\u9000\u907F 30s\uFF09\uFF1A${swRes.msg}`, "warn");
+            this._state.statusText = `\u5207\u7AE0\u5931\u8D25\uFF1A${swRes.msg}`;
+          }
+          this._emit();
+          return act;
+        }
+        if (act.type === "roll-spot-iso") {
+          const sp = act.spot;
+          this._state.activeSpotGem = sp.gem || "";
+          const prevBattles = Math.max(0, Math.floor(Number(T.Game.S.stats?.battles) || 0));
+          const swRes = await switchOrRestartChapter(T, sp.ch, { restart: !!act.restart, silent: false });
+          this._state.lastSpotSwitchAt = getClockNow(T);
+          this._nextDebounceMs = randomDebounceMs(cfg.paceMode);
+          const latestT = getApi() || T;
+          if (swRes.ok) {
+            const hitNow = !!(latestT.Game?.S?.mega?.wait && Object.prototype.hasOwnProperty.call(latestT.Game.S.mega.wait, sp.gem));
+            const qbNow = Number(latestT.Game?.S?.mega?.qb?.[sp.gem]);
+            const rolledNow = hitNow || Number.isFinite(qbNow) && qbNow >= prevBattles;
+            if (rolledNow) {
+              delete this._state.spotBackoffUntil[sp.gem];
+              this._state.stats.spotRolls++;
+              this._state.stats.switches++;
+              this._pushLog(`\u624B\u673A\u7AEF\u5DF2\u524D\u5F80 ${sp.chapterLabel} \u68C0\u9A8C ${sp.gemName}`, "info");
+              this._state.statusText = `\u5DF2\u68C0\u9A8C ${sp.gemName}`;
+            } else {
+              this._state.spotBackoffUntil[sp.gem] = getClockNow(latestT) + 3e4;
+              this._pushLog(`\u624B\u673A\u7AEF\u68C0\u9A8C ${sp.gemName} \u672A\u5237\u65B0\u51B7\u5374\uFF0C\u6682\u9000\u907F 30s \u9632\u91CD\u590D\u5207\u56FE`, "warn");
+              this._state.statusText = `${sp.gemName} \u6682\u9000\u907F\uFF0C\u7EE7\u7EED\u5237\u56FE`;
+            }
+          } else {
+            this._state.spotBackoffUntil[sp.gem] = getClockNow(latestT) + 3e4;
+            this._pushLog(`\u624B\u673A\u7AEF\u5B9A\u70B9\u5207\u7AE0\u5931\u8D25\uFF08\u5DF2\u9000\u907F 30s\uFF09\uFF1A${swRes.msg}`, "warn");
+            this._state.statusText = `\u5207\u7AE0\u5931\u8D25\uFF1A${swRes.msg}`;
+          }
+          this._emit();
+          return act;
+        }
+        if (act.type === "eat-berry") {
+          const r = await eatBuffBerrySafely(T, act.berryKey, { allowReplace: !!act.allowReplace });
+          if (r.ok) {
+            this._state.stats.berriesEaten++;
+            this._pushLog(`\u81EA\u52A8\u5403\u679C\uFF1A${act.reason}`, "good");
+            this._state.statusText = act.reason;
+          } else if (!r.full) {
+            this._pushLog(`\u5403\u679C\u8DF3\u8FC7\uFF1A${r.msg}`, "warn");
+          }
+          this._emit();
+          return act;
+        }
+        if (act.type === "switch-chapter") {
+          this._state.activeSpotGem = "";
+          const swRes = await switchOrRestartChapter(T, act.ch, { restart: !!act.restart, silent: !!act.silent });
+          if (swRes.ok) {
+            this._state.stats.switches++;
+            if (act.wildIndex != null) this._state.wildCursor = act.wildIndex;
+            this._state.lastSeenCh = Number(act.ch);
+            this._state.lastSeenNodeIdx = 0;
+            this._pushLog(act.reason, "info");
+            this._state.statusText = act.reason;
+          } else {
+            this._pushLog(`\u5207\u7AE0\u5931\u8D25\uFF1A${swRes.msg}`, "warn");
+            this._state.statusText = `\u5207\u7AE0\u5931\u8D25\uFF1A${swRes.msg}`;
+          }
+          this._emit();
+          return act;
+        }
+        if (act.type === "pickup-spot" || act.type === "farming" || act.type === "farming-cd" || act.type === "idle-no-target") {
+          this._state.activeSpotGem = act.type === "pickup-spot" ? act.spot?.gem || "" : "";
+          this._state.statusText = act.reason;
+          if (act.wildIndex != null) this._state.wildCursor = act.wildIndex;
+          if (act.type === "farming") {
+            this._state.lastSeenCh = Number(T.Game.S.adv?.chapter);
+            this._state.lastSeenNodeIdx = Number(act.curNodeIdx) || 0;
+          }
+          this._emit();
+          return act;
+        }
+        return act;
+      } catch (e) {
+        this._pushLog(`\u8C03\u5EA6\u5F02\u5E38\uFF1A${e?.message || "\u672A\u77E5\u9519\u8BEF"}`, "warn");
+        this._state.statusText = `\u8C03\u5EA6\u5F02\u5E38\uFF1A${e?.message || "\u672A\u77E5\u9519\u8BEF"}`;
+        this._emit();
+        return null;
+      } finally {
+        this._tickBusy = false;
+      }
+    }
+  };
+  var megaAutoRunner = new MegaAutoFarmRunner();
 
   // src/core/scheduler.js
   var activeScrollingUntil = 0;
@@ -12004,9 +14066,11 @@
       const primaryPlace = placesRaw[0] || r.chapter || "";
       const node = resolveNodeForPlace(primaryPlace, r.reg, ch);
       let conditionMet = false;
+      let hereInfo = null;
       try {
+        if (typeof MC.here === "function" && ch != null) hereInfo = MC.here(ch);
         if (typeof MC.active === "function") conditionMet = !!MC.active(key);
-        else if (typeof MC.here === "function" && ch != null) conditionMet = !!MC.here(ch);
+        else if (hereInfo) conditionMet = true;
       } catch {
       }
       if (!conditionMet && r.when && WX && typeof WX.current === "function" && node) {
@@ -12063,7 +14127,7 @@
         forecastTxt: mcPred.forecastTxt,
         places: placeObjs,
         ch,
-        endsAt: weatherEndsAt,
+        endsAt: hereInfo?.until ?? (r.when ? weatherEndsAt : null),
         priority: isRareWeather ? 32 : 24
       };
       bossRows.push(row);
@@ -12152,8 +14216,10 @@
           const fromPity = fromMap[rate] ?? Math.round(1.5 / rate);
           const startN = Number(G.S.mega?.n?.[tag] || 0);
           const ndRaw = G.S.mega?.nd?.[tag];
-          const dryInit = ndRaw != null && Number.isFinite(Number(ndRaw)) ? Number(ndRaw) : ownedGems.has(keys[0]) || ownedShiny.has(keys[0]) ? 0 : startN;
-          pred = predictMegaDrops(tag, origKeys || keys, rate, fromPity, startN, dryInit, Number(M?.SHINY_FIRST) || 0.1);
+          const keyList = origKeys || keys;
+          const anyFound = keyList.some((k) => ownedGems.has(k) || ownedShiny.has(k));
+          const dryInit = ndRaw != null && Number.isFinite(Number(ndRaw)) ? Number(ndRaw) : anyFound ? 0 : startN;
+          pred = predictMegaDrops(tag, keyList, rate, fromPity, startN, dryInit, Number(M?.SHINY_FIRST) || 0.1);
         } else if (catType === "spot") {
           const tag = keys[0];
           const spotRate = Number(M?.SPOT_RATE) || Number(T.CONFIG?.MEGA?.SPOT_RATE) || 0.01;
@@ -14353,11 +16419,40 @@
     }
     return ctrlHtml + planHtml;
   }
+  function renderMegaAutoFarmCard(T) {
+    const snap = megaAutoRunner.getSnapshot();
+    const info = getCurrentFarmingInfo(T, snap);
+    const running = !!info.running;
+    const locked = info.state === "locked" && !running;
+    const btnLabel = running ? '<i class="pd-af-btn-dot" aria-hidden="true"></i><span>\u523B\u753B\u8981\u7684\u4E00\u952E\u5237 \xB7 \u81EA\u52A8\u5237\u4E2D\uFF08\u70B9\u6B64\u505C\u6B62\uFF09</span>' : "<span>\u523B\u753B\u8981\u7684\u4E00\u952E\u5237</span>";
+    const stonesHtml = info.stones.length ? `<div class="pd-af-stones">${info.stones.map((st) => {
+      const ic = st.key ? itemSpriteImg(T, st.key, "pd-af-stone-ic", st.gemName) : "";
+      const tagCls = st.tag === "\u5F85\u62FE\u53D6" ? "pd-badge-good" : st.missingN ? "pd-badge-warn" : "pd-badge-accent";
+      return `<span class="pd-af-stone">${ic}<b class="pd-af-stone-name">${escHtml(st.gemName)}</b><span class="pd-badge ${tagCls}">${escHtml(st.tag)}</span></span>`;
+    }).join("")}</div>` : `<div class="pd-muted pd-af-empty">${escHtml(info.statusHint || "\u5F53\u524D\u6682\u65E0\u53EF\u5237\u53D6\u7684 Mega \u77F3")}</div>`;
+    const stateTitle = running ? info.state === "paused" ? "\u5DF2\u6682\u505C" : info.state === "pickup" ? "\u5B9A\u70B9\u5F85\u62FE\u53D6" : "\u6B63\u5728\u5237" : info.state === "done" || info.state === "locked" ? info.modeLabel : "\u5F53\u524D\u76EE\u6807";
+    const metaParts = [];
+    if (info.chapterLabel) metaParts.push(info.chapterLabel);
+    if (running && info.state === "paused" && info.statusHint) metaParts.push(info.statusHint);
+    const backupHtml = snap.hasTeamBackup && !running ? `<div class="pd-alert pd-alert-warn" style="padding:5px 8px"><div class="pd-row"><span>\u68C0\u6D4B\u5230\u4E34\u65F6\u5B9A\u70B9\u961F\u5C1A\u672A\u8FD8\u539F</span><button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="mega-auto-restore-team">\u6062\u590D\u4E3B\u529B\u961F</button></div></div>` : "";
+    return `<div class="pd-card ${running ? "pd-card-good" : "pd-card-accent"} pd-af-card">
+    <button class="pd-btn pd-btn-block pd-af-main-btn ${running ? "is-running" : "pd-btn-pri"}" type="button" data-pd-act="mega-auto-toggle" ${locked ? "disabled" : ""}>${btnLabel}</button>
+    <div class="pd-af-now">
+      <div class="pd-af-now-head">
+        <span class="pd-af-now-label ${running ? info.state === "paused" ? "is-warn" : "is-run" : ""}">${escHtml(stateTitle)}</span>
+        ${metaParts.length ? `<span class="pd-af-now-meta">${escHtml(metaParts.join(" \xB7 "))}</span>` : ""}
+      </div>
+      ${stonesHtml}
+    </div>
+    ${backupHtml}
+  </div>`;
+  }
   function renderMegaStonesView(T) {
     const data = analyzeMegaStones(T);
     const now = getClockNow(T);
     const onlyMissing = settings.megaOnlyMissing !== false;
     const pct = data.totalGems ? Math.round(data.gotGems / data.totalGems * 100) : 0;
+    const autoCard = renderMegaAutoFarmCard(T);
     const topCard = `<div class="pd-card">
     <div class="pd-row">
       <span class="pd-card-title">Mega \u77F3\u6536\u96C6\u8FDB\u5EA6</span>
@@ -14474,7 +16569,7 @@
       </div>
     </details>`;
     }).join("");
-    return topCard + readyCard + catsHtml;
+    return autoCard + topCard + readyCard + catsHtml;
   }
 
   // src/features/combat/views.js
@@ -17213,6 +19308,7 @@
   var _modalHost = null;
   var _liveTimer = null;
   var _fabDragged = false;
+  var _lastFabAfSig = "";
   function applyThemeAttr() {
     const th = resolveEffectiveTheme();
     if (_root) _root.setAttribute("data-pd-theme", th);
@@ -17220,10 +19316,51 @@
     if (_modalHost) _modalHost.setAttribute("data-pd-theme", th);
     syncNativeWidgetThemes();
   }
+  function clampFabPosition() {
+    if (!_fab || settings.fabX == null || settings.fabY == null) return;
+    const w = _fab.offsetWidth || 56;
+    const h = _fab.offsetHeight || 56;
+    const nx = Math.max(8, Math.min(window.innerWidth - w - 8, settings.fabX));
+    const ny = Math.max(8, Math.min(window.innerHeight - h - 8, settings.fabY));
+    _fab.style.left = `${nx}px`;
+    _fab.style.top = `${ny}px`;
+    _fab.style.right = "auto";
+    _fab.style.bottom = "auto";
+  }
   function updateFabAlert() {
     if (!_fab) return;
     const hasAlert = !!(uiState.updateInfo && uiState.updateInfo.hasUpdate);
+    const running = megaAutoRunner.isRunning();
     _fab.classList.toggle("has-alert", hasAlert);
+    _fab.classList.toggle("is-autofarm", running);
+    if (!running) {
+      _fab.classList.remove("is-af-paused", "is-af-pickup");
+      if (_lastFabAfSig !== "off") {
+        _lastFabAfSig = "off";
+        const stoneEl = _fab.querySelector(".pd-fab-af-stone");
+        if (stoneEl) stoneEl.textContent = "";
+        _fab.title = `\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION}\uFF08\u6D1B\u6258\u59C6\u6F2B\u753B\u5F15\u64CE \xB7 \u53EF\u81EA\u7531\u62D6\u52A8\uFF09`;
+        clampFabPosition();
+      }
+      return;
+    }
+    const info = getCurrentFarmingInfo(getApi(), megaAutoRunner.getSnapshot());
+    const modeTxt = info.modeLabel || "\u4E00\u952E\u5237\u4E2D";
+    const stoneTxt = info.fabText || "\u81EA\u52A8\u5237 Mega \u77F3";
+    const stateKey = info.state || "running";
+    const sig = `${stateKey}|${modeTxt}|${stoneTxt}`;
+    _fab.classList.toggle("is-af-paused", stateKey === "paused");
+    _fab.classList.toggle("is-af-pickup", stateKey === "pickup");
+    _fab.classList.remove("is-peek");
+    if (_lastFabAfSig !== sig) {
+      _lastFabAfSig = sig;
+      const modeEl = _fab.querySelector(".pd-fab-af-mode");
+      const stoneEl = _fab.querySelector(".pd-fab-af-stone");
+      if (modeEl) modeEl.textContent = modeTxt;
+      if (stoneEl) stoneEl.textContent = stoneTxt;
+      _fab.title = `\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION} \xB7 ${modeTxt}\uFF1A${stoneTxt}`;
+      clampFabPosition();
+    }
   }
   function getActiveGroup() {
     if (settings.group === "settings") return { key: "settings", label: "\u8BBE\u7F6E", tabs: [] };
@@ -17497,6 +19634,7 @@
     applyThemeAttr();
     const prevBody = _root.querySelector(".pd-body");
     const prevScrollTop = preserveScroll && prevBody ? prevBody.scrollTop : 0;
+    const prevOpenDetails = preserveScroll && prevBody ? Array.from(prevBody.querySelectorAll("details")).map((d) => d.open) : null;
     const T = getApi();
     const chIdx = Number(T?.Game?.S?.adv?.chapter);
     const chCtx = Number.isFinite(chIdx) && T?.STORY?.CHAPTERS?.[chIdx] ? chapterName(T, chIdx) : "";
@@ -17540,6 +19678,11 @@
       <button class="pd-rail-btn ${!onHome && settings.group === "settings" ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="settings" type="button">${ICONS.settings}<span>\u8BBE\u7F6E</span></button>
     </nav>`;
     const nextBody = _root.querySelector(".pd-body");
+    if (nextBody && prevOpenDetails && !onHome) {
+      Array.from(nextBody.querySelectorAll("details")).forEach((d, idx) => {
+        if (idx < prevOpenDetails.length) d.open = prevOpenDetails[idx];
+      });
+    }
     if (nextBody && prevScrollTop > 0 && !onHome) nextBody.scrollTop = prevScrollTop;
     if (_modalHost) {
       _modalHost.innerHTML = uiState.sellModalPlan ? renderSellConfirmModal(uiState.sellModalPlan) : "";
@@ -17607,6 +19750,7 @@
     if (_fab) {
       _fab.classList.toggle("is-panel-open", !!flag);
       _fab.classList.remove("is-peek");
+      if (!flag) clampFabPosition();
     }
     if (flag) {
       const staleCss = document.getElementById("pd3-style");
@@ -17763,6 +19907,52 @@
     if (act === "go-chapter" && T) {
       collapseOnMobileJump();
       goAdventureChapter(T, Number(el.dataset.pdCh));
+      return;
+    }
+    if (act === "mega-auto-toggle") {
+      if (megaAutoRunner.isRunning()) megaAutoRunner.stop();
+      else megaAutoRunner.start();
+      updateFabAlert();
+      renderShell(true);
+      return;
+    }
+    if (act === "mega-auto-recalc") {
+      megaAutoRunner.recalcNow("\u624B\u52A8\u91CD\u7B97");
+      renderShell(true);
+      return;
+    }
+    if (act === "mega-auto-restore-team" && T) {
+      restoreMainTeamSafely(T);
+      renderShell(true);
+      return;
+    }
+    if (act === "mega-auto-cfg") {
+      const key = el.dataset.pdKey;
+      const rawVal = el.dataset.pdVal;
+      if (key) {
+        const val = key === "megaAutoWildCount" || key === "megaAutoMaxSpots" ? Number(rawVal) : rawVal;
+        updateSettings({ [key]: val });
+        if (megaAutoRunner.isRunning()) megaAutoRunner.recalcNow("\u7B56\u7565\u8C03\u6574\u91CD\u7B97");
+        renderShell(true);
+      }
+      return;
+    }
+    if (act === "mega-auto-toggle-cfg") {
+      const key = el.dataset.pdKey;
+      if (key) {
+        updateSettings({ [key]: !!el.checked });
+        if (megaAutoRunner.isRunning()) megaAutoRunner.recalcNow("\u7B56\u7565\u8C03\u6574\u91CD\u7B97");
+        renderShell(true);
+      }
+      return;
+    }
+    if (act === "mega-auto-select") {
+      const key = el.dataset.pdKey;
+      if (key) {
+        updateSettings({ [key]: Math.max(0, Number(el.value) || 0) });
+        if (megaAutoRunner.isRunning()) megaAutoRunner.recalcNow("\u4FDD\u7559\u7EBF\u8C03\u6574\u91CD\u7B97");
+        renderShell(true);
+      }
       return;
     }
     if (act === "go-screen" && T) {
@@ -18385,15 +20575,7 @@
     });
   }
   function clampFloatingPositions() {
-    if (_fab && settings.fabX != null && settings.fabY != null) {
-      const w = _fab.offsetWidth || 50, h = _fab.offsetHeight || 50;
-      const nx = Math.max(8, Math.min(window.innerWidth - w - 8, settings.fabX));
-      const ny = Math.max(8, Math.min(window.innerHeight - h - 8, settings.fabY));
-      _fab.style.left = `${nx}px`;
-      _fab.style.top = `${ny}px`;
-      _fab.style.right = "auto";
-      _fab.style.bottom = "auto";
-    }
+    clampFabPosition();
     if (_root) {
       syncMobileTopOffset();
       if (window.innerWidth <= 820) {
@@ -18423,7 +20605,7 @@
     _fab.id = "pd-fab";
     _fab.type = "button";
     _fab.title = `\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION}\uFF08\u6D1B\u6258\u59C6\u6F2B\u753B\u5F15\u64CE \xB7 \u53EF\u81EA\u7531\u62D6\u52A8\uFF09`;
-    _fab.innerHTML = `${ROTOM_FAB_SVG}<i class="pd-fab-dot"></i>`;
+    _fab.innerHTML = `<span class="pd-fab-orb">${ROTOM_FAB_SVG}<i class="pd-fab-dot"></i></span><span class="pd-fab-af-tip" aria-live="polite"><span class="pd-fab-af-badge"><i class="pd-fab-af-pulse" aria-hidden="true"></i><span class="pd-fab-af-mode">\u4E00\u952E\u5237\u4E2D</span></span><span class="pd-fab-af-stone"></span></span>`;
     void iconDataUri;
     _fab.addEventListener("pointerenter", () => _fab.classList.remove("is-peek"));
     _fab.addEventListener("pointerleave", scheduleFabPeek);
@@ -18447,7 +20629,7 @@
       if (!el) return;
       if (el.classList.contains("pd-drawer-mask") && ev.target !== el) return;
       if (ev.type === "change" && !["INPUT", "SELECT", "TEXTAREA"].includes(el.tagName)) return;
-      if (ev.type === "click" && ["INPUT", "SELECT", "TEXTAREA"].includes(el.tagName) && el.type !== "checkbox") return;
+      if (ev.type === "click" && ["INPUT", "SELECT", "TEXTAREA"].includes(el.tagName)) return;
       if (el.dataset.pdAct === "input-gist-token") {
         updateSettings({ gistToken: el.value });
         return;
@@ -18578,6 +20760,22 @@
     onEvent("daily-meta-ready", () => {
       if (settings.open) renderShell(true);
     });
+    onEvent("mega-autofarm-update", () => {
+      updateFabAlert();
+      if (settings.open && !uiState.onHome && settings.group === "explore" && settings.tab === "mega") {
+        const body = _root?.querySelector(".pd-body");
+        if (body) {
+          const st = body.scrollTop;
+          const openDetails = Array.from(body.querySelectorAll("details")).map((d) => d.open);
+          body.innerHTML = renderActiveContent();
+          Array.from(body.querySelectorAll("details")).forEach((d, idx) => {
+            if (idx < openDetails.length) d.open = openDetails[idx];
+          });
+          body.scrollTop = st;
+        }
+      }
+    });
+    megaAutoRunner.initOnBoot();
     onEvent("open-tab", (d) => {
       if (!d) return;
       uiState.onHome = false;
@@ -18650,7 +20848,7 @@
     } else {
       st.dataset.ver = PLUGIN_VERSION;
     }
-    st.textContent = true ? '#pd-app,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;user-select:none;touch-action:none;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,opacity .2s ease,box-shadow .16s ease}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1;transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-rotom-svg{width:54px;height:54px;display:block;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-head-coin{font-size:11px;font-weight:800;color:#facc15;background:#facc1524;border:1px solid rgba(250,204,21,.36);border-radius:999px;padding:2px 8px;white-space:nowrap}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-head-gear{display:inline-flex}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;border:1.5px solid var(--pd-border-soft);border-radius:6px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-bar-good>i{background:var(--pd-good)}.pd-bar-warn>i{background:var(--pd-warn-strong)}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-mega-row{display:flex;flex-direction:column;gap:5px;padding:8px 10px;border-radius:8px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text)}.pd-mega-row.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-nw-cmax{margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--pd-surface);color:var(--pd-text);border:1.5px solid var(--pd-border);display:flex;flex-direction:column;gap:8px;font-size:12.5px}.pd-nw-slider-wrap{display:flex;align-items:center;gap:8px}.pd-nw-step-btn{width:32px;height:32px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:16px;font-weight:700;cursor:pointer;flex-shrink:0}.pd-nw-track-box{position:relative;flex:1;height:28px;display:flex;align-items:center}.pd-nw-track{position:absolute;left:0;right:0;height:8px;border-radius:999px;overflow:hidden;display:flex;background:var(--pd-surface-3);pointer-events:none}.pd-nw-seg-exp{background:#64748b;height:100%}.pd-nw-seg-green{background:#22c55e;height:100%}.pd-nw-seg-rare{background:#f59e0b;height:100%}.pd-nw-range{position:relative;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;z-index:2}.pd-nw-range::-webkit-slider-runnable-track{height:8px;background:transparent}.pd-nw-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-7px}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-head-coin{display:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}' : "";
+    st.textContent = true ? '#pd-app,#pd-fab,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],#pd-fab[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,#pd-fab,#pd-fab *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:none;background:transparent;color:var(--pd-text);cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;user-select:none;touch-action:none;transition:transform .16s ease,opacity .2s ease}#pd-fab .pd-fab-orb{position:relative;width:56px;height:56px;flex:0 0 56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;pointer-events:none}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1}#pd-fab:hover .pd-fab-orb{transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active .pd-fab-orb{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-rotom-svg{width:54px;height:54px;display:block;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-fab .pd-fab-af-tip{display:none}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-head-coin{font-size:11px;font-weight:800;color:#facc15;background:#facc1524;border:1px solid rgba(250,204,21,.36);border-radius:999px;padding:2px 8px;white-space:nowrap}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-head-gear{display:inline-flex}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;border:1.5px solid var(--pd-border-soft);border-radius:6px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-bar-good>i{background:var(--pd-good)}.pd-bar-warn>i{background:var(--pd-warn-strong)}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-mega-row{display:flex;flex-direction:column;gap:5px;padding:8px 10px;border-radius:8px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text)}.pd-mega-row.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-nw-cmax{margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--pd-surface);color:var(--pd-text);border:1.5px solid var(--pd-border);display:flex;flex-direction:column;gap:8px;font-size:12.5px}.pd-nw-slider-wrap{display:flex;align-items:center;gap:8px}.pd-nw-step-btn{width:32px;height:32px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:16px;font-weight:700;cursor:pointer;flex-shrink:0}.pd-nw-track-box{position:relative;flex:1;height:28px;display:flex;align-items:center}.pd-nw-track{position:absolute;left:0;right:0;height:8px;border-radius:999px;overflow:hidden;display:flex;background:var(--pd-surface-3);pointer-events:none}.pd-nw-seg-exp{background:#64748b;height:100%}.pd-nw-seg-green{background:#22c55e;height:100%}.pd-nw-seg-rare{background:#f59e0b;height:100%}.pd-nw-range{position:relative;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;z-index:2}.pd-nw-range::-webkit-slider-runnable-track{height:8px;background:transparent}.pd-nw-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-7px}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-head-coin{display:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}#pd-fab.is-autofarm{width:auto;border-radius:0;justify-content:flex-start}#pd-fab.is-autofarm.is-peek{opacity:.9;transform:none}#pd-fab.is-autofarm .pd-fab-orb{border-color:#22c55e;box-shadow:0 0 0 2.5px #22c55e61,2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-orb{border-color:#f59e0b;box-shadow:0 0 0 2.5px #f59e0b5c,2.5px 2.5px #07080d}#pd-fab.is-autofarm .pd-fab-dot{display:block;background:#22c55e;box-shadow:0 0 0 2px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-dot{background:#f59e0b}#pd-fab.is-autofarm.has-alert .pd-fab-dot{background:#ef4444}#pd-fab.is-autofarm .pd-fab-af-tip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:84px;max-width:158px;padding:5px 10px 5px 9px;border-radius:10px;border:2px solid var(--pd-rotom);border-left:4px solid #22c55e;background:var(--pd-surface);color:var(--pd-text);box-shadow:2.5px 2.5px 0 var(--pd-ink),0 4px 14px #00000057;text-align:left;pointer-events:none;transition:transform .16s ease}#pd-fab[data-pd-theme=dark].is-autofarm .pd-fab-af-tip{background:var(--pd-bezel-bg);color:#f8fafc}#pd-fab.is-autofarm.is-af-paused .pd-fab-af-tip{border-left-color:#f59e0b}#pd-fab.is-autofarm.is-af-pickup .pd-fab-af-tip{border-color:#22c55e;border-left-color:#22c55e}#pd-fab.is-autofarm:hover .pd-fab-af-tip{transform:translateY(-1px)}#pd-fab .pd-fab-af-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:900;line-height:1.1;letter-spacing:.3px;color:var(--pd-good)}#pd-fab.is-af-paused .pd-fab-af-badge{color:var(--pd-warn-strong)}#pd-fab .pd-fab-af-pulse{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 6px #22c55ed9;flex-shrink:0}#pd-fab.is-af-paused .pd-fab-af-pulse{background:#f59e0b;box-shadow:0 0 6px #f59e0bd9}#pd-fab .pd-fab-af-stone{width:100%;font-size:11.5px;font-weight:800;line-height:1.25;color:var(--pd-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-fab[data-pd-theme=dark] .pd-fab-af-stone{color:#f8fafc}@media(max-width:680px){#pd-fab.is-autofarm .pd-fab-af-tip{max-width:136px;padding:4px 8px}}.pd-af-card{gap:8px}#pd-app .pd-af-main-btn{min-height:38px;font-size:13.5px;font-weight:900;letter-spacing:.4px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:2px 2px 0 var(--pd-ink)}#pd-app .pd-af-main-btn.is-running{background:#15803d;border-color:#166534;color:#fff}#pd-app .pd-af-main-btn.is-running:hover{background:#dc2626;border-color:#991b1b}.pd-af-btn-dot{width:8px;height:8px;border-radius:50%;background:#86efac;box-shadow:0 0 6px #86eface6;flex-shrink:0}.pd-af-now{display:flex;flex-direction:column;gap:6px;padding:7px 9px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}.pd-af-now-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-af-now-label{font-size:11px;font-weight:900;color:var(--pd-text-sub)}.pd-af-now-label.is-run{color:var(--pd-good)}.pd-af-now-label.is-warn{color:var(--pd-warn-strong)}.pd-af-now-meta{font-size:11px;font-weight:700;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-stones{display:flex;flex-wrap:wrap;gap:6px}.pd-af-stone{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:7px;background:var(--pd-surface);border:1.5px solid var(--pd-border);box-shadow:1.5px 1.5px 0 var(--pd-ink);font-size:12px;color:var(--pd-text);max-width:100%}.pd-af-stone-ic{width:20px;height:20px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-af-stone-name{font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-empty{font-size:11.5px}' : "";
     (document.head || document.documentElement).appendChild(st);
   }
   function bootUI() {
