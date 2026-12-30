@@ -3561,17 +3561,29 @@
       return { ok: false, restored: false, wrongSide: true, msg: "\u5F53\u524D\u5904\u4E8E\u4E0D\u540C\u8DE8\u533A\u4FA7\u8FB9\uFF0C\u6682\u7F13\u6062\u590D\u4E3B\u529B\u961F" };
     }
     try {
-      const validBack = (backup.team || []).map(String).filter((u) => {
+      const occ = getUndergroundOccupancy(T);
+      const validBack = [];
+      const chosenMons = [];
+      let megaCnt = 0;
+      for (const rawU of backup.team || []) {
+        const u = String(rawU || "");
+        if (!u || /^f[l]?:/.test(u) || occ.occupiedUids.has(u)) continue;
         const m = typeof G.getMon === "function" ? G.getMon(u) : (G.S.mons || []).find((x) => x && String(x.uid) === u);
-        if (!m) return false;
+        if (!m || m.lent) continue;
         if (typeof G.can === "function") {
           try {
-            if (G.can(m, "adventure")) return false;
+            if (G.can(m, "adventure")) continue;
           } catch {
           }
         }
-        return true;
-      });
+        if (chosenMons.some((c) => isMonPairConflict(T, c, m))) continue;
+        const mMega = isMegaMon(T, m);
+        if (mMega && megaCnt >= 1) continue;
+        if (mMega) megaCnt++;
+        chosenMons.push(m);
+        validBack.push(u);
+        if (validBack.length >= 6) break;
+      }
       if (validBack.length) {
         G.S.team = validBack.slice(0, 6);
       }
@@ -4182,6 +4194,19 @@
     }
     return now + 36e5;
   }
+  function getLiveWeatherSig(T) {
+    let slot = "";
+    let cur = "";
+    try {
+      if (typeof T?.WEATHER?.slot === "function") slot = String(T.WEATHER.slot());
+    } catch {
+    }
+    try {
+      if (typeof T?.WEATHER?.current === "function") cur = String(T.WEATHER.current() || "");
+    } catch {
+    }
+    return `${slot}|${cur}`;
+  }
   function buildChapterRouteSteps(T, ch) {
     const ST = T?.STORY, DT = T?.DAYTIME;
     const chObj = ST?.CHAPTERS?.[ch];
@@ -4456,16 +4481,34 @@
       }
     }
     const chosen = reqChosen.slice();
-    const bestCarry = sortedByPower.find((m) => {
-      const base = baseSpeciesOf(T, m.id);
+    const canSwapInCarry = (cand) => {
+      const base = baseSpeciesOf(T, cand.id);
       if (excludeIds.has(base)) return false;
-      if (chosen.some((c) => String(c.uid) === String(m.uid))) return true;
-      if (chosen.some((c) => isMonPairConflict(T, c, m))) return false;
-      const megaCnt = chosen.filter((x) => isMegaMon(T, x)).length + (isMegaMon(T, m) ? 1 : 0);
+      if (chosen.some((c) => String(c.uid) === String(cand.uid))) return true;
+      const sameBaseIdx = reqChosen.findIndex((c) => baseSpeciesOf(T, c.id) === base);
+      if (sameBaseIdx >= 0) {
+        const others = chosen.filter((c) => String(c.uid) !== String(reqChosen[sameBaseIdx].uid));
+        if (others.some((c) => isMonPairConflict(T, c, cand))) return false;
+        const megaCnt2 = others.filter((x) => isMegaMon(T, x)).length + (isMegaMon(T, cand) ? 1 : 0);
+        return megaCnt2 <= 1;
+      }
+      if (chosen.length >= 6) return false;
+      if (chosen.some((c) => isMonPairConflict(T, c, cand))) return false;
+      const megaCnt = chosen.filter((x) => isMegaMon(T, x)).length + (isMegaMon(T, cand) ? 1 : 0);
       return megaCnt <= 1;
-    }) || null;
-    if (bestCarry && !chosen.some((c) => String(c.uid) === String(bestCarry.uid)) && chosen.length < 6) {
-      chosen.push(bestCarry);
+    };
+    const bestCarry = sortedByPower.find(canSwapInCarry) || null;
+    if (bestCarry && !chosen.some((c) => String(c.uid) === String(bestCarry.uid))) {
+      const carryBase = baseSpeciesOf(T, bestCarry.id);
+      const sameBaseIdx = reqChosen.findIndex((c) => baseSpeciesOf(T, c.id) === carryBase);
+      if (sameBaseIdx >= 0) {
+        const oldUid = String(reqChosen[sameBaseIdx].uid);
+        reqChosen[sameBaseIdx] = bestCarry;
+        const cIdx = chosen.findIndex((c) => String(c.uid) === oldUid);
+        if (cIdx >= 0) chosen[cIdx] = bestCarry;
+      } else if (chosen.length < 6) {
+        chosen.push(bestCarry);
+      }
     }
     const preferredUids = Array.isArray(backupTeamUids) && backupTeamUids.length ? backupTeamUids.map(String) : curUidList;
     const preferredSet = new Set(preferredUids);
@@ -5049,6 +5092,7 @@
       now: evalRes.now,
       phaseKey: evalRes.phaseKey,
       dayNorm: evalRes.dayNorm,
+      wxSig: getLiveWeatherSig(T),
       weatherEndsAt: evalRes.weatherEndsAt,
       phaseUntil: evalRes.phaseUntil,
       spots: selectedSpots,
@@ -5250,7 +5294,7 @@
       matched: cutoffNodeIdx >= 0
     };
   }
-  function checkSafetyGuards(T, { ignoreHidden = false } = {}) {
+  function checkSafetyGuards(T, { ignoreHidden = false, recentEnemyIds = null } = {}) {
     const G = T?.Game;
     if (!G || !G.S || !G.S.adv) return { ok: false, code: "not-ready", reason: "\u6E38\u620F\u5B58\u6863\u5C1A\u672A\u5C31\u7EEA" };
     if (!isKalosMegaOpen(T)) return { ok: false, code: "kalos-locked", reason: "\u9700\u5148\u901A\u5173\u5361\u6D1B\u65AF\u5730\u533A\u89E3\u9501 Mega \u77F3\u6389\u843D" };
@@ -5281,7 +5325,15 @@
       }
       return { ok: false, code: "in-battle", reason: "\u5F53\u524D\u6218\u6597\u8FDB\u884C\u4E2D\uFF0C\u7B49\u5F85\u672C\u573A\u7ED3\u675F", softWait: true };
     }
-    if (adv.pending || typeof T.Screens?.adventure?.isCatching === "function" && T.Screens.adventure.isCatching()) {
+    const isCatchFn = T.Screens?.adventure?.isCatching;
+    const catchingNow = typeof isCatchFn === "function" && (!!isCatchFn() || Array.isArray(recentEnemyIds) && recentEnemyIds.some((id) => {
+      try {
+        return !!isCatchFn(id);
+      } catch {
+        return false;
+      }
+    }));
+    if (adv.pending || catchingNow) {
       return { ok: false, code: "catching", reason: "\u6355\u83B7\u52A8\u753B\u8FDB\u884C\u4E2D\uFF0C\u7B49\u5F85\u5B8C\u6210", softWait: true };
     }
     return { ok: true, code: "ok", reason: "" };
@@ -5296,7 +5348,10 @@
     const now = getClockNow(T);
     const isIso = !!opts.isolated;
     const hasBackup = !!opts.hasMainTeamBackup;
-    const guard = checkSafetyGuards(T, { ignoreHidden: !!opts.ignoreHidden });
+    const guard = checkSafetyGuards(T, {
+      ignoreHidden: !!opts.ignoreHidden,
+      recentEnemyIds: runtimeState.lastBattleEnemyIds
+    });
     if (!guard.ok) {
       return { type: "guard-wait", guard, plan: runtimeState.lastPlan || null };
     }
@@ -5539,8 +5594,10 @@
       const cachedWaitKeys = (plan.spots || []).filter((sp) => sp.status === "waiting").map((sp) => sp.gem);
       const waitDiverged = liveWaitKeys.length !== cachedWaitKeys.length || liveWaitKeys.some((k) => !cachedWaitKeys.includes(k));
       const phaseChanged = plan.phaseKey && plan.phaseKey !== phaseKey;
+      const liveWxSig = getLiveWeatherSig(T);
+      const wxChanged = !!(plan.wxSig && plan.wxSig !== liveWxSig);
       const hasCompletedCached = (plan.wilds || []).some((w) => (w.covered || []).some((c) => (c.keys || []).some((k) => !needsStone(hasGem(T, k, false), hasGem(T, k, true), cfg.targetMode)))) || (plan.spots || []).some((sp) => !needsStone(hasGem(T, sp.gem, false), hasGem(T, sp.gem, true), cfg.targetMode));
-      if (waitDiverged || phaseChanged || hasCompletedCached) {
+      if (waitDiverged || phaseChanged || wxChanged || hasCompletedCached) {
         plan = planMegaAutoFarm(T, cfg);
       }
     }
@@ -5669,26 +5726,35 @@
     let teamSummary = "";
     const activeCarrySpots = (plan.spots || []).filter((sp) => sp.status === "ready" || sp.status === "cooldown");
     if (activeCarrySpots.length) {
+      const isolated = !!s.isolated;
       const teamMons = typeof T.Game.teamMons === "function" ? T.Game.teamMons() : (T.Game.S.team || []).map((u) => T.Game.getMon?.(u)).filter(Boolean);
       const locoMon = teamMons[0] || null;
-      const reqBases = [];
-      for (const sp of activeCarrySpots) {
+      const combo = buildComboAutoTeam(T, activeCarrySpots, { backupTeamUids: s.backupTeamUids || null });
+      const compatSpots = combo.ok && combo.includedSpots.length ? combo.includedSpots : activeCarrySpots;
+      const compatBases = [];
+      for (const sp of compatSpots) {
         for (const id of sp.reqTeamIds || []) {
-          if (!reqBases.includes(id)) reqBases.push(id);
+          if (!compatBases.includes(id)) compatBases.push(id);
         }
       }
       const deployedNames = [];
-      for (const id of reqBases) {
-        if (teamMons.some((m) => baseSpeciesOf(T, m.id) === id)) {
-          deployedNames.push(monName(T, id));
-        }
+      const pendingNames = [];
+      for (const id of compatBases) {
+        if (teamMons.some((m) => baseSpeciesOf(T, m.id) === id)) deployedNames.push(monName(T, id));
+        else pendingNames.push(monName(T, id));
       }
-      if (running && locoMon && deployedNames.length) {
-        teamSummary = `\u706B\u8F66\u5934 ${monName(T, locoMon.id)} \xB7 \u5DF2\u4E0A\u9635 ${deployedNames.join("\u3001")}`;
-      } else if (running && reqBases.length) {
-        teamSummary = `\u5F85\u81EA\u52A8\u4E0A\u9635\uFF1A${reqBases.map((id) => monName(T, id)).join("\u3001")}`;
-      } else if (!running && reqBases.length) {
-        teamSummary = `\u5F00\u542F\u5C06\u81EA\u52A8\u4E0A\u9635\uFF1A${reqBases.map((id) => monName(T, id)).join("\u3001")}\uFF08\u6700\u5F3A\u4E3B\u529B\u5E26\u961F\uFF09`;
+      if (isolated) {
+        if (!pendingNames.length && deployedNames.length) {
+          teamSummary = locoMon ? `\u706B\u8F66\u5934 ${monName(T, locoMon.id)} \xB7 \u5DF2\u4E0A\u9635 ${deployedNames.join("\u3001")}` : `\u5F53\u524D\u961F\u4F0D\u5DF2\u542B ${deployedNames.join("\u3001")}`;
+        } else if (pendingNames.length) {
+          teamSummary = deployedNames.length ? `\u5DF2\u4E0A\u9635 ${deployedNames.join("\u3001")} \xB7 \u624B\u673A\u7AEF\u8BF7\u624B\u52A8\u4E0A\u9635 ${pendingNames.join("\u3001")}` : `\u624B\u673A\u7AEF\u8BF7\u624B\u52A8\u4E0A\u9635\uFF1A${pendingNames.join("\u3001")}`;
+        }
+      } else if (running && locoMon && deployedNames.length) {
+        teamSummary = pendingNames.length ? `\u706B\u8F66\u5934 ${monName(T, locoMon.id)} \xB7 \u5DF2\u4E0A\u9635 ${deployedNames.join("\u3001")}\uFF08\u5F85\u4E0A\u9635 ${pendingNames.join("\u3001")}\uFF09` : `\u706B\u8F66\u5934 ${monName(T, locoMon.id)} \xB7 \u5DF2\u4E0A\u9635 ${deployedNames.join("\u3001")}`;
+      } else if (running && compatBases.length) {
+        teamSummary = `\u5F85\u81EA\u52A8\u4E0A\u9635\uFF1A${compatBases.map((id) => monName(T, id)).join("\u3001")}`;
+      } else if (!running && compatBases.length) {
+        teamSummary = `\u5F00\u542F\u5C06\u81EA\u52A8\u4E0A\u9635\uFF1A${compatBases.map((id) => monName(T, id)).join("\u3001")}\uFF08\u6700\u5F3A\u4E3B\u529B\u5E26\u961F\uFF09`;
       }
     }
     if (running && s.guardReason && !s.guardSoftWait) {
@@ -5720,7 +5786,22 @@
   function readConfigFromSettings() {
     return normalizeConfig(DEFAULT_AUTOFARM_CONFIG);
   }
-  function hasPendingWorkWhileInBattle(T, state, cfg) {
+  function hasGemNow(T, key, shiny) {
+    try {
+      if (typeof T?.Mega?.found === "function") return !!T.Mega.found(key, !!shiny);
+    } catch {
+    }
+    if (shiny) return !!T?.Game?.S?.mega?.s?.[key];
+    return !!(T?.Game?.S?.mega?.g?.[key] || T?.Game?.S?.mega?.stones?.[key]);
+  }
+  function stoneStillNeeded(T, key, targetMode) {
+    const hasN = hasGemNow(T, key, false);
+    const hasS = hasGemNow(T, key, true);
+    if (targetMode === "normal-only") return !hasN;
+    if (targetMode === "shiny-only") return !hasS;
+    return !hasN || !hasS;
+  }
+  function hasPendingWorkWhileInBattle(T, state, cfg = {}) {
     if (!T?.Game?.S) return false;
     if (!state.lastPlan) return true;
     const la = state.lastActionType;
@@ -5733,13 +5814,25 @@
     const now = getClockNow(T);
     const hourSlot = Math.floor(now / 36e5);
     const wxSlot = typeof T?.WEATHER?.slot === "function" ? T.WEATHER.slot() : hourSlot;
+    const livePhaseKey = typeof T?.DAYTIME?.phase === "function" ? T.DAYTIME.phase()?.key || "day" : null;
+    const liveWxSig = getLiveWeatherSig(T);
+    const plan = state.lastPlan;
     if (state.lastHourSlot != null && (state.lastHourSlot !== hourSlot || state.lastWxSlot !== wxSlot)) {
       return true;
     }
-    const plan = state.lastPlan;
+    if (livePhaseKey && state.lastPhaseKey && state.lastPhaseKey !== livePhaseKey) {
+      return true;
+    }
+    if (plan.wxSig && plan.wxSig !== liveWxSig) {
+      return true;
+    }
+    const mode = cfg?.targetMode || "both";
+    const spots = Array.isArray(plan.spots) ? plan.spots : [];
+    const wilds = Array.isArray(plan.wilds) ? plan.wilds : [];
+    if (spots.some((sp) => sp?.gem && !stoneStillNeeded(T, sp.gem, mode))) return true;
+    if (wilds.some((w) => (w.covered || []).some((c) => (c.keys || []).some((k) => !stoneStillNeeded(T, k, mode))))) return true;
     const curBattles = Math.max(0, Math.floor(Number(S.stats?.battles) || 0));
     const backoff = state.spotBackoffUntil || {};
-    const spots = Array.isArray(plan.spots) ? plan.spots : [];
     for (const sp of spots) {
       if (sp.status === "waiting") return true;
       if (Number(backoff[sp.gem]) > now) continue;
@@ -5749,20 +5842,23 @@
       if (cdLeft <= 0) return true;
     }
     const activeSpots = spots.filter((sp) => (sp.status === "ready" || sp.status === "cooldown") && !(Number(backoff[sp.gem]) > now));
+    const backup = getMainTeamBackup();
     if (!isIsolatedMode() && activeSpots.length > 0 && now >= (Number(state.teamSyncBackoffUntil) || 0)) {
-      const teamMons = typeof T.Game.teamMons === "function" ? T.Game.teamMons() : [];
-      const baseSet = new Set(teamMons.map((m) => Number(T.FORMS?.baseOf?.(m.id) ?? m.id)));
-      const both308And354 = activeSpots.some((s) => s.gem === "medichamite") && activeSpots.some((s) => s.gem === "banettite");
-      const has308Or354 = baseSet.has(308) || baseSet.has(354);
-      for (const sp of activeSpots) {
-        if (both308And354 && (sp.gem === "medichamite" || sp.gem === "banettite") && has308Or354) continue;
-        if ((sp.reqTeamIds || []).some((id) => !baseSet.has(Number(id)))) return true;
+      const currentTeamUids = Array.isArray(S.team) ? S.team.map(String) : [];
+      const curRoadUids = Array.isArray(S.road) ? S.road.map(String) : [];
+      const desired = buildComboAutoTeam(T, activeSpots, {
+        backupTeamUids: backup?.team || null,
+        currentTeamUids
+      });
+      if (desired.ok && desired.teamUids.length) {
+        const teamDiff = currentTeamUids.length !== desired.teamUids.length || desired.teamUids.some((u, idx) => currentTeamUids[idx] !== u);
+        const roadDiff = curRoadUids.length > 0 && (curRoadUids.length !== desired.teamUids.length || desired.teamUids.some((u, idx) => curRoadUids[idx] !== u));
+        if (teamDiff || roadDiff) return true;
       }
-    } else if (!isIsolatedMode() && activeSpots.length === 0 && getMainTeamBackup()) {
+    } else if (!isIsolatedMode() && activeSpots.length === 0 && backup) {
       return true;
     }
     const curCh = Number(S.adv?.chapter);
-    const wilds = Array.isArray(plan.wilds) ? plan.wilds : [];
     if (wilds.length) {
       if (!wilds.some((w) => w.ch === curCh)) return true;
       if (state.lastCutoffNodeIdx != null && state.lastCutoffNodeIdx >= 0 && (Number(S.adv?.node) || 0) > state.lastCutoffNodeIdx) {
@@ -5810,6 +5906,7 @@
         lastCutoffNodeIdx: -1,
         spotBackoffUntil: {},
         teamSyncBackoffUntil: 0,
+        lastBattleEnemyIds: [],
         lastSpotSwitchAt: 0,
         lastActionAt: 0,
         nextHourRefreshAt: 0,
@@ -5831,9 +5928,12 @@
       return this._running;
     }
     getSnapshot() {
+      const backup = getMainTeamBackup();
       return {
         running: this._running,
-        hasTeamBackup: !!getMainTeamBackup(),
+        isolated: isIsolatedMode(),
+        hasTeamBackup: !!backup,
+        backupTeamUids: backup?.team || null,
         config: readConfigFromSettings(),
         ...this._state,
         stats: Object.assign({}, this._state.stats),
@@ -5983,6 +6083,11 @@
       let nextDelayMs = STEADY_TICK_MS;
       try {
         if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
+        const curBattle = T.Game.S.adv?.battle;
+        if (curBattle && Array.isArray(curBattle.enemies) && curBattle.enemies.length) {
+          const ids = Array.from(new Set(curBattle.enemies.map((e) => Number(e?.id)).filter(Boolean)));
+          if (ids.length) this._state.lastBattleEnemyIds = ids;
+        }
         const cfg = readConfigFromSettings();
         const backup = getMainTeamBackup();
         const act = decideNextAction(T, this._state, cfg, {
@@ -6012,6 +6117,7 @@
           this._emit();
           return act;
         }
+        this._state.lastBattleEnemyIds = [];
         this._state.lastActionType = act.type;
         this._state.guardReason = "";
         this._state.guardSoftWait = false;
