@@ -4,10 +4,10 @@
 // @name:zh      跑爷的水箭龟
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.4.0
+// @version      3.4.1
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
-// @description  跑爷的水箭龟 V3.4.0 · PokeCatch 洛托姆漫画引擎全能辅助（v0.6.401 全量零误差适配 · 离线抓 Boss 确定性预报 · 地下 8 档守卫与阿尔宙斯排班 · 培育屋支援与双胞胎蛋 · 多超团轮换）
+// @description  跑爷的水箭龟 V3.4.1 · PokeCatch 洛托姆漫画引擎全能辅助（v0.6.401 全量零误差适配 · 离线抓 Boss 确定性预报 · 地下 5:1 至尊高权排班 · 超团可交易推荐 · 零延迟实时更新）
 // @icon         data:image/jpeg;base64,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
 // @match        https://pokecatch-online.app/*
 // @match        https://*.pokecatch-online.app/*
@@ -25,6 +25,7 @@
 // @connect      fastly.jsdelivr.net
 // @connect      cdn.jsdelivr.net
 // @connect      raw.githubusercontent.com
+// @connect      gh-proxy.com
 // @connect      pokecatch-online.app
 // @connect      supabase.co
 // ==/UserScript==
@@ -3896,11 +3897,14 @@
   }
 
   // src/core/net.js
-  var PLUGIN_VERSION = "3.4.0";
+  var PLUGIN_VERSION = "3.4.1" ? "3.4.1" : "3.4.1";
+  var GH_COMMIT_API = "https://api.github.com/repos/xiaoyibin/paoye-diao/commits/main";
+  var GH_PROXY_RAW = "https://gh-proxy.com/https://raw.githubusercontent.com/xiaoyibin/paoye-diao/main/paoye-diao.user.js";
   var UPDATE_MIRRORS = [
-    "https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
-    "https://cdn.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
-    "https://raw.githubusercontent.com/xiaoyibin/paoye-diao/main/paoye-diao.user.js"
+    { url: GH_PROXY_RAW, cached: false, label: "\u56FD\u5185\u5B9E\u65F6\u4EE3\u7406" },
+    { url: "https://raw.githubusercontent.com/xiaoyibin/paoye-diao/main/paoye-diao.user.js", cached: false, label: "GitHub \u76F4\u8FDE" },
+    { url: "https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js", cached: true, label: "Fastly CDN" },
+    { url: "https://cdn.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js", cached: true, label: "jsDelivr CDN" }
   ];
   function getGmXhr() {
     try {
@@ -3994,14 +3998,27 @@
     });
   }
   function compareVersion(a, b) {
-    const pa = String(a || "0").replace(/^v/i, "").split(".").map((x) => parseInt(x, 10) || 0);
-    const pb = String(b || "0").replace(/^v/i, "").split(".").map((x) => parseInt(x, 10) || 0);
-    const len = Math.max(pa.length, pb.length);
+    const splitVer = (v) => {
+      const clean = String(v || "0").trim().replace(/^v/i, "");
+      const [core, pre = ""] = clean.split("-", 2);
+      const nums = core.split(".").map((x) => parseInt(x, 10) || 0);
+      return { nums, pre };
+    };
+    const va = splitVer(a);
+    const vb = splitVer(b);
+    const len = Math.max(va.nums.length, vb.nums.length);
     for (let i = 0; i < len; i++) {
-      const d = (pa[i] || 0) - (pb[i] || 0);
+      const d = (va.nums[i] || 0) - (vb.nums[i] || 0);
       if (d !== 0) return d > 0 ? 1 : -1;
     }
-    return 0;
+    if (!va.pre && vb.pre) return 1;
+    if (va.pre && !vb.pre) return -1;
+    if (va.pre === vb.pre) return 0;
+    return va.pre > vb.pre ? 1 : -1;
+  }
+  function parseUserScriptVersion(text) {
+    const m = /\/\/\s*@version\s+([0-9]+(?:\.[0-9]+)*(?:-[0-9A-Za-z.-]+)?)/.exec(String(text || "").slice(0, 32768));
+    return m ? m[1] : null;
   }
   async function checkPluginUpdate() {
     const cap = getNetCapability();
@@ -4009,25 +4026,84 @@
       return { ok: false, restricted: true, current: PLUGIN_VERSION, latest: null, msg: "\u5F53\u524D\u7BA1\u7406\u5668\u672A\u63D0\u4F9B\u8DE8\u57DF\u6743\u9650\uFF0C\u8BF7\u5728\u6CB9\u7334\u7BA1\u7406\u5668\u4E2D\u624B\u52A8\u68C0\u67E5\u66F4\u65B0" };
     }
     let lastErr = "";
-    for (const base of UPDATE_MIRRORS) {
+    let best = null;
+    try {
+      const cRes = await httpRequest({
+        url: `${GH_COMMIT_API}?t=${Date.now()}`,
+        headers: { Accept: "application/vnd.github+json", "Cache-Control": "no-cache" },
+        timeout: 6e3
+      });
+      const sha = cRes.ok ? String(cRes.json()?.sha || "").trim() : "";
+      if (/^[0-9a-f]{7,40}$/i.test(sha)) {
+        const shortSha = sha.slice(0, 7);
+        const pinMirrors = [
+          `https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@${shortSha}/paoye-diao.user.js`,
+          `https://cdn.jsdelivr.net/gh/xiaoyibin/paoye-diao@${shortSha}/paoye-diao.user.js`
+        ];
+        for (const pinUrl of pinMirrors) {
+          try {
+            const r = await httpRequest({ url: pinUrl, timeout: 7e3 });
+            if (!r.ok) {
+              lastErr = `HTTP ${r.status}`;
+              continue;
+            }
+            const latest = parseUserScriptVersion(r.text);
+            if (!latest) {
+              lastErr = "\u672A\u89E3\u6790\u5230\u7248\u672C\u53F7";
+              continue;
+            }
+            const hasUpdate = compareVersion(latest, PLUGIN_VERSION) > 0;
+            return {
+              ok: true,
+              current: PLUGIN_VERSION,
+              latest,
+              hasUpdate,
+              downloadUrl: pinUrl,
+              altUrl: GH_PROXY_RAW,
+              source: `\u5B9E\u65F6\u63D0\u4EA4 ${shortSha}`
+            };
+          } catch (e) {
+            lastErr = e.message || String(e);
+          }
+        }
+      }
+    } catch (e) {
+      lastErr = e.message || String(e);
+    }
+    for (const m of UPDATE_MIRRORS) {
       try {
-        const res = await httpRequest({ url: `${base}?t=${Date.now()}`, timeout: 8e3 });
+        const res = await httpRequest({
+          url: `${m.url}${m.url.includes("?") ? "&" : "?"}t=${Date.now()}`,
+          headers: { "Cache-Control": "no-cache" },
+          timeout: 7500
+        });
         if (!res.ok) {
           lastErr = `HTTP ${res.status}`;
           continue;
         }
-        const m = /\/\/\s*@version\s+([0-9.]+)/.exec(res.text.slice(0, 32768));
-        if (!m) {
+        const latest = parseUserScriptVersion(res.text);
+        if (!latest) {
           lastErr = "\u672A\u89E3\u6790\u5230\u7248\u672C\u53F7";
           continue;
         }
-        const latest = m[1];
         const hasUpdate = compareVersion(latest, PLUGIN_VERSION) > 0;
-        return { ok: true, current: PLUGIN_VERSION, latest, hasUpdate, downloadUrl: base };
+        const cand = {
+          ok: true,
+          current: PLUGIN_VERSION,
+          latest,
+          hasUpdate,
+          downloadUrl: m.url,
+          altUrl: GH_PROXY_RAW,
+          source: m.label
+        };
+        if (hasUpdate) return cand;
+        if (!best || compareVersion(cand.latest, best.latest) > 0) best = cand;
+        if (!m.cached) return best;
       } catch (e) {
         lastErr = e.message || String(e);
       }
     }
+    if (best) return best;
     return { ok: false, current: PLUGIN_VERSION, latest: null, msg: `\u955C\u50CF\u68C0\u67E5\u5931\u8D25\uFF08${lastErr || "\u7F51\u7EDC\u5F02\u5E38"}\uFF09` };
   }
   function buildSyncPayload(dayKey) {
@@ -8861,7 +8937,7 @@
     const prices = Array.isArray(UC.GEM_PRICE) && UC.GEM_PRICE.length >= 5 ? UC.GEM_PRICE : [100, 170, 340, 1e3, 5e3];
     const up = Array.isArray(UC.GEODE_UP) ? UC.GEODE_UP : [0.1, 0.06, 0.03];
     const legPrice = Number(prices[3]) || 1e3;
-    const supPrice = Math.round(legPrice * 3);
+    const supPrice = Math.round(legPrice * 5);
     const megaOpen = !!(T?.Mega && typeof T.Mega.open === "function" ? T.Mega.open() : true);
     const w4 = megaOpen ? supPrice : 0;
     const w3 = legPrice;
@@ -8896,22 +8972,22 @@
   function classifyMineTier(worth, tierUnit, { supCount = 0, pushed = 999, mode = "online" } = {}) {
     const eqL = (Number(worth) || 0) / Math.max(1, tierUnit);
     if (mode === "offline") {
-      if (pushed < 15 && eqL < 4.6) return { ...MINE_TIERS[6], eqL };
-      if (eqL >= 11.8 || supCount >= 2 && eqL >= 10.2) return { ...MINE_TIERS[0], eqL };
-      if (eqL >= 9.8) return { ...MINE_TIERS[1], eqL };
-      if (eqL >= 7.8) return { ...MINE_TIERS[2], eqL };
-      if (eqL >= 6.1) return { ...MINE_TIERS[3], eqL };
-      if (eqL >= 4.6) return { ...MINE_TIERS[4], eqL };
-      if (eqL >= 3.2) return { ...MINE_TIERS[5], eqL };
+      if (pushed < 15 && eqL < 5) return { ...MINE_TIERS[6], eqL };
+      if (eqL >= 14 || supCount >= 2 && eqL >= 12.2) return { ...MINE_TIERS[0], eqL };
+      if (eqL >= 11.4) return { ...MINE_TIERS[1], eqL };
+      if (eqL >= 9) return { ...MINE_TIERS[2], eqL };
+      if (eqL >= 6.8) return { ...MINE_TIERS[3], eqL };
+      if (eqL >= 5) return { ...MINE_TIERS[4], eqL };
+      if (eqL >= 3.4) return { ...MINE_TIERS[5], eqL };
       return { ...MINE_TIERS[6], eqL };
     }
-    if (pushed < 15 && eqL < 3.8) return { ...MINE_TIERS[6], eqL };
-    if (eqL >= 9.2) return { ...MINE_TIERS[0], eqL };
-    if (eqL >= 7.8) return { ...MINE_TIERS[1], eqL };
-    if (eqL >= 6.6) return { ...MINE_TIERS[2], eqL };
-    if (eqL >= 5.3) return { ...MINE_TIERS[3], eqL };
-    if (eqL >= 3.8) return { ...MINE_TIERS[4], eqL };
-    if (eqL >= 2.5) return { ...MINE_TIERS[5], eqL };
+    if (pushed < 15 && eqL < 4.1) return { ...MINE_TIERS[6], eqL };
+    if (eqL >= 10.4) return { ...MINE_TIERS[0], eqL };
+    if (eqL >= 8.7) return { ...MINE_TIERS[1], eqL };
+    if (eqL >= 7.4) return { ...MINE_TIERS[2], eqL };
+    if (eqL >= 5.8) return { ...MINE_TIERS[3], eqL };
+    if (eqL >= 4.1) return { ...MINE_TIERS[4], eqL };
+    if (eqL >= 2.6) return { ...MINE_TIERS[5], eqL };
     return { ...MINE_TIERS[6], eqL };
   }
   function isUndergroundServerSeeded(T) {
@@ -10190,13 +10266,15 @@
     const maxFriendWorthBoost = legPrice * 0.24;
     function evalAllStarts(team, themeObj, seed, prefixes, startsOrder = null) {
       const list = startsOrder || descStarts;
+      const all100 = team.every((m) => (Number(m.level) || 1) >= 100);
       let best = null;
       let bestFloorSeen = 0;
       for (let i = 0; i < list.length; i++) {
         const st = list[i];
         const pfx = prefixes[st];
         if (best) {
-          const cap = bestFloorSeen > 0 ? Math.min(maxFloors, Math.max(st + 60, bestFloorSeen + 70)) : maxFloors;
+          const margin = all100 && st < best.start ? 35 : 55;
+          const cap = bestFloorSeen > 0 ? Math.min(maxFloors, Math.max(st + 50, bestFloorSeen + margin)) : maxFloors;
           const maxHi = pfx.hiWorth[cap];
           if (maxHi < best.hiWorth - 1) continue;
           if (Math.abs(maxHi - best.hiWorth) <= 1 && pfx.worth[cap] + maxFriendWorthBoost < best.worth - 1) continue;
@@ -10492,15 +10570,14 @@
         if (!availFree.length) continue;
         const minTeamScore = Math.min(...cur.team.map((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap)));
         const byFitFree = availFree.slice().sort((a, b) => getThemeCounterScore(T, b, r.theme, poolCache, powerMap) - getThemeCounterScore(T, a, r.theme, poolCache, powerMap));
-        const topOwnFree = byFitFree.filter((m) => !m.lent).slice(0, 6).filter((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap) >= minTeamScore * 0.6);
-        const topLendFree = byFitFree.filter((m) => m.lent).slice(0, 4).filter((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap) >= minTeamScore * 0.72);
+        const topOwnFree = byFitFree.filter((m) => !m.lent).slice(0, 5).filter((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap) >= minTeamScore * 0.65);
+        const topLendFree = byFitFree.filter((m) => m.lent).slice(0, 3).filter((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap) >= minTeamScore * 0.75);
         const topFree = [...topOwnFree, ...topLendFree];
         if (!topFree.length) continue;
         let teamChanged = false;
         const pCur0 = r.prefixes[cur.start];
         const atLootCap = cur.hiWorth >= pCur0.hiWorth[maxFloors] && cur.rawWorth >= pCur0.worth[maxFloors];
         if (atLootCap && cur.team.some((m) => m.lent)) continue;
-        const polishStarts = r.candStarts.length > 1 && r.candStarts[0] !== cur.start ? [cur.start, r.candStarts[0]] : [cur.start];
         for (let slot = 0; slot < 3; slot++) {
           let bestTrial = null;
           let bestCand = null;
@@ -10514,12 +10591,10 @@
             trial[slot] = cand;
             if (!isValidUgTeam(T, trial, cand.lent && !removed.lent ? friendUsed : null)) continue;
             const curBest = bestTrial || cur;
-            for (const pSt of polishStarts) {
-              const qEv = evalSingleStart(trial, r.theme, r.seed, pSt, r.prefixes);
-              if (isBetterEv(qEv, curBest)) {
-                bestTrial = qEv;
-                bestCand = cand;
-              }
+            const qEv = evalSingleStart(trial, r.theme, r.seed, cur.start, r.prefixes);
+            if (isBetterEv(qEv, curBest)) {
+              bestTrial = qEv;
+              bestCand = cand;
             }
           }
           if (bestTrial && bestCand) {
@@ -13697,28 +13772,50 @@
         }
         return bestOff * Math.pow(Math.max(1, f.hp / Math.max(1, worstIn)), 0.72);
       };
-      const baseKeySet = new Set(baseT.map((m) => `${m.id}|${m.shiny ? 1 : 0}|${G.rankOf ? G.rankOf(m) : m.rank || 0}`));
+      const baseKeySet = new Set(baseT.map((m) => `${m.id}|${m.shiny ? 1 : 0}|${G.rankOf ? G.rankOf(m) : m.rank || 0}|${Number(m.taste?.n) || 0}`));
       const baseSpeciesSet = new Set(baseT.map((m) => speciesBaseOf(m)));
       const baseFar = upgRes.avgFar || 0;
+      const ugOcc = getUndergroundOccupancy(T);
+      const inMineUids = /* @__PURE__ */ new Set([...ugOcc.inMineUids || [], ...ugOcc.pendingUids || []]);
+      const inPenUids = new Set((G.S?.pension?.mons || []).map((x) => x?.mon?.uid || x?.uid).filter(Boolean));
       const ownedAll = getAllOwnedMons(T).filter((m) => m && m.id && !m.lent && G.DEX?.[m.id]);
       const bestOwnById = /* @__PURE__ */ new Map();
       for (const m of ownedAll) {
         const prev = bestOwnById.get(m.id);
         const rk = G.rankOf ? G.rankOf(m) : Number(m.rank) || 0;
-        const sc = (m.shiny ? 1e3 : 0) + rk * 100 + (Number(m.level) || 1);
-        if (!prev || sc > prev.sc) bestOwnById.set(m.id, { mon: m, sc, rk });
+        const tn = Number(m.taste?.n) || 0;
+        const sc = (m.shiny ? 1e4 : 0) + rk * 1e3 + (Number(m.level) || 1) * 5 + tn;
+        if (!prev || sc > prev.sc) bestOwnById.set(m.id, { mon: m, sc, rk, tn });
       }
       const boxScored = [];
-      for (const { mon: m, rk } of bestOwnById.values()) {
-        if (baseSpeciesSet.has(speciesBaseOf(m)) && rk >= 5 && (Number(m.level) || 1) >= 100) continue;
-        if (baseKeySet.has(`${m.id}|${m.shiny ? 1 : 0}|${rk}`)) continue;
-        const atkKey = getMainAttackStatOf(T, m).key;
-        const simMon = simulateFedTasteMon(Object.assign({}, m, { level: 100, rank: 5 }), atkKey);
+      for (const { mon: m, rk, tn } of bestOwnById.values()) {
+        const lv = Number(m.level) || 1;
+        const fullyMaxed = lv >= 100 && rk >= 5 && tn >= 25;
+        if (baseSpeciesSet.has(speciesBaseOf(m)) && fullyMaxed) continue;
+        if (baseKeySet.has(`${m.id}|${m.shiny ? 1 : 0}|${rk}|${tn}`)) continue;
+        const atkStat = getMainAttackStatOf(T, m);
+        const simMon = fullyMaxed ? m : simulateFedTasteMon(Object.assign({}, m, { level: 100, rank: 5 }), atkStat.key);
         const sc = Math.max(
           preScoreMonAgainstFoes(T, simMon, curRes.arena.fighterOf, [curRes.arena.foeF], curRes.arena.sky),
           bulkyPreScore(simMon)
         );
-        if (sc > 0) boxScored.push({ raw: m, simMon, curLv: Number(m.level) || 1, curRk: rk, score: sc });
+        if (sc > 0) {
+          const inMine = inMineUids.has(m.uid);
+          const inPen = inPenUids.has(m.uid);
+          const boxStatus = fullyMaxed ? inMine || inPen ? "busy_maxed" : "ready_swap" : lv >= 100 && rk >= 5 ? "need_taste" : "need_train";
+          boxScored.push({
+            raw: m,
+            simMon,
+            curLv: lv,
+            curRk: rk,
+            curTaste: tn,
+            atkLabel: atkStat.label,
+            inMine,
+            inPen,
+            boxStatus,
+            score: sc
+          });
+        }
       }
       boxScored.sort((a, b) => b.score - a.score);
       const boxTop = [];
@@ -13748,9 +13845,15 @@
             shiny: !!cand.raw.shiny,
             curLv: cand.curLv,
             curRk: cand.curRk,
+            curTaste: cand.curTaste,
+            atkLabel: cand.atkLabel,
+            inMine: cand.inMine,
+            inPen: cand.inPen,
+            boxStatus: cand.boxStatus,
             replaceName: monName(T, sw.replaceMon.id),
             newWinRate: ev.winRate,
             avgFar: ev.avgFar,
+            farGain: ev.avgFar - baseFar,
             gain: ev.winRate - baseWr,
             isLegend: isLegend(T, cand.raw),
             isMega: isMegaMon(T, cand.raw),
@@ -13760,7 +13863,76 @@
         }
       }
       boxPicks.sort((a, b) => b.newWinRate - a.newWinRate || b.avgFar - a.avgFar);
-      const dexScored = [];
+      const raidMegaSet = /* @__PURE__ */ new Set();
+      try {
+        for (const bid of T.MegaRaid?.BOSSES || []) raidMegaSet.add(Number(bid));
+        for (const grp of T.MegaRaid?.POSTERS || []) {
+          if (Array.isArray(grp)) for (const bid of grp) raidMegaSet.add(Number(bid));
+        }
+        for (const mz of T.LegendZones?.MEGA_ZONES || []) if (mz?.id) raidMegaSet.add(Number(mz.id));
+      } catch {
+      }
+      const megaGemById = /* @__PURE__ */ new Map();
+      try {
+        const M = T.Mega;
+        const gemsList = Array.isArray(M?.GEMS) ? M.GEMS : Object.values(M?.byKey || {});
+        for (const g of gemsList) {
+          if (!g || typeof g !== "object") continue;
+          const mid = Number(g.mega) || 0;
+          const key = g.key || g.gem || "";
+          if (!mid || !key) continue;
+          let hasStone = false;
+          try {
+            hasStone = !!(typeof M.found === "function" && (M.found(key, false) || M.found(key, true)) || G.S?.mega?.stones?.[key] || G.S?.mega?.g?.[key] || G.S?.mega?.s?.[key] || G.itemCount && G.itemCount(key) > 0);
+          } catch {
+          }
+          megaGemById.set(mid, { key, hasStone });
+        }
+      } catch {
+      }
+      const evoRootOf = (id) => {
+        let cur = speciesBaseOf(id);
+        const seen = /* @__PURE__ */ new Set();
+        while (cur && !seen.has(cur)) {
+          seen.add(cur);
+          const prev = Number(G.PREVO?.[cur]) || 0;
+          if (!prev) break;
+          cur = prev;
+        }
+        return cur;
+      };
+      const isTradeObtainable = (id, simMon) => {
+        if (isLegend(T, simMon)) return false;
+        if (raidMegaSet.has(id)) return false;
+        const d = G.DEX?.[id];
+        if (!d || d.legendary || d.mythical || d.unique || d.unobtainable) return false;
+        const baseId = speciesBaseOf(id);
+        const baseDex = G.DEX?.[baseId];
+        if (!baseDex || baseDex.legendary || baseDex.mythical || baseDex.unique || baseDex.unobtainable) return false;
+        const rootId = evoRootOf(baseId);
+        const rootDex = G.DEX?.[rootId];
+        if (rootDex && (rootDex.legendary || rootDex.mythical || rootDex.unique || rootDex.unobtainable)) return false;
+        if (typeof G.shinyTradeOk === "function") {
+          try {
+            if (G.shinyTradeOk(baseId) || G.shinyTradeOk(rootId)) return true;
+            return false;
+          } catch {
+          }
+        }
+        return true;
+      };
+      const liveLendById = /* @__PURE__ */ new Map();
+      if (includeLend && !z.wb) {
+        const liveLends = getFriendLends(T, { region: z.region || null, zoneId: z.id, mode: "raid" }).filter((m) => m && m.id && G.DEX?.[m.id]);
+        for (const lm of liveLends) {
+          const prev = liveLendById.get(lm.id);
+          const rk = G.rankOf ? G.rankOf(lm) : Number(lm.rank) || 0;
+          const sc = (lm.shiny ? 1e4 : 0) + rk * 1e3 + (Number(lm.level) || 1) * 5 + (Number(lm.taste?.n) || 0);
+          if (!prev || sc > prev.sc) liveLendById.set(lm.id, { mon: lm, sc, rk, lv: Number(lm.level) || 1 });
+        }
+      }
+      const tradeScored = [];
+      const lendScored = [];
       const dexObj = G.DEX || {};
       for (const idStr of Object.keys(dexObj)) {
         const id = Number(idStr);
@@ -13768,10 +13940,9 @@
         const d = dexObj[id];
         if (!d || !d.stats || d.unobtainable) continue;
         const bst = (d.stats.hp || 0) + (d.stats.atk || 0) + (d.stats.def || 0) + (d.stats.spa || 0) + (d.stats.spd || 0) + (d.stats.spe || 0);
-        if (bst < 480) continue;
+        if (bst < 460) continue;
         if (baseSpeciesSet.has(speciesBaseOf(id))) continue;
         const ownedBest = bestOwnById.get(id);
-        if (ownedBest && ownedBest.mon.shiny) continue;
         const atkKey = (d.stats.spa || 0) > (d.stats.atk || 0) ? "spa" : "atk";
         const virtMon = {
           uid: `mp_virt_${id}`,
@@ -13782,53 +13953,120 @@
           xp: 0,
           taste: { n: 25, up: { [atkKey]: 25 } }
         };
-        const scOff = preScoreMonAgainstFoes(T, virtMon, curRes.arena.fighterOf, [curRes.arena.foeF], curRes.arena.sky);
-        const scBulk = bulkyPreScore(virtMon);
-        if (scOff > 0 || scBulk > 0) dexScored.push({ id, simMon: virtMon, score: scOff, bulkScore: scBulk });
+        const tradeable = isTradeObtainable(id, virtMon);
+        const liveLend = liveLendById.get(id) || null;
+        if (ownedBest && ownedBest.mon.shiny && !liveLend) continue;
+        if (!tradeable && z.wb) continue;
+        const evalMon = !tradeable && liveLend ? liveLend.mon : virtMon;
+        const scOff = preScoreMonAgainstFoes(T, evalMon, curRes.arena.fighterOf, [curRes.arena.foeF], curRes.arena.sky);
+        const scBulk = bulkyPreScore(evalMon);
+        if (scOff <= 0 && scBulk <= 0) continue;
+        const meg = isMegaMon(T, evalMon);
+        const gemInfo = meg ? megaGemById.get(id) || null : null;
+        const entry = {
+          id,
+          simMon: evalMon,
+          score: scOff,
+          bulkScore: scBulk,
+          isMega: meg,
+          isLegend: isLegend(T, evalMon),
+          tradeable,
+          hasMegaStone: !!(gemInfo && gemInfo.hasStone),
+          canBorrowNow: !!liveLend,
+          friendName: liveLend?.mon?.lent?.name || "",
+          lendLv: liveLend?.lv || 100,
+          lendRk: liveLend?.rk ?? 5
+        };
+        if (tradeable) tradeScored.push(entry);
+        else lendScored.push(entry);
       }
-      const dexByBulk = dexScored.slice().sort((a, b) => b.bulkScore - a.bulkScore);
-      dexScored.sort((a, b) => b.score - a.score);
-      const dexTop = [];
-      const pushDex = (list, lim) => {
-        let n = 0;
-        for (const it of list) {
-          if (n >= lim) break;
-          if (dexTop.some((x) => x.id === it.id)) continue;
-          dexTop.push(it);
-          n++;
+      const pickTop = (arr, buckets) => {
+        const byBulk = arr.slice().sort((a, b) => b.bulkScore - a.bulkScore);
+        const byOff = arr.slice().sort((a, b) => b.score - a.score);
+        const out = [];
+        const push = (list, lim) => {
+          let n = 0;
+          for (const it of list) {
+            if (n >= lim) break;
+            if (out.some((x) => x.id === it.id)) continue;
+            out.push(it);
+            n++;
+          }
+        };
+        for (const [useBulk, pred, lim] of buckets) {
+          push((useBulk ? byBulk : byOff).filter(pred), lim);
         }
+        return out;
       };
-      pushDex(dexByBulk.filter((x) => isLegend(T, x.simMon) && !isMegaMon(T, x.simMon)), 6);
-      pushDex(dexByBulk.filter((x) => isMegaMon(T, x.simMon)), 6);
-      pushDex(dexByBulk.filter((x) => !isLegend(T, x.simMon) && !isMegaMon(T, x.simMon)), 6);
-      pushDex(dexScored.filter((x) => isLegend(T, x.simMon) && !isMegaMon(T, x.simMon)), 3);
-      pushDex(dexScored.filter((x) => isMegaMon(T, x.simMon)), 3);
-      pushDex(dexScored.filter((x) => !isLegend(T, x.simMon) && !isMegaMon(T, x.simMon)), 4);
-      const acquirePicks = [];
-      for (const cand of dexTop) {
-        if (budget) await budget.maybeYield();
-        const sw = findBestSwap(baseT, cand.simMon);
-        if (!sw) continue;
-        const ev = curRes.arena.evaluate(sw.trial, 36, "mp_acq");
-        if (ev.winRate >= baseWr + 0.02 || baseWr < 0.15 && ev.avgFar >= baseFar + 0.03) {
-          acquirePicks.push({
-            id: cand.id,
-            name: monName(T, cand.id),
-            shiny: true,
-            replaceName: monName(T, sw.replaceMon.id),
-            newWinRate: ev.winRate,
-            avgFar: ev.avgFar,
-            gain: ev.winRate - baseWr,
-            isLegend: isLegend(T, cand.simMon),
-            isMega: isMegaMon(T, cand.simMon),
-            simMon: cand.simMon,
-            source: "acquire"
-          });
+      const tradeTop = pickTop(tradeScored, [
+        [true, (x) => !x.isMega, 8],
+        [true, (x) => x.isMega && x.hasMegaStone, 5],
+        [true, (x) => x.isMega && !x.hasMegaStone, 4],
+        [false, (x) => !x.isMega, 5],
+        [false, (x) => x.isMega, 3]
+      ]);
+      const lendTop = pickTop(lendScored, [
+        [true, (x) => x.canBorrowNow, 6],
+        [true, (x) => x.isLegend && !x.isMega, 5],
+        [true, (x) => x.isMega, 5],
+        [false, (x) => x.canBorrowNow, 3]
+      ]);
+      const evalExternal = async (cands, srcTag) => {
+        const out = [];
+        for (const cand of cands) {
+          if (budget) await budget.maybeYield();
+          const sw = findBestSwap(baseT, cand.simMon);
+          if (!sw) continue;
+          const ev = curRes.arena.evaluate(sw.trial, 36, `mp_${srcTag}`);
+          if (ev.winRate >= baseWr + 0.02 || baseWr < 0.15 && ev.avgFar >= baseFar + 0.03) {
+            out.push({
+              id: cand.id,
+              name: monName(T, cand.id),
+              shiny: !!cand.simMon.shiny,
+              replaceName: monName(T, sw.replaceMon.id),
+              newWinRate: ev.winRate,
+              avgFar: ev.avgFar,
+              farGain: ev.avgFar - baseFar,
+              gain: ev.winRate - baseWr,
+              isLegend: cand.isLegend,
+              isMega: cand.isMega,
+              tradeable: cand.tradeable,
+              hasMegaStone: cand.hasMegaStone,
+              canBorrowNow: cand.canBorrowNow,
+              friendName: cand.friendName,
+              lendLv: cand.lendLv,
+              lendRk: cand.lendRk,
+              simMon: cand.simMon,
+              source: srcTag
+            });
+          }
         }
-      }
-      acquirePicks.sort((a, b) => b.newWinRate - a.newWinRate || b.avgFar - a.avgFar);
+        return out;
+      };
+      const tradePicks = await evalExternal(tradeTop, "trade");
+      tradePicks.sort((a, b) => {
+        const wrDiff = b.newWinRate - a.newWinRate;
+        if (Math.abs(wrDiff) >= 0.02) return wrDiff;
+        const easeA = !a.isMega ? 2 : a.hasMegaStone ? 1 : 0;
+        const easeB = !b.isMega ? 2 : b.hasMegaStone ? 1 : 0;
+        const farDiff = b.avgFar - a.avgFar;
+        if (Math.abs(farDiff) >= 0.04) return farDiff;
+        return easeB - easeA || farDiff;
+      });
+      const lendPicks = await evalExternal(lendTop, "lend");
+      lendPicks.sort((a, b) => {
+        const wrDiff = b.newWinRate - a.newWinRate;
+        if (Math.abs(wrDiff) >= 0.03) return wrDiff;
+        if (a.canBorrowNow !== b.canBorrowNow) return a.canBorrowNow ? -1 : 1;
+        return b.avgFar - a.avgFar;
+      });
+      const acquirePicks = [...tradePicks.slice(0, 4), ...lendPicks.slice(0, 3)];
       let combo = null;
-      const poolAll = [...boxPicks.slice(0, 6), ...acquirePicks.slice(0, 12)];
+      const poolAll = [
+        ...boxPicks.slice(0, 6),
+        ...tradePicks.slice(0, 8),
+        ...lendPicks.slice(0, 4)
+      ];
       if (poolAll.length >= 2) {
         let curTeam = baseT.slice();
         let curBestWr = baseWr;
@@ -13836,9 +14074,11 @@
         const steps = [];
         const usedSpecies = /* @__PURE__ */ new Set();
         const lockedSlots = /* @__PURE__ */ new Set();
+        let usedLendStep = false;
         for (let step = 0; step < 3 && curBestWr < 0.9; step++) {
           let bestStep = null;
           for (const p of poolAll) {
+            if (p.source === "lend" && usedLendStep) continue;
             const sb = speciesBaseOf(p.simMon);
             if (usedSpecies.has(sb)) continue;
             const sw = findBestSwap(curTeam, p.simMon, lockedSlots);
@@ -13856,6 +14096,7 @@
           curBestFar = bestStep.ev.avgFar;
           usedSpecies.add(bestStep.sb);
           lockedSlots.add(bestStep.sw.slot);
+          if (bestStep.p.source === "lend") usedLendStep = true;
           steps.push({
             id: bestStep.p.id,
             name: bestStep.p.name,
@@ -13876,12 +14117,15 @@
         }
       }
       const stripSim = ({ simMon: _drop, ...rest }) => rest;
-      if (boxPicks.length || acquirePicks.length || combo) {
+      if (boxPicks.length || tradePicks.length || lendPicks.length || combo) {
         upgradeAdvice = {
           targetWinRate: 0.9,
           baseWinRate: baseWr,
-          boxPicks: boxPicks.slice(0, 3).map(stripSim),
-          acquirePicks: acquirePicks.slice(0, 4).map(stripSim),
+          baseAvgFar: baseFar,
+          boxPicks: boxPicks.slice(0, 4).map(stripSim),
+          tradePicks: tradePicks.slice(0, 4).map(stripSim),
+          lendPicks: lendPicks.slice(0, 3).map(stripSim),
+          acquirePicks: acquirePicks.map(stripSim),
           combo
         };
       }
@@ -18735,13 +18979,69 @@
     }).join("");
     let adviceHtml = "";
     const adv = res.upgradeAdvice;
-    if (adv && (adv.boxPicks?.length || adv.acquirePicks?.length || adv.combo)) {
+    const tradeList = adv?.tradePicks || [];
+    const lendList = adv?.lendPicks || [];
+    const legacyAcq = !tradeList.length && !lendList.length ? adv?.acquirePicks || [] : [];
+    if (adv && (adv.boxPicks?.length || tradeList.length || lendList.length || legacyAcq.length || adv.combo)) {
       const basePct = fmtPct(adv.baseWinRate);
       const renderPickRow = (p, kind) => {
+        const hasWrGain = (p.gain || 0) >= 0.01;
+        const farGainPct = Math.max(1, Math.round((p.farGain || 0) * 100));
+        const avgFarPct = Math.min(99, Math.round((p.avgFar || 0) * 100));
         const wrCls = p.newWinRate >= 0.9 ? "pd-t-good" : p.newWinRate >= 0.7 ? "pd-t-warn" : "pd-t-accent";
-        const gainStr = `+${Math.round(p.gain * 100)}%`;
-        const tag = kind === "box" ? `\u76D2\u5185\u57F9\u517B (\u73B0 Lv.${p.curLv}\xB7R${p.curRk})` : p.isMega ? "\u5EFA\u8BAE\u83B7\u53D6/\u501F Mega" : p.isLegend ? "\u5EFA\u8BAE\u83B7\u53D6/\u501F\u4F20\u8BF4" : "\u5EFA\u8BAE\u83B7\u53D6/\u4EA4\u6613\u57F9\u517B";
-        const tagCls = kind === "box" ? "pd-badge-accent" : "pd-badge-warn";
+        const mainMetric = hasWrGain ? fmtPct(p.newWinRate) : `\u538B\u8840${avgFarPct}%`;
+        const deltaBadgeCls = hasWrGain ? "pd-badge-good" : "pd-badge-accent";
+        const deltaStr = hasWrGain ? `+${Math.round(p.gain * 100)}%` : `\u538B\u8840 +${farGainPct}%`;
+        let tag = "";
+        let tagCls = "pd-badge-accent";
+        let subLine = "";
+        const sameRep = p.replaceName === p.name;
+        if (kind === "box") {
+          const busyTxt = p.inMine ? "\u5728\u77FF\u4E2D" : p.inPen ? "\u57F9\u80B2\u4E2D" : "";
+          if (p.boxStatus === "busy_maxed") {
+            tag = `${busyTxt || "\u5FD9\u788C\u4E2D"} \xB7 \u5DF2\u6EE1\u914D`;
+            tagCls = "pd-badge-good";
+            subLine = `\u5DF2\u6EE1\u914D(Lv.100\xB7R5\xB7\u7CD6${p.curTaste}/25)\uFF0C\u53EC\u56DE\u540E\u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>`;
+          } else if (p.boxStatus === "ready_swap") {
+            tag = "\u5DF2\u6EE1\u914D \xB7 \u53EF\u76F4\u6362";
+            tagCls = "pd-badge-good";
+            subLine = `\u76D2\u5185\u5DF2\u6EE1\u914D(Lv.100\xB7R5\xB7\u7CD6${p.curTaste}/25)\uFF0C\u76F4\u63A5\u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>`;
+          } else if (p.boxStatus === "need_taste") {
+            tag = `\u5582\u4E3B\u653B\u7CD6 (\u73B0\u7CD6 ${p.curTaste}/25)`;
+            tagCls = "pd-badge-warn";
+            subLine = sameRep ? `\u5582\u6EE1 ${escHtml(p.atkLabel || "\u4E3B\u653B")}\u65B9\u5757\u7CD6\uFF08\u5DEE ${Math.max(1, 25 - (p.curTaste || 0))} \u9897\uFF09` : `\u5582\u6EE1 ${escHtml(p.atkLabel || "\u4E3B\u653B")}\u65B9\u5757\u7CD6\u540E\u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>${busyTxt ? `\uFF08\u5F53\u524D${busyTxt}\uFF09` : ""}`;
+          } else {
+            tag = `\u76D2\u5185\u57F9\u517B (Lv.${p.curLv}\xB7R${p.curRk}\xB7\u7CD6${p.curTaste ?? 0}/25)${busyTxt ? `\xB7${busyTxt}` : ""}`;
+            tagCls = "pd-badge-accent";
+            subLine = sameRep ? "\u81EA\u8EAB\u5347\u6EE1 Lv.100\xB7R5\xB7\u6EE1\u4E3B\u653B\u65B9\u5757\u7CD6" : `\u5347\u6EE1(Lv.100\xB7R5\xB7\u6EE1\u7CD6) \u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>`;
+          }
+        } else if (kind === "trade") {
+          if (p.isMega && p.hasMegaStone) {
+            tag = "\u5DF2\u6709\u77F3 \xB7 \u53EF\u4EA4\u6613\u672C\u4F53";
+            tagCls = "pd-badge-good";
+          } else if (p.isMega) {
+            tag = "\u5E38\u89C4 Mega \xB7 \u53EF\u4EA4\u6613\u672C\u4F53";
+            tagCls = "pd-badge-accent";
+          } else {
+            tag = "\u53EF\u4EA4\u6613\u83B7\u53D6";
+            tagCls = "pd-badge-good";
+          }
+          subLine = `\u4EA4\u6613\u83B7\u53D6\u5E76\u6EE1\u914D(Lv.100\xB7R5\xB7\u6EE1\u7CD6) \u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>`;
+        } else if (kind === "lend") {
+          if (p.canBorrowNow) {
+            tag = `\u597D\u53CB\u53EF\u76F4\u501F (${p.friendName || "\u597D\u53CB"} Lv.${p.lendLv}\xB7R${p.lendRk})`;
+            tagCls = "pd-badge-good";
+            subLine = `\u76F4\u63A5\u501F\u7528\u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>\uFF080 \u57F9\u517B\u6210\u672C\uFF09`;
+          } else {
+            tag = p.isMega ? "\u5EFA\u8BAE\u597D\u53CB\u501F Mega" : "\u5EFA\u8BAE\u597D\u53CB\u501F\u4F20\u8BF4";
+            tagCls = "pd-badge-warn";
+            subLine = `\u65E0\u9700\u81EA\u809D\uFF0C\u63A8\u8350\u501F\u6EE1\u914D\u597D\u53CB\u5BA0\u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>`;
+          }
+        } else {
+          tag = p.isMega ? "\u5EFA\u8BAE\u83B7\u53D6/\u501F Mega" : p.isLegend ? "\u5EFA\u8BAE\u83B7\u53D6/\u501F\u4F20\u8BF4" : "\u5EFA\u8BAE\u4EA4\u6613\u57F9\u517B";
+          tagCls = "pd-badge-warn";
+          subLine = `\u6EE1\u914D(Lv.100\xB7R5\xB7\u6EE1\u7CD6) \u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>`;
+        }
         return `<div class="pd-mp-adv-row">
         ${monSpriteImg(T, p.id, !!p.shiny, "pd-mp-adv-sp", p.name)}
         <div class="pd-mp-adv-info">
@@ -18749,11 +19049,11 @@
             <b>${escHtml(p.name)}${p.shiny ? "\u2726" : ""}</b>
             <span class="pd-badge ${tagCls}">${escHtml(tag)}</span>
           </div>
-          <div class="pd-muted">${p.replaceName === p.name ? "\u81EA\u8EAB\u5347\u6EE1 Lv.100\xB7R5\xB7\u6EE1\u4E3B\u653B\u65B9\u5757\u7CD6" : `\u6EE1\u914D(Lv.100\xB7R5\xB7\u6EE1\u7CD6) \u66FF\u4E0B <b>${escHtml(p.replaceName)}</b>`}</div>
+          <div class="pd-muted">${subLine}</div>
         </div>
         <div class="pd-mp-adv-delta pd-num">
-          <b class="${wrCls}" style="font-size:14px">${fmtPct(p.newWinRate)}</b>
-          <span class="pd-badge pd-badge-good">${escHtml(gainStr)}</span>
+          <b class="${wrCls}" style="font-size:${hasWrGain ? "14px" : "12px"}">${escHtml(mainMetric)}</b>
+          <span class="pd-badge ${deltaBadgeCls}">${escHtml(deltaStr)}</span>
         </div>
       </div>`;
       };
@@ -18767,8 +19067,10 @@
         <span class="pd-badge pd-badge-warn pd-num">\u5F53\u524D\u6700\u9AD8 ${basePct}</span>
       </div>
       ${comboBanner}
-      ${adv.boxPicks?.length ? `<div class="pd-muted"><b>\u4F18\u5148\u57F9\u517B\u76D2\u5185\u5DF2\u6709\u6F5C\u529B\u5BA0\uFF08\u5347\u6EE1 Lv.100\xB7R5\xB7\u6EE1\u4E3B\u653B\u65B9\u5757\u7CD6\uFF09</b></div><div class="pd-mp-adv-list">${adv.boxPicks.map((p) => renderPickRow(p, "box")).join("")}</div>` : ""}
-      ${adv.acquirePicks?.length ? `<div class="pd-muted"><b>\u63A8\u8350\u83B7\u53D6 / \u5F02\u8272\u4EA4\u6613 / \u597D\u53CB\u501F\u7528\u738B\u724C\uFF08\u6EE1\u914D\u5B9E\u6D4B\u80DC\u7387\uFF09</b></div><div class="pd-mp-adv-list">${adv.acquirePicks.map((p) => renderPickRow(p, "acq")).join("")}</div>` : ""}
+      ${adv.boxPicks?.length ? `<div class="pd-muted"><b>\u{1F4E6} \u76D2\u5185\u5DF2\u6709\u6F5C\u529B\u5BA0\uFF08\u5DF2\u7CBE\u51C6\u533A\u5206\u6EE1\u914D/\u5728\u77FF/\u5DEE\u7CD6\uFF09</b></div><div class="pd-mp-adv-list">${adv.boxPicks.map((p) => renderPickRow(p, "box")).join("")}</div>` : ""}
+      ${tradeList.length ? `<div class="pd-muted"><b>\u{1F6D2} \u63A8\u8350\u901A\u8FC7\u4EA4\u6613 / \u5E38\u89C4\u83B7\u53D6\u57F9\u517B\uFF08\u6027\u4EF7\u6BD4\u6700\u9AD8\uFF09</b></div><div class="pd-mp-adv-list">${tradeList.map((p) => renderPickRow(p, "trade")).join("")}</div>` : ""}
+      ${lendList.length ? `<div class="pd-muted"><b>\u{1F91D} \u63A8\u8350\u597D\u53CB\u501F\u7528\u738B\u724C\uFF08\u4F20\u8BF4 / \u8D85\u56E2 Mega\uFF0C\u514D\u81EA\u809D\uFF09</b></div><div class="pd-mp-adv-list">${lendList.map((p) => renderPickRow(p, "lend")).join("")}</div>` : ""}
+      ${legacyAcq.length ? `<div class="pd-muted"><b>\u63A8\u8350\u83B7\u53D6 / \u5F02\u8272\u4EA4\u6613 / \u597D\u53CB\u501F\u7528\u738B\u724C\uFF08\u6EE1\u914D\u5B9E\u6D4B\u80DC\u7387\uFF09</b></div><div class="pd-mp-adv-list">${legacyAcq.map((p) => renderPickRow(p, "acq")).join("")}</div>` : ""}
     </div>`;
     }
     return ctrlHtml + summaryHtml + adviceHtml + memHtml;
@@ -19119,7 +19421,10 @@
     </div>
     ${state.updateInfo ? `<div class="pd-alert ${state.updateInfo.hasUpdate ? "pd-alert-warn" : "pd-alert-good"}">
       <span>${escHtml(state.updateInfo.msg)}</span>
-      ${state.updateInfo.hasUpdate && state.updateInfo.downloadUrl ? `<a class="pd-btn pd-btn-pri pd-btn-sm" href="${escHtml(state.updateInfo.downloadUrl)}" target="_blank" rel="noopener">\u524D\u5F80\u66F4\u65B0 V${escHtml(state.updateInfo.latest)} \u2197</a>` : ""}
+      ${state.updateInfo.hasUpdate && state.updateInfo.downloadUrl ? `<div class="pd-row-wrap" style="margin-top:4px;gap:6px">
+        <a class="pd-btn pd-btn-pri pd-btn-sm" href="${escHtml(state.updateInfo.downloadUrl)}" target="_blank" rel="noopener">\u7ACB\u5373\u79D2\u66F4 V${escHtml(state.updateInfo.latest)} \u2197</a>
+        ${state.updateInfo.altUrl && state.updateInfo.altUrl !== state.updateInfo.downloadUrl ? `<a class="pd-btn pd-btn-sm" href="${escHtml(state.updateInfo.altUrl)}" target="_blank" rel="noopener">\u56FD\u5185\u4EE3\u7406\u76F4\u94FE \u2197</a>` : ""}
+      </div>` : ""}
     </div>` : ""}
   </div>`;
     return appearCard + syncCard + updCard;
@@ -20895,7 +21200,8 @@
     syncErr: "",
     offlineCodeBox: "",
     updateBusy: false,
-    updateInfo: null
+    updateInfo: null,
+    updateDismissedVer: ""
   };
   var _root = null;
   var _fab = null;
@@ -20933,9 +21239,9 @@
         _lastFabAfSig = "off";
         const stoneEl = _fab.querySelector(".pd-fab-af-stone");
         if (stoneEl) stoneEl.textContent = "";
-        _fab.title = `\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION}\uFF08\u6D1B\u6258\u59C6\u6F2B\u753B\u5F15\u64CE \xB7 \u53EF\u81EA\u7531\u62D6\u52A8\uFF09`;
         clampFabPosition();
       }
+      _fab.title = hasAlert ? `\u{1F195} \u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F\u53D1\u73B0\u65B0\u7248\u672C V${uiState.updateInfo.latest}\uFF08\u5F53\u524D V${PLUGIN_VERSION}\uFF09\uFF0C\u70B9\u51FB\u5C55\u5F00\u66F4\u65B0` : `\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F V${PLUGIN_VERSION}\uFF08\u6D1B\u6258\u59C6\u6F2B\u753B\u5F15\u64CE \xB7 \u53EF\u81EA\u7531\u62D6\u52A8\uFF09`;
       return;
     }
     const info = getCurrentFarmingInfo(getApi(), megaAutoRunner.getSnapshot());
@@ -21248,6 +21554,13 @@
     <div class="pd-banner-stripes" aria-hidden="true"></div>
     <span class="pd-banner-emblem pd-orb-${activeTab.orb || "crimson"}" aria-hidden="true">${bannerIcon}</span>
   </div>` : "";
+    const updInfo = uiState.updateInfo;
+    const showUpdBar = !!(updInfo && updInfo.hasUpdate && updInfo.latest && uiState.updateDismissedVer !== updInfo.latest);
+    const updBarHtml = showUpdBar ? `<div class="pd-alert pd-alert-warn" style="margin:6px 10px 0;padding:6px 10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap">
+        <span style="flex:1;min-width:140px">\u{1F195} \u53D1\u73B0\u65B0\u7248\u672C <b>V${escHtml(updInfo.latest)}</b>\uFF08\u5F53\u524D V${PLUGIN_VERSION}\uFF09</span>
+        ${updInfo.downloadUrl ? `<a class="pd-btn pd-btn-pri pd-btn-sm" href="${escHtml(updInfo.downloadUrl)}" target="_blank" rel="noopener">\u7ACB\u5373\u66F4\u65B0 \u2197</a>` : ""}
+        <button class="pd-btn pd-btn-sm" type="button" data-pd-act="dismiss-update" title="\u672C\u6B21\u5FFD\u7565\u63D0\u793A">\u7A0D\u540E</button>
+      </div>` : "";
     _root.innerHTML = `
     <div class="pd-main ${onHome ? "is-home" : ""}">
       <header class="pd-head" data-pd-drag="panel" title="\u62D6\u52A8\u79FB\u52A8\u7A97\u53E3 \xB7 \u53CC\u51FB\u590D\u4F4D">
@@ -21260,6 +21573,7 @@
         <button class="pd-icon-btn" data-pd-act="refresh" title="\u5237\u65B0\u5F53\u524D\u6570\u636E" type="button">${ICONS.refresh}</button>
         <button class="pd-icon-btn" data-pd-act="close" title="\u6536\u8D77\u9762\u677F" type="button">${ICONS.close}</button>
       </header>
+      ${updBarHtml}
       ${bannerHtml}
       ${tabsHtml}
       <main class="pd-body ${onHome ? "is-home-body" : ""}">${onHome ? renderHomeCover(T) : renderActiveContent()}</main>
@@ -22048,14 +22362,28 @@
       }
       return;
     }
+    if (act === "dismiss-update") {
+      if (uiState.updateInfo?.latest) uiState.updateDismissedVer = uiState.updateInfo.latest;
+      renderShell(true);
+      return;
+    }
     if (act === "check-update") {
       uiState.updateBusy = true;
+      uiState.updateDismissedVer = "";
       renderShell(true);
       try {
         const r = await checkPluginUpdate();
-        uiState.updateInfo = r.ok ? { hasUpdate: r.hasUpdate, latest: r.latest, downloadUrl: r.downloadUrl, msg: r.hasUpdate ? `\u53D1\u73B0\u65B0\u7248\u672C V${r.latest}\uFF08\u5F53\u524D V${r.current}\uFF09` : `\u5DF2\u662F\u6700\u65B0\u7248\u672C V${r.current}` } : { hasUpdate: false, msg: r.msg || "\u68C0\u67E5\u5931\u8D25" };
+        uiState.updateInfo = r.ok ? {
+          hasUpdate: r.hasUpdate,
+          latest: r.latest,
+          downloadUrl: r.downloadUrl,
+          altUrl: r.altUrl || "",
+          source: r.source || "",
+          msg: r.hasUpdate ? `\u53D1\u73B0\u65B0\u7248\u672C V${r.latest}\uFF08\u5F53\u524D V${r.current}${r.source ? ` \xB7 ${r.source}` : ""}\uFF09` : `\u5DF2\u662F\u6700\u65B0\u7248\u672C V${r.current}${r.source ? `\uFF08\u6838\u9A8C\u6E90\uFF1A${r.source}\uFF09` : ""}`
+        } : { hasUpdate: false, msg: r.msg || "\u68C0\u67E5\u5931\u8D25" };
       } finally {
         uiState.updateBusy = false;
+        updateFabAlert();
         renderShell(true);
       }
       return;
@@ -22358,20 +22686,30 @@
     }
     try {
       if (getNetCapability().canBypassCsp) {
-        setTimeout(() => {
+        const runSilentUpdateCheck = () => {
+          if (uiState.updateBusy) return;
           checkPluginUpdate().then((r) => {
             if (r && r.ok) {
+              const prevHas = !!(uiState.updateInfo && uiState.updateInfo.hasUpdate);
+              const prevVer = uiState.updateInfo?.latest || "";
               uiState.updateInfo = {
                 hasUpdate: !!r.hasUpdate,
                 latest: r.latest,
                 downloadUrl: r.downloadUrl,
-                msg: r.hasUpdate ? `\u53D1\u73B0\u65B0\u7248\u672C V${r.latest}\uFF08\u5F53\u524D V${r.current}\uFF09` : `\u5DF2\u662F\u6700\u65B0\u7248\u672C V${r.current}`
+                altUrl: r.altUrl || "",
+                source: r.source || "",
+                msg: r.hasUpdate ? `\u53D1\u73B0\u65B0\u7248\u672C V${r.latest}\uFF08\u5F53\u524D V${r.current}${r.source ? ` \xB7 ${r.source}` : ""}\uFF09` : `\u5DF2\u662F\u6700\u65B0\u7248\u672C V${r.current}${r.source ? `\uFF08\u6838\u9A8C\u6E90\uFF1A${r.source}\uFF09` : ""}`
               };
               updateFabAlert();
+              if (r.hasUpdate && (!prevHas || prevVer !== r.latest) && settings.open) {
+                renderShell(true);
+              }
             }
           }).catch(() => {
           });
-        }, 3e3);
+        };
+        setTimeout(runSilentUpdateCheck, 3e3);
+        setInterval(runSilentUpdateCheck, 30 * 60 * 1e3);
       }
     } catch {
     }
