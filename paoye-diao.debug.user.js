@@ -4,10 +4,10 @@
 // @name:zh      跑爷的水箭龟
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.3.4
+// @version      3.4.0
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
-// @description  跑爷的水箭龟 V3.3.4 · PokeCatch 洛托姆漫画引擎全能辅助（刻画要的一键刷合并展示 · 定点自动上阵/下阵与最强火车头 · 极速无损团战/挖矿引擎 · 防漏宠网关 · 手机满屏记忆）
+// @description  跑爷的水箭龟 V3.4.0 · PokeCatch 洛托姆漫画引擎全能辅助（v0.6.401 全量零误差适配 · 离线抓 Boss 确定性预报 · 地下 8 档守卫与阿尔宙斯排班 · 培育屋支援与双胞胎蛋 · 多超团轮换）
 // @icon         data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAQDAwQDAwQEAwQFBAQFBgoHBgYGBg0JCggKDw0QEA8NDw4RExgUERIXEg4PFRwVFxkZGxsbEBQdHx0aHxgaGxr/2wBDAQQFBQYFBgwHBwwaEQ8RGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhr/wAARCACAAIADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0F7RuBnsKjNo3v+ddI9mMjjsKjNn6Cvf5z5h0jm3s296gazf1JrpmtPamNZ57VamQ6RyzWjd9w/GomtGHrXUtZA9qiax9qrnM3SOWNoT3NQtZt2JrqjYA9VqNtP64FWpkOkcm1m3vULWbHua61rD1GKifT/QVSqGbpHHyWT+9Vns2HrXYPYH0qrJYeq1oqhk6RyT2jAHk1A9q31rq5LDjpVSSyx2/KrUzJ0l2OXe2PqRULW7dMkjBrpJLM+lVjZ8nKkcGrUzF0j6EeyGeB2H8qhaywOldG9ouenYfyqF7UjpyK+e5z7FwOce09qha29q6N7b1GDUDWntWikZumYBth6Uw2vtmtx7M9qhNqR2q+YzcDI+yj0pptAe1bItweoxQYQByKfMQ4GGbHPbNRtYZ7VuhVJ44pxgBFVzEciOZfTj6VXk031FdUbf2pDag9RTUyHTRxcumg9qpyabjOBXcvYBugqnLp3WtFMzdI4aTTv8AZqq1hyRjHBrt5dOPPy1UfTuT8vY1opmEqR7O9tyOOw/lUbW3tWw0IOCOhUHI+lRtDjtXh3PqOVGK9t7VC1t7VuGEelQvBiqUjNxMNrb0GageEDrxW1JCBzXKeNvEEXhLw5qWtXMD3MNjEJXhRwrONwGATxnnvWsXcykrFH/hJdFOrPpR1G3XUEnW38hmwzSmPzNij+IhPmOOgIzjNYvxQ8QXnhHwdfalpNqbq/GI4F2FlVjn52A7AAmvCvgNrk2sfFzVru703fc6sLm4Nz5Zma3GQdm/PyKehOOSFXgYr6d8VaLDq/hy/s7+5a1tJbeRZWC53AowxgfXtz6VopW1Zk43dj490aL4r36XPiWPX79Wtykpt2mLF0YnDeUPlCZUrg856gcV9HfDvx7D408OG+uIfst9aDZfQp821x1YAc4PUDrj6V8j+I/ipfXNvpcHh67uIJNNkkVL1GKGWM4GCnfO0ZDDHJGKg+HfxM1LwJr+oa3C6ajLe2zw3FpPKY4XPVXYgYBXnAx3PrW0qlO3ItXffyMVRq83M3pbbz/rufesYSVQ8bB0boynINVLa8W41m608eWTBCsnBO7kkH24NeE/C/8AaX02+SWz8d20Hh5LWJBbzxM8yS84I2quV7HPIPtW/Z/Eew1nXrKe2n/tHazRW80Y4Ybs8gjPAz156VGhXK/uPaDa/wCzTTZbuq0alrkGnKsqn7VHNAs0IAK7xuAfBxycEHFad1cQ22nPfqRJAsfmA5xlfWpuyuRGNJp/+zVZtOGenY/yrP8AB/j3/hJdeu9Lmtoo1SBriCVGJLIDzketdlaPa6jC81nIs0abgxUjggU+ZoTppnnumfE6/wBNm0wahu2pN5E8RzllMakcHvnJz2HavS/AGur4g8M21xLOJLhQRLk8jnIz+Bxn2r5KvdcndI42u5pIY2EqoWICPhQT78AD8uK9E+CfxC07w/c39tqM6rHeKoUkEskinAGOmDuJrnmk9EdUG1q2fSrKm3cWXbjOc8YrNn1axhhu5WmBS1VWlwDkBuhHrk5HHcGvEvF3xRbQUmsba5L/AGUmzmEeCkgV2G7rweMH169DXLeIfibcw+Exqwu7fztXb+z5bfaC7RpgCTHXhlb0zv471CiurNHJu1kfTcsJOeP0r59/aA1xpvButWmnPHc28hg3BXIdFDqXbHcDC8HHUntXWeA/jFpWt6M9ld3Ev22NGjEsy4yBGAD1PO7t2zXgmu6/Hq02raLbm4mNyJIkEfUFVI5AzwSEz2xyTVx90mS5rl79l28Sy8R6rh1MtwLeAxNgbkYvzn2YJ+de567qWoweHLm1uIRNdW2oCDzM4G5jlDz/AN8gZ5yPXFfGfh7XdS8Fa7HqNkq+bb5yu4EH8R3Hr2NN8b/FTxJ4yiWG71C4jsInV0txMWzIpO2Qt1LDI68cDGK2kmYwa3Ol+LPw98Ot4hMvh/U9F8MST2zTXlhdzkrHIueYmRWHz7eE/vZHBrxe3gt4Y8y759pwBtxgepFaK3U13ZIPOmdVZuGJIVict+Zyfqa0Y/DN7d6KdWkjjtdOEvlLPK+wTSYyURerkdyOBxk1FKnyqy19SpzvvoZH2JLpgbRk2sMAeh7fnWl4Z1B7G6glS6WKZj5RilH7uV8gbWOflyOjdjjPBJFNNO8tRJbOVkTnGeo+lQXGlXYSfWoFU2aTKLhM/Mrkc8eh65reV4rUyi03oe8WXjmfXNOuElvTNDBAwjWY4IHGY2I5PIXOCAQvejQ/jHrVvpVzok98kttOjWJnlfhIQTjbk8YBwCe2PSvD9L1F4LvahXyLkFOTgDcOD7V2fh7wRfeK79re1vY7Kcwh43mjPluwOGG7sQRjp1rCfO3aJvBwSvIWLxXPpGr2dzJdzyRxuGYQylSEBOUyhBB6Zx616V4O+Lo8MeIbZ7mWeLTppy1xGGLCWNhjB6k4z168V53418EappWpwW05W8luEVkNnbYWSQA71XgAsU5wueUrqfCPgC78T6TYX2o2d48MKyW6wFQoSRTtfJ6hcqeOxJ6cmlGNS/KOVSnbm6Ci0vNVdbaztzLO/wAiqRgsQobqeOldnoPwi8SX0LTT2klsrcfKVY7cjcTtJ7V9djQNEnIh0y0aMRKDGYoQsaYHABK89eBz14rCuNPsrKCeC4a9luotzMDCyxxq33WAUbm64HXBGT0qIzi3sEoSS3Pn2f4K6vql1fNJbtb2dxMrxrbo+IgG5wCpySB64ySavw/s/wBvc2FrZar/AGs5gZiZIkxuBJI4YHaQD269a9win06O3U6faajEQgXcqSp82Pfjn1xSRapqUk4+yWGqRR5ALy3DFR9OMVpv0I2t733Hn3hb4WWXhCN5ms44GSEm4ubsAqAF+Z/m4TjOa+Y/iH4m0qfU7+w8CRNaaG0pMtxvbzL988uxPIj/ALidB1PJ49Y+MX7Qs88Go+FvDDl4C0kF7eykMG7MsQA575c/gO9fNylZvlRgcfpWkfMiXkME+9HBPK9RVW2ksLS9im1S0a8s1fMsUcvll19jggH8DXqXgv4L6n438LanrmmXUIvbS6WJNOchTcJsViQ5OMjPTvk15z4h0C80W6ubbULaW2uLZiJo5YyhUZ7g+lU3cSSWxq+KPEPgHUYba3+HGjaxo02WN3aXoWdJumHWXcSjDnjGGyBxW/8AF7W4ppNC0CxIeLQ9NhhuHBU/6QyAugK8YjAVPchieTXGxWFz4KubK8vbN4tVljivbOOZcCOMndFI69TnG4KcZGCeDg5U11Lc3M090xklnkaSVj1Z2OS34kmnBWQpu7HRTlI1kADmJt2D3A5wfwr1L4IjTNS8YtoPiGzE+ma3A0DjCndJ83lrzzg+3ciuSfT7Ky0C1Gbe5u5gbqedM5jVhtWDnuAGZuOpHOBWFaeIJPCmoaXqVo5SSzuIZckdFWZGOT24GPxq5aLUiKu9C/8AFj4bap8NvE91p11bGPTZpHk065JyrQnlR/vAEAg19e/BZNO8afD3QNZ/sqKa8t4XtZpsKv71Xw7A9fmKqx9Sa88/aq0OLVmsNSOn392YrJ1tpYXRbeIb9zmRz8xOCCFGBUP7L3jOOTwfqeiyQLH/AGddrNH5n8SSj+77FD+dZK70RcrWuz6Lm0WAFWNnbB1OQ0mwMp6ZySecHtjqauW/hqMkhJIIUCnn7x/JVrIiuLjU0f7JaSuq5PyQttK+ucf1q9b6P4glGItOkVcEhnAUDj35pNNbuxKae0bnXR+GJF8u4h1m6uNo4VztVuPfp+Vcp8Sfi5b/AA30iKWS2+23UrhIY/OZsjOCzHAAAJ9eamtZdXkmktbe9eO7tcebFnLFCPvqDwRWD46+GafEhrL/AISG8ug1tGQklm4VWVjzvRgQ3PGeOlcTWvvHu/VrQUoNa+ev4/5mb4K+Nml+NPtGnajqkvhvVJ5Qxt5ZkVZWbgrCxwduR93g/N3rM+KXjvR/DPgbXBputJr+vzbraNWmRmgz8rNhSSNo5wa4bxZ+ypq0089zpfiS0uQ5+WK+tmiKjsNylh+grkJ/gj8QNNij83S476KKNVP2CdJd20nnGQxPPcZrSM4N2TscM6FWK5pRf9fgeGtIHHynIx1rpvBPhpdc1K3k1G9g0nR0kH2zULk4iiX0PqT6Dnmmad8OPFera7/Zg0K+024kMkpN9bvBHDEuWZ2dgAFUZJ/SvcvFOreFrHw1beGNCvYDpmmWSKWiUJ9uu2YCQsMZI5JGfQ49aTk1qKMFLQ948KWGiJ4b0628G6rp9xo5DmCWJQxnYcuxbqW7n0HsK5/x7pPhaC4i1TxLBaX2paXEt25YhY2iBwomLDBUkcL944Pavkjwf4xu/Cs1utvey2p0u+Mhh3ny3bBxuTODkFlz6HrTviH40uviBC8MkkVpCt20qRWpKxCZlX922eSoCqF7DFaXb2Y/ZRVL2j72t8jjPGPiO58W+KdV1jWbpL67vbgyvKv3cHoq+gAwAPassQMsbNa5LqN6qeQw9MVizTm2meOcGKSNirBxjmuq8F3IfX9DBtxeiS/t4zCBnzN0ijbjvnNdEXFnJJM09T1qxggtrKFyzRKDKDjPmY5H4dKzfBPg3UPil4qstCjV9P0+a5VtT1G4Xy4bW3B3OSzYGSBtA7nFfdmpfBPwxcaek2gWlodQjl2XFxPMGRWHX7o5Pt2xWbafBueyu5bm3tIPEq5KwAqiRwL1+4xwPqKnnjUWsrCanTekbmL8dJ7K+8JWvh3wSdN1e1uka2vJIpmnktdoGyYBSd2ACu3jrXmP7PWmeIPhF431u58TWyR2F1Z/ZfNt2S48xgwcOEYqduMjPXn0ya+g7j4Z6xcOrXl9o9lhdzQwEloxjgbsYz06V51qfgXWmvJoDAdSlAPEb5BGfVsFuvQVrTp0p6ORzVa1enqoHq1v+0DoHzpf2t8qKQEZYlJf1+UN8v5mpI/jx4buwGmtb+FnOFOArLnIJPoAPrXg194Y1rT1Y3mlXNgqjmR4H/mRiti1vdH/ALE8qe2L3ysdhU42jHr3HsTW7wlDdJv5nKsdidpNL1R9BrZXUpspNO06S2ubWLy1uZblZmkXqVfHU5zz2qzdatLYKXFk+1RvkcMPkbuCO6n1FbEdlY+FbFnRdo+UuqOTk46jJrnPFBTVNNmt45FVp1K7u/PQD2Arxk+Zn1VOXIlBk9t4nhvRHJMqNYzfIGYZaJ+hRvp6+mKuWsVsbmSAI0Lg5AByK8Rsvh7qv9tj+wvErwWbRF5oZRuSYKMsMdnHb2zUI+LepaZPBbajpU6/ZyBHcA7iydg2O4rlq058t3G9vmfS0cPRxMuTC1NX3dvTfTyZ7ff6RLcF5LC7ZSR8yBiAT9K4nWvhxpGtKx1zw7pd+7jBZ7UK3/faYP61u+H/AIg6JrtrFdwTos2cSIGwwPrjuK6yK7jLrJGwe3l4z6GuBQi5Xpza9H+hhVdfD/u8TSvb+Zdul/yPnPUv2cfBV7cXE1nBqGj3UkPklra9MgC+ySA8/jXFXX7LEltbX0eh+KLa4E+1okvrVoSjL0+ZNw7DsK+u7xbJ3ZLyDZ6SL/Osu58NqUMtjP5iHkZP9aHXxdH4WpJff92hkqOX4jWcXC/3fqfDXiX9mjxfq2sWMDpZWyXUginvo7pZYLdOSZGAIY8DgYyTgV6p8BP2aND8GeL5dSuvEDeKtXsl3WNoLZ7SCF+hmJJcsQDgDjGSeuMez6ppVx5h86JgQDnC5B/Gq+n28EMb7/k3jDEscj8fSnTzP2krSj+P6f8ABOyeQ05U1KlU+Vr/AI3/AEOmW78F+D5Vt9RvbK2vmy74lZVZgeRgseRnq1SH4gaZqFzcWum6nYW9gLckTSblUMTjrjB79K87vfhr4euzI401Y55AS0sbFCw9MqcH8qwpfhlY2LvJbS3WEYH95iUDHbsQK9BY3BRV60pL1V1+Fzw62T5lF2oqMl5Oz/Gx6Rp+t6D4Z1NpI/Ej3UF0M3Eawh0LL0IwSV/ImtW3+KHh8SXEge7jhA3s32cELgdFHXJ9SK8Q1PQ9VMjy6fFaXIbkrHIYm/JuP1rjtRvtVsHjivbK4tppDgo6kD8+h/CvVw6wmNV6VRS9GvyPnMU8dlztWouK807ffsfUdr488Oav5LX99d5jYMEuItinjjIXII+tWmfwPrUX2uaCxLMWyFQCQ9eoHr718evrt7NdGBVeN4z868g+4+leneDbywmtv9DkBuDCxIY7iCe1dFTBqmrps5KWYSqu0oo7/WtauNUka6tPtskOVV3ELMgcjgf4DnpW5Z+HdQvdHW4e+hRzCHMJ4YMeise2R+VUYfFGp+K54baF9r7x5PkZjYZGCMg/dx1qzrtxPpay6Bp8LLk5mnkyzTt257CuN8ytFaM9eNpe9e5yOo6Jd2l8gkcWgHK+TN5hPbK7fxqKPQdpElujyE/fJU7h+PauuttNaaLffu/m7du4HDKAMDB7Vr2tylha+Tb25kjQZZj/ADPrW31iSWhtGTicH/wgVrfxSTy2ZSfdkTQjym/Fh1/Kqsl34l8EJMYJv7U0rGXhnX94gHcHv+H5V3N/rN9YtlYdiMu4BVDYz3xWFf6pfaqiIlkZJGXdgDble5/OuKrhYYp3krPutH/Xqe1hc2r0Pcl78P5Zar5dvlYn8N/EzTPEsa2t65tbpfuMxyD7Guv025ks5cZWW1l/iRtwHvXnNl4A0cX0V5q1tFDKreaUiZgWbr857/SqPiOWfw9PFeeFLkxDLebbSsTFNzn/AICR2I/GvLeCq0pc1+e21tH6dn+Hqb1sbg6yapJwvunrFPye6+49bmkaObapDIx4zUE1nZXGfOiEUndk4z9a8u8PeNNe8TK32LTJomgUNKt1GY9gPTkjnPUYzkc12V+Nefwuuq2EB/tBIy8lm4yr4JBUN1BIHBrwnQqSnOdGDa3109UvQujWUFFSmk9tP1Nb+xY4zm1m2g849aDp5RDhULd8cA1zel63qb6NbajqWk3djDOnmFHGXi/3lHI/Wnw+KYrgf6NcLKCOCrZrKpiJUoL2kHG/c9ulGrWvyTUrGnF4ejG/MeQ38JxiqF/4XE6sqquw9Y3+ZT+BqeLW5WwRnPtT5NWmIIKk++Oa8apXo8vuqzXVf5nT/tSbUrNM838WfDdLGFtX02CINEMXcIJIeI/eIHYgc8V5G2vrpGrvLpJDRI37th0I9/WvpDUdVuY7Sd4I/OkEbFI24DHHAz79K+dL+3s7TVXmaBVsryIXMKn+AMMlPwOR+FffcM5vLFqWHrttrZvdrs/6/I/OOJMo+r2xVFKKb1S0Sfdfqf/Z
 // @match        https://pokecatch-online.app/*
 // @match        https://*.pokecatch-online.app/*
@@ -713,6 +713,7 @@
     evtPickSlotFilled: "#evt-pick .evt-slot.filled, #evt-pick .evt-slot[data-u]",
     // 超级团战（Mega Raid）
     megaDrawer: '[data-raid-drawer="mega"]',
+    megaSeeTab: (id) => `[data-mr-see="${id}"]`,
     megaTeamBtn: "[data-mr-team]",
     megaGoBtn: "[data-mr-go]:not([disabled])",
     // 地图 / 传说区 / 地区联盟
@@ -807,11 +808,12 @@
     }
     return false;
   }
-  function isTeamLegalApart(T, team, { maxMega = 1, maxLent = 1, maxLegend = null, friendUseCount = null, maxPerFriend = 3 } = {}) {
+  function isTeamLegalApart(T, team, { maxMega = 1, maxLent = 1, maxLegend = null, maxArceus = 1, friendUseCount = null, maxPerFriend = 3 } = {}) {
     if (!Array.isArray(team) || !team.length) return false;
     let megaCount = 0;
     let lentCount = 0;
     let legendCount = 0;
+    let arceusCount = 0;
     const localFriendDelta = /* @__PURE__ */ new Map();
     for (let i = 0; i < team.length; i++) {
       const m = team[i];
@@ -819,6 +821,10 @@
       if (isMegaMon(T, m)) {
         megaCount++;
         if (maxMega != null && megaCount > maxMega) return false;
+      }
+      if (maxArceus != null && typeof T?.Game?.isArceus === "function" && T.Game.isArceus(m.id)) {
+        arceusCount++;
+        if (arceusCount > maxArceus) return false;
       }
       if (maxLegend != null && T?.Game?.isLegend?.(m.id)) {
         legendCount++;
@@ -932,6 +938,11 @@
           if (U.why(m)) continue;
         } catch {
         }
+      } else if (mode === "battle" && typeof G.godOut === "function") {
+        try {
+          if (G.godOut(m)) continue;
+        } catch {
+        }
       }
       seen.add(uid);
       out.push(m);
@@ -943,18 +954,18 @@
     if (!G || !G.S) return [];
     const out = [];
     const seen = /* @__PURE__ */ new Set();
-    const push = (m, loc) => {
+    const push = (m, loc, extra = null) => {
       if (!m || !m.id || m.lent) return;
       const uid = m.uid != null ? String(m.uid) : `${loc}:${m.id}:${out.length}`;
       if (seen.has(uid)) return;
       seen.add(uid);
-      out.push(Object.assign({}, m, { _pdLoc: loc }));
+      out.push(extra ? Object.assign({}, m, { _pdLoc: loc }, extra) : Object.assign({}, m, { _pdLoc: loc }));
     };
     for (const m of Array.isArray(G.S.mons) ? G.S.mons : []) push(m, "box");
     const occ = getUndergroundOccupancy(T);
     for (const m of occ.slotMons) push(m, m._pdLoc || "mining");
     for (const p of Array.isArray(G.S.pension?.mons) ? G.S.pension.mons : []) {
-      if (p && p.mon) push(p.mon, "pension");
+      if (p && p.mon) push(p.mon, "pension", { _pdSup: !!p.sup });
     }
     for (const w of Array.isArray(G.S.worldOuts) ? G.S.worldOuts : []) {
       if (w && w.mon) push(w.mon, "trade");
@@ -1001,6 +1012,10 @@
     for (const u of uids) {
       const isLendUid = /^f[l]?:/.test(u);
       if (isLendUid) {
+        if (zoneId != null && T?.LegendZones?.get?.(zoneId)?.wb) {
+          missing.push({ uid: u, why: "\u4E16\u754CBoss\u7981\u501F\u5BA0" });
+          continue;
+        }
         let lendMon = null;
         try {
           lendMon = T?.FriendLend?.mon?.(u) || G.getMon?.(u) || null;
@@ -1027,6 +1042,16 @@
             } catch {
             }
           }
+          if (mode === "underground" && T?.Underground && typeof T.Underground.why === "function") {
+            try {
+              const why = T.Underground.why(lendMon);
+              if (why) {
+                missing.push({ uid: u, why: String(why) });
+                continue;
+              }
+            } catch {
+            }
+          }
           resolvedMons.push(lendMon);
         }
         valid.push(u);
@@ -1040,6 +1065,15 @@
       if (!found) {
         missing.push({ uid: u, why: "\u4E0D\u5728\u7535\u8111\u76D2\u5185" });
         continue;
+      }
+      if (mode !== "underground" && typeof G.godOut === "function") {
+        try {
+          if (G.godOut(found)) {
+            missing.push({ uid: u, why: "\u540C\u8272\u963F\u5C14\u5B99\u65AF\u5728\u77FF\u4E2D" });
+            continue;
+          }
+        } catch {
+        }
       }
       if (zoneId != null && typeof G.can === "function") {
         try {
@@ -1077,11 +1111,16 @@
     if (!missing.length && resolvedMons.length > 1) {
       let megaCnt = 0;
       let legCnt = 0;
+      let arceusCnt = 0;
       for (let i = 0; i < resolvedMons.length; i++) {
         const a = resolvedMons[i];
         if (isMegaMon(T, a)) {
           megaCnt++;
           if (megaCnt > 1) missing.push({ uid: String(a.uid || ""), why: "\u8D85\u8FC71\u53EAMega" });
+        }
+        if (mode === "underground" && typeof G.isArceus === "function" && G.isArceus(a.id)) {
+          arceusCnt++;
+          if (arceusCnt > 1) missing.push({ uid: String(a.uid || ""), why: "\u6BCF\u961F\u96501\u53EA\u963F\u5C14\u5B99\u65AF" });
         }
         if (checkElite && !allowMultiLegend && typeof G.isLegend === "function" && G.isLegend(a.id)) {
           legCnt++;
@@ -2163,6 +2202,29 @@
     }
     return null;
   }
+  function resolveMegaRaidBosses(T) {
+    const MR = T?.MegaRaid;
+    try {
+      if (typeof MR?.bosses === "function") {
+        const list = (MR.bosses() || []).map(Number).filter((x) => x > 0);
+        if (list.length) return list;
+      }
+    } catch {
+    }
+    try {
+      const wkList = MR?.week?.()?.bosses;
+      if (Array.isArray(wkList) && wkList.length) {
+        const list = wkList.map(Number).filter((x) => x > 0);
+        if (list.length) return list;
+      }
+    } catch {
+    }
+    const b = resolveMegaRaidBoss(T);
+    if (!b) return [];
+    const posters = Array.isArray(MR?.POSTERS) ? MR.POSTERS : [[71501, 71502], [77191], [73801, 73811], [73821, 73831, 73841]];
+    const grp = posters.find((g) => Array.isArray(g) && g.some((x) => Number(x) === b));
+    return grp ? grp.map(Number).filter((x) => x > 0) : [b];
+  }
   function resolveMegaRaidBoss(T) {
     const MR = T?.MegaRaid;
     try {
@@ -2828,15 +2890,20 @@
       try {
         await domDismissOfflineModal();
         const zObj = T?.LegendZones?.get?.(Number(zoneId));
-        const isMega2 = !!zObj?.mega;
-        const isChroma = Number(tier) === 6 && !isMega2;
+        const isMega = !!zObj?.mega;
+        const isChroma = Number(tier) === 6 && !isMega;
         let picked = 0, total = guard.valid.length, started = false, fillOk = false, missingNames = [];
-        if (isMega2) {
+        if (isMega) {
           domClickScreen("raid");
           const mrCard = await domWaitFor(() => document.querySelector(`${OFFICIAL_DOM.megaDrawer}, ${OFFICIAL_DOM.megaTeamBtn}`), 1600);
           if (mrCard && mrCard.matches(OFFICIAL_DOM.megaDrawer)) {
             mrCard.click();
             await domSleep(140);
+          }
+          const seeTab = await domWaitFor(() => document.querySelector(OFFICIAL_DOM.megaSeeTab(Number(zoneId))), 500);
+          if (seeTab && !seeTab.classList.contains("on") && !seeTab.classList.contains("active")) {
+            seeTab.click();
+            await domSleep(120);
           }
           const editBtn = await domWaitFor(() => document.querySelector(OFFICIAL_DOM.megaTeamBtn), 1400);
           if (editBtn && total) {
@@ -3105,9 +3172,27 @@
         msg: `\u69FD${blockedClaim.map((x) => Number(x.bay) + 1).join("/")} \u5DF2\u5B8C\u6210\u5F85\u9886\u53D6\uFF0C\u8BF7\u5148\u70B9\u51FB\u6E38\u620F\u5185\u300C\u9886\u53D6\u300D\u540E\u518D\u70B9\u586B\u5165\uFF01`
       };
     }
+    const G = T?.Game;
+    const seenArceusColor = /* @__PURE__ */ new Map();
     for (const it of list) {
       const g = assertLaunchableTeam(T, it.teamUids, { mode: "underground", maxLen: 3 });
       if (!g.ok) return { ok: false, msg: `\u69FD${Number(it.bay) + 1}\uFF1A${g.reason}` };
+      if (G && typeof G.isArceus === "function") {
+        for (const uid of g.valid) {
+          const m = /^f[l]?:/.test(uid) ? T?.FriendLend?.mon?.(uid) || G.getMon?.(uid) : G.getMon?.(uid);
+          if (!m || !G.isArceus(m.id)) continue;
+          const colorKey = m.shiny ? "shiny" : "normal";
+          const isLent = !!m.lent || /^f[l]?:/.test(uid);
+          const prev = seenArceusColor.get(colorKey);
+          if (prev && (!isLent || !prev.isLent)) {
+            return {
+              ok: false,
+              msg: `\u69FD${prev.bay + 1} \u4E0E \u69FD${Number(it.bay) + 1} \u5B58\u5728\u540C\u8272\u963F\u5C14\u5B99\u65AF\u51B2\u7A81\uFF08\u540C\u8272\u6BCF\u65E5\u4EC5\u53EF\u4E0B\u77FF 1 \u6B21\uFF09\uFF0C\u8BF7\u91CD\u65B0\u89C4\u5212\u5730\u4E0B\u65B9\u6848\uFF01`
+            };
+          }
+          seenArceusColor.set(colorKey, { bay: Number(it.bay), isLent });
+        }
+      }
     }
     if (_isolated) {
       try {
@@ -3177,9 +3262,9 @@
       }
     }
     try {
-      const G = T.Game;
-      if (!G || !G.S) return { ok: false, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
-      if (!G.S.eventTeams) G.S.eventTeams = {};
+      const G2 = T.Game;
+      if (!G2 || !G2.S) return { ok: false, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+      if (!G2.S.eventTeams) G2.S.eventTeams = {};
       const slotsMax = occ.slotsMax;
       const allNewUids = /* @__PURE__ */ new Set();
       const targetBays = new Set(list.map((x) => Number(x.bay) || 0));
@@ -3189,7 +3274,7 @@
       for (let b = 0; b < slotsMax; b++) {
         if (targetBays.has(b)) continue;
         const k = "under:" + b;
-        const arr = G.S.eventTeams[k];
+        const arr = G2.S.eventTeams[k];
         if (Array.isArray(arr)) {
           for (let i = arr.length - 1; i >= 0; i--) {
             if (allNewUids.has(String(arr[i]))) arr.splice(i, 1);
@@ -3199,20 +3284,20 @@
       for (const it of list) {
         const bayIdx = Number(it.bay) || 0;
         const team = it.teamUids.slice(0, 3).map(String);
-        if (typeof G.eventTeam === "function") {
+        if (typeof G2.eventTeam === "function") {
           try {
-            const ref = G.eventTeam("under:" + bayIdx);
+            const ref = G2.eventTeam("under:" + bayIdx);
             if (Array.isArray(ref)) ref.splice(0, ref.length, ...team);
-            else G.S.eventTeams["under:" + bayIdx] = team;
+            else G2.S.eventTeams["under:" + bayIdx] = team;
           } catch {
-            G.S.eventTeams["under:" + bayIdx] = team;
+            G2.S.eventTeams["under:" + bayIdx] = team;
           }
         } else {
-          G.S.eventTeams["under:" + bayIdx] = team;
+          G2.S.eventTeams["under:" + bayIdx] = team;
         }
       }
       hydrateBorrowedCopies(T, Array.from(allNewUids));
-      if (typeof G.save === "function") G.save();
+      if (typeof G2.save === "function") G2.save();
       try {
         if (typeof T.App?.show === "function") T.App.show("underground");
       } catch {
@@ -3811,7 +3896,7 @@
   }
 
   // src/core/net.js
-  var PLUGIN_VERSION = "3.3.4";
+  var PLUGIN_VERSION = "3.4.0";
   var UPDATE_MIRRORS = [
     "https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
     "https://cdn.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js",
@@ -5303,6 +5388,9 @@
     const G = T?.Game;
     if (!G || !G.S || !G.S.adv) return { ok: false, code: "not-ready", reason: "\u6E38\u620F\u5B58\u6863\u5C1A\u672A\u5C31\u7EEA" };
     if (!isKalosMegaOpen(T)) return { ok: false, code: "kalos-locked", reason: "\u9700\u5148\u901A\u5173\u5361\u6D1B\u65AF\u5730\u533A\u89E3\u9501 Mega \u77F3\u6389\u843D" };
+    if (typeof document !== "undefined" && document.body?.classList?.contains("titled")) {
+      return { ok: false, code: "titled", reason: "\u5F53\u524D\u5904\u4E8E\u767B\u5F55\u6807\u9898\u9875\uFF0C\u5DF2\u81EA\u52A8\u6302\u8D77\u9632\u8BEF\u89E6" };
+    }
     const now = getClockNow(T);
     if (T.CatchUp?.busy || T.CatchUp?.pending || T.CatchUp?.held) {
       return { ok: false, code: "catchup", reason: "\u79BB\u7EBF\u8FFD\u8D76\u7ED3\u7B97\u4E2D\uFF0C\u81EA\u52A8\u8BA9\u8DEF" };
@@ -6078,6 +6166,13 @@
     }
     async tick() {
       if (!this._running || this._tickBusy) return null;
+      if (typeof document !== "undefined" && document.body?.classList?.contains("titled")) {
+        this._state.guardReason = "\u5F53\u524D\u5904\u4E8E\u767B\u5F55\u6807\u9898\u9875\uFF0C\u5DF2\u81EA\u52A8\u6302\u8D77\u9632\u8BEF\u89E6";
+        this._state.guardSoftWait = false;
+        this._state.statusText = "\u5DF2\u6302\u8D77\uFF1A\u767B\u5F55\u6807\u9898\u9875\u9632\u8BEF\u89E6";
+        this._scheduleNextTick(STEADY_TICK_MS);
+        return null;
+      }
       const T = getApi();
       if (!T?.Game?.S) {
         this._state.statusText = "\u7B49\u5F85\u6E38\u620F\u5B58\u6863\u5C31\u7EEA\u2026";
@@ -6639,41 +6734,122 @@
       const dmvCache = /* @__PURE__ */ new Map();
       const smvCache = /* @__PURE__ */ new Map();
       function monLearnKey(a) {
+        if (!a.ban && !a.learn) {
+          if (a._lkId === a.id && a._lkLv === a.level) return a._lk;
+          const k = `${a.id}|${a.level}|0|`;
+          a._lkId = a.id;
+          a._lkLv = a.level;
+          a._lk = k;
+          return k;
+        }
         const banStr = Array.isArray(a.ban) && a.ban.length ? a.ban.join(",") : "";
         return `${a.id}|${a.level}|${a.learn ? 1 : 0}|${banStr}`;
       }
       function damagingMovesOf(a) {
+        if (!a.ban && !a.learn && a._dmvId === a.id && a._dmvLv === a.level) return a._dmv;
         const dk = monLearnKey(a);
         let list = dmvCache.get(dk);
-        if (list) return list;
+        if (list) {
+          if (!a.ban && !a.learn) {
+            a._dmvId = a.id;
+            a._dmvLv = a.level;
+            a._dmv = list;
+          }
+          return list;
+        }
         const ownTypes = G.DEX[a.id].types;
         list = [];
-        for (const [lv, key] of G.learnOf(a)) {
-          if (lv > a.level || C.MOVE_BLACKLIST.includes(key)) continue;
-          const mv = MOVES[key], power = mv ? G.movePower(key, a) : 0;
-          if (power <= 0) continue;
-          const acc = G.moveAcc(key, a);
-          const minPower = G.minPower(key);
-          const stab = ownTypes.includes(mv.type) ? 1.5 : 1;
-          const mvObj = { key, name: mv.name, type: mv.type, cat: mv.cat, power, acc };
-          const minMvObj = minPower === power ? mvObj : { key, name: mv.name, type: mv.type, cat: mv.cat, power: minPower, acc };
-          list.push({
-            key,
-            type: mv.type,
-            phys: mv.cat === "phys",
-            power,
-            baseW: acc / 100 * stab,
-            mv: mvObj,
-            minMv: minMvObj
-          });
+        let hasHpVar = false;
+        const attacks = typeof G.attacksOf === "function" ? G.attacksOf(a) : null;
+        if (attacks) {
+          for (let i = 0; i < attacks.length; i++) {
+            const at = attacks[i];
+            const key = at.key;
+            const mv = MOVES[key];
+            if (!mv) continue;
+            const power = at.pow;
+            const acc = at.acc;
+            const minPower = at.low ?? G.minPower(key);
+            const stab = ownTypes.includes(at.type) ? 1.5 : 1;
+            const hpCfg = C.POWER_HP?.[key] || null;
+            const ifCfg = C.POWER_IF?.[key] || null;
+            const hpPow = hpCfg ? G.movePower(key) : 0;
+            const dyn = !!(hpCfg || ifCfg);
+            const hasCure = !!ifCfg?.cure;
+            const hv = !!(hpCfg || ifCfg?.half);
+            if (hv) hasHpVar = true;
+            const mvObj = { key, name: mv.name, type: at.type, cat: mv.cat, power, acc, dyn, cure: hasCure, hpCfg, ifCfg, hpPow };
+            const minMvObj = minPower === power ? mvObj : { key, name: mv.name, type: at.type, cat: mv.cat, power: minPower, acc, dyn, cure: hasCure, hpCfg, ifCfg, hpPow };
+            list.push({
+              key,
+              type: at.type,
+              phys: at.phys,
+              power,
+              baseW: acc / 100 * stab,
+              hpCfg,
+              ifCfg,
+              hpPow,
+              dyn,
+              hasHpVar: hv,
+              mv: mvObj,
+              minMv: minMvObj
+            });
+          }
+        } else {
+          for (const [lv, key] of G.learnOf(a)) {
+            if (lv > a.level || C.MOVE_BLACKLIST.includes(key)) continue;
+            const mv = MOVES[key], power = mv ? G.movePower(key, a) : 0;
+            if (power <= 0) continue;
+            const acc = G.moveAcc(key, a);
+            const minPower = G.minPower(key);
+            const stab = ownTypes.includes(mv.type) ? 1.5 : 1;
+            const hpCfg = C.POWER_HP?.[key] || null;
+            const ifCfg = C.POWER_IF?.[key] || null;
+            const hpPow = hpCfg ? G.movePower(key) : 0;
+            const dyn = !!(hpCfg || ifCfg);
+            const hasCure = !!ifCfg?.cure;
+            const hv = !!(hpCfg || ifCfg?.half);
+            if (hv) hasHpVar = true;
+            const mvObj = { key, name: mv.name, type: mv.type, cat: mv.cat, power, acc, dyn, cure: hasCure, hpCfg, ifCfg, hpPow };
+            const minMvObj = minPower === power ? mvObj : { key, name: mv.name, type: mv.type, cat: mv.cat, power: minPower, acc, dyn, cure: hasCure, hpCfg, ifCfg, hpPow };
+            list.push({
+              key,
+              type: mv.type,
+              phys: mv.cat === "phys",
+              power,
+              baseW: acc / 100 * stab,
+              hpCfg,
+              ifCfg,
+              hpPow,
+              dyn,
+              hasHpVar: hv,
+              mv: mvObj,
+              minMv: minMvObj
+            });
+          }
         }
+        list.hasHpVar = hasHpVar;
+        list.byAcc = list.slice().sort((x, y) => y.mv.acc - x.mv.acc || y.mv.power - x.mv.power);
         dmvCache.set(dk, list);
+        if (!a.ban && !a.learn) {
+          a._dmvId = a.id;
+          a._dmvLv = a.level;
+          a._dmv = list;
+        }
         return list;
       }
       function statusMovesOf(a) {
+        if (!a.ban && !a.learn && a._smvId === a.id && a._smvLv === a.level) return a._smv;
         const sk = monLearnKey(a);
         let list = smvCache.get(sk);
-        if (list) return list;
+        if (list) {
+          if (!a.ban && !a.learn) {
+            a._smvId = a.id;
+            a._smvLv = a.level;
+            a._smv = list;
+          }
+          return list;
+        }
         list = [];
         for (const [lv, key] of G.learnOf(a)) {
           if (lv > a.level || G.movePower(key) > 0) continue;
@@ -6682,11 +6858,17 @@
           if (fx && mv) list.unshift({ key, type: mv.type, status: fx[0], chance: Math.min(mv.acc || fx[1], ST.capOf(key)) });
         }
         smvCache.set(sk, list);
+        if (!a.ban && !a.learn) {
+          a._smvId = a.id;
+          a._smvLv = a.level;
+          a._smv = list;
+        }
         return list;
       }
       function world(adv, elite, fix = elite, gone = false, share = null) {
         const S = G.S, noMiss = runOf(adv).noMiss, ugFast = !!adv._ugFast;
         const ugAllMaxLv = !!adv._ugAllMaxLv && !S.buddy;
+        const ugHasArceus = !ugFast || typeof G.isArceus === "function" && (S.mons || []).some((m) => G.isArceus(m.id));
         const foeFigCache = adv._ugFoeFig || null;
         const EMPTY_ARR = [];
         const NO_SKIP = { ev: EMPTY_ARR, skip: false };
@@ -6695,19 +6877,20 @@
         const figs = ugFast ? null : /* @__PURE__ */ new WeakMap();
         const fig = (m) => {
           let x = ugFast ? m._fig : figs.get(m);
-          if (!x || x.id !== m.id || x.lv !== m.level || x.rk !== m.rank || x.sm !== m.statMult || x.hm !== m.hpMult) {
+          const sh = !!m.shiny;
+          if (!x || x.id !== m.id || x.lv !== m.level || x.rk !== m.rank || x.sm !== m.statMult || x.hm !== m.hpMult || x.sh !== sh || x.sb !== m.sb) {
             if (foeFigCache && m.foe && !m.ban && !m.src) {
-              const fk = `${m.id}|${m.level}|${m.rank || 0}|${m.statMult || 1}|${m.hpMult || 1}`;
+              const fk = `${m.id}|${m.level}|${m.rank || 0}|${m.statMult || 1}|${m.hpMult || 1}|${sh ? 1 : 0}|${m.sb ?? ""}`;
               let cx = foeFigCache.get(fk);
               if (!cx) {
-                cx = { id: m.id, lv: m.level, rk: m.rank, sm: m.statMult, hm: m.hpMult, s: G.statsOf(m), hp: G.maxHp(m), l: G.lvl(m) };
+                cx = { id: m.id, lv: m.level, rk: m.rank, sm: m.statMult, hm: m.hpMult, sh, sb: m.sb, s: G.statsOf(m), hp: G.maxHp(m), l: G.lvl(m) };
                 foeFigCache.set(fk, cx);
               }
               if (ugFast) m._fig = cx;
               else figs.set(m, cx);
               return cx;
             }
-            x = { id: m.id, lv: m.level, rk: m.rank, sm: m.statMult, hm: m.hpMult, s: G.statsOf(m), hp: G.maxHp(m), l: G.lvl(m) };
+            x = { id: m.id, lv: m.level, rk: m.rank, sm: m.statMult, hm: m.hpMult, sh, sb: m.sb, s: G.statsOf(m), hp: G.maxHp(m), l: G.lvl(m) };
             if (ugFast) m._fig = x;
             else figs.set(m, x);
           }
@@ -6870,9 +7053,38 @@
           if (!x) map.set(k, x = /* @__PURE__ */ new Map());
           return x;
         };
-        const weighs = (m) => !!C.STATUS_FX.STAT[m.status];
+        const hpFrac = (m) => Math.min(1, Math.max(0, curHp(m) / Math.max(1, maxHp(m))));
+        function hpBoost(key, cfg, a, d, hpPow) {
+          const p = hpPow || G.movePower(key);
+          if (cfg.low) {
+            const n = Math.floor(48 * hpFrac(a));
+            const low = cfg.low;
+            for (let i = 0; i < low.length; i++) if (n <= low[i][0]) return low[i][1] / p;
+            return low[low.length - 1][1] / p;
+          }
+          return Math.max(1 / p, hpFrac(cfg.foe ? d : a));
+        }
+        function boostCfg(key, hpCfg, ifCfg, hpPow, a, d) {
+          if (hpCfg) return hpBoost(key, hpCfg, a, d, hpPow);
+          if (!ifCfg) return 1;
+          const hit = ifCfg.foe ? ifCfg.foe.includes(d.status) : ifCfg.self ? ifCfg.self.includes(a.status) : curHp(d) * 2 <= maxHp(d);
+          if (!hit) return 1;
+          return ifCfg.fullAtk ? 2 / statMult(a, "atk") : 2;
+        }
+        function boost(key, a, d) {
+          return boostCfg(key, C.POWER_HP?.[key], C.POWER_IF?.[key], 0, a, d);
+        }
+        const pickBoostCfg = (mv, a, d) => mv.ifCfg?.cure ? 1 : boostCfg(mv.key, mv.hpCfg, mv.ifCfg, mv.hpPow, a, d);
+        function cure(r, def) {
+          const ifCfg = C.POWER_IF?.[r.move.key];
+          if (!ifCfg?.cure || !r.damage || !ifCfg.foe.includes(def.status) || curHp(def) <= 0) return;
+          r.cured = def.status;
+          delete def.bit;
+          unstatus(def, r.cured);
+        }
+        const changes = (a) => !!damagingMovesOf(a).hasHpVar;
         function known(what, a, b, work) {
-          const x = share && !weighs(a) && !weighs(b) ? part(a) : "", y = x && part(b);
+          const x = share && !a.status && !b.status && (what === "meet" || !changes(a)) ? part(a) : "", y = x && part(b);
           if (!y) return work(a, b);
           const key = `${what}|${x}|${y}|${skyKey()}`;
           let v = share.get(key);
@@ -6887,20 +7099,44 @@
         }
         function bestMove(att, targets) {
           if (Array.isArray(targets)) {
+            if (changes(att)) return pickMove(att, targets);
             let key = who(att);
             for (const d of targets) key += `|${who(d)}`;
             let mv = picksN.get(key);
             if (!mv) picksN.set(key, mv = pickMove(att, targets));
             return mv;
           }
+          if (changes(att)) return pickOne(att, targets);
           return inFight(picks, "pick", att, targets, pickOne);
         }
-        const pickOne = (att, def) => pickMove(att, [def]);
+        function pickOne(att, def) {
+          const dmvs = damagingMovesOf(att);
+          const types = G.DEX[def.id].types;
+          if (!dmvs.length) return G.bestMoveAgainst(att, types);
+          const st = statsOf(att), ds = statsOf(def);
+          const atkVal = st.atk * statMult(att, "atk");
+          const spaVal = st.spa * statMult(att, "spa");
+          const defVal = Math.max(1, ds.def * statMult(def, "def"));
+          const spdVal = Math.max(1, ds.spd * statMult(def, "spd"));
+          const lvFactor = 2 * lvl(att) / 5 + 2;
+          let best = null, top = 0;
+          for (let i = 0; i < dmvs.length; i++) {
+            const mv = dmvs[i];
+            const mul = mv.dyn ? pickBoostCfg(mv, att, def) : 1;
+            const val = (lvFactor * mv.power * mul * (mv.phys ? atkVal / defVal : spaVal / spdVal) / 50 + 2) * mv.baseW * weatherMult(mv.type) * typeEff(mv.type, types);
+            if (val > top) {
+              top = val;
+              best = mv;
+            }
+          }
+          return best ? best.mv : struggle();
+        }
         function pickMove(att, targets) {
+          if (targets.length === 1) return pickOne(att, targets[0]);
           const st = statsOf(att);
           const defs = targets.map((d) => {
             const s = statsOf(d);
-            return { types: G.DEX[d.id].types, def: s.def * statMult(d, "def"), spd: s.spd * statMult(d, "spd") };
+            return { d, types: G.DEX[d.id].types, def: s.def * statMult(d, "def"), spd: s.spd * statMult(d, "spd") };
           });
           const dmvs = damagingMovesOf(att);
           if (!dmvs.length) return G.bestMoveAgainst(att, defs[0].types);
@@ -6912,10 +7148,12 @@
             const mv = dmvs[i];
             const a = mv.phys ? atkVal : spaVal;
             const w = mv.baseW * weatherMult(mv.type);
+            const dyn = mv.dyn;
             let sum = 0;
             for (let j = 0; j < defs.length; j++) {
               const d = defs[j];
-              sum += (lvFactor * mv.power * a / Math.max(1, mv.phys ? d.def : d.spd) / 50 + 2) * w * typeEff(mv.type, d.types);
+              const mul = dyn ? pickBoostCfg(mv, att, d.d) : 1;
+              sum += (lvFactor * mv.power * mul * a / Math.max(1, mv.phys ? d.def : d.spd) / 50 + 2) * w * typeEff(mv.type, d.types);
             }
             if (sum > top) {
               top = sum;
@@ -6977,27 +7215,47 @@
           const a = statsOf(att), d = statsOf(def), phys = mv.cat === "phys";
           const atk = phys ? a.atk * statMult(att, "atk") : a.spa * statMult(att, "spa"), dfn = phys ? d.def * statMult(def, "def") : d.spd * statMult(def, "spd");
           const stab = mv.typeless ? 1 : (G.DEX[att.id].types.includes(mv.type) ? 1.5 : 1) * weatherMult(mv.type);
-          const base = (2 * lvl(att) / 5 + 2) * mv.power * atk / dfn / 50 + 2, gap = C.LEVEL_GAP ** (lvl(att) - lvl(def));
+          const pwr = mv.dyn ? mv.power * (mv.hpCfg !== void 0 ? boostCfg(mv.key, mv.hpCfg, mv.ifCfg, mv.hpPow, att, def) : boost(mv.key, att, def)) : mv.power;
+          const base = (2 * lvl(att) / 5 + 2) * pwr * atk / dfn / 50 + 2, gap = C.LEVEL_GAP ** (lvl(att) - lvl(def));
           return Math.max(1, Math.floor(base * stab * eff * gap * (crit ? C.CRIT_MULT : 1) * k));
         }
         const foeDamage = (b) => b.kind === "gym" ? C.GYM_DAMAGE * (b.gym.power || 1) : (C.ENEMY_DAMAGE[b.kind] ?? 1) * (b.power || 1);
         function finisher(b, att, def, ally) {
           const a = att.id === DITTO && def.id !== DITTO ? { ...att, id: def.id } : att, hp = curHp(def), k = ally ? 1 : foeDamage(b);
-          const got = inFight(sure, "sure", a, def, knocks).find(([, dmg]) => (ally ? dmg : Math.max(1, Math.round(dmg * k))) >= hp);
-          return got && { att: a, mv: got[0] };
+          if (changes(a)) {
+            const dmvs = damagingMovesOf(a).byAcc;
+            const types = G.DEX[def.id].types;
+            for (let i = 0; i < dmvs.length; i++) {
+              const dmv = dmvs[i];
+              const eff = typeEff(dmv.type, types);
+              if (eff === 0) continue;
+              const dmg = damage(a, def, dmv.minMv, eff, false, 0.85);
+              if ((ally ? dmg : Math.max(1, Math.round(dmg * k))) >= hp) return { att: a, mv: dmv.mv };
+            }
+            return void 0;
+          }
+          const list = inFight(sure, "sure", a, def, knocks);
+          for (let i = 0; i < list.length; i++) {
+            const dmg = list[i][1];
+            if ((ally ? dmg : Math.max(1, Math.round(dmg * k))) >= hp) return { att: a, mv: list[i][0] };
+          }
+          return void 0;
         }
         function knocks(a, def) {
           const types = G.DEX[def.id].types, list = [];
-          const dmvs = damagingMovesOf(a);
+          const dmvs = damagingMovesOf(a).byAcc;
+          let top = 0;
           for (let i = 0; i < dmvs.length; i++) {
             const dmv = dmvs[i];
             const eff = typeEff(dmv.type, types);
-            if (eff !== 0) {
-              list.push([dmv.mv, damage(a, def, dmv.minMv, eff, false, 0.85)]);
+            if (eff === 0) continue;
+            const dmg = damage(a, def, dmv.minMv, eff, false, 0.85);
+            if (dmg > top) {
+              top = dmg;
+              list.push([dmv.mv, dmg]);
             }
           }
-          let top = 0;
-          return list.sort(([x], [y]) => y.acc - x.acc || y.power - x.power).filter(([, dmg]) => dmg > top && (top = dmg));
+          return list;
         }
         const resist = (n) => Math.max(C.STATUS_RESIST.FLOOR, C.STATUS_RESIST.STEP ** n);
         const resistAvg = () => {
@@ -7030,23 +7288,44 @@
         };
         const foesIn = (b) => b.foes.map((u) => b.enemies.find((m) => m.uid === u)).filter((m) => m && m.hp > 0);
         const foeSlots = (b) => b.foeSlots || Math.min(b.slots, 3);
-        const calm = (m) => m.status ? { ...m, status: null } : m;
-        function hits(a, d) {
+        const calm = (m) => m.status || m.hp != null ? { ...m, status: null, hp: null } : m;
+        function hitsInfo(a, d) {
           const x = a.id === DITTO && d.id !== DITTO ? { ...a, id: d.id } : a, mv = bestMove(x, d);
           const eff = mv.power <= 0 ? 0 : mv.typeless ? 1 : typeEff(mv.type, G.DEX[d.id].types);
           const per = eff ? damage(x, d, mv, eff, false, 0.925) * (mv.acc ?? 100) / 100 : 0;
-          return per > 0 ? Math.max(1, maxHp(d) / per) : 1e3;
+          return { hits: per > 0 ? Math.max(1, maxHp(d) / per) : 1e3, eff };
         }
-        const meets = (mon, foe) => Math.log2(hits(foe, mon) / hits(mon, foe));
+        const meets = (mon, foe) => {
+          const outInfo = hitsInfo(mon, foe);
+          const inInfo = hitsInfo(foe, mon);
+          return { v: Math.log2(inInfo.hits / outInfo.hits), in: inInfo.hits, out: outInfo.hits, weak: inInfo.eff };
+        };
         function matchup(mon, foe) {
           const key = ugFast ? `${mon.uid}|${mon.id}|${mon.level}|${mon.rank || 0}|${foe.id}|${foe.level}|${foe.rank || 0}|${foe.statMult || 1}|${foe.hpMult || 1}` : `${mon.uid}|${mon.id}|${mon.level}|${mon.rank || 0}|${foe.uid}|${foe.id}`;
           let v = memo.get(key);
           if (v == null) memo.set(key, v = known("meet", calm(mon), calm(foe), meets));
           return v;
         }
-        function order(mons, foes, cur = []) {
+        function scoreMatch(mon, foes, b) {
+          const len = foes.length;
+          if (len === 1) return matchup(mon, foes[0]).v;
+          if (len < 2 || b?.horde) {
+            let t = 0;
+            for (let i = 0; i < len; i++) t += matchup(mon, foes[i]).v;
+            return t / len;
+          }
+          let inRate = 0, outRate = 0, weak = 0;
+          for (let i = 0; i < foes.length; i++) {
+            const m = matchup(mon, foes[i]);
+            inRate += 1 / m.in;
+            if (1 / m.out > outRate) outRate = 1 / m.out;
+            if (m.weak > weak) weak = m.weak;
+          }
+          return Math.log2(outRate / inRate) - (weak >= 4 ? 1.5 : weak >= 2 ? 0.5 : 0);
+        }
+        function order(mons, foes, cur = [], b = null) {
           if (S.autoSwitch === false || !foes.length) return mons;
-          const s = (m) => foes.reduce((t, f) => t + matchup(m, f), 0) / foes.length + (cur.includes(m.uid) ? 0.1 : 0);
+          const s = (m) => scoreMatch(m, foes, b) + (cur.includes(m.uid) ? 0.1 : 0);
           return mons.map((m, i) => ({ m, i, s: s(m) })).sort((x, y) => y.s - x.s || x.i - y.i).map((x) => x.m);
         }
         function fill(slots, want, n) {
@@ -7068,7 +7347,7 @@
           if (!adv.tower || (adv.tower.kind || "tower") !== "tower" || !foes.length) return ev;
           for (const m of alive()) {
             if (!(m.forms?.length > 1)) continue;
-            const score = (id) => foes.reduce((s, f) => s + matchup(id === m.id ? m : { ...m, id }, f), 0) / foes.length + (id === m.id ? 0.05 : 0);
+            const score = (id) => foes.reduce((s, f) => s + matchup(id === m.id ? m : { ...m, id }, f).v, 0) / foes.length + (id === m.id ? 0.05 : 0);
             let best = m.id, top = score(m.id);
             for (const id of m.forms) {
               if (id === m.id || !G.DEX[id]) continue;
@@ -7085,10 +7364,62 @@
           }
           return ev;
         }
+        let godCache = { b: null, k: "" };
+        function adaptArceus(b, foes) {
+          if (!ugHasArceus || adv.tower || !foes.length || typeof G.isArceus !== "function" || typeof G.godFaces !== "function" || typeof G.turnInto !== "function") return EMPTY_ARR;
+          const mon = alive().find((m) => G.isArceus(m.id));
+          if (!mon) return [];
+          const k = foes.map((f) => `${f.uid}:${f.id}`).join();
+          if (godCache.b === b && godCache.k === k) return [];
+          godCache = { b, k };
+          const score = (m) => scoreMatch(m, foes, b) + (m === mon ? 0.05 : 0);
+          let best = mon, top = score(mon);
+          for (const cand of G.godFaces(mon)) {
+            if (cand === mon) continue;
+            const v = score(cand);
+            if (v > top) {
+              best = cand;
+              top = v;
+            }
+          }
+          if (best === mon || !G.turnInto(mon, best)) return [];
+          ugTeamRef = null;
+          fresh();
+          const idx = b.allies.indexOf(mon.uid);
+          if (idx >= 0) b.allies[idx] = best.uid;
+          if (b.pick === mon.uid) b.pick = best.uid;
+          for (const q of b.queue) if (q.side === "ally" && q.uid === mon.uid) q.uid = best.uid;
+          return [{ type: "plate", uid: best.uid, out: mon.uid, from: mon.id, to: best.id, ...idx < 0 ? { bench: true } : {} }];
+        }
         function sendIn(b) {
+          if (ugFast && !ugHasLink && !ugHasArceus && !b.pick && b._siStable) {
+            let ok = b.allies.length > 0 && b.foes.length > 0;
+            for (let i = 0; ok && i < b.allies.length; i++) {
+              const m = ugByUid.get(b.allies[i]);
+              if (!m || curHp(m) <= 0) ok = false;
+            }
+            for (let i = 0; ok && i < b.foes.length; i++) {
+              const u = b.foes[i];
+              let fm = null;
+              for (let j = 0; j < b.enemies.length; j++) if (b.enemies[j].uid === u) {
+                fm = b.enemies[j];
+                break;
+              }
+              if (!fm || fm.hp <= 0) ok = false;
+            }
+            if (ok) return EMPTY_ARR;
+            b._siStable = false;
+          }
           const ev = [], foes = enemiesUp(b).slice(0, foeSlots(b));
-          ev.push(...forms(foes));
-          let mons = order(alive(), foes, b.allies);
+          if (adv.tower) {
+            const fev = forms(foes);
+            if (fev.length) ev.push(...fev);
+          }
+          if (ugHasArceus) {
+            const aev = adaptArceus(b, foes);
+            if (aev.length) ev.push(...aev);
+          }
+          let mons = order(alive(), foes, b.allies, b);
           const pk = mons.find((m) => m.uid === b.pick);
           if (pk) mons = [pk, ...mons.filter((m) => m !== pk)];
           for (const x of fill(b.allies, mons.slice(0, b.slots).map((m) => m.uid), b.slots)) {
@@ -7099,6 +7430,7 @@
           const n = foeSlots(b);
           for (const x of fill(b.foes, enemiesUp(b).slice(0, n).map((m) => m.uid), n)) ev.push({ type: "send", side: "enemy", ...x, outKo: true });
           if (ev.length) b.queue = b.queue.filter((q) => (q.side === "ally" ? b.allies : b.foes).includes(q.uid));
+          else if (ugFast && !ugHasLink && !ugHasArceus && !b.pick) b._siStable = true;
           return ev;
         }
         const speOf = (m) => statsOf(m).spe * (m.status === "paralysis" ? 0.25 : 1);
@@ -7123,10 +7455,16 @@
           return unset(q, wayOf(q.length)) ? 1 : 0;
         }
         function target(att, foes) {
+          if (foes.length === 1) {
+            rnd();
+            return foes[0];
+          }
           let best = foes[0], top = -1;
           for (const f of foes) {
-            const types = G.DEX[f.id].types, mv = bestMove(att.id === DITTO && f.id !== DITTO ? { ...att, id: f.id } : att, f);
-            const s = Math.max(0, mv.power) * (mv.typeless ? 1 : typeEff(mv.type, types)) / Math.max(1, f.hp) * (0.95 + rnd() * 0.1);
+            const a = att.id === DITTO && f.id !== DITTO ? { ...att, id: f.id } : att;
+            const types = G.DEX[f.id].types, mv = bestMove(a, f);
+            const mul = mv.dyn ? boost(mv.key, att, f) : 1;
+            const s = Math.max(0, mv.power) * mul * (mv.typeless ? 1 : typeEff(mv.type, types)) / Math.max(1, f.hp) * (0.95 + rnd() * 0.1);
             if (s > top) {
               top = s;
               best = f;
@@ -7134,8 +7472,29 @@
           }
           return best;
         }
+        const phaseFloor = (mon) => mon.trio && mon.ph < mon.trio.length - 1 ? Math.max(1, Math.round(maxHp(mon) * (1 - (mon.ph + 1) / mon.trio.length))) : 0;
+        function initTrio(mon) {
+          const trio = NS.WorldBoss?.trio?.();
+          if (!trio) return [];
+          const forms2 = trio.map((tp) => NS.FORMS?.plateForm?.(tp) ?? mon.id);
+          const from = mon.id;
+          for (let i = forms2.length - 1; i > 0; i--) {
+            const j = Math.floor(rnd() * (i + 1));
+            [forms2[i], forms2[j]] = [forms2[j], forms2[i]];
+          }
+          Object.assign(mon, { trio: forms2, ph: 0, id: forms2[0] });
+          return [{ type: "morph", uid: mon.uid, from, to: forms2[0], i: 0, n: forms2.length }];
+        }
+        function checkPhase(b) {
+          const foe = b.enemies?.[0];
+          if (!foe?.trio || !(foe.hp > 0) || foe.ph >= foe.trio.length - 1 || foe.hp > phaseFloor(foe)) return [];
+          const from = foe.id;
+          foe.ph++;
+          foe.id = foe.trio[foe.ph];
+          return [{ type: "morph", uid: foe.uid, from, to: foe.id, i: foe.ph, n: foe.trio.length }];
+        }
         function hurt(mon, n) {
-          mon.hp = Math.max(0, curHp(mon) - n);
+          mon.hp = Math.max(phaseFloor(mon), curHp(mon) - n);
           if (n > 0 && mon.mask) {
             delete mon.mask;
             mon.unmasked = true;
@@ -7229,10 +7588,11 @@
             const base = (low && w.level < low.BELOW ? 1 + (low.MAX - 1) * Math.min(1, (low.BELOW - w.level) / (low.BELOW - 2)) : 1) * levelXp(w.level) / C.XP_WINS_PER_LEVEL * Math.sqrt((fixed("exp", () => NS.BASE_EXP)[w.id] || C.XP_BASE_REF) / C.XP_BASE_REF) * (fight2 ? 1.5 : 1) * (b.league ? C.LEAGUE_TRAINERS.xp[region()] ?? 1 : 1);
             const more = buff("xp"), buddy = S.buddy?.uid;
             for (const m of teamMons()) {
-              const capped = m.level >= capOf(m), on = b.allies.includes(m.uid);
-              if (on && !flee) m.wins = (m.wins || 0) + 1;
-              const n = base * (on ? C.XP_ACTIVE_BONUS : 1) * (m.uid === buddy ? C.BUDDY_XP_MULT : 1) * (gone ? C.OFFLINE_XP_MULT : 1) * more, got = gainXp(m, n);
-              ev.push({ type: "xp", uid: m.uid, amount: capped ? 0 : Math.round(n), levels: got.levels, level: m.level, evolve: got.evolve, active: on });
+              const dst = typeof G.faceOf === "function" ? G.faceOf(m) : m;
+              const capped = dst.level >= capOf(dst), on = b.allies.includes(m.uid);
+              if (on && !flee) dst.wins = (dst.wins || 0) + 1;
+              const n = base * (on ? C.XP_ACTIVE_BONUS : 1) * (dst.uid === buddy ? C.BUDDY_XP_MULT : 1) * (gone ? C.OFFLINE_XP_MULT : 1) * more, got = gainXp(dst, n);
+              ev.push({ type: "xp", uid: m.uid, ...m !== dst ? { of: dst.uid } : {}, amount: capped ? 0 : Math.round(n), levels: got.levels, level: dst.level, evolve: got.evolve, active: on });
             }
             const fed = G.buddyKo();
             if (fed) ev.push({ type: "buddyCandy", ...fed });
@@ -7316,13 +7676,29 @@
           if (!G.hasRoom()) return { type: "captureSkip", reason: "full", shiny: w.shiny };
           const ball = opts?.ball || G.tierOf(w.id).ball;
           S.stats.throws++;
+          const legendPity = () => {
+            const lp = C.LEGEND_PITY, z = adv.zone, d = G.DEX[w.id];
+            if (!lp || !z || z.elite || z.chroma || w.shiny || !(d.legendary || d.mythical)) return 0;
+            const zone = LZ.get(z.id);
+            if (!zone || zone.wb || zone.mega) return 0;
+            return Math.max(0, (S.legTries?.[w.id] || 0) - lp.FROM + 1) * lp.STEP;
+          };
           const rate = () => {
             const d = G.DEX[w.id], r = adv.battle?.rate ?? (d.legendary || d.mythical ? C.LEGENDARY_CAPTURE_RATE : null), k2 = G.buffMult("capture");
-            return Math.min(C.CAPTURE_MAX * k2, (r != null ? r / 255 : d.captureRate * C.CAPTURE_BONUS / 255) * k2);
+            const base = (r != null ? r / 255 : d.captureRate * C.CAPTURE_BONUS / 255) + legendPity();
+            return Math.min(C.CAPTURE_MAX * k2, base * k2);
           };
           const prob = opts?.prob ?? rate(), k = Math.pow(prob, 0.25);
           let n = 0, i = 0;
-          const draw = w.wk != null && !opts ? () => G.fixedRoll("wildcatch", w.wk, i++) : rnd;
+          let draw;
+          if (w.wk != null && !opts) {
+            draw = () => G.fixedRoll("wildcatch", w.wk, i++);
+          } else if (force || adv.battle?.kind === "static") {
+            const bn = S.bossN = (+S.bossN || 0) + 1;
+            draw = () => G.fixedRoll("bosscatch", bn, i++);
+          } else {
+            draw = rnd;
+          }
           while (n < 4 && draw() < k) n++;
           if (n === 4 && !gone) throw unported("caught");
           if (n === 4) ended = "caught";
@@ -7473,12 +7849,12 @@
           }
           return { ev, skip: false };
         }
-        function unstatus(mon) {
+        function unstatus(mon, was = "sleep") {
           delete mon.status;
           delete mon.sleep;
           delete mon.lost;
           delete mon.stCap;
-          if (mon.rageMax != null) mon.lockCd = C.BOSS_STATUS.LOCK_CD + 1;
+          if (mon.rageMax != null && was !== "paralysis") mon.lockCd = C.BOSS_STATUS.LOCK_CD + 1;
         }
         function after(b, mon, mine) {
           if (mon.status === "paralysis") {
@@ -7514,6 +7890,7 @@
           return list;
         }
         function statusMove(att, def) {
+          if (!statusMovesOf(att).length) return void 0;
           const ak = monLearnKey(att);
           let by = ails.get(ak);
           if (!by) ails.set(ak, by = /* @__PURE__ */ new Map());
@@ -7567,6 +7944,7 @@
           const hp0 = curHp(def);
           hurt(def, r.damage);
           drain(att, r, hp0);
+          if (r.move.cure) cure(r, def);
           if (r.damage && curHp(def) > 0) landEffect(b, def, r);
           if (ugFast) {
             if (def.unmasked) delete def.unmasked;
@@ -7590,6 +7968,7 @@
             const hp0 = curHp(def);
             hurt(def, r.damage);
             drain(att, r, hp0);
+            if (r.move.cure) cure(r, def);
             if (r.damage && curHp(def) > 0) landEffect(b, def, r);
             ev.push({ type: "attack", side: "enemy", kind: b.kind, uid: att.uid, target: def.uid, zone: true, zoneFollow: i > 0, zoneLast: i === mons.length - 1, ...r, hp: curHp(def), maxHp: maxHp(def) });
           });
@@ -7599,7 +7978,7 @@
         function moveFor(att, def, key = null) {
           if (key && MOVES[key] && !(def && typeEff(MOVES[key].type, G.DEX[def.id].types, true) === 0)) {
             const m2 = MOVES[key];
-            return { key, name: m2.name, type: m2.type, cat: m2.cat, power: G.movePower(key, att), acc: G.moveAcc(key, att) };
+            return { key, name: m2.name, type: m2.type, cat: m2.cat, power: G.movePower(key, att), acc: G.moveAcc(key, att), dyn: !!(C.POWER_HP?.[key] || C.POWER_IF?.[key]), cure: !!C.POWER_IF?.[key]?.cure };
           }
           const top = def ? bestMove(att, def) : null, dt = def ? G.DEX[def.id].types : [];
           const keys = G.learnOf(att).filter(([lv, k2]) => lv <= att.level && !C.MOVE_BLACKLIST.includes(k2) && MOVES[k2] && G.movePower(k2, att) > 0 && k2 !== top?.key && typeEff(MOVES[k2].type, dt, true) !== 0).map(([, k2]) => k2);
@@ -7607,14 +7986,14 @@
           const k = (off.length ? off : keys).sort((x, y) => G.movePower(x, att) - G.movePower(y, att))[0];
           if (!k) return top;
           const m = MOVES[k];
-          return { key: k, name: m.name, type: m.type, cat: m.cat, power: G.movePower(k, att), acc: G.moveAcc(k, att) };
+          return { key: k, name: m.name, type: m.type, cat: m.cat, power: G.movePower(k, att), acc: G.moveAcc(k, att), dyn: !!(C.POWER_HP?.[k] || C.POWER_IF?.[k]), cure: !!C.POWER_IF?.[k]?.cure };
         }
         function midMove(att, def) {
           const own = G.DEX[att.id].types, dt = G.DEX[def.id].types;
           const keys = [...new Set(G.learnOf(att).filter(([lv, k2]) => lv <= att.level && !C.MOVE_BLACKLIST.includes(k2) && MOVES[k2] && G.movePower(k2, att) > 0 && own.includes(MOVES[k2].type) && typeEff(MOVES[k2].type, dt, true) !== 0).map(([, k2]) => k2))].sort((x, y) => G.movePower(x, att) - G.movePower(y, att));
           if (!keys.length) return moveFor(att, def);
           const k = keys[keys.length - 1 >> 1], m = MOVES[k];
-          return { key: k, name: m.name, type: m.type, cat: m.cat, power: G.movePower(k, att), acc: G.moveAcc(k, att) };
+          return { key: k, name: m.name, type: m.type, cat: m.cat, power: G.movePower(k, att), acc: G.moveAcc(k, att), dyn: !!(C.POWER_HP?.[k] || C.POWER_IF?.[k]), cure: !!C.POWER_IF?.[k]?.cure };
         }
         function rage(b, done) {
           const boss = foesIn(b).find((m) => m.rageMax);
@@ -7626,9 +8005,11 @@
           const full = boss.rage >= boss.rageMax - 1e-9;
           ev.push({ type: "rage", uid: boss.uid, rage: boss.rage, full });
           if (!mons.length) return ev;
+          const t0 = G.DEX[boss.id]?.types?.[0];
+          const burstKey = z.wb && z.burst && t0 && MOVES[`${z.burst}-${t0}`] ? `${z.burst}-${t0}` : z.burst;
           const strike = (def, k, n) => {
-            const dodge = z.burst && typeEff(MOVES[z.burst]?.type, G.DEX[def.id].types, true) === 0;
-            const mv = full ? z.burst && !dodge ? moveFor(boss, def, z.burst) : bestMove(boss, dodge ? def : mons) : z.counter || !b.zone ? moveFor(boss, def, z.counter) : midMove(boss, def);
+            const dodge = burstKey && typeEff(MOVES[burstKey]?.type, G.DEX[def.id].types, true) === 0;
+            const mv = full ? burstKey && !dodge ? moveFor(boss, def, burstKey) : bestMove(boss, dodge ? def : mons) : z.counter || !b.zone ? moveFor(boss, def, z.counter) : midMove(boss, def);
             const r = roll(boss, def, mv);
             if (r.damage) {
               scale(r, (C.ENEMY_DAMAGE.static ?? 1) * (b.power || 1) * k);
@@ -7636,6 +8017,7 @@
             }
             trimHits(r, def);
             hurt(def, r.damage);
+            if (r.move.cure) cure(r, def);
             return { type: "attack", side: "enemy", uid: boss.uid, target: def.uid, counter: !full, rage: full, ...n > 1 ? { zone: true } : {}, ...r, hp: curHp(def) };
           };
           if (full) {
@@ -7660,6 +8042,7 @@
           }
           trimHits(r, foe);
           hurt(foe, r.damage);
+          if (r.move.cure) cure(r, foe);
           return [{ type: "attack", side: "ally", uid: mon.uid, target: foe.uid, counter: true, ...r, hp: curHp(foe) }, ...adv.battle === b ? ko(b, foe, false) : []];
         }
         function fieldSize(kind, n, double, reg) {
@@ -7710,6 +8093,7 @@
           const k = n.raid ? null : n.elite ? LZ.eliteKnobs(n.zone, n.id, n.elite, !!n.chroma) : LZ.knobs(n.zone, n.id);
           startFight({ kind: "static", enemies: [m], rate: n.rate, zone: n.zone, ...n.elite ? { elite: n.elite } : {}, ...n.raid ? { raid: true, boss: true, power: n.power, hpPower: n.hpPower * up } : { power: (k.power ?? LEG.POWER) * up ** 2, hpPower: (k.hp ?? LEG.HP) * up } });
           Object.assign(m, { rage: 0, rageMax: LEG.RAGE });
+          if (n.zone === 493 && n.elite) initTrio(m);
         }
         function wayFoe(n) {
           const FO = NS.FORMS, D = NS.DAYTIME, pool = poolOf(n), e = previewDraw(pool, rnd);
@@ -7789,12 +8173,11 @@
             name = w.trainer ? STORY.trainerLabel(w.trainer) : STORY.trainerName(et);
             sprite = et.sprite;
           }
-          const foes = w.team.map(([id, lv, rk]) => {
+          const foes = w.team.map(([id, lv, rk, sb]) => {
             const m = makeFoe(id, lv);
-            if (rk) {
-              m.rank = rk;
-              m.hp = maxHp(m);
-            }
+            if (sb) Object.assign(m, { shiny: true, sb });
+            if (rk) m.rank = rk;
+            if (sb || rk) m.hp = maxHp(m);
             return m;
           });
           if (w.statMult > 1 || w.rank) for (const m of foes) {
@@ -7829,8 +8212,10 @@
             return elite ? eliteDown(m) : foeDown(b, m, flees(b, m));
           }
           const sent = sendIn(b);
-          if (sent.some((x) => x.uid)) return sent;
-          if (sent.length) return [...sent, ...step()];
+          if (sent.length) {
+            if (sent.some((x) => x.uid && !x.bench)) return sent;
+            return [...sent, ...step()];
+          }
           if (!b.queue.length) {
             b.turn++;
             for (const m of b.enemies) if (m.lockCd > 0) m.lockCd--;
@@ -7842,10 +8227,26 @@
           const mine = q.side === "ally", mon = mine ? getMon(q.uid) : b.enemies.find((m) => m.uid === q.uid), foes = mine ? foesIn(b) : alliesIn(b);
           if (!mon || curHp(mon) <= 0 || !(mine ? b.allies : b.foes).includes(mon.uid) || !foes.length) return step();
           const pre = before(b, mon, mine), ev = pre.ev;
-          if (!pre.skip) ev.push(...!mine && !b.zone && !b.boss && C.BOSS_ZONE_TOTAL && b.slots >= C.TEAM_SIZE && foes.length > 1 ? aoe(b, mon, foes) : attack(b, mon, mine ? target(mon, foes) : pick(foes), mine));
-          if (adv.battle === b && curHp(mon) > 0) ev.push(...after(b, mon, mine));
-          if (mine && (b.zone || b.boss) && adv.battle === b && !pre.skip) ev.push(...rage(b, ev));
-          if (!mine && b.horde && adv.battle === b && !pre.skip) ev.push(...riposte(b, mon, ev));
+          if (!pre.skip) {
+            const atkEv = !mine && !b.zone && !b.boss && C.BOSS_ZONE_TOTAL && b.slots >= C.TEAM_SIZE && foes.length > 1 ? aoe(b, mon, foes) : attack(b, mon, mine ? target(mon, foes) : pick(foes), mine);
+            if (atkEv.length) ev.push(...atkEv);
+          }
+          if (adv.battle === b && curHp(mon) > 0) {
+            const aft = after(b, mon, mine);
+            if (aft.length) ev.push(...aft);
+          }
+          if (mine && (b.zone || b.boss) && adv.battle === b && !pre.skip) {
+            const rg = rage(b, ev);
+            if (rg.length) ev.push(...rg);
+          }
+          if (!mine && b.horde && adv.battle === b && !pre.skip) {
+            const rp = riposte(b, mon, ev);
+            if (rp.length) ev.push(...rp);
+          }
+          if (adv.battle === b && b.enemies?.[0]?.trio) {
+            const cp = checkPhase(b);
+            if (cp.length) ev.push(...cp);
+          }
           return ev;
         }
         return { step, curHp, maxHp, opened, meet, fresh, newSky, newHour, get ended() {
@@ -7877,8 +8278,8 @@
         return { ev, steps, ties: w.ties + open };
       }
       function away(adv, from, every, steps, loose = 0) {
-        const z = adv.zone, v = adv.event, climb = adv.tower, elite = !!z?.elite, w = world(adv, elite, !climb, true), RD = NS.Raids, zone = z && LZ.get(z.id), hold = Math.pow(C.ELITE.CHROMA.CATCH, 0.25);
-        const out = { steps: 0, won: 0, lost: 0, end: null, tied: null, foes: 0, gem: null, floor: null };
+        const z = adv.zone, v = adv.event, climb = adv.tower, elite = !!z?.elite, w = world(adv, elite, !climb, true), RD = NS.Raids, zone = z && LZ.get(z.id);
+        const out = { steps: 0, won: 0, lost: 0, end: null, tied: null, foes: 0, gem: null, floor: null, bossN: null };
         let minute = -1, sky = null, up = true, past = false;
         const again = () => {
           adv.node = 0;
@@ -7886,13 +8287,19 @@
           w.fresh();
         };
         const isUp = () => !z?.mch || NS.MegaChapters.active(z.mch), isPast = () => !!zone?.mega && NS.MegaRaid.closed();
+        const bossOver = () => {
+          if (!zone?.wb) return false;
+          const WB = NS.WorldBoss;
+          return !WB?.open?.() || !!NS.Cloud?.hold || WB.state(WB.now() + G.now() - G.time()).phase !== "capture";
+        };
         const skyAt = (at) => {
           G.setClock(at);
           return [WX?.current(adv.nodes[0]), NS.DAYTIME?.phase().key, isUp(), isPast(), ...elite || climb ? [] : [G.buffMult("capture"), G.buffMult("xp")]].join("|");
         };
-        const closed = () => v ? RD.stale(v.date) || !!RD.stray?.() : elite && zone?.mega ? past || megaShut(z) : LZ.over(z.id) || LZ.shut(z.id);
-        const done = () => v ? RD.done(v.reg, v.date, v.id) || v.date !== RD.dateKey() : !elite && !z.mch && (["done", "wait"].includes(LZ.state(zone)) || !!zone.forms && z.foe != null && LZ.foe(zone) !== z.foe);
+        const closed = () => v ? RD.stale(v.date) || !!RD.stray?.() : !z ? true : elite && zone?.mega ? past || megaShut(z) || !!NS.MegaRaid?.gone?.(z.id) : !z.won && (bossOver() || LZ.shut(z.id));
+        const done = () => v ? RD.done(v.reg, v.date, v.id) || v.date !== RD.dateKey() : !z ? true : elite ? !!z.won : z.mch ? !!NS.MegaChapters?.bothFound?.(z.mch) : ["done", "wait"].includes(LZ.state(zone)) || !!zone.forms && z.foe != null && LZ.foe(zone) !== z.foe;
         function over(ev) {
+          var _a, _b, _c;
           const last = ev.at(-1);
           if (!elite) {
             const gem = ev.find((x) => x.type === "megaGem");
@@ -7906,6 +8313,7 @@
               if (gem || w.ended === "caught") {
                 out.end = "caught";
                 out.gem = gem ? { key: gem.key, shiny: !!gem.shiny } : null;
+                if (w.ended === "caught") out.bossN = G.S.bossN ?? null;
               }
             }
             return;
@@ -7925,9 +8333,21 @@
             out.end = "shut";
             return;
           }
-          let k = 0;
-          while (k < 4 && rnd() < hold) k++;
-          if (k === 4) out.end = "caught";
+          if (!G.hasRoom()) return;
+          const prob = zone?.mega ? NS.MegaRaid.odds(z.id, !z.mcap) : C.ELITE.CHROMA.CATCH;
+          const hold = Math.pow(prob, 0.25);
+          const bn = G.S.bossN = (+G.S.bossN || 0) + 1;
+          let k = 0, ki = 0;
+          while (k < 4 && G.fixedRoll("bosscatch", bn, ki++) < hold) k++;
+          if (k === 4) {
+            out.end = "caught";
+            out.bossN = bn;
+            if (z) z.won = true;
+          } else if (zone?.mega) {
+            const el = (_b = (_a = G.S).elite || (_a.elite = {}))[_c = z.id] || (_b[_c] = {});
+            const box = z.mcap ? el.mc || (el.mc = {}) : el.cx || (el.cx = {});
+            box.tries = (box.tries || 0) + 1;
+          }
         }
         function step() {
           const at = from + out.steps * every, min = Math.floor(at / 6e4), b = adv.battle, foes = b?.enemies, n = adv.nodes[adv.node];
@@ -8067,7 +8487,8 @@
       }
       function ugPlatesLeft() {
         const U = G.S.under || {}, held = new Set((U.slots || []).flatMap((s) => (Array.isArray(s?.res?.loot) ? s.res.loot : []).flat()).filter((x) => x?.k === "plate").map((x) => x.type));
-        return Object.keys(UC.LOOT.PLATES).filter((t) => !U.plates?.[t] && !G.owns(NS.FORMS?.plateForm(t)) && !held.has(t));
+        const ownsPlain = typeof G.ownsAs === "function" ? (id) => G.ownsAs(id, false) : (id) => G.owns(id);
+        return Object.keys(UC.LOOT.PLATES).filter((t) => !U.plates?.[t] && !ownsPlain(NS.FORMS?.plateForm(t)) && !held.has(t));
       }
       function ugLoot(n, theme, start, seed, job) {
         var _a;
@@ -8077,33 +8498,34 @@
         const _lk = basePlates.length === 0 ? `*|${start}|${seed}` : `${theme.key}|${start}|${seed}`;
         const _lc = (_a = job.loots || (job.loots = {}))[_lk] || (_a[_lk] = { out: [], plates: basePlates.length ? [...basePlates] : [] });
         if (_lc.out.length >= n) return _lc.out.slice(0, n);
+        const wt = (x, b, guard) => (guard && x.g ? x.g : x.w)[b] || 0;
         let lp = job._lootPools;
         if (!lp || lp.mega !== mega) {
           const bandsN = (L.BANDS || [1]).length;
           const pn = [], pg = [], tn = [], tg = [], gn = [], gg = [], gtn = [], gtg = [];
           for (let b = 0; b < bandsN; b++) {
-            const a = table.filter((x) => x.w[b] > 0 && (x.tier !== 4 || mega));
-            const g = a.filter((x) => !!x.guard);
+            const a = table.filter((x) => wt(x, b, false) > 0 && (x.tier !== 4 || mega));
+            const g = table.filter((x) => wt(x, b, true) > 0 && !!x.guard && (x.tier !== 4 || mega));
             const ga = a.filter((x) => x.kind === "geode");
             const gg0 = g.filter((x) => x.kind === "geode");
             pn.push(a);
             pg.push(g);
             gn.push(ga);
             gg.push(gg0);
-            tn.push(a.reduce((s, x) => s + x.w[b], 0));
-            tg.push(g.reduce((s, x) => s + x.w[b], 0));
-            gtn.push(ga.reduce((s, x) => s + x.w[b], 0));
-            gtg.push(gg0.reduce((s, x) => s + x.w[b], 0));
+            tn.push(a.reduce((s, x) => s + wt(x, b, false), 0));
+            tg.push(g.reduce((s, x) => s + wt(x, b, true), 0));
+            gtn.push(ga.reduce((s, x) => s + wt(x, b, false), 0));
+            gtg.push(gg0.reduce((s, x) => s + wt(x, b, true), 0));
           }
           lp = job._lootPools = { mega, pn, pg, tn, tg, gn, gg, gtn, gtg };
         }
         const plates = _lc.plates, out = _lc.out, thTypes = theme.types || [];
         let curFKey = "", curK = 0, curBand = 0;
         const r = () => G.fixedRoll("under", curFKey, curK++);
-        const weighArr = (list, tot) => {
+        const weighArr = (list, tot, guard) => {
           let v = r() * tot;
           for (let i = 0; i < list.length; i++) {
-            v -= list[i].w[curBand];
+            v -= wt(list[i], curBand, guard);
             if (v < 0) return list[i];
           }
           return list[list.length - 1];
@@ -8125,7 +8547,7 @@
         const draw = (guard) => {
           const can = guard ? lp.pg[curBand] : lp.pn[curBand];
           if (!can || !can.length) return null;
-          const got = weighArr(can, guard ? lp.tg[curBand] : lp.tn[curBand]), m = guard ? L.GUARD_MULT : 1;
+          const got = weighArr(can, guard ? lp.tg[curBand] : lp.tn[curBand], guard), m = guard ? L.GUARD_MULT : 1;
           switch (got.kind) {
             case "money":
               return { k: "money", n: L.MONEY[curBand] * m };
@@ -8145,7 +8567,7 @@
               plates.splice(plates.indexOf(p), 1);
               const gCan = guard ? lp.gg[curBand] : lp.gn[curBand];
               const gTot = guard ? lp.gtg[curBand] : lp.gtn[curBand];
-              return { k: "plate", type: p, t: gCan && gCan.length ? weighArr(gCan, gTot).tier : 0 };
+              return { k: "plate", type: p, t: gCan && gCan.length ? weighArr(gCan, gTot, guard).tier : 0 };
             }
           }
           return null;
@@ -8177,7 +8599,7 @@
       const UG_KNOWN = 1e5;
       let ugParityChecked = false;
       let ugParityFailed = false;
-      function canonMonForMemo(m) {
+      function canonMonBaseForMemo(m) {
         if (!m) return "";
         const ban = Array.isArray(m.ban) && m.ban.length ? m.ban.slice().sort().join(",") : "";
         const t = m.taste;
@@ -8186,6 +8608,16 @@
         const lentKey = m.lent ? "L" : "O";
         const xpKey = !m.lent && (Number(m.level) || 1) < C.MAX_LEVEL ? `@x${Number(m.xp) || 0}` : "";
         return `${m.id}@${m.level || 1}@${m.rank || 0}@${shKey}@${lentKey}${xpKey}@${ban}@${tk}`;
+      }
+      function canonMonForMemo(m) {
+        if (!m) return "";
+        let base = canonMonBaseForMemo(m);
+        if (typeof G.isArceus === "function" && G.isArceus(m.id)) {
+          const gf = typeof G.godForms === "function" ? G.godForms() : 0;
+          const peers = (G.S?.mons || []).filter((x) => x && x.uid !== m.uid && G.isArceus(x.id) && !x.shiny === !m.shiny).map(canonMonBaseForMemo).sort().join(";");
+          base += `@gf${gf}${peers ? `@fp[${peers}]` : ""}`;
+        }
+        return base;
       }
       async function verifyUgParity(team, theme, start, seed) {
         if (!ugOk || typeof UG?.simulate !== "function") return { ok: true, skipped: true };
@@ -8226,11 +8658,24 @@
         const lent = fresh.mons.filter((m) => m.lent).map((m) => [m.uid, m]);
         if (lent.length) fresh.fl = { copies: Object.fromEntries(lent) };
         fresh.team = fresh.mons.map((m) => m.uid);
+        const god = typeof G.isArceus === "function" ? team.find((m) => G.isArceus(m.id)) : null;
+        if (god) {
+          for (const bm of real.mons || []) {
+            if (G.isArceus(bm.id) && !bm.shiny === !god.shiny && !fresh.team.includes(bm.uid)) {
+              fresh.mons.push(fast ? cloneMonFast(bm) : (() => {
+                const c = JSON.parse(JSON.stringify(bm));
+                delete c.hp;
+                delete c.status;
+                return c;
+              })());
+            }
+          }
+        }
         fresh.link = real.link ? fast ? real.link : JSON.parse(JSON.stringify(real.link)) : fresh.link;
         fresh.trainer = real.trainer;
         fresh.muted = true;
         const uids = fresh.team, from = real.adv, link = fresh.link && (fast ? fresh.link : JSON.parse(JSON.stringify(fresh.link)));
-        const allMaxLv = fast && team.every((m) => (Number(m.level) || 0) >= C.MAX_LEVEL);
+        const allMaxLv = fast && fresh.mons.every((m) => (Number(m.level) || 0) >= C.MAX_LEVEL);
         if (fast && !(job.foeFig?.size < 5e4)) job.foeFig = /* @__PURE__ */ new Map();
         if (fast && (!job.ugCaches || job.ugCaches.memo.size > 16e4 || job.ugCaches.picks.size > 28e3)) {
           job.ugCaches = { memo: /* @__PURE__ */ new Map(), picks: /* @__PURE__ */ new Map(), sure: /* @__PURE__ */ new Map(), ails: /* @__PURE__ */ new Map() };
@@ -8272,7 +8717,11 @@
                 wall += UC.FLOOR_EXTRA + UG.wallMs(up, start, at.length + 1) / UC.STEP_MS;
                 at.push(Math.round(steps + wall));
                 for (const u of uids) xp[u].push(got[u]);
-                for (const m of S.mons) hp[m.uid]?.push(Math.round(w.curHp(m) / w.maxHp(m) * 100) / 100);
+                for (const m of S.mons) {
+                  const curUid = typeof G.faceNow === "function" ? G.faceNow(m.uid) : m.uid;
+                  const curMon = curUid === m.uid ? m : G.getMon(curUid) || m;
+                  hp[m.uid]?.push(Math.round(w.curHp(curMon) / w.maxHp(curMon) * 100) / 100);
+                }
               }
             };
             for (; ; ) {
@@ -8294,7 +8743,7 @@
                 const f = (plan.floorAt[adv.node] ?? UC.FLOORS + 1) - 1;
                 if (f > floors) floors = f;
               } else {
-                for (const x of ev) if (x.type === "xp" && got[x.uid] != null) got[x.uid] += x.amount || 0;
+                for (const x of ev) if (x.type === "xp" && got[x.of || x.uid] != null) got[x.of || x.uid] += x.amount || 0;
                 if (ev.some((x) => x.type === "defeat")) {
                   lost = plan.nodes[was]?.guard ? "guard" : "wild";
                   break;
@@ -8447,22 +8896,22 @@
   function classifyMineTier(worth, tierUnit, { supCount = 0, pushed = 999, mode = "online" } = {}) {
     const eqL = (Number(worth) || 0) / Math.max(1, tierUnit);
     if (mode === "offline") {
-      if (pushed < 15 && eqL < 4) return { ...MINE_TIERS[6], eqL };
-      if (eqL >= 10.2 || supCount >= 2 && eqL >= 8.8) return { ...MINE_TIERS[0], eqL };
-      if (eqL >= 8.5) return { ...MINE_TIERS[1], eqL };
-      if (eqL >= 6.8) return { ...MINE_TIERS[2], eqL };
-      if (eqL >= 5.3) return { ...MINE_TIERS[3], eqL };
-      if (eqL >= 4) return { ...MINE_TIERS[4], eqL };
-      if (eqL >= 2.8) return { ...MINE_TIERS[5], eqL };
+      if (pushed < 15 && eqL < 4.6) return { ...MINE_TIERS[6], eqL };
+      if (eqL >= 11.8 || supCount >= 2 && eqL >= 10.2) return { ...MINE_TIERS[0], eqL };
+      if (eqL >= 9.8) return { ...MINE_TIERS[1], eqL };
+      if (eqL >= 7.8) return { ...MINE_TIERS[2], eqL };
+      if (eqL >= 6.1) return { ...MINE_TIERS[3], eqL };
+      if (eqL >= 4.6) return { ...MINE_TIERS[4], eqL };
+      if (eqL >= 3.2) return { ...MINE_TIERS[5], eqL };
       return { ...MINE_TIERS[6], eqL };
     }
-    if (pushed < 15 && eqL < 3.4) return { ...MINE_TIERS[6], eqL };
-    if (eqL >= 7.9) return { ...MINE_TIERS[0], eqL };
-    if (eqL >= 6.7) return { ...MINE_TIERS[1], eqL };
-    if (eqL >= 5.7) return { ...MINE_TIERS[2], eqL };
-    if (eqL >= 4.6) return { ...MINE_TIERS[3], eqL };
-    if (eqL >= 3.4) return { ...MINE_TIERS[4], eqL };
-    if (eqL >= 2.2) return { ...MINE_TIERS[5], eqL };
+    if (pushed < 15 && eqL < 3.8) return { ...MINE_TIERS[6], eqL };
+    if (eqL >= 9.2) return { ...MINE_TIERS[0], eqL };
+    if (eqL >= 7.8) return { ...MINE_TIERS[1], eqL };
+    if (eqL >= 6.6) return { ...MINE_TIERS[2], eqL };
+    if (eqL >= 5.3) return { ...MINE_TIERS[3], eqL };
+    if (eqL >= 3.8) return { ...MINE_TIERS[4], eqL };
+    if (eqL >= 2.5) return { ...MINE_TIERS[5], eqL };
     return { ...MINE_TIERS[6], eqL };
   }
   function isUndergroundServerSeeded(T) {
@@ -8496,7 +8945,7 @@
     const UC = T?.CONFIG?.UNDERGROUND || {};
     const L = UC.LOOT || {};
     const { weights, megaOpen } = getOfficialGeodeWeights(T);
-    const bands = Array.isArray(L.BANDS) ? L.BANDS : [1, 25, 50, 75, 100, 150, 200];
+    const bands = Array.isArray(L.BANDS) ? L.BANDS : [1, 25, 50, 75, 100, 150, 200, 250];
     const port = portOverride || createSimPort(T);
     const tableItems = port && typeof port.ugLootTable === "function" ? (() => {
       try {
@@ -8505,18 +8954,10 @@
         return L.ITEMS || [];
       }
     })() : Array.isArray(L.ITEMS) ? L.ITEMS : [];
-    const platesLeft = port && typeof port.ugPlatesLeft === "function" ? (() => {
-      try {
-        return port.ugPlatesLeft() || [];
-      } catch {
-        return [];
-      }
-    })() : [];
-    const hasPlatesLeft = platesLeft.length > 0;
-    const moneyBase = Array.isArray(L.MONEY) ? L.MONEY : [150, 300, 450, 600, 800, 1e3, 1e3];
-    const fightMoney = Array.isArray(L.FIGHT) ? L.FIGHT : [100, 150, 200, 250, 300, 350, 350];
-    const shardBase = Array.isArray(L.SHARDS) ? L.SHARDS : [1, 1, 1, 1, 2, 2, 2];
-    const guardShard = Array.isArray(L.GUARD_SHARDS) ? L.GUARD_SHARDS : [1, 1, 1, 1, 2, 3, 3];
+    const moneyBase = Array.isArray(L.MONEY) ? L.MONEY : [150, 300, 450, 600, 800, 1e3, 1e3, 1e3];
+    const fightMoney = Array.isArray(L.FIGHT) ? L.FIGHT : [100, 150, 200, 250, 300, 350, 350, 350];
+    const shardBase = Array.isArray(L.SHARDS) ? L.SHARDS : [1, 1, 1, 1, 2, 2, 2, 2];
+    const guardShard = Array.isArray(L.GUARD_SHARDS) ? L.GUARD_SHARDS : [1, 1, 1, 1, 2, 3, 3, 3];
     const guardEvery = Number(UC.GUARD_EVERY) || 10;
     const wallRolls = Number(L.WALL_ROLLS) || 2;
     const guardRolls = Number(L.GUARD_ROLLS) || 2;
@@ -8527,7 +8968,6 @@
     const rollPasses = 1 + Math.min(1, Math.max(0, mult - 1));
     const worth = new Float64Array(maxFloors + 1);
     const hiWorth = new Float64Array(maxFloors + 1);
-    const worthWithPlates = new Float64Array(maxFloors + 1);
     const money = new Float64Array(maxFloors + 1);
     const shards = new Float64Array(maxFloors + 1);
     const geodes = [
@@ -8543,7 +8983,7 @@
         const g = [0, 0, 0, 0, 0];
         let mp = 0, sp = 0, pp = 0;
         for (const it of tableItems) {
-          const wt = Number(it.w?.[bi]) || 0;
+          const wt = Number(guardOnly && it.g ? it.g[bi] : it.w?.[bi]) || 0;
           if (wt <= 0) continue;
           if (it.kind === "geode" && it.tier === 4 && !megaOpen) continue;
           if (guardOnly && !it.guard) continue;
@@ -8593,12 +9033,11 @@
       }
       worth[f] = wAcc;
       hiWorth[f] = hiAcc;
-      worthWithPlates[f] = wAcc + (hasPlatesLeft ? 0 : 0);
       money[f] = mAcc;
       shards[f] = sAcc;
       for (let ti = 0; ti < 5; ti++) geodes[ti][f] = gAcc[ti];
     }
-    return { worth, hiWorth, worthWithPlates, money, shards, geodes, mult };
+    return { worth, hiWorth, money, shards, geodes, mult };
   }
   function getTypeFit(T, mon, themeTypes) {
     const dex = T.Game?.DEX?.[mon.id];
@@ -8717,9 +9156,38 @@
     const basePow = powerMap.get(mon.uid) ?? getMonPower(T, mon);
     return basePow * Math.pow(Math.max(0.35, getTypeFit(T, mon, themeObj.types || [])), 0.78) * friendBias;
   }
+  function arceusDayKey(T, m) {
+    if (!m || typeof T?.Game?.isArceus !== "function" || !T.Game.isArceus(m.id)) return "";
+    return m.shiny ? "shiny" : "normal";
+  }
+  function isTakenOrArceusBlocked(T, m, takenSet) {
+    if (!m) return true;
+    if (takenSet.has(m.uid)) return true;
+    const c = arceusDayKey(T, m);
+    if (!c) return false;
+    if (!m.lent) return takenSet.has(`__arc_own:${c}`) || takenSet.has(`__arc_lent:${c}`);
+    return takenSet.has(`__arc_own:${c}`);
+  }
+  function markTakenWithArceus(T, m, takenSet) {
+    if (!m) return;
+    takenSet.add(m.uid);
+    const c = arceusDayKey(T, m);
+    if (c) takenSet.add(`${m.lent ? "__arc_lent:" : "__arc_own:"}${c}`);
+  }
+  function syncTakenArceusKeys(T, teams, takenSet) {
+    for (const k of Array.from(takenSet)) {
+      if (typeof k === "string" && k.startsWith("__arc_")) takenSet.delete(k);
+    }
+    for (const tm of teams) {
+      for (const m of tm || []) {
+        const c = arceusDayKey(T, m);
+        if (c) takenSet.add(`${m.lent ? "__arc_lent:" : "__arc_own:"}${c}`);
+      }
+    }
+  }
   function isValidUgTeam(T, trio, friendUseCount = null) {
     if (!trio || trio.length !== 3) return false;
-    return isTeamLegalApart(T, trio, { maxMega: 1, maxLent: 1, friendUseCount, maxPerFriend: 3 });
+    return isTeamLegalApart(T, trio, { maxMega: 1, maxLent: 1, maxArceus: 1, friendUseCount, maxPerFriend: 3 });
   }
   function getTeamFriendPriority(team) {
     let best = 0;
@@ -8958,8 +9426,8 @@
   }
   function buildPrunedPool(T, eligOwn, eligLend, themeObj, takenSet, poolCache, powerMap, limitOwn = 16, limitLend = 8) {
     const scoreOf = (m) => getThemeCounterScore(T, m, themeObj, poolCache, powerMap);
-    const own = eligOwn.filter((m) => !takenSet.has(m.uid));
-    const lend = eligLend.filter((m) => !takenSet.has(m.uid));
+    const own = eligOwn.filter((m) => !isTakenOrArceusBlocked(T, m, takenSet));
+    const lend = eligLend.filter((m) => !isTakenOrArceusBlocked(T, m, takenSet));
     const byFit = own.slice().sort((a, b) => scoreOf(b) - scoreOf(a));
     const byPow = own.slice().sort((a, b) => (powerMap.get(b.uid) || 0) - (powerMap.get(a.uid) || 0));
     const megas = byFit.filter((m) => isMegaMon(T, m)).slice(0, 6);
@@ -9305,7 +9773,7 @@
         const prelim = [];
         const seenInit = /* @__PURE__ */ new Set();
         const candTeams = [];
-        if (warmEv && warmEv.team && warmEv.team.every((m) => !takenSet.has(m.uid)) && isValidUgTeam(T, warmEv.team, friendUsed3)) {
+        if (warmEv && warmEv.team && warmEv.team.every((m) => !isTakenOrArceusBlocked(T, m, takenSet)) && isValidUgTeam(T, warmEv.team, friendUsed3)) {
           const k = sortedUidsKey(warmEv.team);
           seenInit.add(k);
           candTeams.push(warmEv.team);
@@ -9420,7 +9888,7 @@
           ev
         });
         for (const m of ev.team) {
-          taken2.add(m.uid);
+          markTakenWithArceus(T, m, taken2);
           if (m.lent) {
             const f = String(m.lent.from || "f");
             friendUsed2.set(f, (friendUsed2.get(f) || 0) + 1);
@@ -9497,10 +9965,11 @@
           }
           if (addedMon && replacedUid && bestSwap !== curFull) {
             taken2.delete(replacedUid);
-            taken2.add(addedMon.uid);
+            markTakenWithArceus(T, addedMon, taken2);
             const fid = String(addedMon.lent?.from || "f");
             friendUsed2.set(fid, (friendUsed2.get(fid) || 0) + 1);
             item.ev = pickBestStartOnline(bestSwap.team, item.theme, K_TRAIN, item.usePen) || bestSwap;
+            syncTakenArceusKeys(T, assigned.map((x) => x.ev?.team), taken2);
           }
         }
       }
@@ -9939,7 +10408,7 @@
       }
       assign.set(r, best);
       for (const m of best.team) {
-        taken.add(m.uid);
+        markTakenWithArceus(T, m, taken);
         if (m.lent) {
           const f = String(m.lent.from || "f");
           friendUsed.set(f, (friendUsed.get(f) || 0) + 1);
@@ -10019,7 +10488,7 @@
         let cur = assign.get(r);
         if (!cur) continue;
         const lockedSet = r.yieldedToFuture ? reservedUids : null;
-        const availFree = freeAll.filter((m) => !taken.has(m.uid) && !(lockedSet && lockedSet.has(m.uid)));
+        const availFree = freeAll.filter((m) => !isTakenOrArceusBlocked(T, m, taken) && !(lockedSet && lockedSet.has(m.uid)));
         if (!availFree.length) continue;
         const minTeamScore = Math.min(...cur.team.map((m) => getThemeCounterScore(T, m, r.theme, poolCache, powerMap)));
         const byFitFree = availFree.slice().sort((a, b) => getThemeCounterScore(T, b, r.theme, poolCache, powerMap) - getThemeCounterScore(T, a, r.theme, poolCache, powerMap));
@@ -10037,7 +10506,7 @@
           let bestCand = null;
           const otherHasLent = cur.team.some((m, idx) => idx !== slot && m.lent);
           for (const cand of topFree) {
-            if (taken.has(cand.uid)) continue;
+            if (isTakenOrArceusBlocked(T, cand, taken)) continue;
             if (cand.lent && otherHasLent) continue;
             if (atLootCap && !cand.lent) continue;
             const trial = cur.team.slice();
@@ -10056,7 +10525,7 @@
           if (bestTrial && bestCand) {
             const removed = cur.team[slot];
             taken.delete(removed.uid);
-            taken.add(bestCand.uid);
+            markTakenWithArceus(T, bestCand, taken);
             if (removed.lent) {
               const rf = String(removed.lent.from || "f");
               friendUsed.set(rf, Math.max(0, (friendUsed.get(rf) || 1) - 1));
@@ -10067,6 +10536,7 @@
             }
             cur = bestTrial;
             assign.set(r, cur);
+            syncTakenArceusKeys(T, activeRuns.map((x) => assign.get(x)?.team), taken);
             teamChanged = true;
           }
         }
@@ -10303,6 +10773,10 @@
           if (!m.lent && typeof G.getMon === "function") {
             const liveM = G.getMon(m.uid);
             if (liveM) {
+              if (typeof U.godRest === "function" && U.godRest(liveM)) {
+                conflictMon = String(m.uid);
+                break;
+              }
               const liveRank = G.rankOf ? G.rankOf(liveM) : liveM.rank || 0;
               const liveBan = Array.isArray(liveM.ban) && liveM.ban.length ? liveM.ban.slice().sort().join(",") : "";
               const liveTaste = liveM.taste ? `${liveM.taste.h || ""}:${liveM.taste.n || 0}:${liveM.taste.up ? Object.keys(liveM.taste.up).sort().map((k) => k + "=" + liveM.taste.up[k]).join(",") : ""}` : "";
@@ -10514,11 +10988,7 @@
       return m;
     }
     const kept = /* @__PURE__ */ new Map();
-    function copied(cpObj, cp, lv) {
-      const row = cpObj.by[cp];
-      return Object.assign({}, cpObj.kinds[row[0]], { lv, atk: row[1], spa: row[2] });
-    }
-    function pairOf(att, def, W2, ownM) {
+    function pairOf(att, def, W2) {
       let m1 = kept.get(W2);
       if (!m1) {
         m1 = /* @__PURE__ */ new Map();
@@ -10531,7 +11001,7 @@
       }
       let res = m2.get(def);
       if (res) return res;
-      const a = att.cp >= 0 && ownM && ownM.copy ? copied(ownM.copy, att.cp, att.lv) : att.as && att.as[def.id] || att;
+      const a = att.as && att.as[def.id] || att;
       const mvLen = a.moves.length;
       const raw = new Float64Array(mvLen);
       const eff = new Float64Array(mvLen);
@@ -10559,6 +11029,18 @@
       m2.set(def, res);
       return res;
     }
+    function moveStaticBoost(m, sa, sd) {
+      if (m.hpLow) {
+        return m.hpLow[m.hpLow.length - 1][1] / m.hpBase;
+      }
+      if (m.ifFoeMask) {
+        return sd > 0 && m.ifFoeMask & 1 << sd ? m.ifFullAtk ? 2 / WA[sa] : 2 : 1;
+      }
+      if (m.ifSelfMask) {
+        return sa > 0 && m.ifSelfMask & 1 << sa ? m.ifFullAtk ? 2 / WA[sa] : 2 : 1;
+      }
+      return 1;
+    }
     function damage(p, c, i, pow) {
       const m = p.a.moves[i];
       return ((2 * p.a.lv / 5 + 2) * pow * (m.ph ? c.atk : c.spa) / (m.ph ? c.def : c.spd) / 50 + 2) * (m.tl ? 1 : m.st * p.W[m.t]) * p.eff[i] * p.gap;
@@ -10579,20 +11061,24 @@
       let top = 0;
       for (let i = 0; i < a.n; i++) {
         const m = a.moves[i];
-        const v = worth[i] = (L * m.p * (m.ph ? c.atk : c.spa) / Math.max(1, m.ph ? c.def : c.spd) / 50 + 2) * (m.acc / 100 * m.st * p.W[m.t]) * p.eff[i];
+        const sm = m.ifCure ? 1 : moveStaticBoost(m, sa, sd);
+        const v = worth[i] = (L * m.p * sm * (m.ph ? c.atk : c.spa) / Math.max(1, m.ph ? c.def : c.spd) / 50 + 2) * (m.acc / 100 * m.st * p.W[m.t]) * p.eff[i];
         if (v > top) {
           top = v;
           c.best = i;
         }
       }
       if (a.n && !(top > 0)) c.best = a.struggle;
-      c.does = Float64Array.from(a.moves, (m, i) => damage(p, c, i, m.hp));
+      c.does = Float64Array.from(a.moves, (m, i) => damage(p, c, i, m.hp * moveStaticBoost(m, sa, sd)));
       return c;
     }
-    function sureOf(p, c) {
+    function sureOf(p, c, sa, sd) {
       const M = p.a.moves, list = [];
       for (let i = 0; i < p.a.n; i++) {
-        if (p.eff[i] !== 0) list.push([i, Math.max(1, Math.floor(damage(p, c, i, M[i].lo) * 0.85))]);
+        if (p.eff[i] !== 0) {
+          const sm = moveStaticBoost(M[i], sa, sd);
+          list.push([i, Math.max(1, Math.floor(damage(p, c, i, M[i].lo * sm) * 0.85))]);
+        }
       }
       list.sort((x, y) => M[y[0]].acc - M[x[0]].acc || M[y[0]].p - M[x[0]].p);
       let top = 0;
@@ -10625,14 +11111,70 @@
     const who = new Array(MOST).fill(null);
     const pairs = new Array(MOST * MOST).fill(null);
     const meets = new Float64Array(MOST * MOST).fill(NaN);
-    const hp = new Float64Array(MOST), full = new Float64Array(MOST), spe = new Float64Array(MOST), edge = new Float64Array(MOST), xp = new Float64Array(MOST);
+    const meetIn = new Float64Array(MOST * MOST);
+    const meetOut = new Float64Array(MOST * MOST);
+    const meetWeak = new Float64Array(MOST * MOST);
+    const hp = new Float64Array(MOST), full = new Float64Array(MOST), spe = new Float64Array(MOST), edge = new Float64Array(MOST);
     const sums = new Float64Array(128);
     const st = new Int32Array(MOST), slept = new Int32Array(MOST), lost = new Int32Array(MOST), bit = new Int32Array(MOST), conf = new Int32Array(MOST), landedN = new Int32Array(MOST), sure = new Int32Array(MOST), cap = new Int32Array(MOST), lock = new Int32Array(MOST), due = new Int32Array(MOST), on = new Int32Array(MOST), inA = new Int32Array(MOST), inF = new Int32Array(MOST), queue = new Int32Array(MOST), field = new Int32Array(MOST), hit = new Int32Array(MOST), rank = new Int32Array(MOST), want = new Int32Array(MOST), burnt = new Int32Array(MOST), allyOrd = new Int32Array(MOST);
     for (let i = 0; i < MOST; i++) allyOrd[i] = i;
-    let S = null, W = null, own = [], power = 1, back = 1, nA = 0, nF = 0, sentA = 0, sentF = 0, turn = 0, calm = 0, rage = 0, q = 0, qn = 0, over = 0, ties = 0, changed = false, sorted = false, tally = null;
+    let S = null, W = null, power = 1, back = 1, nA = 0, nF = 0, sentA = 0, sentF = 0, turn = 0, calm = 0, rage = 0, q = 0, qn = 0, over = 0, ties = 0, changed = false, sorted = false, tally = null;
+    let trioSeq = null, trioPh = 0, godFoeKey = "";
+    function dynBoost(m, x, y, sa, sd, forPick) {
+      if (m.hpLow) {
+        const frac = Math.min(1, Math.max(0, hp[x] / Math.max(1, full[x])));
+        const n = Math.floor(48 * frac);
+        const low = m.hpLow;
+        for (let k = 0; k < low.length; k++) if (n <= low[k][0]) return low[k][1] / m.hpBase;
+        return low[low.length - 1][1] / m.hpBase;
+      }
+      if (m.hpUser) {
+        const frac = Math.min(1, Math.max(0, hp[x] / Math.max(1, full[x])));
+        return Math.max(1 / m.hpBase, frac);
+      }
+      if (m.hpFoe) {
+        const frac = Math.min(1, Math.max(0, hp[y] / Math.max(1, full[y])));
+        return Math.max(1 / m.hpBase, frac);
+      }
+      if (m.ifHalf) return hp[y] * 2 <= full[y] ? 2 : 1;
+      if (forPick && m.ifCure) return 1;
+      return moveStaticBoost(m, sa, sd);
+    }
+    function bestLive(p, c, x, y) {
+      const a = p.a, L = 2 * a.lv / 5 + 2, sa = st[x], sd = st[y];
+      let best = a.none, top = 0;
+      for (let i = 0; i < a.n; i++) {
+        const m = a.moves[i];
+        const mul = m.hpVar ? dynBoost(m, x, y, sa, sd, true) : m.ifCure ? 1 : moveStaticBoost(m, sa, sd);
+        const v = (L * m.p * mul * (m.ph ? c.atk : c.spa) / Math.max(1, m.ph ? c.def : c.spd) / 50 + 2) * (m.acc / 100 * m.st * p.W[m.t]) * p.eff[i];
+        if (v > top) {
+          top = v;
+          best = i;
+        }
+      }
+      return a.n && !(top > 0) ? a.struggle : best;
+    }
+    function finisherLive(p, c, x, y, k) {
+      const M = p.a.moves, sa = st[x], sd = st[y], targetHp = hp[y];
+      let best = -1, bestAcc = -1, bestPow = -1;
+      for (let i = 0; i < p.a.n; i++) {
+        if (p.eff[i] === 0) continue;
+        const m = M[i];
+        if (best >= 0 && !(m.acc > bestAcc || m.acc === bestAcc && m.p > bestPow)) continue;
+        const mul = m.hpVar ? dynBoost(m, x, y, sa, sd, false) : moveStaticBoost(m, sa, sd);
+        const rawD = Math.max(1, Math.floor(damage(p, c, i, m.lo * mul) * 0.85));
+        const d = k === 1 ? rawD : Math.max(1, Math.round(rawD * k));
+        if (d >= targetHp) {
+          best = i;
+          bestAcc = m.acc;
+          bestPow = m.p;
+        }
+      }
+      return best;
+    }
     function pair(x, y) {
       const idx = x * MOST + y;
-      return pairs[idx] || (pairs[idx] = pairOf(who[x], who[y], W, own[y]));
+      return pairs[idx] || (pairs[idx] = pairOf(who[x], who[y], W));
     }
     function at(p, x, y) {
       const k = st[x] * 6 + st[y];
@@ -10659,12 +11201,21 @@
       if (s === CONFUSED) return !conf[y];
       return !(st[y] || (s === SLEEP || s === FREEZE) && lock[y] > 0) && !who[y].no[s];
     }
-    function wake(x) {
+    function wake(x, was = SLEEP) {
       st[x] = 0;
       slept[x] = 0;
       lost[x] = 0;
       cap[x] = 0;
-      if (who[x].boss) lock[x] = LOCK_CD + 1;
+      if (was === PARA) sorted = false;
+      if (who[x].boss && was !== PARA) lock[x] = LOCK_CD + 1;
+    }
+    function cureStatus(y, m) {
+      if (!m.ifCure || !(hp[y] > 0) || !st[y]) return;
+      if (m.ifFoeMask & 1 << st[y]) {
+        const was = st[y];
+        bit[y] = 0;
+        wake(y, was);
+      }
     }
     function inflict(y, s) {
       if (s === CONFUSED) conf[y] = 2 + Math.floor(rnd() * 4);
@@ -10688,15 +11239,30 @@
         if (s === SLEEP) slept[y] = 1 + Math.floor(rnd() * most);
       }
     }
+    function phaseFloor(x) {
+      if (x === nA && trioSeq && trioPh < trioSeq.length - 1) {
+        return Math.max(1, Math.round(full[x] * (1 - (trioPh + 1) / trioSeq.length)));
+      }
+      return 0;
+    }
     function hurt(x, n) {
-      hp[x] = Math.max(0, hp[x] - n);
+      hp[x] = Math.max(phaseFloor(x), hp[x] - n);
+    }
+    function checkTrioMorph() {
+      if (!trioSeq || trioPh >= trioSeq.length - 1 || !(hp[nA] > 0)) return;
+      if (hp[nA] <= phaseFloor(nA)) {
+        trioPh++;
+        put(nA, trioSeq[trioPh], full[nA]);
+        godFoeKey = "";
+        changed = true;
+      }
     }
     function down(x) {
       if (hp[x] > 0 || over) return;
       changed = true;
       if (x < nA ? !isUp(0, nA) : !isUp(nA, nF)) over = x < nA ? 2 : 1;
     }
-    function roll(p, c, i, by, y, k) {
+    function roll(p, c, i, by, x, y, k) {
       const m = p.a.moves[i];
       if (m.p <= 0) return 0;
       if (by >= 0 && sure[by]) sure[by] = 0;
@@ -10705,9 +11271,11 @@
         return 0;
       }
       if (p.eff[i] === 0) return 0;
+      const liveMul = m.hpVar ? dynBoost(m, x, y, st[x], st[y], false) : 0;
       if (!m.n) {
         const crit = rnd() < CRIT;
-        const n = Math.max(1, Math.floor(c.does[i] * (crit ? CRIT_MULT : 1) * (0.85 + rnd() * 0.15)));
+        const baseD = m.hpVar ? damage(p, c, i, m.hp * liveMul) : c.does[i];
+        const n = Math.max(1, Math.floor(baseD * (crit ? CRIT_MULT : 1) * (0.85 + rnd() * 0.15)));
         return k === 1 ? n : Math.max(1, Math.round(n * k));
       }
       let hits = m.n;
@@ -10717,9 +11285,11 @@
         for (let r = 0; r < ODDS.length && (v -= ODDS[r]) > 0; r++) hits = r + 3;
       }
       let sum = 0, left = hp[y];
+      const sm = m.hpVar ? liveMul : moveStaticBoost(m, st[x], st[y]);
       for (let h = 0; h < hits; h++) {
         const crit = rnd() < CRIT;
-        let n = Math.max(1, Math.floor((m.ps ? damage(p, c, i, m.ps[h]) : c.does[i]) * (crit ? CRIT_MULT : 1) * (0.85 + rnd() * 0.15)));
+        const baseD = m.ps ? damage(p, c, i, m.ps[h] * sm) : m.hpVar ? damage(p, c, i, m.hp * liveMul) : c.does[i];
+        let n = Math.max(1, Math.floor(baseD * (crit ? CRIT_MULT : 1) * (0.85 + rnd() * 0.15)));
         if (k !== 1) n = Math.max(1, Math.round(n * k));
         if (left > 0) {
           left -= n;
@@ -10735,6 +11305,7 @@
         const got = Math.min(full[x] - hp[x], Math.max(1, Math.ceil(full[x] * m.dr)));
         if (was > 0 && hp[x] > 0 && got > 0) hp[x] += got;
       }
+      cureStatus(y, m);
       if (!(hp[y] > 0)) return;
       if (st[y] === FREEZE && m.fire) wake(y);
       if (!m.fs) return;
@@ -10750,15 +11321,21 @@
       return null;
     }
     function attack(x, y, k) {
-      const p = pair(x, y), c = at(p, x, y), list = c.sure || sureOf(p, c);
-      const least = (j) => k === 1 ? list[j] : Math.max(1, Math.round(list[j] * k));
+      const p = pair(x, y), c = at(p, x, y);
       let i = -1;
-      if (list.length && least(list.length - 1) >= hp[y]) {
-        for (let j = 1; i < 0; j += 2) if (least(j) >= hp[y]) i = list[j - 1];
+      if (p.a.hasHpVar) {
+        i = finisherLive(p, c, x, y, k);
+      } else {
+        const list = c.sure || sureOf(p, c, st[x], st[y]);
+        const least = (j) => k === 1 ? list[j] : Math.max(1, Math.round(list[j] * k));
+        if (list.length && least(list.length - 1) >= hp[y]) {
+          for (let j = 1; i < 0; j += 2) if (least(j) >= hp[y]) i = list[j - 1];
+        }
       }
       if (i < 0 && p.ail.length) {
         const s = ailOf(p, y);
-        if (s && (rnd() < STATUS_MOVE || p.a.moves[c.best].tl)) {
+        const bestI = p.a.hasHpVar ? bestLive(p, c, x, y) : c.best;
+        if (s && (rnd() < STATUS_MOVE || p.a.moves[bestI].tl)) {
           if (rnd() * 100 < s.c * chance(y, s.s)) {
             landStatus(y, s.s, x);
             calm = 0;
@@ -10766,8 +11343,8 @@
           return 0;
         }
       }
-      if (i < 0) i = c.best;
-      const n = roll(p, c, i, x, y, k);
+      if (i < 0) i = p.a.hasHpVar ? bestLive(p, c, x, y) : c.best;
+      const n = roll(p, c, i, x, x, y, k);
       if (tally && x < nA) {
         tally[3 * x] += n;
         tally[3 * x + 1]++;
@@ -10792,9 +11369,21 @@
       const a = who[x];
       let best = a.none, top = 0;
       for (let i = 0; i < a.n; i++) sums[i] = 0;
-      for (let j = 0; j < n; j++) {
-        const y = field[j], v = at(pair(x, y), x, y).worth;
-        for (let i = 0; i < a.n; i++) sums[i] += v[i];
+      if (a.hasHpVar) {
+        const L = 2 * a.lv / 5 + 2, sa = st[x];
+        for (let j = 0; j < n; j++) {
+          const y = field[j], p = pair(x, y), c = at(p, x, y), sd = st[y];
+          for (let i = 0; i < a.n; i++) {
+            const m = a.moves[i];
+            const mul = m.hpVar ? dynBoost(m, x, y, sa, sd, true) : m.ifCure ? 1 : moveStaticBoost(m, sa, sd);
+            sums[i] += (L * m.p * mul * (m.ph ? c.atk : c.spa) / Math.max(1, m.ph ? c.def : c.spd) / 50 + 2) * (m.acc / 100 * m.st * p.W[m.t]) * p.eff[i];
+          }
+        }
+      } else {
+        for (let j = 0; j < n; j++) {
+          const y = field[j], v = at(pair(x, y), x, y).worth;
+          for (let i = 0; i < a.n; i++) sums[i] += v[i];
+        }
       }
       for (let i = 0; i < a.n; i++) if (sums[i] > top) {
         top = sums[i];
@@ -10809,7 +11398,7 @@
       if (m.p <= 0) return attack(x, field[Math.floor(rnd() * n)], power);
       for (let j = 0; j < n; j++) hit[j] = field[j];
       for (let j = 0; j < n; j++) {
-        const y = hit[j], p = pair(x, y), d = roll(p, at(p, x, y), i, -1, y, k);
+        const y = hit[j], p = pair(x, y), d = roll(p, at(p, x, y), i, -1, x, y, k);
         if (d) {
           calm = 0;
           land(x, y, m, d);
@@ -10819,10 +11408,11 @@
       return 0;
     }
     function strike(x, y, i, k) {
-      const p = pair(x, y), n = roll(p, at(p, x, y), i, x, y, back * k);
+      const p = pair(x, y), n = roll(p, at(p, x, y), i, x, x, y, back * k);
       if (n) {
         calm = 0;
         hurt(y, n);
+        cureStatus(y, p.a.moves[i]);
       }
     }
     function backMove(x, y) {
@@ -10848,21 +11438,83 @@
       const ownB = who[x].burst, all = ownB < 0 ? bestOn(x, n) : -1;
       for (let j = 0; j < n; j++) hit[j] = field[j];
       for (let j = 0; j < n; j++) {
-        const y = hit[j], p = pair(x, y);
-        strike(x, y, ownB < 0 ? all : p.raw[ownB] !== 0 ? ownB : at(p, x, y).best, BURST);
+        const y = hit[j], p = pair(x, y), c = at(p, x, y);
+        const bestI = p.a.hasHpVar ? bestLive(p, c, x, y) : c.best;
+        strike(x, y, ownB < 0 ? all : p.raw[ownB] !== 0 ? ownB : bestI, BURST);
       }
       rage = 0;
       for (let j = 0; j < n; j++) down(hit[j]);
     }
+    let lastEff = 1;
     function hitsOn(x, y) {
       const p = pair(x, y), c = p.cases[0] || (p.cases[0] = caseOf(p, 0, 0)), m = p.a.moves[c.best];
-      const per = m.p > 0 && p.eff[c.best] ? Math.max(1, Math.floor(damage(p, c, c.best, m.p) * 0.925)) * m.acc / 100 : 0;
+      const eff = m.p <= 0 ? 0 : m.tl ? 1 : p.eff[c.best];
+      lastEff = eff;
+      const per = eff ? Math.max(1, Math.floor(damage(p, c, c.best, m.p * moveStaticBoost(m, 0, 0)) * 0.925)) * m.acc / 100 : 0;
       return per > 0 ? Math.max(1, full[y] / per) : NO_MOVE;
     }
     function meet(x, y) {
       const k = x * MOST + y;
-      if (Number.isNaN(meets[k])) meets[k] = Math.log2(hitsOn(y, x) / hitsOn(x, y));
+      if (Number.isNaN(meets[k])) {
+        const outH = hitsOn(x, y);
+        const inH = hitsOn(y, x);
+        meets[k] = Math.log2(inH / outH);
+        meetIn[k] = inH;
+        meetOut[k] = outH;
+        meetWeak[k] = lastEff;
+      }
       return meets[k];
+    }
+    function scoreMulti(x, foes) {
+      if (foes < 2) return meet(x, hit[0]);
+      let inRate = 0, outRate = 0, weak = 0;
+      for (let k = 0; k < foes; k++) {
+        const idx = x * MOST + hit[k];
+        if (Number.isNaN(meets[idx])) meet(x, hit[k]);
+        inRate += 1 / meetIn[idx];
+        if (1 / meetOut[idx] > outRate) outRate = 1 / meetOut[idx];
+        if (meetWeak[idx] > weak) weak = meetWeak[idx];
+      }
+      return Math.log2(outRate / inRate) - (weak >= 4 ? 1.5 : weak >= 2 ? 0.5 : 0);
+    }
+    function adaptArceusField() {
+      let foes = 0;
+      for (let i = nA; i < nF && foes < S.foeSlots; i++) if (hp[i] > 0) hit[foes++] = i;
+      if (!foes) return false;
+      let gx = -1;
+      for (let ai = 0; ai < nA; ai++) {
+        const i = allyOrd[ai];
+        if (hp[i] > 0 && who[i].faces && who[i].faces.length > 1) {
+          gx = i;
+          break;
+        }
+      }
+      if (gx < 0) return false;
+      let fk = "";
+      for (let k = 0; k < foes; k++) fk += (k ? "," : "") + hit[k] + ":" + who[hit[k]].id;
+      if (godFoeKey === fk) return false;
+      godFoeKey = fk;
+      const cur = who[gx], faces = cur.faces, origFull = full[gx];
+      let bestF = cur, top = scoreMulti(gx, foes) + 0.05;
+      for (let fi = 0; fi < faces.length; fi++) {
+        const cand = faces[fi];
+        if (cand === cur) continue;
+        put(gx, cand, cand.hp);
+        const sc = scoreMulti(gx, foes);
+        if (sc > top) {
+          top = sc;
+          bestF = cand;
+        }
+      }
+      put(gx, bestF, bestF === cur ? origFull : bestF.hp);
+      if (bestF !== cur) {
+        if (origFull !== bestF.hp) {
+          hp[gx] = Math.min(bestF.hp, Math.max(1, Math.round(hp[gx] * bestF.hp / Math.max(1, origFull))));
+        }
+        sorted = false;
+        return has(inA, sentA, gx);
+      }
+      return false;
     }
     function has(list, n, x) {
       for (let i = 0; i < n; i++) if (list[i] === x) return true;
@@ -10893,9 +11545,11 @@
     }
     function sendIn() {
       changed = sorted = came = false;
+      const arceusSwitched = adaptArceusField();
+      if (arceusSwitched) came = true;
       if (sentA === nA && sentF === nF - nA) {
         for (let i = 0; i < nF; i++) if (!(hp[i] > 0)) on[i] = due[i] = 0;
-        return false;
+        return came;
       }
       let foes = 0, up = 0;
       for (let i = nA; i < nF && foes < S.foeSlots; i++) if (hp[i] > 0) hit[foes++] = i;
@@ -10905,9 +11559,7 @@
       }
       if (AUTO && foes) {
         for (let j = 0; j < up; j++) {
-          let sum = 0;
-          for (let k = 0; k < foes; k++) sum += meet(rank[j], hit[k]);
-          edge[rank[j]] = sum / foes + (has(inA, sentA, rank[j]) ? 0.1 : 0);
+          edge[rank[j]] = scoreMulti(rank[j], foes) + (has(inA, sentA, rank[j]) ? 0.1 : 0);
         }
         for (let j = 1; j < up; j++) {
           const x = rank[j];
@@ -11007,8 +11659,9 @@
       for (let i = 0; i < sentF; i++) {
         const z = inF[i];
         if (z < 0 || !(hp[z] > 0)) continue;
-        const p = pair(x, z), b = at(p, x, z).best, m = p.a.moves[b];
-        const v = Math.max(0, m.p) * (m.tl ? 1 : p.eff[b]) / Math.max(1, hp[z]) * (0.95 + rnd() * 0.1);
+        const p = pair(x, z), c = at(p, x, z), b = p.a.hasHpVar ? bestLive(p, c, x, z) : c.best, m = p.a.moves[b];
+        const mul = m.hpVar ? dynBoost(m, x, z, st[x], st[z], false) : moveStaticBoost(m, st[x], st[z]);
+        const v = Math.max(0, m.p) * mul * (m.tl ? 1 : p.eff[b]) / Math.max(1, hp[z]) * (0.95 + rnd() * 0.1);
         if (y < 0 || v > top) {
           top = v;
           y = z;
@@ -11103,8 +11756,22 @@
       }
       for (let i = 0; i < nF; i++) on[i] = due[i] = conf[i] = landedN[i] = 0;
       sentA = sentF = turn = calm = rage = over = 0;
+      trioSeq = null;
+      trioPh = 0;
+      godFoeKey = "";
       sendIn();
       order();
+      if (foes[0] && foes[0].trio && foes[0].trio.length > 1) {
+        trioSeq = foes[0].trio.slice();
+        for (let i = trioSeq.length - 1; i > 0; i--) {
+          const j = Math.floor(rnd() * (i + 1));
+          const tmp = trioSeq[i];
+          trioSeq[i] = trioSeq[j];
+          trioSeq[j] = tmp;
+        }
+        put(nA, trioSeq[0], full[nA]);
+        godFoeKey = "";
+      }
     }
     function play(max) {
       let steps = 0;
@@ -11128,6 +11795,7 @@
             acted = true;
           }
         }
+        if (!over) checkTrioMorph();
       }
       return steps;
     }
@@ -11148,7 +11816,6 @@
     function runs(list, course, dice, n, out, o = 0, sumsOut = null) {
       rngMode = 0;
       tally = sumsOut || null;
-      own = list;
       if (list.length !== nA) {
         nA = list.length;
         who.fill(null);
@@ -11165,7 +11832,6 @@
         for (let i = 0; i < nA; i++) {
           put(i, list[i], list[i].hp);
           sure[i] = lock[i] = 0;
-          xp[i] = list[i].xp || 0;
         }
         heal();
         let steps = 0, won = 1, far = 0;
@@ -11220,7 +11886,6 @@
         mState = (Number(diceOrSeed) || 1) >>> 0;
       }
       tally = null;
-      own = allyFighters;
       const lenA = allyFighters.length;
       if (lenA !== nA) {
         nA = lenA;
@@ -11232,7 +11897,6 @@
         allyOrd[i] = i;
         put(i, allyFighters[i], allyFighters[i].hp);
         sure[i] = lock[i] = 0;
-        xp[i] = 0;
       }
       heal();
       let floors = 0, steps = 0;
@@ -11283,6 +11947,22 @@
       const mkMove = (key, onM, tl) => {
         const mv = MV[key], hits = tl ? null : C.MULTI_HIT[key], fx = tl ? null : ST.MOVES[key];
         const p = G.movePower(key, onM);
+        const hpCfg = tl ? null : C.POWER_HP && C.POWER_HP[key] || null;
+        const ifCfg = tl ? null : C.POWER_IF && C.POWER_IF[key] || null;
+        let ifFoeMask = 0, ifSelfMask = 0;
+        if (ifCfg && Array.isArray(ifCfg.foe)) {
+          for (let k = 0; k < ifCfg.foe.length; k++) ifFoeMask |= 1 << code(ifCfg.foe[k]);
+        }
+        if (ifCfg && Array.isArray(ifCfg.self)) {
+          for (let k = 0; k < ifCfg.self.length; k++) ifSelfMask |= 1 << code(ifCfg.self[k]);
+        }
+        const hpLow = hpCfg && Array.isArray(hpCfg.low) ? hpCfg.low : null;
+        const hpUser = !!(hpCfg && hpCfg.user);
+        const hpFoe = !!(hpCfg && hpCfg.foe);
+        const ifHalf = !!(ifCfg && ifCfg.half);
+        const hpBase = G.movePower(key) || p || 1;
+        const hpMean = hpCfg && !hpLow ? C.POWER_HP_MEAN != null ? C.POWER_HP_MEAN : 0.6 : 1;
+        const hpVar = !!(hpCfg || ifHalf);
         return {
           t: types.indexOf(mv.type),
           ph: mv.cat === "phys",
@@ -11297,7 +11977,18 @@
           fs: fx ? code(fx[0]) : 0,
           fc: fx ? Math.min(fx[1], ST.capOf(key)) : 0,
           fire: mv.type === "fire",
-          tl: !!tl
+          tl: !!tl,
+          hpLow,
+          hpUser,
+          hpFoe,
+          hpBase,
+          hpMean,
+          hpVar,
+          ifFoeMask,
+          ifSelfMask,
+          ifHalf,
+          ifFullAtk: !!(ifCfg && ifCfg.fullAtk),
+          ifCure: !!(ifCfg && ifCfg.cure)
         };
       };
       const moves = [], ail = [], known = /* @__PURE__ */ Object.create(null);
@@ -11326,7 +12017,9 @@
       const struggle = add(mkMove("struggle", void 0, true));
       const last = n ? null : G.bestMoveAgainst(m, []);
       const none = last ? add(Object.assign(mkMove(last.key, m, false), { p: last.power, acc: last.acc })) : struggle;
-      const burst = extra(zone && zone.burst);
+      const t0 = own[0];
+      const burstKey = zone && zone.wb && zone.burst && t0 && MV[`${zone.burst}-${t0}`] ? `${zone.burst}-${t0}` : zone && zone.burst;
+      const burst = extra(burstKey);
       const counter = extra(zone && zone.counter);
       let asMap = null;
       if (m.id === DITTO && Array.isArray(foes) && foes.length) {
@@ -11334,6 +12027,11 @@
         for (let i = 0; i < foes.length; i++) {
           if (foes[i] !== DITTO) asMap[foes[i]] = compileFighter(T, Object.assign({}, m, { id: foes[i] }), [], null, null);
         }
+      }
+      let hasHpVar = false;
+      for (let i = 0; i < moves.length; i++) if (moves[i].hpVar) {
+        hasHpVar = true;
+        break;
       }
       return {
         id: m.id,
@@ -11352,13 +12050,13 @@
         burst,
         counter,
         ail,
+        hasHpVar,
         no: BT_STATUS.map((x, i) => i > 0 && i < 6 && !ST.canGet({ id: m.id }, x)),
         self: Math.max(1, Math.floor((2 * lv / 5 + 2) * 40 * s.atk / s.def / 50 + 2)),
         boss: m.rageMax != null,
         er: m.elite ? C.ELITE.RESIST[m.elite] != null ? C.ELITE.RESIST[m.elite] : 1 : 1,
         hurt: m.elite ? C.ELITE.HURT[m.elite] != null ? C.ELITE.HURT[m.elite] : C.BOSS_STATUS.HURT : C.BOSS_STATUS.HURT,
         as: asMap,
-        cp: -1,
         up: m.shiny ? 1 : Math.max(1, Math.min(lv, C.MAX_LEVEL) / C.MAX_LEVEL * Math.pow(C.UNDERGROUND.RANK_STAT, G.rankOf(m))),
         xp: 0,
         need: 0,
@@ -11450,6 +12148,16 @@
     const lift = null;
     const foeF = compileFighter(T, foeM, [], z, zoneCtx);
     if (!foeF) return null;
+    if (z.id === 493 && z.wb && typeof T.WorldBoss?.trio === "function") {
+      const trioTypes = T.WorldBoss.trio();
+      if (Array.isArray(trioTypes) && trioTypes.length > 1) {
+        const trioFighters = trioTypes.map((tp) => {
+          const fid = T.FORMS?.plateForm?.(tp) ?? foeM.id;
+          return compileFighter(T, Object.assign({}, foeM, { id: fid }), [], z, zoneCtx);
+        }).filter(Boolean);
+        if (trioFighters.length > 1) foeF.trio = trioFighters;
+      }
+    }
     const types = Object.keys(T.TYPE_CHART);
     const WX = T.WEATHER;
     const bossNode = {
@@ -11507,6 +12215,11 @@
     function fighterOf(mon) {
       if (!mon || !mon.id) return null;
       const isDitto = mon.id === 132;
+      const isGod = typeof G.isArceus === "function" && G.isArceus(mon.id);
+      const godForms = isGod && typeof G.godForms === "function" ? G.godForms() : "";
+      const realGodMon = isGod && !mon.lent && mon.uid && typeof G.getMon === "function" ? G.getMon(mon.uid) || mon : mon;
+      const godPeers = isGod && !mon.lent && typeof G.godFaces === "function" ? withZoneContext(T, zoneCtx, () => (G.godFaces(realGodMon) || []).filter((x) => x && x.uid !== mon.uid)) : [];
+      const peerKey = godPeers.length ? godPeers.map((p) => `${p.id}:${p.level || 1}:${p.rank || 0}:${p.sb ?? ""}:${fastTasteKey(p.taste)}:${Array.isArray(p.ban) ? p.ban.join(",") : ""}`).sort().join(";") : "";
       const cache = isDitto ? dittoCache : fighterCache;
       const key = [
         ctxKey,
@@ -11519,7 +12232,9 @@
         mon.statMult || 1,
         mon.lent ? 1 : 0,
         fastTasteKey(mon.taste),
-        Array.isArray(mon.ban) && mon.ban.length ? mon.ban.join(",") : ""
+        Array.isArray(mon.ban) && mon.ban.length ? mon.ban.join(",") : "",
+        godForms,
+        peerKey
       ].join("|");
       const hit = cache.get(key);
       if (hit !== void 0) return hit;
@@ -11531,6 +12246,22 @@
         f = compileFighter(T, cp, isDitto ? foeIds : [], null, zoneCtx);
       } catch {
         f = null;
+      }
+      if (f && godPeers.length) {
+        const faces = [f];
+        for (let pi = 0; pi < godPeers.length; pi++) {
+          const pm = Object.assign({}, godPeers[pi]);
+          delete pm.hp;
+          delete pm.status;
+          try {
+            const pf = compileFighter(T, pm, [], null, zoneCtx);
+            if (pf) faces.push(pf);
+          } catch {
+          }
+        }
+        if (faces.length > 1) {
+          for (let fi = 0; fi < faces.length; fi++) faces[fi].faces = faces;
+        }
       }
       cache.set(key, f);
       return f;
@@ -11742,6 +12473,11 @@
     function fighterOf(mon) {
       if (!mon || !mon.id) return null;
       const isDitto = mon.id === 132;
+      const isGod = typeof G.isArceus === "function" && G.isArceus(mon.id);
+      const godForms = isGod && typeof G.godForms === "function" ? G.godForms() : "";
+      const realGodMon = isGod && !mon.lent && mon.uid && typeof G.getMon === "function" ? G.getMon(mon.uid) || mon : mon;
+      const godPeers = isGod && !mon.lent && typeof G.godFaces === "function" ? withZoneContext(T, zoneCtx, () => (G.godFaces(realGodMon) || []).filter((x) => x && x.uid !== mon.uid)) : [];
+      const peerKey = godPeers.length ? godPeers.map((p) => `${p.id}:${p.level || 1}:${p.rank || 0}:${p.sb ?? ""}:${fastTasteKey(p.taste)}:${Array.isArray(p.ban) ? p.ban.join(",") : ""}`).sort().join(";") : "";
       const cache = isDitto ? dittoCache : fighterCache;
       const key = [
         ctxKey,
@@ -11754,7 +12490,9 @@
         mon.statMult || 1,
         mon.lent ? 1 : 0,
         fastTasteKey(mon.taste),
-        Array.isArray(mon.ban) && mon.ban.length ? mon.ban.join(",") : ""
+        Array.isArray(mon.ban) && mon.ban.length ? mon.ban.join(",") : "",
+        godForms,
+        peerKey
       ].join("|");
       const hit = cache.get(key);
       if (hit !== void 0) return hit;
@@ -11766,6 +12504,22 @@
         f = compileFighter(T, cp, isDitto ? allFoeIds : [], null, zoneCtx);
       } catch {
         f = null;
+      }
+      if (f && godPeers.length) {
+        const faces = [f];
+        for (let pi = 0; pi < godPeers.length; pi++) {
+          const pm = Object.assign({}, godPeers[pi]);
+          delete pm.hp;
+          delete pm.status;
+          try {
+            const pf = compileFighter(T, pm, [], null, zoneCtx);
+            if (pf) faces.push(pf);
+          } catch {
+          }
+        }
+        if (faces.length > 1) {
+          for (let fi = 0; fi < faces.length; fi++) faces[fi].faces = faces;
+        }
       }
       cache.set(key, f);
       return f;
@@ -11867,22 +12621,8 @@
     73841,
     77191
   ]);
-  function isMega(T, m) {
-    return !!(T.FORMS?.isMega?.(m.id) || T.Game.DEX[m.id]?.mega);
-  }
   function isLegend(T, m) {
     return !!(T.Game.isLegend && T.Game.isLegend(m.id));
-  }
-  function beingKeyOf2(T, m) {
-    try {
-      if (T.Game?.beingOf) return String(T.Game.beingOf(m));
-    } catch {
-    }
-    try {
-      if (T.FORMS?.baseOf) return String(T.FORMS.baseOf(m.id) || m.id);
-    } catch {
-    }
-    return String(m.id);
   }
   function isValidEventTeam(T, list, {
     maxLen = 6,
@@ -11901,12 +12641,12 @@
       if (!m || uids.has(m.uid)) return false;
       uids.add(m.uid);
       if (uniqueSpecies) {
-        const k = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf2(T, m);
+        const k = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf(T, m);
         if (keys.has(k)) return false;
         keys.add(k);
       }
       if (isLegend(T, m)) leg++;
-      if (isMega(T, m)) meg++;
+      if (isMegaMon(T, m)) meg++;
       if (m.lent) lent++;
       for (let j = i + 1; j < list.length; j++) {
         if (isMonPairConflict(T, m, list[j], { uniqueBySpecies })) return false;
@@ -11924,10 +12664,10 @@
       const m = item?.mon || item;
       if (!m || !m.uid) continue;
       const lg = isLegend(T, m) ? 1 : 0;
-      const mg = isMega(T, m) ? 1 : 0;
+      const mg = isMegaMon(T, m) ? 1 : 0;
       const lt = m.lent ? 1 : 0;
       if (leg + lg > maxLegend || meg + mg > maxMega || lent + lt > maxLent) continue;
-      const k = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf2(T, m);
+      const k = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf(T, m);
       if (uniqueSpecies && keys.has(k)) continue;
       if (team.some((e) => isMonPairConflict(T, e, m, { uniqueBySpecies }))) continue;
       team.push(m);
@@ -11957,7 +12697,7 @@
         eff = Math.min(T.CONFIG.TYPE_EFF_MAX || 4, Math.max(T.CONFIG.TYPE_EFF_MIN || 0.25, eff));
         const stat = mv.ph ? f.atk : f.spa;
         const foeDef = mv.ph ? foe.def : foe.spd;
-        const score = mv.p * (mv.acc / 100) * mv.st * (sky ? sky[mv.t] ?? 1 : 1) * eff * (stat / Math.max(1, foeDef));
+        const score = mv.p * (mv.hpMean ?? 1) * (mv.acc / 100) * mv.st * (sky ? sky[mv.t] ?? 1 : 1) * eff * (stat / Math.max(1, foeDef));
         if (score > bestOff) bestOff = score;
         if (mv.fs > 0 && mv.fc > 0 && !foe.no?.[mv.fs] && eff > 0) {
           secAil = Math.max(secAil, mv.fc * (mv.acc / 100) * 0.6);
@@ -12038,7 +12778,7 @@
     const typeCount = /* @__PURE__ */ Object.create(null);
     for (const it of deduped) {
       const m = it.m;
-      const mg = isMega(T, m);
+      const mg = isMegaMon(T, m);
       const lg = !mg && isLegend(T, m);
       if (mg) {
         if (megN < maxMega) {
@@ -12092,7 +12832,7 @@
         if (out.length >= lim) break;
         const m = it.mon;
         if (!m || seen.has(m.uid)) continue;
-        const sk = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf2(T, m);
+        const sk = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf(T, m);
         if (seenKey.has(sk)) continue;
         seen.add(m.uid);
         seenKey.add(sk);
@@ -12100,20 +12840,20 @@
       }
       return out;
     };
-    const legends = dedupBucket(scored.filter((x) => !x.mon.lent && isLegend(T, x.mon) && !isMega(T, x.mon)), quick ? 6 : 8);
-    const megas = dedupBucket(scored.filter((x) => !x.mon.lent && isMega(T, x.mon)), quick ? 6 : 8);
-    const regulars = dedupBucket(scored.filter((x) => !x.mon.lent && !isLegend(T, x.mon) && !isMega(T, x.mon)), quick ? 18 : 26);
+    const legends = dedupBucket(scored.filter((x) => !x.mon.lent && isLegend(T, x.mon) && !isMegaMon(T, x.mon)), quick ? 6 : 8);
+    const megas = dedupBucket(scored.filter((x) => !x.mon.lent && isMegaMon(T, x.mon)), quick ? 6 : 8);
+    const regulars = dedupBucket(scored.filter((x) => !x.mon.lent && !isLegend(T, x.mon) && !isMegaMon(T, x.mon)), quick ? 18 : 26);
     const lends = includeLend ? dedupBucket(scored.filter((x) => !!x.mon.lent), quick ? 6 : 8) : [];
     const ailmenters = dedupBucket(
-      scored.filter((x) => (x.ailScore || 0) > 0 && !x.mon.lent && !isLegend(T, x.mon) && !isMega(T, x.mon)).sort((a, b) => (b.ailScore || 0) - (a.ailScore || 0)),
+      scored.filter((x) => (x.ailScore || 0) > 0 && !x.mon.lent && !isLegend(T, x.mon) && !isMegaMon(T, x.mon)).sort((a, b) => (b.ailScore || 0) - (a.ailScore || 0)),
       6
     );
     return { legends, megas, regulars, lends, ailmenters };
   }
   function candidatesForSlot(T, team, slotIdx, buckets) {
     const cur = team[slotIdx];
-    const curIsLeg = cur && isLegend(T, cur) && !isMega(T, cur);
-    const curIsMega = cur && isMega(T, cur);
+    const curIsLeg = cur && isLegend(T, cur) && !isMegaMon(T, cur);
+    const curIsMega = cur && isMegaMon(T, cur);
     const curIsLend = cur && !!cur.lent;
     const order = curIsLeg ? [buckets.legends, buckets.regulars, buckets.ailmenters, buckets.megas, buckets.lends] : curIsMega ? [buckets.megas, buckets.regulars, buckets.ailmenters, buckets.legends, buckets.lends] : curIsLend ? [buckets.lends, buckets.regulars, buckets.ailmenters, buckets.legends, buckets.megas] : [buckets.regulars, buckets.ailmenters, buckets.lends, buckets.megas, buckets.legends];
     const out = [];
@@ -12162,9 +12902,10 @@
       pool = lends.length ? [...owned, ...lends] : owned;
     }
     if (!pool.length) return null;
+    const scoreFoes = arena.foeF.trio && arena.foeF.trio.length > 1 ? arena.foeF.trio : [arena.foeF];
     const scored = [];
     for (const m of pool) {
-      const mt = preScoreMonMetrics(T, m, arena.fighterOf, [arena.foeF], arena.sky);
+      const mt = preScoreMonMetrics(T, m, arena.fighterOf, scoreFoes, arena.sky);
       if (mt.score > 0) scored.push({ mon: m, score: mt.score, tankScore: mt.tankScore, ailScore: mt.ailScore });
     }
     if (!scored.length) return null;
@@ -12496,7 +13237,12 @@
     if (!G || !LZ) return { rows: [], ms: 0, decision: null };
     const t0 = performance.now();
     const ctx = createArenaContext(T);
-    const zones = [...LZ.ZONES || [], ...LZ.MEGA_ZONES || []].filter((z) => z && !z.noElite && !z.wb && !z.mch);
+    const wbZone = typeof LZ.get === "function" ? LZ.get(493) : null;
+    const zones = [
+      ...LZ.ZONES || [],
+      ...LZ.MEGA_ZONES || [],
+      ...wbZone && wbZone.wb && typeof LZ.eliteOpen === "function" && LZ.eliteOpen(wbZone) ? [wbZone] : []
+    ].filter((z) => z && !z.noElite && !z.mch && (!z.wb || typeof LZ.eliteOpen === "function" && LZ.eliteOpen(z)));
     const targets = [];
     const seen = /* @__PURE__ */ new Set();
     for (const z of zones) {
@@ -12516,13 +13262,14 @@
       }
       const foeId = typeof LZ.eliteFoe === "function" ? LZ.eliteFoe(z) || z.id : z.id;
       const best = typeof LZ.eliteBest === "function" ? Number(LZ.eliteBest(z.id)) || 0 : 0;
-      const chromaDone = !!G.S?.elite?.[z.id]?.cx?.caught;
+      const chromaStage = typeof LZ.chromaStage === "function" ? Number(LZ.chromaStage(z.id)) : G.S?.elite?.[z.id]?.cx?.caught ? 3 : 0;
+      const chromaDone = chromaStage === 3;
       let nextTier = best < 5 ? best + 1 : 6;
       if (z.mega) {
         const capDone = !!T.MegaRaid?.capDone?.(z.id);
         if (!capDone) nextTier = 7;
       }
-      if (best >= 5 && chromaDone) continue;
+      if (best >= 5 && (chromaDone || z.wb && chromaStage !== 2)) continue;
       targets.push({ z, zoneId: z.id, foeId, tier: nextTier, best, isMega: !!z.mega });
     }
     const allOwnedAvail = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent);
@@ -12545,7 +13292,7 @@
       const tg = targets[i];
       if (onProgress) onProgress(`\u626B\u63CF\u7CBE\u82F1 ${i + 1}/${targets.length} \xB7 ${monName(T, tg.foeId)}\u2026`, (i + 1) / Math.max(1, targets.length));
       const isReplay = tg.tier >= 1 && tg.tier <= 5 && typeof LZ.eliteReplay === "function" && !!LZ.eliteReplay(tg.zoneId, tg.tier);
-      const allowLend = includeLend && !isReplay;
+      const allowLend = includeLend && !isReplay && !tg.z?.wb;
       const res = await huntRaidTeam(ctx, tg.zoneId, tg.foeId, tg.tier, {
         includeLend: allowLend,
         ownedPool,
@@ -12764,12 +13511,14 @@
   function resolveDefaultMegaPrepTarget(T, { preferNext = true } = {}) {
     const MR = T?.MegaRaid, LZ = T?.LegendZones;
     const now = getClockNow(T);
-    const bosses = Array.isArray(MR?.BOSSES) ? MR.BOSSES : (LZ?.MEGA_ZONES || []).map((z) => z.id);
+    const posters = Array.isArray(MR?.POSTERS) && MR.POSTERS.length ? MR.POSTERS : [[71501, 71502], [77191], [73801, 73811], [73821, 73831, 73841]];
+    let curBosses = [];
     let curBoss = null;
     let curOpen = false;
     try {
-      curBoss = resolveMegaRaidBoss(T) || null;
-      curOpen = curBoss ? typeof MR?.open === "function" ? !!MR.open(curBoss) : typeof MR?.closed === "function" ? !MR.closed() : false : false;
+      curBosses = resolveMegaRaidBosses(T);
+      curBoss = curBosses[0] || resolveMegaRaidBoss(T) || null;
+      curOpen = curBoss ? typeof MR?.open === "function" ? curBosses.some((id) => !!MR.open(id)) : typeof MR?.closed === "function" ? !MR.closed() : false : false;
     } catch {
     }
     try {
@@ -12777,8 +13526,10 @@
       if (nxt && nxt.boss) {
         const atMs = Number(nxt.at) || (nxt.date ? Date.parse(nxt.date) : 0);
         const days = atMs > now ? Math.max(1, Math.ceil((atMs - now) / 864e5)) : 0;
+        const nextBosses = Array.isArray(nxt.bosses) && nxt.bosses.length ? nxt.bosses.map(Number) : posters.find((g) => g.includes(Number(nxt.boss))) || [Number(nxt.boss)];
         return {
           zoneId: Number(nxt.boss),
+          bosses: nextBosses,
           statusLabel: days > 0 ? `\u4E0B\u5468\u9884\u544A \xB7 \u5269 ${days} \u5929` : "\u4E0B\u671F\u8F6E\u6362\u9884\u544A",
           openNow: false,
           nextAt: atMs || null,
@@ -12788,11 +13539,12 @@
     } catch {
     }
     if (curBoss) {
-      if (preferNext && bosses.length > 1) {
-        const idx = bosses.findIndex((b) => Number(b) === curBoss);
-        const nextId = idx >= 0 ? Number(bosses[(idx + 1) % bosses.length]) : curBoss;
+      const gIdx = posters.findIndex((g) => Array.isArray(g) && g.some((b) => Number(b) === Number(curBoss)));
+      if (preferNext && posters.length > 1 && gIdx >= 0) {
+        const nextGroup = posters[(gIdx + 1) % posters.length].map(Number);
         return {
-          zoneId: nextId,
+          zoneId: Number(nextGroup[0]),
+          bosses: nextGroup,
           statusLabel: curOpen ? "\u4E0B\u5468\u8F6E\u6362\u9884\u544A\uFF08\u672C\u5468\u5F00\u653E\u4E2D\uFF09" : "\u4E0B\u671F\u8F6E\u6362\u9884\u544A",
           openNow: curOpen,
           curBoss,
@@ -12800,10 +13552,18 @@
           dateStr: ""
         };
       }
-      return { zoneId: curBoss, statusLabel: curOpen ? "\u672C\u5468\u5F00\u653E\u4E2D" : "\u5F53\u524D\u8F6E\u6362", openNow: curOpen, curBoss, nextAt: null, dateStr: "" };
+      return {
+        zoneId: curBoss,
+        bosses: curBosses.length ? curBosses : [curBoss],
+        statusLabel: curOpen ? "\u672C\u5468\u5F00\u653E\u4E2D" : "\u5F53\u524D\u8F6E\u6362",
+        openNow: curOpen,
+        curBoss,
+        nextAt: null,
+        dateStr: ""
+      };
     }
     const fallback = LZ?.MEGA_ZONES?.[0]?.id || 73831;
-    return { zoneId: Number(fallback), statusLabel: "\u624B\u52A8\u5907\u6218", openNow: false, nextAt: null, dateStr: "" };
+    return { zoneId: Number(fallback), bosses: [Number(fallback)], statusLabel: "\u624B\u52A8\u5907\u6218", openNow: false, nextAt: null, dateStr: "" };
   }
   function getMainAttackStatOf(T, m) {
     const dex = T.Game?.DEX?.[m.id];
@@ -12864,7 +13624,7 @@
       const baseT = upgTeam.slice();
       const baseWr = upgRes.winRate;
       const teamRules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend ? 1 : 0, uniqueSpecies: true };
-      const slotOrderByWeak = baseT.map((m, idx) => ({ idx, share: shares[idx] || 0, leg: isLegend(T, m), mega: isMega(T, m) })).sort((a, b) => a.share - b.share);
+      const slotOrderByWeak = baseT.map((m, idx) => ({ idx, share: shares[idx] || 0, leg: isLegend(T, m), mega: isMegaMon(T, m) })).sort((a, b) => a.share - b.share);
       const speciesBaseOf = (mOrId) => {
         const id = typeof mOrId === "object" ? Number(mOrId?.id) : Number(mOrId);
         if (!id) return 0;
@@ -12894,8 +13654,8 @@
             if (isValidEventTeam(T, trial, teamRules)) return { slot: legIdx, trial, replaceMon: team[legIdx] };
           }
         }
-        if (isMega(T, cand)) {
-          const mgIdx = team.findIndex((m) => isMega(T, m));
+        if (isMegaMon(T, cand)) {
+          const mgIdx = team.findIndex((m) => isMegaMon(T, m));
           if (mgIdx >= 0) {
             if (isLocked(mgIdx)) return null;
             const trial = team.slice();
@@ -12971,9 +13731,9 @@
           n++;
         }
       };
-      pushBox(boxScored.filter((x) => isLegend(T, x.raw) && !isMega(T, x.raw)), 4);
-      pushBox(boxScored.filter((x) => isMega(T, x.raw)), 4);
-      pushBox(boxScored.filter((x) => !isLegend(T, x.raw) && !isMega(T, x.raw)), 6);
+      pushBox(boxScored.filter((x) => isLegend(T, x.raw) && !isMegaMon(T, x.raw)), 4);
+      pushBox(boxScored.filter((x) => isMegaMon(T, x.raw)), 4);
+      pushBox(boxScored.filter((x) => !isLegend(T, x.raw) && !isMegaMon(T, x.raw)), 6);
       const boxPicks = [];
       for (const cand of boxTop) {
         if (budget) await budget.maybeYield();
@@ -12993,7 +13753,7 @@
             avgFar: ev.avgFar,
             gain: ev.winRate - baseWr,
             isLegend: isLegend(T, cand.raw),
-            isMega: isMega(T, cand.raw),
+            isMega: isMegaMon(T, cand.raw),
             simMon: cand.simMon,
             source: "box"
           });
@@ -13038,12 +13798,12 @@
           n++;
         }
       };
-      pushDex(dexByBulk.filter((x) => isLegend(T, x.simMon) && !isMega(T, x.simMon)), 6);
-      pushDex(dexByBulk.filter((x) => isMega(T, x.simMon)), 6);
-      pushDex(dexByBulk.filter((x) => !isLegend(T, x.simMon) && !isMega(T, x.simMon)), 6);
-      pushDex(dexScored.filter((x) => isLegend(T, x.simMon) && !isMega(T, x.simMon)), 3);
-      pushDex(dexScored.filter((x) => isMega(T, x.simMon)), 3);
-      pushDex(dexScored.filter((x) => !isLegend(T, x.simMon) && !isMega(T, x.simMon)), 4);
+      pushDex(dexByBulk.filter((x) => isLegend(T, x.simMon) && !isMegaMon(T, x.simMon)), 6);
+      pushDex(dexByBulk.filter((x) => isMegaMon(T, x.simMon)), 6);
+      pushDex(dexByBulk.filter((x) => !isLegend(T, x.simMon) && !isMegaMon(T, x.simMon)), 6);
+      pushDex(dexScored.filter((x) => isLegend(T, x.simMon) && !isMegaMon(T, x.simMon)), 3);
+      pushDex(dexScored.filter((x) => isMegaMon(T, x.simMon)), 3);
+      pushDex(dexScored.filter((x) => !isLegend(T, x.simMon) && !isMegaMon(T, x.simMon)), 4);
       const acquirePicks = [];
       for (const cand of dexTop) {
         if (budget) await budget.maybeYield();
@@ -13060,7 +13820,7 @@
             avgFar: ev.avgFar,
             gain: ev.winRate - baseWr,
             isLegend: isLegend(T, cand.simMon),
-            isMega: isMega(T, cand.simMon),
+            isMega: isMegaMon(T, cand.simMon),
             simMon: cand.simMon,
             source: "acquire"
           });
@@ -13333,8 +14093,8 @@
     }).sort((a, b) => b.score - a.score);
     const rules = { maxLen: 6, maxLegend: 6, maxMega: 1, maxLent: 0, uniqueSpecies: true, uniqueBySpecies: false };
     const candyCands = [
-      ...scored.filter((x) => isMega(T, x.mon)).slice(0, 4),
-      ...scored.filter((x) => !isMega(T, x.mon)).slice(0, 20)
+      ...scored.filter((x) => isMegaMon(T, x.mon)).slice(0, 4),
+      ...scored.filter((x) => !isMegaMon(T, x.mon)).slice(0, 20)
     ];
     const fighterCache = /* @__PURE__ */ new Map();
     const compileAlly = (m) => {
@@ -13450,8 +14210,8 @@
     }).sort((a, b) => b.score - a.score);
     const rules = { maxLen: teamSize, maxLegend: teamSize, maxMega: 1, maxLent: 0, uniqueSpecies: true, uniqueBySpecies: false };
     const blocCands = [
-      ...pool.filter((x) => isMega(T, x.mon)).slice(0, 4),
-      ...pool.filter((x) => !isMega(T, x.mon)).slice(0, 24)
+      ...pool.filter((x) => isMegaMon(T, x.mon)).slice(0, 4),
+      ...pool.filter((x) => !isMegaMon(T, x.mon)).slice(0, 24)
     ];
     let bestTeam = buildSeedTeam(T, pool, rules);
     const memo = /* @__PURE__ */ new Map();
@@ -14024,6 +14784,148 @@
     };
   }
 
+  // src/ui/helpers.js
+  function escHtml(str) {
+    return String(str == null ? "" : str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  }
+  function fmtNum(n) {
+    const v = Number(n) || 0;
+    if (Math.abs(v) >= 1e8) return (v / 1e8).toFixed(2) + "\u4EBF";
+    if (Math.abs(v) >= 1e4) return (v / 1e4).toFixed(1) + "\u4E07";
+    return Math.round(v).toLocaleString("zh-CN");
+  }
+  function fmtMoney(n) {
+    return Math.round(Number(n) || 0).toLocaleString("zh-CN") + " \u20BD";
+  }
+  function fmtEta(ms) {
+    const sec = Math.max(0, Math.round((Number(ms) || 0) / 1e3));
+    if (sec < 60) return `${sec}\u79D2`;
+    const min = Math.floor(sec / 60);
+    if (min < 60) return `${min}\u5206${sec % 60 ? sec % 60 + "\u79D2" : ""}`;
+    const hr = Math.floor(min / 60);
+    const remM = min % 60;
+    if (hr < 24) return `${hr}\u65F6${remM}\u5206`;
+    const day = Math.floor(hr / 24);
+    const remH = hr % 24;
+    return `${day}\u5929${remH}\u65F6`;
+  }
+  function fmtClockHM(ts, steadyRef) {
+    try {
+      const wall = steadyRef ? Date.now() + (Number(ts) - Number(steadyRef)) : Number(ts);
+      const d = new Date(wall);
+      return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+    } catch {
+      return "--:--";
+    }
+  }
+  function fmtPct(rate) {
+    return `${Math.round((Number(rate) || 0) * 100)}%`;
+  }
+  function monSpriteUrl(T, id, shiny = false) {
+    const numId = Number(id) || 0;
+    if (!numId) return "";
+    try {
+      if (T?.UI && typeof T.UI.monSrc === "function") {
+        const s = T.UI.monSrc(numId, !!shiny);
+        if (s) return s;
+      }
+    } catch {
+    }
+    const rev = T?.ICON_REV || "";
+    return `assets/pokemon/${shiny ? "shiny/" : ""}${numId}.png${rev}`;
+  }
+  function itemSpriteUrl(T, key) {
+    if (!key) return "";
+    try {
+      if (T?.UI && typeof T.UI.itemSrc === "function") {
+        const s = T.UI.itemSrc(key);
+        if (s) return s;
+      }
+    } catch {
+    }
+    return `assets/items/${key}.png`;
+  }
+  function monSpriteImg(T, id, shiny = false, cls = "pd-mon-ic", alt = "") {
+    const numId = Number(id) || 0;
+    const src = monSpriteUrl(T, numId, shiny);
+    if (!src) return "";
+    let imgStyle = "";
+    try {
+      const b = T?.SPRITE_BOUNDS?.[`assets/pokemon/${numId}.png`];
+      if (Array.isArray(b) && b.length === 4) {
+        const bw = Math.max(1, Number(b[2]) - Number(b[0]));
+        const bh = Math.max(1, Number(b[3]) - Number(b[1]));
+        const cx = (Number(b[0]) + Number(b[2])) / 2;
+        const cy = (Number(b[1]) + Number(b[3])) / 2;
+        const fillRatio = cls.includes("pd-home-blastoise") ? 0.96 : 0.86;
+        const scale = Math.min(2.6, Math.max(1, fillRatio / (Math.max(bw, bh) / 68)));
+        const tx = (34 - cx) / 68 * 100;
+        const ty = (28 - cy) / 68 * 100;
+        imgStyle = ` style="transform:scale(${scale.toFixed(3)}) translate(${tx.toFixed(2)}%,${ty.toFixed(2)}%)"`;
+      }
+    } catch {
+    }
+    return `<span class="pd-sp-box ${escHtml(cls)}"><img class="pd-sp-img" src="${escHtml(src)}" alt="${escHtml(alt)}" loading="lazy"${imgStyle}></span>`;
+  }
+  function itemSpriteImg(T, key, cls = "pd-item-ic", alt = "") {
+    const src = itemSpriteUrl(T, key);
+    if (!src) return "";
+    return `<img class="${cls}" src="${escHtml(src)}" alt="${escHtml(alt)}" loading="lazy">`;
+  }
+  async function copyText(text) {
+    const s = String(text || "");
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(s);
+        return true;
+      }
+    } catch {
+    }
+    try {
+      const ta = document.createElement("textarea");
+      ta.value = s;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand("copy");
+      ta.remove();
+      return ok;
+    } catch {
+      return false;
+    }
+  }
+  var ROTOM_FAB_SVG = `<span class="pd-fab-avatar" aria-hidden="true"><img class="pd-fab-sp" src="assets/pokemon/9.png" alt="\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F"><svg class="pd-fab-fallback" style="display:none" width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="34" r="21" fill="#1d6de5" stroke="#07080d" stroke-width="3"/><path d="M16 20L10 8L22 14M48 20L54 8L42 14" fill="#cbd5e1" stroke="#07080d" stroke-width="3" stroke-linejoin="round"/><ellipse cx="25" cy="31" rx="3.2" ry="4" fill="#ffffff"/><ellipse cx="39" cy="31" rx="3.2" ry="4" fill="#ffffff"/><circle cx="25.8" cy="31.5" r="1.8" fill="#0f172a"/><circle cx="38.2" cy="31.5" r="1.8" fill="#0f172a"/><path d="M23 43C27 46 37 46 41 43" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/></svg></span>`;
+  var ICONS = {
+    home: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9 21v-6h6v6"/></svg>',
+    monitor: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>',
+    explore: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8"/></svg>',
+    combat: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/></svg>',
+    growth: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>',
+    menuGrid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>',
+    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
+    refresh: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
+    close: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
+  };
+  var FEATURE_ICONS = {
+    daily: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6M7 17h4"/></svg>',
+    train: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>',
+    shiny: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>',
+    nursery: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.4 0 7-3.4 7-8.2C19 8.2 15.6 2 12 2S5 8.2 5 13.8C5 18.6 7.6 22 12 22z"/><path d="M8.5 13.5l2.5 2 4.5-4"/></svg>',
+    underground: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
+    mega: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c0-4 2-6.5 3.5-6.5s3.5 2.5 3.5 6.5"/><path d="M7.5 10.5c3-2 6-2 9 0"/></svg>',
+    raid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/><path d="M5 19l3-3M19 19l-3-3"/></svg>',
+    tower: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21h12M8 21V8l4-5 4 5v13M10 13h4M10 17h4"/></svg>',
+    candy: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M7 7L3 5l2 4M17 17l4 2-2-4M17 7l4-2-2 4M7 17l-4 2 2-4"/></svg>',
+    bloc: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>',
+    cult: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 18 3 22 9 12 22 2 9 6 3"/><line x1="2" y1="9" x2="22" y2="9"/></svg>',
+    mega_prep: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>',
+    trade: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>',
+    sell: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-1.4 1.1-2.5 2.5-2.5s2.5 1.1 2.5 2.5c0 2-2.5 2-2.5 4M12 17h.01"/></svg>',
+    ban: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/></svg>',
+    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>'
+  };
+
   // src/engine/world-trade-predict.js
   function pickVal(v, idx, def) {
     if (Array.isArray(v)) return Number(v[idx] != null ? v[idx] : def);
@@ -14036,11 +14938,6 @@
       const d = new Date(ts || Date.now());
       return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
     }
-  }
-  function fmtClockHM(ts, steadyRef) {
-    const wall = steadyRef ? Date.now() + (ts - steadyRef) : ts;
-    const d = new Date(wall);
-    return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
   }
   function fmtCdShort(ms) {
     const s = Math.max(0, Math.floor(ms / 1e3));
@@ -14128,52 +15025,88 @@
   function mystPoolFor(T, mon) {
     try {
       const G = T && T.Game;
-      const S = G && G.S;
       const EVOS = T && T.EVOLUTIONS || {};
       if (!G || !G.DEX || !mon) return [];
-      const tIdx = G.tierIndex ? Number(G.tierIndex(mon.id)) : 0;
-      const shinyBaseOnly = !!T?.CONFIG?.ONLINE_TRADE?.SHINY_BASE;
-      const prevMap = /* @__PURE__ */ Object.create(null);
-      if (shinyBaseOnly) {
-        for (const [fromId, edges] of Object.entries(EVOS)) {
-          for (const e of edges || []) if (e && e.to) prevMap[Number(e.to)] = Number(fromId);
+      const monId = Number(mon.id);
+      const tIdx = G.tierIndex ? Number(G.tierIndex(monId)) : 0;
+      const prevo = G.PREVO || {};
+      const kidsOf = (id) => {
+        if (typeof G.familyKids === "function") {
+          try {
+            return G.familyKids(id) || [];
+          } catch {
+          }
         }
-      }
-      const ownedSet = /* @__PURE__ */ Object.create(null);
-      for (const m of getAllOwnedMons(T)) {
-        if (!m || !m.id || !!m.shiny !== !!mon.shiny) continue;
+        return (EVOS[id] || []).map((e) => Number(e?.to)).filter((x) => x > 0 && x < 1e4);
+      };
+      const regOf = (id) => typeof G.regionOfDex === "function" ? G.regionOfDex(id) : null;
+      const liveBase = /* @__PURE__ */ new Set();
+      const allLive = [
+        ...getAllOwnedMons(T),
+        ...typeof G.tradingMons === "function" ? (() => {
+          try {
+            return G.tradingMons() || [];
+          } catch {
+            return [];
+          }
+        })() : [],
+        mon
+      ];
+      for (const m of allLive) {
+        if (!m || !m.id || !m.shiny) continue;
         const mid = Number(m.id);
-        ownedSet[mid] = 1;
+        liveBase.add(mid);
         try {
           const b = T.FORMS?.baseOf?.(mid);
-          if (b) ownedSet[Number(b)] = 1;
+          if (b && Number(b) !== mid) liveBase.add(Number(b));
         } catch {
         }
       }
-      const unlockedRegs = /* @__PURE__ */ new Set();
+      const excluded = new Set(liveBase);
+      for (const startId of liveBase) {
+        excluded.add(startId);
+        const upGuard = /* @__PURE__ */ new Set();
+        for (let p = prevo[startId]?.from; p != null && !upGuard.has(p); p = prevo[p]?.from) {
+          upGuard.add(p);
+          excluded.add(Number(p));
+        }
+        let cur = startId;
+        const downGuard = /* @__PURE__ */ new Set([cur]);
+        for (let kids = kidsOf(cur); kids.length === 1; kids = kidsOf(cur)) {
+          const nxt = Number(kids[0]);
+          if (!nxt || downGuard.has(nxt)) break;
+          downGuard.add(nxt);
+          excluded.add(nxt);
+          cur = nxt;
+        }
+      }
+      const openRegs = /* @__PURE__ */ new Set();
       try {
         for (const r of T.STORY?.REGIONS || []) {
-          if (!r?.key) continue;
-          if (typeof G.regionUnlocked === "function" ? G.regionUnlocked(r.key) : true) unlockedRegs.add(r.key);
+          if (!r || !r.open || !r.dex) continue;
+          const rk = regOf(r.dex[0]) || r.key;
+          if (rk) openRegs.add(rk);
         }
       } catch {
       }
-      const pool = [];
-      for (const [k, d] of Object.entries(G.DEX)) {
+      const ja = [];
+      for (const k of Object.keys(G.DEX)) {
         const id = Number(k);
-        if (!d || d.mega || d.legendary || d.mythical || id >= 1e4) continue;
-        if (shinyBaseOnly && prevMap[id]) continue;
-        if (unlockedRegs.size && d.reg && !unlockedRegs.has(d.reg)) continue;
+        const d = G.DEX[id];
+        if (!d || !(id < 1e4)) continue;
+        const baseId = T.FORMS?.baseOf?.(id) ?? id;
+        if (baseId !== id) continue;
         if (G.tierIndex && Number(G.tierIndex(id)) !== tIdx) continue;
-        if (G.shinyTradeOk && mon.shiny && !G.shinyTradeOk(id)) continue;
-        if (mon.shiny) {
-          if (ownedSet[id] || typeof G.shinyGot === "function" && G.shinyGot(id) || S?.dex?.[id]?.s || S?.dex?.[id]?.shiny) continue;
-        } else if (ownedSet[id] || (S?.dex?.[id]?.n || 0) > 0) {
-          continue;
+        if (openRegs.size) {
+          const rk = regOf(id);
+          if (rk && !openRegs.has(rk)) continue;
         }
-        pool.push(id);
+        if (d.legendary || d.mythical || d.unique || d.mega) continue;
+        if (typeof G.questTrade === "function" && !G.questTrade(id, true)) continue;
+        ja.push(id);
       }
-      return pool;
+      const mn = ja.filter((id) => id !== monId && !excluded.has(id));
+      return mn.length ? mn : ja.filter((id) => id !== monId);
     } catch {
       return [];
     }
@@ -14945,8 +15878,8 @@
         const need = Number(goal?.need) || Number(M?.NURSE_EGGS) || 25;
         return {
           shortTag: `\u52A9\u4EA7${curN}/${need}`,
-          condLabel: wantShiny ? `\u5F02\u8272\u5DEE\u4E0D\u591A\u5A03\u5A03\u5728\u57F9\u80B2\u5C4B\u966A\u4F34\u5176\u4ED6\u7CBE\u7075\u4EA7\u86CB ${need} \u9897` : `\u5DEE\u4E0D\u591A\u5A03\u5A03\u5728\u57F9\u80B2\u5C4B\u966A\u4F34\u5176\u4ED6\u7CBE\u7075\u4EA7\u86CB ${need} \u9897\uFF08\u5F02\u8272\u5F97\u95EA\u77F3\uFF09`,
-          detail: `\u9700\u4E0E\u5176\u4ED6\u975E\u767E\u53D8\u602A\u7CBE\u7075\u540C\u4F4F\u57F9\u80B2\u5C4B\u52A9\u4EA7 \xB7 \u5F53\u524D\u8FDB\u5EA6 ${curN}/${need} \u86CB`,
+          condLabel: wantShiny ? `\u5F02\u8272\u5DEE\u4E0D\u591A\u5A03\u5A03\u5728\u57F9\u80B2\u5C4B\uFF08\u5BC4\u517B\u4F4D\u6216\u652F\u63F4\u4F4D\uFF09\u966A\u4F34\u5176\u4ED6\u7CBE\u7075\u4EA7\u86CB ${need} \u9897` : `\u5DEE\u4E0D\u591A\u5A03\u5A03\u5728\u57F9\u80B2\u5C4B\uFF08\u5BC4\u517B\u4F4D\u6216\u652F\u63F4\u4F4D\uFF09\u966A\u4F34\u5176\u4ED6\u7CBE\u7075\u4EA7\u86CB ${need} \u9897\uFF08\u5F02\u8272\u5F97\u95EA\u77F3\uFF09`,
+          detail: `\u5BC4\u517B\u4F4D\u6216\u652F\u63F4\u4F4D\u5747\u53EF\u7D2F\u8BA1\u52A9\u4EA7 \xB7 \u5F53\u524D\u8FDB\u5EA6 ${curN}/${need} \u86CB`,
           specialJump: { screen: "pension", label: "\u53BB\u57F9\u80B2\u5C4B \u2197" }
         };
       }
@@ -15019,6 +15952,34 @@
         mkCat("special", "\u7279\u6B8A\u9014\u5F84", specialRows)
       ]
     };
+  }
+  function filterNeverShiny(T, ids) {
+    const list = Array.isArray(ids) ? ids.map(Number).filter((x) => x > 0) : [];
+    if (!list.length) return [];
+    const G = T?.Game;
+    if (G && typeof G.neverShiny === "function") {
+      try {
+        return G.neverShiny(list);
+      } catch {
+      }
+    }
+    const dex = G?.S?.dex || {};
+    const unownSet = new Set((T?.UNOWN?.ids || []).map(Number));
+    const famOf = (raw) => {
+      const n = Number(raw);
+      const b = unownSet.has(n) ? 201 : T?.FORMS?.baseOf?.(n) ?? n;
+      return typeof G?.candyFamily === "function" ? G.candyFamily(b) : typeof G?.famHead === "function" ? G.famHead(b) : b;
+    };
+    const seenFam = /* @__PURE__ */ new Set();
+    for (const [k, v] of Object.entries(dex)) {
+      if (v && (v.shiny || v.s)) seenFam.add(famOf(k));
+    }
+    for (const m of getAllOwnedMons(T)) {
+      if (m && m.shiny) seenFam.add(famOf(m.id));
+    }
+    const byFam = list.filter((id) => !seenFam.has(famOf(id)));
+    if (byFam.length) return byFam;
+    return list.filter((id) => !(typeof G?.shinyGot === "function" ? G.shinyGot(id) : !!(dex[id]?.shiny || dex[id]?.s)));
   }
   function analyzeShinyTrade(T) {
     const G = T.Game, C = T.CONFIG, WT = T.WorldTrade;
@@ -15192,6 +16153,7 @@
     const dexMissingList = [];
     const dexSeen = new Set(seenAsk);
     const allDexIds = Object.keys(G.DEX || {}).map(Number).filter((id) => id > 0 && id < 1e4).sort((a, b) => a - b);
+    const neverShinySet = new Set(filterNeverShiny(T, allDexIds.filter((id) => canShinyTrade(id))));
     for (const id of allDexIds) {
       if (dexSeen.has(id) || !canShinyTrade(id) || hasShinyDex(id)) continue;
       const direct = getDirectAncestryChain(id).filter((cid) => canShinyTrade(cid));
@@ -15201,6 +16163,7 @@
       const fullFam = getEvolutionChain(front);
       const missingCnt = fullFam.filter((cid) => !hasShinyDex(cid)).length;
       const endId = fullFam[fullFam.length - 1] || front;
+      const isNeverFam = neverShinySet.has(front);
       dexMissingList.push({
         askId: front,
         askName: monName(T, front),
@@ -15208,8 +16171,9 @@
         finalName: monName(T, endId),
         isPreEvo: missingCnt > 1 && endId !== front,
         missingCnt,
-        tag: missingCnt > 1 ? `\u8FDB\u5316\u94FE\u53EF\u8FDE\u5F00 ${missingCnt} \u683C\u95EA\u5149\u56FE\u9274` : "\u8865\u9F50\u672A\u5F00\u95EA\u5149\u56FE\u9274",
-        pri: missingCnt * 20 + (coreFinalSet.has(endId) ? 5 : 0),
+        neverShinyFamily: isNeverFam,
+        tag: isNeverFam ? missingCnt > 1 ? `\u672A\u83B7\u5F02\u8272\u5BB6\u65CF \xB7 \u8FDE\u5F00 ${missingCnt} \u683C` : "\u672A\u83B7\u5F02\u8272\u5BB6\u65CF \xB7 \u4F18\u5148\u8865\u95EA" : missingCnt > 1 ? `\u8FDB\u5316\u94FE\u53EF\u8FDE\u5F00 ${missingCnt} \u683C\u95EA\u5149\u56FE\u9274` : "\u8865\u9F50\u672A\u5F00\u95EA\u5149\u56FE\u9274",
+        pri: (isNeverFam ? 100 : 0) + missingCnt * 20 + (coreFinalSet.has(endId) ? 5 : 0),
         tierKey: tierKeyOf(front)
       });
     }
@@ -15764,21 +16728,31 @@
     const G = T.Game, C = T.CONFIG;
     if (!G || !G.S) return [];
     const pen = G.S.pension || {};
-    const list = Array.isArray(pen.mons) ? pen.mons : [];
+    const list = (Array.isArray(pen.mons) ? pen.mons : []).filter((slot) => slot && !slot.sup && slot.mon);
     const share = Number(C.CANDY_LEVEL_SHARE) || 3;
     const shinyMult = Number(C.PENSION?.SHINY_CANDY_MULT) || 10;
     const candyMin = Number(C.PENSION?.CANDY_MIN) || 5;
     const xlXp = getExpCandyXlXp(T);
-    const allUnmaxed = getAllOwnedMons(T).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) < (C.MAX_LEVEL || 100));
-    const famHead = (id) => typeof G.famHead === "function" ? G.famHead(id) : id;
+    const maxLv = C.MAX_LEVEL || 100;
+    const fallbackPool = getAllOwnedMons(T).filter((m) => m && m.id && !m.lent && m._pdLoc !== "trade");
+    const famKey = (id) => typeof G.candyFamily === "function" ? G.candyFamily(id) : typeof G.famHead === "function" ? G.famHead(id) : id;
+    const isUnmaxed = (x) => typeof G.capped === "function" ? !G.capped(x) : (Number(x.level) || 1) < maxLv;
     return list.map((slot) => {
-      const m = slot?.mon;
-      if (!m) return null;
-      const head = famHead(m.id);
-      const sameFamUnmaxed = allUnmaxed.filter((x) => famHead(x.id) === head);
+      const m = slot.mon;
+      const head = famKey(m.id);
+      let pool = fallbackPool;
+      try {
+        if (typeof G.collection === "function") {
+          const col = G.collection(m.reg);
+          if (Array.isArray(col) && col.length) pool = col;
+        }
+      } catch {
+      }
+      const sameFamUnmaxed = pool.filter((x) => x && x.id && !x.lent && famKey(x.id) === head && isUnmaxed(x));
       const div = Math.max(1, sameFamUnmaxed.length);
       const lv0 = Math.max(1, Number(m.level) || 1);
-      const mult = m.shiny ? shinyMult : 1;
+      const supXpMult = 1 + (typeof G.supportXp === "function" ? Number(G.supportXp(m)) || 0 : 0);
+      const mult = (m.shiny ? shinyMult : 1) * supXpMult;
       const prog = totalLevel100Progress(G, m);
       const singleCandyXpAt = (lv) => {
         const baseLvXp = typeof G.levelXp === "function" ? Math.max(10, Number(G.levelXp(lv)) || 10) : Math.max(10, Number(G.xpForNext?.(lv, m)) || 10);
@@ -15873,7 +16847,8 @@
     const buffUntil = Number(S.buffs?.shiny?.until) || 0;
     const buffOn = buffUntil > now;
     const buffLeftMs = buffOn ? Math.max(0, buffUntil - now) : 0;
-    const buffRate = Math.min(1, baseRate * (Number(C.SHINY_BERRY_MULT) || 2));
+    const starfMult = Number(C.BUFF_BERRIES?.["starf-berry"]?.mult) || Number(C.SHINY_BERRY_MULT) || 2;
+    const buffRate = Math.min(1, baseRate * starfMult);
     const starfCnt = Number(G.itemCount?.("starf-berry")) || Number(S.items?.["starf-berry"]) || 0;
     const cacheKey = `${start}|${regKey}|${baseRate}|${buffRate}`;
     const prev = _wildShinyCache.get(T);
@@ -15939,12 +16914,21 @@
     const P = C.PENSION || {};
     const serverEgg = !!(T.Cloud && T.Cloud.eggServer);
     const pen = S.pension || {};
-    const mons = (Array.isArray(pen.mons) ? pen.mons : []).map((x) => x?.mon).filter(Boolean);
+    const rawSlots = Array.isArray(pen.mons) ? pen.mons : [];
+    const layerSlots = typeof G.pensionLayers === "function" ? (() => {
+      try {
+        return G.pensionLayers() || [];
+      } catch {
+        return [];
+      }
+    })() : rawSlots.filter((x) => x && !x.sup && x.mon);
+    const layers = layerSlots.map((x) => x?.mon || x).filter((m) => m && m.id);
     const eggs = Array.isArray(pen.eggs) ? pen.eggs : [];
     const now = getClockNow(T);
-    const curK = Math.max(0, Number(pen.k ?? pen.eggN ?? S.eggN) || 0);
+    const curK = Number.isFinite(Number(pen.laid)) ? Math.max(0, Math.floor(Number(pen.laid))) : Math.max(0, (Number(S.stats?.hatched) || 0) + eggs.length);
     const belueCnt = Number(G.itemCount?.("belue-berry")) || Number(S.items?.["belue-berry"]) || 0;
-    const belueOn = !!(pen.bx || pen.belue || pen.belueNext || (Number(pen.belueUntil) || 0) > now);
+    const belueCountActive = Math.max(0, Number(pen.bx) || 0);
+    const belueOn = !!(belueCountActive > 0 || pen.belue || pen.belueNext || (Number(pen.belueUntil) || 0) > now);
     let baseRate = Number(P.SHINY_RATE) || 1 / 512;
     try {
       if (typeof G.pensionShinyRate === "function") {
@@ -15955,43 +16939,111 @@
     }
     const shinyParentRate = Number(P.SHINY_PARENT_RATE) || 1 / 16;
     const berryMult = Number(P.SHINY_BERRY_MULT) || (Number(C.SHINY_BERRY_MULT) || 2);
-    const hasShinyParent = mons.some((m) => !!m.shiny);
-    const shinyLocks = new Set(P.SHINY_LOCK || [490]);
-    const hasLockedSpecies = mons.some((m) => shinyLocks.has(Number(m.id)));
-    const spikyCfg = P.SPIKY_PICHU || { parents: [25, 26], form: 17201, rate: 0.01 };
-    const hasPikachuParent = mons.some((m) => (spikyCfg.parents || [25, 26]).includes(Number(m.id)));
+    let dittoShinyBoost = 1;
+    try {
+      const dittoMon = typeof G.pensionDitto === "function" ? G.pensionDitto() : null;
+      if (dittoMon?.shiny && typeof G.support === "function") {
+        const sd = Number(G.support("eggs"));
+        if (Number.isFinite(sd) && sd > 1) dittoShinyBoost = sd;
+      }
+    } catch {
+    }
+    let twinPct = 0;
+    let spareActive = false;
+    try {
+      if (typeof G.penSupports === "function" && typeof G.supportKey === "function") {
+        const sups = G.penSupports() || [];
+        const hatchSup = sups.find((x) => x?.mon && G.supportKey(x.mon.id) === "hatch");
+        if (hatchSup && typeof G.twinRate === "function" && typeof G.supportRank === "function") {
+          twinPct = Math.max(0, Number(G.twinRate(G.supportRank(hatchSup.mon))) || 0);
+        }
+      }
+      if (typeof G.support === "function") spareActive = !!G.support("spare");
+    } catch {
+    }
+    const eggSlotsMax = typeof G.penOpen === "function" ? Number(G.penOpen("eggs")) || Number(P.INCUBATOR) || 4 : Number(P.INCUBATOR) || 4;
+    const hasShinyParent = layers.some((m) => !!m.shiny);
+    const shinyLocks = new Set((P.SHINY_LOCK || [490]).map(Number));
+    const oneOnly = new Set((P.ONE_ONLY || [17201]).map(Number));
+    const spikyCfg = P.SPIKY_PICHU || { egg: 172, parents: [25, 26], form: 17201, rate: 0.01 };
+    const eggSpeciesOf = (parent, k) => {
+      let te = P.LAYS?.[parent.id] ?? T.FORMS?.eggOf?.(parent.id) ?? (typeof G.famHead === "function" ? G.famHead(parent.id) : parent.id);
+      te = Number(te) || Number(parent.id);
+      if (spikyCfg && te === Number(spikyCfg.egg || 172) && (spikyCfg.parents || [25, 26]).includes(Number(parent.id))) {
+        if (typeof G.fixedRoll === "function" && G.fixedRoll("egg", k, 2) < (Number(spikyCfg.rate) || 0.01)) {
+          te = Number(spikyCfg.form || 17201);
+        }
+      }
+      return te;
+    };
+    const allLocked = layers.length > 0 && layers.every((m) => {
+      const eid = Number(P.LAYS?.[m.id] ?? T.FORMS?.eggOf?.(m.id) ?? (typeof G.famHead === "function" ? G.famHead(m.id) : m.id));
+      return shinyLocks.has(eid);
+    });
+    const hasPikachuParent = layers.some((m) => (spikyCfg.parents || [25, 26]).includes(Number(m.id)));
     const hasSpikyAlready = getAllOwnedMons(T).some((m) => Number(m.id) === Number(spikyCfg.form || 17201));
-    const effectiveBase = hasShinyParent ? shinyParentRate : baseRate;
-    const rateOff = effectiveBase;
+    const effectiveBase = (hasShinyParent ? Math.max(shinyParentRate, baseRate) : baseRate) * dittoShinyBoost;
+    const rateOff = Math.min(1, effectiveBase);
     const rateOn = Math.min(1, effectiveBase * berryMult);
     const hitsOff = [];
     const hitsOn = [];
-    if (!serverEgg && typeof G.fixedRoll === "function" && !hasLockedSpecies) {
-      const scanMax = hasShinyParent ? 60 : 400;
+    const hitDetails = [];
+    if (!serverEgg && typeof G.fixedRoll === "function" && layers.length > 0 && !allLocked) {
+      const scanMax = hasShinyParent || dittoShinyBoost > 1 ? 80 : 400;
+      let kCursor = curK;
       for (let step = 1; step <= scanMax && (hitsOff.length < 4 || hitsOn.length < 4); step++) {
-        const r = G.fixedRoll("egg", curK + step - 1, 0);
-        if (hitsOff.length < 4 && r < rateOff) hitsOff.push(step);
-        if (hitsOn.length < 4 && r < rateOn) hitsOn.push(step);
+        const k1 = kCursor;
+        const pIdx = Math.floor(G.fixedRoll("egg", k1, 1) * layers.length);
+        const parent = layers[Math.min(layers.length - 1, Math.max(0, pIdx))];
+        const eggId = eggSpeciesOf(parent, k1);
+        const isTwin = twinPct > 0 && !oneOnly.has(eggId) && G.fixedRoll("two", k1, 0) * 100 < twinPct;
+        kCursor += isTwin ? 2 : 1;
+        if (shinyLocks.has(eggId)) continue;
+        const pBase = (parent.shiny ? Math.max(shinyParentRate, baseRate) : baseRate) * dittoShinyBoost;
+        const pOff = Math.min(1, pBase);
+        const pOn = Math.min(1, pBase * berryMult);
+        const r1 = G.fixedRoll("egg", k1, 0);
+        const r2 = isTwin ? G.fixedRoll("egg", k1 + 1, 0) : 1;
+        const offHit = r1 < pOff || isTwin && r2 < pOff;
+        const onHit = r1 < pOn || isTwin && r2 < pOn;
+        if (hitsOff.length < 4 && offHit) hitsOff.push(step);
+        if (hitsOn.length < 4 && onHit) {
+          hitsOn.push(step);
+          hitDetails.push({ step, eggId, name: monName(T, eggId), twin: isTwin, offHit, k: k1 });
+        }
       }
     }
     const incubating = eggs.map((e, idx) => {
       const id = Number(e.id || e.species || 0);
       const hatchAt = Number(e.at || e.hatchAt || e.end || 0);
       const remMs = hatchAt > now ? hatchAt - now : 0;
-      let isShiny = !!(e.shiny || e.s || Number(e.so) === 1);
-      if (!isShiny && !serverEgg && e.k != null && typeof G.fixedRoll === "function" && !shinyLocks.has(id)) {
-        let er = rateOff;
-        try {
-          if (typeof G.eggRate === "function") er = Number(G.eggRate(e)) || er;
-        } catch {
+      const evalEggShiny = (eggObj) => {
+        if (!eggObj) return false;
+        if (eggObj.shiny || eggObj.s || Number(eggObj.so) === 1) return true;
+        if (!serverEgg && eggObj.k != null && typeof G.fixedRoll === "function" && !shinyLocks.has(id)) {
+          let er = rateOff;
+          try {
+            if (typeof G.eggRate === "function") er = Number(G.eggRate(eggObj)) || er;
+          } catch {
+          }
+          return G.fixedRoll("egg", Number(eggObj.k), 0) < er;
         }
-        isShiny = G.fixedRoll("egg", Number(e.k), 0) < er;
+        return false;
+      };
+      const isShiny = evalEggShiny(e);
+      const hasTwin = !!e.two;
+      let twinShiny = false;
+      if (hasTwin) {
+        const { two: _t, so: _so, sg: _sg, sig: _sig, bx: _bx, shiny: _sh, s: _s, ...baseEgg } = e;
+        twinShiny = evalEggShiny(Object.assign({}, baseEgg, e.two));
       }
       return {
         idx: idx + 1,
         id,
         name: id ? monName(T, id) : "\u672A\u77E5\u86CB",
-        isShiny,
+        isShiny: isShiny || twinShiny,
+        hasTwin,
+        twinShiny,
         remMs,
         ready: remMs <= 0
       };
@@ -16000,22 +17052,25 @@
     let adviceTone = "muted";
     if (serverEgg) {
       advice = "\u5F53\u524D\u670D\u52A1\u5668\u542F\u7528\u4E86\u4E91\u7AEF\u751F\u86CB\u5224\u5B9A\uFF0C\u4EC5\u5C55\u793A\u5728\u5B75\u86CB\u4E0E\u4EB2\u672C\u72B6\u6001";
-    } else if (hasLockedSpecies) {
-      advice = "\u5F53\u524D\u4EB2\u672C\u5305\u542B\u9501\u95EA\u7269\u79CD\uFF08\u5982\u739B\u7EB3\u970F\uFF09\uFF0C\u4EA7\u86CB\u4E0D\u4F1A\u51FA\u95EA";
+    } else if (!layers.length) {
+      advice = "\u5F53\u524D\u57F9\u80B2\u5C4B\u65E0\u4EA7\u86CB\u4EB2\u672C\uFF08\u652F\u63F4\u4F4D\u4E0D\u4EA7\u86CB\uFF09\uFF0C\u653E\u5165\u4EB2\u672C\u4E0E\u767E\u53D8\u602A\u540E\u81EA\u52A8\u63A8\u6F14";
+    } else if (allLocked) {
+      advice = "\u5F53\u524D\u4EB2\u672C\u6240\u4EA7\u86CB\u7269\u79CD\u5747\u4E3A\u9501\u95EA\u7269\u79CD\uFF08\u5982\u739B\u7EB3\u970F\uFF09\uFF0C\u4EA7\u86CB\u4E0D\u4F1A\u51FA\u95EA";
       adviceTone = "warn";
     } else if (hitsOn[0] != null && hitsOff[0] != null) {
+      const spareNote = spareActive ? "\uFF08\u8C22\u7C73\u81EA\u52A8\u5582\u679C\u652F\u63F4\u751F\u6548\u4E2D\uFF09" : "";
       if (hitsOff[0] <= 2) {
-        advice = `\u4E0D\u5F00\u975B\u8393\u679C\uFF0C\u63A5\u4E0B\u6765\u7B2C ${hitsOff[0]} \u9897\u86CB\u5C31\u5FC5\u51FA\u95EA\u5149\uFF01\u65E0\u9700\u5403\u679C`;
+        advice = `\u4E0D\u5F00\u975B\u8393\u679C\uFF0C\u63A5\u4E0B\u6765\u7B2C ${hitsOff[0]} \u9897\u86CB\u5C31\u5FC5\u51FA\u95EA\u5149\uFF01\u65E0\u9700\u5403\u679C${spareNote}`;
         adviceTone = "good";
       } else if (hitsOn[0] <= 5 && hitsOn[0] < hitsOff[0]) {
-        advice = `\u5EFA\u8BAE\u5403\u975B\u8393\u679C\uFF01\u7B2C ${hitsOn[0]} \u9897\u86CB\u5373\u53EF\u63D0\u524D\u51FA\u95EA\uFF08\u539F\u7B2C ${hitsOff[0]} \u9897\uFF09`;
+        advice = `\u5EFA\u8BAE\u5403\u975B\u8393\u679C\uFF01\u7B2C ${hitsOn[0]} \u9897\u86CB\u5373\u53EF\u63D0\u524D\u51FA\u95EA\uFF08\u539F\u7B2C ${hitsOff[0]} \u9897\uFF09${spareNote}`;
         adviceTone = "warn";
       } else {
-        advice = `\u65E0\u679C\u7B2C ${hitsOff[0]} \u9897\u5FC5\u95EA \xB7 \u5F00\u975B\u8393\u679C\u7B2C ${hitsOn[0]} \u9897\u5FC5\u95EA`;
+        advice = `\u65E0\u679C\u7B2C ${hitsOff[0]} \u9897\u5FC5\u95EA \xB7 \u5F00\u975B\u8393\u679C\u7B2C ${hitsOn[0]} \u9897\u5FC5\u95EA${spareNote}`;
         adviceTone = "accent";
       }
     } else if (hitsOn[0] != null) {
-      advice = `\u5F00\u975B\u8393\u679C\u540E\u7B2C ${hitsOn[0]} \u9897\u86CB\u5FC5\u51FA\u95EA\u5149`;
+      advice = `\u5F00\u975B\u8393\u679C\u540E\u7B2C ${hitsOn[0]} \u9897\u86CB\u5FC5\u51FA\u95EA\u5149${spareActive ? "\uFF08\u8C22\u7C73\u81EA\u52A8\u5582\u679C\u652F\u63F4\u751F\u6548\u4E2D\uFF09" : ""}`;
       adviceTone = "warn";
     }
     return {
@@ -16023,163 +17078,118 @@
       curK,
       belueCnt,
       belueOn,
+      belueCountActive,
       hasShinyParent,
-      hasLockedSpecies,
+      hasLockedSpecies: allLocked,
+      dittoShinyBoost,
+      twinPct,
+      spareActive,
+      eggSlotsMax,
       spikyStatus: hasPikachuParent ? hasSpikyAlready ? "\u5DF2\u62E5\u6709\u523A\u523A\u8033\u76AE\u4E18\uFF08\u96501\u53EA\uFF09" : "\u5728\u56ED\u76AE\u5361\u4E18/\u96F7\u4E18\u53EF\u4EA7\u523A\u523A\u8033\u76AE\u4E18 (1%)" : "",
       rateOff,
       rateOn,
       hitsOff,
       hitsOn,
+      hitDetails,
       incubating,
       advice,
       adviceTone
     };
   }
 
-  // src/ui/helpers.js
-  function escHtml(str) {
-    return String(str == null ? "" : str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#39;");
-  }
-  function fmtNum(n) {
-    const v = Number(n) || 0;
-    if (Math.abs(v) >= 1e8) return (v / 1e8).toFixed(2) + "\u4EBF";
-    if (Math.abs(v) >= 1e4) return (v / 1e4).toFixed(1) + "\u4E07";
-    return Math.round(v).toLocaleString("zh-CN");
-  }
-  function fmtMoney(n) {
-    return Math.round(Number(n) || 0).toLocaleString("zh-CN") + " \u20BD";
-  }
-  function fmtEta(ms) {
-    const sec = Math.max(0, Math.round((Number(ms) || 0) / 1e3));
-    if (sec < 60) return `${sec}\u79D2`;
-    const min = Math.floor(sec / 60);
-    if (min < 60) return `${min}\u5206${sec % 60 ? sec % 60 + "\u79D2" : ""}`;
-    const hr = Math.floor(min / 60);
-    const remM = min % 60;
-    if (hr < 24) return `${hr}\u65F6${remM}\u5206`;
-    const day = Math.floor(hr / 24);
-    const remH = hr % 24;
-    return `${day}\u5929${remH}\u65F6`;
-  }
-  function fmtClockHM2(ts) {
-    try {
-      const d = new Date(Number(ts));
-      return `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
-    } catch {
-      return "--:--";
-    }
-  }
-  function fmtPct(rate) {
-    return `${Math.round((Number(rate) || 0) * 100)}%`;
-  }
-  function monSpriteUrl(T, id, shiny = false) {
-    const numId = Number(id) || 0;
-    if (!numId) return "";
-    try {
-      if (T?.UI && typeof T.UI.monSrc === "function") {
-        const s = T.UI.monSrc(numId, !!shiny);
-        if (s) return s;
-      }
-    } catch {
-    }
-    const rev = T?.ICON_REV || "";
-    return `assets/pokemon/${shiny ? "shiny/" : ""}${numId}.png${rev}`;
-  }
-  function itemSpriteUrl(T, key) {
-    if (!key) return "";
-    try {
-      if (T?.UI && typeof T.UI.itemSrc === "function") {
-        const s = T.UI.itemSrc(key);
-        if (s) return s;
-      }
-    } catch {
-    }
-    return `assets/items/${key}.png`;
-  }
-  function monSpriteImg(T, id, shiny = false, cls = "pd-mon-ic", alt = "") {
-    const numId = Number(id) || 0;
-    const src = monSpriteUrl(T, numId, shiny);
-    if (!src) return "";
-    let imgStyle = "";
-    try {
-      const b = T?.SPRITE_BOUNDS?.[`assets/pokemon/${numId}.png`];
-      if (Array.isArray(b) && b.length === 4) {
-        const bw = Math.max(1, Number(b[2]) - Number(b[0]));
-        const bh = Math.max(1, Number(b[3]) - Number(b[1]));
-        const cx = (Number(b[0]) + Number(b[2])) / 2;
-        const cy = (Number(b[1]) + Number(b[3])) / 2;
-        const fillRatio = cls.includes("pd-home-blastoise") ? 0.96 : 0.86;
-        const scale = Math.min(2.6, Math.max(1, fillRatio / (Math.max(bw, bh) / 68)));
-        const tx = (34 - cx) / 68 * 100;
-        const ty = (28 - cy) / 68 * 100;
-        imgStyle = ` style="transform:scale(${scale.toFixed(3)}) translate(${tx.toFixed(2)}%,${ty.toFixed(2)}%)"`;
-      }
-    } catch {
-    }
-    return `<span class="pd-sp-box ${escHtml(cls)}"><img class="pd-sp-img" src="${escHtml(src)}" alt="${escHtml(alt)}" loading="lazy"${imgStyle}></span>`;
-  }
-  function itemSpriteImg(T, key, cls = "pd-item-ic", alt = "") {
-    const src = itemSpriteUrl(T, key);
-    if (!src) return "";
-    return `<img class="${cls}" src="${escHtml(src)}" alt="${escHtml(alt)}" loading="lazy">`;
-  }
-  async function copyText(text) {
-    const s = String(text || "");
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(s);
-        return true;
-      }
-    } catch {
-    }
-    try {
-      const ta = document.createElement("textarea");
-      ta.value = s;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      const ok = document.execCommand("copy");
-      ta.remove();
-      return ok;
-    } catch {
-      return false;
-    }
-  }
-  var BLASTOISE_FAB_HTML = `<span class="pd-fab-avatar" aria-hidden="true"><img class="pd-fab-sp" src="assets/pokemon/9.png" alt="\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F"><svg class="pd-fab-fallback" style="display:none" width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="34" r="21" fill="#1d6de5" stroke="#07080d" stroke-width="3"/><path d="M16 20L10 8L22 14M48 20L54 8L42 14" fill="#cbd5e1" stroke="#07080d" stroke-width="3" stroke-linejoin="round"/><ellipse cx="25" cy="31" rx="3.2" ry="4" fill="#ffffff"/><ellipse cx="39" cy="31" rx="3.2" ry="4" fill="#ffffff"/><circle cx="25.8" cy="31.5" r="1.8" fill="#0f172a"/><circle cx="38.2" cy="31.5" r="1.8" fill="#0f172a"/><path d="M23 43C27 46 37 46 41 43" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/></svg></span>`;
-  var ROTOM_FAB_SVG = BLASTOISE_FAB_HTML;
-  var ICONS = {
-    home: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9 21v-6h6v6"/></svg>',
-    monitor: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>',
-    explore: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8"/></svg>',
-    combat: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/></svg>',
-    growth: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>',
-    menuGrid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>',
-    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
-    refresh: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
-    close: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
-  };
-  var FEATURE_ICONS = {
-    daily: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6M7 17h4"/></svg>',
-    train: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>',
-    shiny: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>',
-    nursery: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.4 0 7-3.4 7-8.2C19 8.2 15.6 2 12 2S5 8.2 5 13.8C5 18.6 7.6 22 12 22z"/><path d="M8.5 13.5l2.5 2 4.5-4"/></svg>',
-    underground: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
-    mega: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c0-4 2-6.5 3.5-6.5s3.5 2.5 3.5 6.5"/><path d="M7.5 10.5c3-2 6-2 9 0"/></svg>',
-    raid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/><path d="M5 19l3-3M19 19l-3-3"/></svg>',
-    tower: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21h12M8 21V8l4-5 4 5v13M10 13h4M10 17h4"/></svg>',
-    candy: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M7 7L3 5l2 4M17 17l4 2-2-4M17 7l4-2-2 4M7 17l-4 2 2-4"/></svg>',
-    bloc: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>',
-    cult: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 18 3 22 9 12 22 2 9 6 3"/><line x1="2" y1="9" x2="22" y2="9"/></svg>',
-    mega_prep: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>',
-    trade: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>',
-    sell: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-1.4 1.1-2.5 2.5-2.5s2.5 1.1 2.5 2.5c0 2-2.5 2-2.5 4M12 17h.01"/></svg>',
-    ban: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/></svg>',
-    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>'
-  };
-
   // src/features/monitor/views.js
   var PROTECTED_NO_SELL = /* @__PURE__ */ new Set(["berry-oran", "berry-pecha", "berry-sitrus", "berry-leppa", "starf-berry", "belue-berry", "rare-candy", "mystery-candy", "master-ball", "event-shard"]);
+  function snapshotPensionSupports(T) {
+    const G = T?.Game, S = G?.S;
+    const pen = S?.pension || {};
+    const prep = pen.prep || {};
+    const at = {};
+    try {
+      const sups = typeof G?.penSupports === "function" ? G.penSupports() || [] : (pen.mons || []).filter((x) => x && x.sup && x.mon);
+      for (const r of sups) {
+        const uid = String(r?.mon?.uid || "");
+        if (!uid) continue;
+        at[uid] = {
+          id: Number(r.mon.id) || 0,
+          got: Number(r.got) || 0,
+          goal: Number(r.goal) || 0
+        };
+      }
+    } catch {
+    }
+    return {
+      tick: Number(pen.tick) || 0,
+      found: Number(prep.found) || 0,
+      at
+    };
+  }
+  function estimatePensionSupportItemDeltas(T, prevSnap, curSnap) {
+    const deltas = {};
+    if (!prevSnap || !curSnap) return deltas;
+    const G = T?.Game, C = T?.CONFIG || {};
+    const P = C.PENSION || {};
+    const supsCfg = P.SUPPORTS || {};
+    const dt = Math.max(0, (Number(curSnap.tick) || 0) - (Number(prevSnap.tick) || 0));
+    const prevAt = prevSnap.at && typeof prevSnap.at === "object" ? prevSnap.at : {};
+    const curAt = curSnap.at && typeof curSnap.at === "object" ? curSnap.at : {};
+    const prevFound = Number(prevSnap.found) || 0;
+    const curFound = Number(curSnap.found) || 0;
+    if (curFound > prevFound && typeof G?.fixedRoll === "function") {
+      let findRank = 0;
+      try {
+        const sups = typeof G.penSupports === "function" ? G.penSupports() || [] : [];
+        const fSup = sups.find((x) => x?.mon && G.supportKey?.(x.mon.id) === "find");
+        if (fSup && typeof G.supportRank === "function") findRank = Number(G.supportRank(fSup.mon)) || 0;
+      } catch {
+      }
+      const berryKeys = Object.keys(P.BERRIES || {});
+      const odds = supsCfg.find?.odds?.[findRank] || [];
+      const shinyP = (typeof G.findShiny === "function" ? Number(G.findShiny(findRank)) : 0) || 0;
+      const shinyBerry = P.SHINY_BERRY || "belue-berry";
+      for (let idx = prevFound + 1; idx <= curFound && idx <= prevFound + 200; idx++) {
+        let roll = G.fixedRoll("find", idx, 0) * 100;
+        let key = berryKeys[0] || "berry-oran";
+        if (roll < shinyP) {
+          key = shinyBerry;
+        } else {
+          for (let bi = 0; bi < berryKeys.length; bi++) {
+            roll -= Number(odds[bi]) || 0;
+            if (roll < 0) {
+              key = berryKeys[bi];
+              break;
+            }
+          }
+        }
+        deltas[key] = (deltas[key] || 0) + 1;
+      }
+    }
+    if (dt > 0) {
+      for (const [uid, cur] of Object.entries(curAt)) {
+        const prev = prevAt[uid];
+        const goal = Number(cur.goal) || Number(prev?.goal) || 0;
+        if (!prev || goal <= 0) continue;
+        const cycles = Math.floor(((Number(prev.got) || 0) + dt) / goal);
+        if (cycles <= 0) continue;
+        let key = "";
+        try {
+          const sKey = typeof G?.supportKey === "function" ? G.supportKey(cur.id) : "";
+          if (sKey === "seek") {
+            key = typeof G.supportAim === "function" ? String(G.supportAim(cur.id) || "") : "";
+          } else if (sKey === "sweet") {
+            key = "rare-candy";
+          } else if (sKey === "candy") {
+            const mon = typeof G.getMon === "function" ? G.getMon(uid) : (G.S?.pension?.mons || []).find((x) => String(x?.mon?.uid) === uid)?.mon;
+            const rk = mon && typeof G.supportRank === "function" ? Number(G.supportRank(mon)) || 0 : 0;
+            const sz = supsCfg.candy?.size?.[rk] || "s";
+            key = `exp-candy-${sz}`;
+          }
+        } catch {
+        }
+        if (key) deltas[key] = (deltas[key] || 0) + cycles;
+      }
+    }
+    return deltas;
+  }
   function syncDailyLedger(T) {
     const G = T && T.Game;
     if (!G || !G.S) return null;
@@ -16189,11 +17199,13 @@
     const curShards = Number(T.Underground?.shards?.()) || Number(G.itemCount?.("event-shard")) || 0;
     const curItems = G.S.items || {};
     const ownedShinies = getAllOwnedMons(T).filter((m) => m && m.shiny && !m.lent);
+    const curSupSnap = snapshotPensionSupports(T);
     if (!Array.isArray(ledger.shinies)) ledger.shinies = [];
     if (ledger.baseMoney == null) {
       ledger.baseMoney = curMoney;
       ledger.baseShards = curShards;
       ledger.baseItems = Object.assign({}, curItems);
+      ledger.penSupSnap = curSupSnap;
       ledger.baseShinyUids = ownedShinies.map((m) => String(m.uid));
       const dayStartMs = Date.parse(`${day}T00:00:00Z`) - 2 * 36e5;
       for (const m of ownedShinies) {
@@ -16207,13 +17219,16 @@
       ledger.baseMoney = curMoney;
       if (curShards > ledger.baseShards) ledger.shards += curShards - ledger.baseShards;
       ledger.baseShards = curShards;
+      const supDeltas = estimatePensionSupportItemDeltas(T, ledger.penSupSnap, curSupSnap);
       const prevItems = ledger.baseItems || {};
       for (const [k, v] of Object.entries(curItems)) {
         const n = Number(v) || 0;
         const p = Number(prevItems[k]) || 0;
-        if (n > p) ledger.items[k] = (Number(ledger.items[k]) || 0) + (n - p);
+        const advGain = Math.max(0, n - p - (Number(supDeltas[k]) || 0));
+        if (advGain > 0) ledger.items[k] = (Number(ledger.items[k]) || 0) + advGain;
       }
       ledger.baseItems = Object.assign({}, curItems);
+      ledger.penSupSnap = curSupSnap;
       const baseSet = new Set(Array.isArray(ledger.baseShinyUids) ? ledger.baseShinyUids : []);
       for (const m of ownedShinies) {
         const uid = String(m.uid);
@@ -16250,7 +17265,7 @@
       try {
         const m = WT.mood(ts);
         if (m && (m.hot || /火爆|热|hot|boom|fièvre/i.test(String(m.label || m.key || "")))) {
-          return fmtClockHM2(ts);
+          return fmtClockHM(ts);
         }
       } catch {
       }
@@ -16261,12 +17276,19 @@
     const G = T?.Game;
     if (!G || !G.S) return { text: "\u672A\u77E5", done: false };
     try {
-      const ar = T.Arceus || T.LegendZones;
-      if (ar && typeof ar.arceusCaught === "function" && ar.arceusCaught()) return { text: "\u672C\u5468\u671F\u5DF2\u6355\u83B7", done: true };
-      const ownArc = getAllOwnedMons(T).some((m) => Number(m?.id) === 493 && !m.lent);
-      const plates = Object.keys(G.S.plates || G.S.under?.plates || {}).length;
-      if (G.S.arceus?.caught || ownArc) return { text: "\u672C\u5468\u671F\u5DF2\u6355\u83B7", done: true };
-      return { text: plates > 0 ? `\u77F3\u677F ${plates}/17` : "\u5F85\u96C6\u9F50\u77F3\u677F", done: false };
+      const forms = typeof G.arceusForms === "function" ? G.arceusForms(true) : null;
+      const gotForms = Array.isArray(forms) ? Number(forms[0]) || 0 : 0;
+      const totalForms = Array.isArray(forms) ? Number(forms[1]) || 18 : 18;
+      const r5Forms = typeof G.godForms === "function" ? Number(G.godForms()) || 0 : 0;
+      const wbCaught = typeof T.WorldBoss?.caught === "function" ? !!T.WorldBoss.caught() : false;
+      if (gotForms >= totalForms) {
+        return { text: `\u5168\u5F62\u6001 ${gotForms}/${totalForms}${r5Forms > 0 ? ` \xB7 R5 ${r5Forms}/${totalForms}` : ""}`, done: true };
+      }
+      if (wbCaught || gotForms > 0) {
+        return { text: `\u5F62\u6001 ${gotForms}/${totalForms}${r5Forms > 0 ? ` \xB7 R5 ${r5Forms}` : ""}`, done: wbCaught };
+      }
+      const bagPlates = Object.keys(G.S.under?.plates || {}).length;
+      return { text: bagPlates > 0 ? `\u5F85\u6355\u83B7 \xB7 \u80CC\u5305\u77F3\u677F ${bagPlates}` : "\u672A\u6355\u83B7", done: false };
     } catch {
       return { text: "\u5F85\u67E5\u770B", done: false };
     }
@@ -16281,7 +17303,7 @@
     let alertHtml = "";
     if (mega.readyNow.length || settings.megaForecast2h && mega.upcoming2h.length) {
       const topItems = mega.readyNow.slice(0, 4).map((m) => {
-        const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM2(m.endsAt)}` : "";
+        const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM(m.endsAt)}` : "";
         const needTxt = m.missingN ? "\u7F3A\u77F3" : "\u7F3A\u5F02\u8272";
         const badgeCls = m.isRareWeather || m.catType === "boss" ? "pd-badge-warn" : "pd-badge";
         return `<div class="pd-row">
@@ -16294,7 +17316,7 @@
         <button class="pd-btn pd-btn-sm" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="mega">\u53BB\u5237 \u2197</button>
       </div>`;
       }).join("");
-      const up2h = settings.megaForecast2h && mega.upcoming2h.length ? `<div class="pd-muted">\u672A\u6765 2 \u5C0F\u65F6\u7A00\u6709\u5929\u6C14\u9884\u544A\uFF1A${mega.upcoming2h.slice(0, 2).map((u) => `${escHtml(u.name)}(${escHtml(u.weatherLabel)} ${fmtClockHM2(u.at)})`).join("\u3001")}</div>` : "";
+      const up2h = settings.megaForecast2h && mega.upcoming2h.length ? `<div class="pd-muted">\u672A\u6765 2 \u5C0F\u65F6\u7A00\u6709\u5929\u6C14\u9884\u544A\uFF1A${mega.upcoming2h.slice(0, 2).map((u) => `${escHtml(u.name)}(${escHtml(u.weatherLabel)} ${fmtClockHM(u.at)})`).join("\u3001")}</div>` : "";
       alertHtml = `<div class="pd-card pd-card-warn">
       <div class="pd-card-title">
         <span>\u6761\u4EF6\u5DF2\u8FBE\u6210 \xB7 \u4F18\u5148\u53BB\u5237 Mega \u77F3 (${mega.readyNow.length})</span>
@@ -16383,7 +17405,7 @@
     </div>
     <div class="pd-sum-row is-highlight" data-pd-act="go-tab" data-pd-group="growth" data-pd-tab="mega_prep">
       <span class="pd-muted">${nextMega.openNow ? "\u672C\u671F\u4F20\u8BF4\u8D85\u7EA7\u56E2\u4F53\u6218\u5F00\u653E\u4E2D" : "\u4E0B\u671F\u4F20\u8BF4\u8D85\u7EA7\u56E2\u4F53\u6218\u9884\u544A"}</span>
-      <b class="pd-t-accent pd-num">${escHtml(monName(T, nextMega.zoneId))} \xB7 ${escHtml(nextMegaDate)}</b>
+      <b class="pd-t-accent pd-num">${escHtml((Array.isArray(nextMega.bosses) && nextMega.bosses.length ? nextMega.bosses : [nextMega.zoneId]).map((id) => monName(T, id)).join(" / "))} \xB7 ${escHtml(nextMegaDate)}</b>
     </div>
   </div>`;
     const entries = Object.entries(ledger.items || {}).filter(([, n]) => Number(n) > 0).sort((a, b) => Number(b[1]) - Number(a[1]));
@@ -16577,7 +17599,7 @@
     let trackCard = "";
     if (pred) {
       const toneCls = pred.adviceTone === "good" ? "pd-alert-good" : pred.adviceTone === "warn" ? "pd-alert-warn" : "";
-      const bestNext = pred.starfActive ? pred.nextOn : pred.nextOff;
+      const bestNext = pred.buffOn ? pred.nextOn : pred.nextOff;
       heroCard = `<div class="pd-card pd-card-accent pd-shiny-hero">
       <div class="pd-shiny-hero-top">
         <div class="pd-shiny-hero-copy">
@@ -16594,7 +17616,7 @@
       compareCard = `<div class="pd-card">
       <div class="pd-row">
         <span class="pd-card-title">\u91CE\u751F\u9047\u95EA\u7CBE\u51C6\u9884\u6D4B\uFF08\u5BF9\u7167\u5E8F\u5217\uFF09</span>
-        ${pred.starfActive ? '<span class="pd-badge pd-badge-good">\u661F\u6843\u679C\u751F\u6548\u4E2D</span>' : '<span class="pd-badge">\u5E38\u89C4\u6982\u7387</span>'}
+        ${pred.buffOn ? '<span class="pd-badge pd-badge-good">\u661F\u6843\u679C\u751F\u6548\u4E2D</span>' : '<span class="pd-badge">\u5E38\u89C4\u6982\u7387</span>'}
       </div>
       <div class="pd-kpi-grid">
         <div class="pd-kpi">
@@ -16641,7 +17663,7 @@
         <div>
           <div class="pd-muted">\u661F\u6843\u679C \xB7 \u9047\u95EA\xD72</div>
           <b class="pd-num pd-t-warn">${pred?.starfCnt || 0} \u9897</b>
-          <div class="pd-berry-sub">${pred?.starfActive ? "\u2713 \u5F53\u524D\u5DF2\u5F00\u542F" : "\u8FD1\u95EA\u70B9\u5F00\u542F\u6700\u4F18"}</div>
+          <div class="pd-berry-sub">${pred?.buffOn ? "\u2713 \u5F53\u524D\u5DF2\u5F00\u542F" : "\u8FD1\u95EA\u70B9\u5F00\u542F\u6700\u4F18"}</div>
         </div>
       </div>
       <div class="pd-berry-tile">
@@ -16681,9 +17703,10 @@
       <div class="pd-kpi">
         <span class="pd-kpi-label">\u5F00\u975B\u8393\u679C\xD72 \xB7 \u4E0B\u9897\u95EA\u5149\u86CB</span>
         <span class="pd-kpi-val pd-t-warn">${eggPred.hitsOn[0] != null ? `\u7B2C ${eggPred.hitsOn[0]} \u9897` : eggPred.serverEgg ? "\u4E91\u7AEF\u5224\u5B9A" : "\u8F83\u8FDC"}</span>
-        <span class="pd-kpi-sub">\u5E93\u5B58 ${eggPred.belueCnt} \u9897 \xB7 ${eggPred.hasShinyParent ? "\u542B\u95EA\u4EB2\u672C(1/16)" : "\u5E38\u89C4\u4EB2\u672C(1/512)"}</span>
+        <span class="pd-kpi-sub">\u5E93\u5B58 ${eggPred.belueCnt} \u9897 \xB7 ${eggPred.hasShinyParent ? "\u542B\u95EA\u4EB2\u672C(1/16)" : "\u5E38\u89C4\u4EB2\u672C(1/512)"}${eggPred.dittoShinyBoost > 1 ? ` \xB7 \u95EA\u767E\u53D8\u602A\xD7${eggPred.dittoShinyBoost}` : ""}${eggPred.twinPct > 0 ? ` \xB7 \u53CC\u80DE\u80CE${eggPred.twinPct}%` : ""}</span>
       </div>
     </div>
+    ${eggPred.spareActive ? '<div class="pd-muted">\u{1F33F} \u8C22\u7C73\u81EA\u52A8\u5582\u679C\u652F\u63F4\u751F\u6548\u4E2D\uFF08\u5B9A\u65F6\u5582\u679C\u52A0\u901F\u4EA7\u86CB/\u63D0\u95EA\uFF09</div>' : ""}
     ${eggPred.spikyStatus ? `<div class="pd-muted">\u26A1 ${escHtml(eggPred.spikyStatus)}</div>` : ""}
   </div>`;
     const cntOf = (k) => Number(G.itemCount?.(k)) || Number(G.S?.items?.[k]) || 0;
@@ -16707,16 +17730,16 @@
     </div>
   </div>`;
     const rawEggs = Array.isArray(eggPred.incubating) ? eggPred.incubating : [];
-    const maxEggs = Math.max(4, rawEggs.length);
+    const openSlots = Math.max(4, Number(eggPred.eggSlotsMax) || Number(G.penOpen?.("eggs")) || 4, rawEggs.length);
     const shinySlotIdx = rawEggs.find((e) => e.isShiny)?.idx;
-    const slots4 = Array.from({ length: maxEggs }, (_, i) => rawEggs[i] || null);
+    const slotsArr = Array.from({ length: openSlots }, (_, i) => rawEggs[i] || null);
     const incHtml = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u5B75\u5316\u69FD\u5B9E\u65F6\u72B6\u6001\uFF08${rawEggs.length}/4 \u86CB\uFF09</span>
-      ${shinySlotIdx ? `<span class="pd-badge pd-badge-warn">\u2605 \u69FD${shinySlotIdx} \u9501\u5B9A\u95EA\u5149\u86CB</span>` : '<span class="pd-badge">\u771F\u5B9E 4 \u86CB\u4E0A\u9650</span>'}
+      <span class="pd-card-title">\u5B75\u5316\u69FD\u5B9E\u65F6\u72B6\u6001\uFF08${rawEggs.length}/${openSlots} \u86CB\uFF09</span>
+      ${shinySlotIdx ? `<span class="pd-badge pd-badge-warn">\u2605 \u69FD${shinySlotIdx} \u9501\u5B9A\u95EA\u5149\u86CB</span>` : `<span class="pd-badge">\u5F53\u524D ${openSlots} \u69FD\u4E0A\u9650</span>`}
     </div>
     <div class="pd-egg-grid">
-      ${slots4.map((e, i) => {
+      ${slotsArr.map((e, i) => {
       if (!e) {
         return `<div class="pd-egg-card is-empty">
             <span class="pd-egg-slot pd-num">\u69FD\u4F4D #${i + 1}</span>
@@ -16725,7 +17748,7 @@
       }
       return `<div class="pd-egg-card ${e.isShiny ? "is-shiny" : ""}">
           <div class="pd-egg-top">
-            <span class="pd-egg-slot pd-num">\u69FD\u4F4D #${e.idx}</span>
+            <span class="pd-egg-slot pd-num">\u69FD\u4F4D #${e.idx}${e.hasTwin ? " \xB7 \u53CC\u86CB" : ""}</span>
             ${e.isShiny ? '<span class="pd-badge pd-badge-warn">\u2726 \u95EA\u5149\u86CB</span>' : '<span class="pd-badge">\u666E\u901A\u86CB</span>'}
           </div>
           <div class="pd-egg-sprite">${e.id ? monSpriteImg(T, e.id, !!e.isShiny, "pd-egg-sp", e.name) : ""}</div>
@@ -16861,7 +17884,7 @@
     ${activeHtml}
     ${claimBanner}
     <div class="pd-row pd-muted pd-num" style="padding-top:4px;border-top:1px solid var(--pd-border-soft)">
-      <span>v0.6.35 12\u4E3B\u9898 \xB7 \u597D\u53CB\u53EF\u501F <b class="pd-t-accent">${allLends.length}</b> \u53EA${highLends ? ` (\u9AD8\u6218 ${highLends})` : ""}</span>
+      <span>v0.6.401 12\u4E3B\u9898 \xB7 \u597D\u53CB\u53EF\u501F <b class="pd-t-accent">${allLends.length}</b> \u53EA${highLends ? ` (\u9AD8\u6218 ${highLends})` : ""}</span>
       <span>\u7A7A\u95F2 ${freeCount}/${slotsMax}</span>
     </div>
     <div class="pd-row">
@@ -17028,7 +18051,7 @@
     let readyCard = "";
     if (data.readyNow.length || settings.megaForecast2h && data.upcoming2h.length) {
       const cardsHtml = data.readyNow.map((m) => {
-        const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM2(m.endsAt)}` : "";
+        const rem = m.endsAt && m.endsAt > now ? `\u81F3 ${fmtClockHM(m.endsAt)}` : "";
         const need = m.missingN ? "\u7F3A\u77F3" : "\u7F3A\u95EA";
         const p0 = m.places[0];
         const targetCh = p0?.ch ?? m.ch;
@@ -17054,7 +18077,7 @@
         ${targetCh != null ? `<button class="pd-btn pd-btn-sm ${m.catType === "spot" && Number(m.spotCooldown) > 0 && !m.spotWaiting ? "" : "pd-btn-pri"} pd-btn-block" data-pd-act="go-chapter" data-pd-ch="${targetCh}">${m.catType === "spot" && Number(m.spotCooldown) > 0 && !m.spotWaiting ? `\u51B7\u5374\u5269${m.spotCooldown}\u573A \u2197` : "\u524D\u5F80 \u2197"}</button>` : ""}
       </div>`;
       }).join("");
-      const up2h = settings.megaForecast2h && data.upcoming2h.length ? `<div class="pd-muted" style="font-size:11px">2h \u9884\u544A\uFF1A${data.upcoming2h.slice(0, 4).map((u) => `<b>${escHtml(u.name)}</b>(${escHtml(u.weatherLabel)} ${fmtClockHM2(u.at)})`).join(" \xB7 ")}</div>` : "";
+      const up2h = settings.megaForecast2h && data.upcoming2h.length ? `<div class="pd-muted" style="font-size:11px">2h \u9884\u544A\uFF1A${data.upcoming2h.slice(0, 4).map((u) => `<b>${escHtml(u.name)}</b>(${escHtml(u.weatherLabel)} ${fmtClockHM(u.at)})`).join(" \xB7 ")}</div>` : "";
       readyCard = `<div class="pd-card pd-card-warn">
       <div class="pd-card-title">
         <span>\u6B64\u523B\u6761\u4EF6\u5DF2\u8FBE\u6210 \xB7 \u7ACB\u5373\u53BB\u5237 (${data.readyNow.length})</span>
@@ -17160,9 +18183,6 @@
     if (t === 7) return "\u6355\u83B7\u6218";
     return `\u7CBE\u82F1 ${t}`;
   }
-  function mineTagHtml() {
-    return "";
-  }
   function renderDailyRaidDrawCard(T) {
     const prev = predictDailyRaidReroll(T);
     if (!prev || !prev.lane?.length) return "";
@@ -17235,7 +18255,6 @@
   }
   function renderRaidView(T, state) {
     const mode = settings.raidMode === "league" ? "league" : "elite";
-    const mineMap = null;
     const modeBar = `<div class="pd-card" style="padding:8px 10px">
     <div class="pd-row">
       <div class="pd-seg" style="width:100%">
@@ -17244,9 +18263,9 @@
       </div>
     </div>
   </div>`;
-    return mode === "league" ? modeBar + renderLeagueSubView(T, state, mineMap) : modeBar + renderEliteSubView(T, state, mineMap);
+    return mode === "league" ? modeBar + renderLeagueSubView(T, state) : modeBar + renderEliteSubView(T, state);
   }
-  function renderEliteSubView(T, state, mineMap) {
+  function renderEliteSubView(T, state) {
     const scan = state.raidScan;
     const busy = !!state.raidRunning;
     const activeFilter = settings.raidFilter || "all";
@@ -17289,9 +18308,9 @@
       return `<button class="pd-chip ${isOn ? "is-active" : ""} ${muted}" data-pd-act="raid-filter" data-pd-val="${f.key}">${escHtml(f.label)} <span class="pd-num">(${cnt})</span></button>`;
     }).join("")}
   </div>`;
-    return decHtml + ctrlHtml + pillsHtml + `<div data-pd-role="raid-list">${renderEliteRowsHtml(scan.rows, activeFilter, state, mineMap, T)}</div>`;
+    return decHtml + ctrlHtml + pillsHtml + `<div data-pd-role="raid-list">${renderEliteRowsHtml(scan.rows, activeFilter, state, T)}</div>`;
   }
-  function renderEliteRowsHtml(rows, activeFilter, state, mineMap, T = null) {
+  function renderEliteRowsHtml(rows, activeFilter, state, T = null) {
     const visible = rows.filter((r) => matchesStrictBucket(r, activeFilter));
     if (!visible.length) return '<div class="pd-empty">\u5F53\u524D\u5206\u5C42\u7B5B\u9009\u4E0B\u6682\u65E0\u5339\u914D\u5173\u5361</div>';
     return visible.map((r) => {
@@ -17302,7 +18321,7 @@
           ${r.chain.map((c, idx) => `<span class="pd-num"><span class="pd-badge ${c.winRate >= 0.8 ? "pd-badge-good" : ""}">${c.tier === 6 ? "\u2726\u5F02\u8272" : "\u7CBE" + c.tier} ${fmtPct(c.winRate)}</span>${idx < r.chain.length - 1 ? " \u2192" : ""}</span>`).join("")}
         </div>` : "";
       const bossIc = monSpriteImg(T, r.foeId || r.zoneId, r.tier === 6, "pd-boss-sp", r.name);
-      const teamStrip = `<div class="pd-mini-roster is-6">${r.team.map((m) => `<div class="pd-mini-mon ${m.lent ? "is-lend" : ""}" title="${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? "\xB7\u501F(" + escHtml(m.friendName || "\u597D\u53CB") + ")" : ""}${mineTagHtml(mineMap, m.uid)}">
+      const teamStrip = `<div class="pd-mini-roster is-6">${r.team.map((m) => `<div class="pd-mini-mon ${m.lent ? "is-lend" : ""}" title="${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? "\xB7\u501F(" + escHtml(m.friendName || "\u597D\u53CB") + ")" : ""}">
       ${monSpriteImg(T, m.id, !!m.shiny, "pd-mini-sp", m.name)}
       <span class="pd-mini-rk pd-num">R${m.rank}${m.lent ? "\u501F" : ""}</span>
     </div>`).join("")}</div>`;
@@ -17331,7 +18350,7 @@
     </div>`;
     }).join("");
   }
-  function renderLeagueSubView(T, state, mineMap) {
+  function renderLeagueSubView(T, state) {
     const scan = state.leagueScan;
     const busy = !!state.leagueRunning;
     const activeFilter = settings.leagueFilter || "all";
@@ -17371,7 +18390,7 @@
             </div>`;
       }).join("")}
         </div>` : "";
-      const teamMini = `<div class="pd-mini-roster is-6">${r.team.map((m) => `<div class="pd-mini-mon ${m.lent ? "is-lend" : ""}" title="${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? "\xB7\u501F(" + escHtml(m.friendName || "\u597D\u53CB") + ")" : ""}${mineTagHtml(mineMap, m.uid)}">
+      const teamMini = `<div class="pd-mini-roster is-6">${r.team.map((m) => `<div class="pd-mini-mon ${m.lent ? "is-lend" : ""}" title="${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}${m.lent ? "\xB7\u501F(" + escHtml(m.friendName || "\u597D\u53CB") + ")" : ""}">
       ${monSpriteImg(T, m.id, !!m.shiny, "pd-mini-sp", m.name)}
       <span class="pd-mini-rk pd-num">R${m.rank}${m.lent ? "\u501F" : ""}</span>
     </div>`).join("")}</div>`;
@@ -18035,7 +19054,7 @@
   function renderSettingsView(state) {
     const cap = getNetCapability();
     const canNet = cap.canBypassCsp;
-    const lastSyncStr = settings.lastSyncAt ? `\u4E0A\u6B21\u540C\u6B65\uFF1A${fmtClockHM2(settings.lastSyncAt)}` : "\u5C1A\u672A\u540C\u6B65";
+    const lastSyncStr = settings.lastSyncAt ? `\u4E0A\u6B21\u540C\u6B65\uFF1A${fmtClockHM(settings.lastSyncAt)}` : "\u5C1A\u672A\u540C\u6B65";
     const appearCard = `<div class="pd-card">
     <div class="pd-card-title">\u754C\u9762\u4E0E\u63D0\u9192</div>
     <div class="pd-row">
@@ -18330,20 +19349,6 @@
     }
     return "light";
   }
-  function ownMons(T) {
-    const S = T?.Game?.S;
-    if (!S) return [];
-    const out = Array.isArray(S.mons) ? S.mons.slice() : [];
-    const seen = new Set(out.map((m) => String(m?.uid || "")));
-    for (const en of S.pension?.mons || []) {
-      const pm = en && (en.mon || en);
-      if (pm && pm.uid != null && !seen.has(String(pm.uid))) {
-        seen.add(String(pm.uid));
-        out.push(pm);
-      }
-    }
-    return out;
-  }
   function itemSrc(T, id) {
     try {
       if (T?.UI && typeof T.UI.itemSrc === "function") return T.UI.itemSrc(id);
@@ -18399,7 +19404,7 @@
     const hp = txt(card.querySelector(".dc-fact .hp-now"));
     const hist = card.querySelectorAll(".dc-history .dc-fact b");
     const wins = hist && hist[4] ? txt(hist[4]).replace(/\D/g, "") : "";
-    const all = ownMons(T);
+    const all = getAllOwnedMons(T);
     if (_lastClickedUid) {
       const exactClick = all.find((m) => String(m.uid) === _lastClickedUid && Number(m.id) === id && !!m.shiny === shiny);
       if (exactClick) return exactClick;
@@ -18515,7 +19520,7 @@
     refreshIsolatedSaveIfNeeded();
     const G = T?.Game;
     if (!G) return null;
-    const all = ownMons(T);
+    const all = getAllOwnedMons(T);
     if (!all.length) return null;
     const directUid = w.dataset?.uid || w.querySelector("[data-uid]")?.dataset?.uid;
     if (directUid) {
@@ -18884,7 +19889,7 @@
     if (on && row.dataset.dragging !== "1") paintCandies(T, modal, row);
   }
   function resolveTasteTarget(T, modal) {
-    const all = ownMons(T);
+    const all = getAllOwnedMons(T);
     const wid = dexIdOf(modal);
     if (_cardMon) {
       const byCard = _cardMon.uid ? all.find((x) => String(x.uid) === String(_cardMon.uid)) : null;
@@ -19076,7 +20081,6 @@
     let megaWeekRolled = false;
     if (zone.mega) {
       const MR = T.MegaRaid;
-      if (MR && typeof MR.closed === "function" && MR.closed()) return null;
       if (z.mcap && MR && typeof MR.capDone === "function" && MR.capDone(z.id)) return null;
       if (!z.mcap && z.chroma && T.LegendZones?.chromaStage?.(z.id) !== 2) return null;
       if (MR && typeof MR.weekKey === "function" && S.lastTick) {
@@ -19085,14 +20089,17 @@
         } catch {
         }
       }
-      const curBoss = resolveMegaRaidBoss(T);
-      if (curBoss && curBoss !== Number(z.id)) megaWeekRolled = true;
-      if (!curBoss && MR && typeof MR.loadWeek === "function") {
+      const curBosses = resolveMegaRaidBosses(T);
+      if (curBosses.length && !curBosses.includes(Number(z.id))) megaWeekRolled = true;
+      if (!curBosses.length && MR && typeof MR.loadWeek === "function") {
         hydrateDailyCloudMeta(T).catch(() => {
         });
       }
     }
     if (z.mch) {
+      if (T.MegaChapters && typeof T.MegaChapters.bothFound === "function" && T.MegaChapters.bothFound(z.mch)) {
+        return null;
+      }
       return {
         kind: "gem",
         id: z.foe || zone.boss || z.id,
@@ -19106,14 +20113,13 @@
     const fid = z.foe || z.id;
     const labelSuffix = star ? " \u2726\u5F02\u8272" : z.mcap ? " \u8D85\u7EA7\u56E2\u6218\u6293\u6355" : " \u6355\u83B7";
     let ends = Infinity;
-    if (zone.mega && T.MegaRaid?.weekEnds) ends = T.MegaRaid.weekEnds();
-    else if (zone.wb) {
+    if (!zone.mega && zone.wb) {
       try {
         const ws = T.WorldBoss?.state?.();
         if (ws?.phase === "capture" && ws.captureEnd) ends = Number(ws.captureEnd);
       } catch {
       }
-    } else if (Array.isArray(zone.forms) && fid !== zone.forms[0] && T.Tower?.weekEnds) {
+    } else if (!zone.mega && Array.isArray(zone.forms) && fid !== zone.forms[0] && T.Tower?.weekEnds) {
       ends = T.Tower.weekEnds();
     }
     return {
@@ -19234,6 +20240,13 @@
       const maxOff = Number(C.OFFLINE_MAX_MS) || 432e5;
       const late = Math.max(0, now - last - maxOff);
       const raidJoinUids = S.adv?.event?.raid && typeof T.Raids?.teamKey === "function" ? (S.eventTeams?.[T.Raids.teamKey(S.adv.event.reg)] || []).filter((u) => typeof u === "string" && u.startsWith("f:")) : [];
+      const zoneIdCur = S.adv?.zone?.id || 0;
+      const elCur = zoneIdCur ? S.elite?.[zoneIdCur] : null;
+      const teamSig = (zoneIdCur && Array.isArray(S.eventTeams?.["zone:" + zoneIdCur]) && S.eventTeams["zone:" + zoneIdCur].length ? S.eventTeams["zone:" + zoneIdCur] : S.team || []).join(",");
+      const startBossN = Math.max(0, Number(S.bossN) || 0);
+      const legTriesCur = at.id ? Number(S.legTries?.[at.id]) || 0 : 0;
+      const mcTriesCur = Number(elCur?.mc?.tries) || 0;
+      const cxTriesCur = Number(elCur?.cx?.tries) || 0;
       const key = JSON.stringify([
         last,
         at.kind,
@@ -19243,17 +20256,24 @@
         S.adv?.battle?.turn || 0,
         raidJoinUids,
         S.roam?.at || null,
+        startBossN,
+        legTriesCur,
+        mcTriesCur,
+        cxTriesCur,
+        teamSig,
         late > 0 ? 1 : 0,
         clockReady ? 1 : 0,
         cloudBusy ? 1 : 0
       ]);
-      if (!cloudBusy && clockReady && (!_castState || _castState.key !== key)) {
+      const lateShifted = late > 0 && _castState && Math.abs(late - (_castState.late || 0)) >= 6e4;
+      if (!cloudBusy && clockReady && (!_castState || _castState.key !== key || lateShifted)) {
         _castState = Object.assign({}, at, {
           key,
           last,
           late,
           from: last + late,
           every,
+          startBossN,
           until: Math.min(late ? Infinity : last + maxOff - CAST_SPARE, at.ends),
           out: at.shut ? { end: "shut", steps: 0 } : at.unverifiedLend ? { end: "lend-skip", steps: 0 } : null
         });
@@ -19271,7 +20291,7 @@
       }
       const c = _castState || at, o = _castState?.out || null;
       let mainTxt = cloudBusy ? "\u6B63\u5728\u540C\u6B65\u4E91\u7AEF\u5B58\u6863\u2026" : !clockReady ? "\u6B63\u5728\u6821\u51C6\u670D\u52A1\u5668\u65F6\u949F\u2026" : "\u6B63\u5728\u63A8\u6F14\u79BB\u7EBF\u51FA\u8D27\u65F6\u95F4\u2026";
-      let subTxt = isIsolatedMode() ? "\u57FA\u4E8E\u672C\u673A\u7F13\u5B58\u5B58\u6863\u79BB\u7EBF\u968F\u673A\u6D41\u63A8\u6F14" : "\u57FA\u4E8E\u5F53\u524D\u5B58\u6863\u79BB\u7EBF\u968F\u673A\u6D41\u7CBE\u786E\u8BA1\u7B97";
+      let subTxt = isIsolatedMode() ? "\u57FA\u4E8E\u672C\u673A\u7F13\u5B58\u5B58\u6863\u786E\u5B9A\u6027\u6355\u7403\u6D41\u63A8\u6F14" : "\u57FA\u4E8E\u5F53\u524D\u5B58\u6863\u786E\u5B9A\u6027\u6355\u7403\u6D41\u7CBE\u786E\u8BA1\u7B97";
       let badgeTxt = "\u63A8\u6F14\u4E2D";
       let badgeCls = "pd-badge-accent";
       if (o) {
@@ -19280,6 +20300,8 @@
         const leftMs = c.late ? 0 : atMs - now;
         const hours = Math.round(maxOff / 36e5);
         const isoNote = isIsolatedMode() ? " \xB7 \u672C\u5730\u5B58\u6863\u63A8\u6F14" : "";
+        const hitBalls = o.bossN != null && c.startBossN != null && o.bossN > c.startBossN ? o.bossN - c.startBossN : 0;
+        const ballNote = hitBalls > 0 ? `\u7B2C ${hitBalls} \u9897\u7403\u5FC5\u4E2D\uFF08\u5168\u5C40 #${o.bossN}\uFF09` : "";
         if (o.end === "lend-skip") {
           badgeTxt = "\u542B\u501F\u7528";
           badgeCls = "pd-badge-warn";
@@ -19290,19 +20312,24 @@
           badgeCls = "pd-badge-warn";
           mainTxt = "\u5B58\u5728\u540C\u901F\u968F\u673A\u5206\u652F\uFF0C\u65E0\u6CD5\u63D0\u524D\u9501\u5B9A\u51FA\u8D27\u65F6\u95F4";
           subTxt = "\u5EFA\u8BAE\u70B9\u300C\u7EE7\u7EED\u300D\u8FDB\u5165\u6E38\u620F\u89C2\u5BDF\u5B9E\u9645\u8FDB\u5EA6";
+        } else if (o.end === "turn") {
+          badgeTxt = "\u65F6\u6BB5\u5207\u6362";
+          badgeCls = "pd-badge-warn";
+          mainTxt = "\u79BB\u7EBF\u671F\u95F4\u5C06\u89E6\u53D1\u5929\u6C14/\u663C\u591C\u6216\u6D3B\u52A8\u7A97\u53E3\u5207\u6362";
+          subTxt = "\u5EFA\u8BAE\u70B9\u300C\u7EE7\u7EED\u300D\u8FDB\u5165\u6E38\u620F\u89C2\u5BDF\u5B9E\u9645\u8FDB\u5EA6";
         } else if (o.end === "caught" && atMs < c.until) {
           const targetVerb = c.kind === "gem" ? "\u6389\u843D Mega \u77F3" : "\u6210\u529F\u6355\u83B7";
           if (leftMs > 0) {
             const hitWall = Math.ceil((Date.now() + leftMs) / 6e4) * 6e4;
-            badgeTxt = `\u7EA6 ${fmtWallHM(hitWall)}`;
+            badgeTxt = hitBalls > 0 ? `\u7B2C${hitBalls}\u7403 \xB7 ${fmtWallHM(hitWall)}` : `\u7EA6 ${fmtWallHM(hitWall)}`;
             badgeCls = "pd-badge-good";
             mainTxt = `\u9884\u8BA1 ${fmtWallHM(hitWall)} \u8D77\u8FDB\u5165\u5373\u53EF${targetVerb}`;
-            subTxt = `\u8FD8\u9700\u79BB\u7EBF\u7B49\u5F85\u7EA6 ${fmtCastSpan(leftMs / 1e3)}${c.until < Infinity ? ` \xB7 \u6700\u665A ${fmtWallHM(Date.now() + c.until - now)} \u524D\u8FDB\u5165` : ""}${isoNote}`;
+            subTxt = `${ballNote ? `${ballNote} \xB7 ` : ""}\u8FD8\u9700\u7B49\u5F85\u7EA6 ${fmtCastSpan(leftMs / 1e3)}${c.until < Infinity ? ` \xB7 \u6700\u665A ${fmtWallHM(Date.now() + c.until - now)} \u524D\u8FDB\u5165` : ""}${isoNote}`;
           } else {
-            badgeTxt = "\u2713 \u73B0\u53EF\u9886\u53D6";
+            badgeTxt = hitBalls > 0 ? `\u2713 \u7B2C${hitBalls}\u7403\u547D\u4E2D` : "\u2713 \u73B0\u53EF\u9886\u53D6";
             badgeCls = "pd-badge-good";
             mainTxt = `\u2713 \u73B0\u5728\u70B9\u300C\u7EE7\u7EED\u300D\u5373\u53EF\u7ACB\u523B${targetVerb}\uFF01`;
-            subTxt = `${c.until < Infinity ? `\u8BF7\u5728 ${fmtWallHM(Date.now() + c.until - now)} \u524D\u8FDB\u5165` : "\u79BB\u7EBF\u7ED3\u679C\u5DF2\u547D\u4E2D\uFF0C\u76F4\u63A5\u8FDB\u6E38\u620F\u9886\u53D6"}${isoNote}`;
+            subTxt = `${ballNote ? `${ballNote} \xB7 ` : ""}${c.until < Infinity ? `\u8BF7\u5728 ${fmtWallHM(Date.now() + c.until - now)} \u524D\u8FDB\u5165` : "\u79BB\u7EBF\u7ED3\u679C\u5DF2\u547D\u4E2D\uFF0C\u76F4\u63A5\u8FDB\u6E38\u620F\u9886\u53D6"}${isoNote}`;
           }
         } else if (o.end === "over") {
           if (leftMs > 0) {
@@ -19320,15 +20347,21 @@
         } else if (o.end === "shut") {
           badgeTxt = "\u7A97\u53E3\u5173\u95ED";
           badgeCls = "pd-badge-warn";
-          mainTxt = "\u672C\u6B21\u79BB\u7EBF\u7A97\u53E3\u5DF2\u5173\u95ED";
-          subTxt = "\u70B9\u300C\u7EE7\u7EED\u300D\u8FDB\u5165\u6E38\u620F";
+          if (o.steps > 0 && endMs > now) {
+            const closeWall = Math.ceil((Date.now() + (endMs - now)) / 6e4) * 6e4;
+            mainTxt = `\u7A97\u53E3\u5C06\u4E8E ${fmtWallHM(closeWall)} \u5173\u95ED\uFF08\u5173\u95ED\u524D\u672A\u547D\u4E2D\uFF09`;
+            subTxt = `\u671F\u95F4\u9884\u8BA1\u80DC ${o.won || 0} \u573A \xB7 \u5F53\u524D\u5168\u5C40\u6355\u7403 #${c.startBossN || 0}${isoNote}`;
+          } else {
+            mainTxt = "\u672C\u6B21\u79BB\u7EBF\u7A97\u53E3\u5DF2\u5173\u95ED";
+            subTxt = "\u70B9\u300C\u7EE7\u7EED\u300D\u8FDB\u5165\u6E38\u620F";
+          }
         } else if (o.end === "failed") {
           mainTxt = "";
         } else {
           badgeTxt = c.run ? `${o.floor}\u5C42` : `${hours}h\u672A\u547D\u4E2D`;
           badgeCls = "pd-badge-warn";
-          mainTxt = c.run ? `${hours} \u5C0F\u65F6\u5185\u6301\u7EED\u63A8\u8FDB\u81F3\u7B2C ${o.floor} \u5C42` : `${hours} \u5C0F\u65F6\u79BB\u7EBF\u7A97\u53E3\u5185\u672A\u547D\u4E2D\u51FA\u8D27`;
-          subTxt = c.run ? "\u53EF\u7EE7\u7EED\u79BB\u7EBF\u6216\u73B0\u5728\u8FDB\u5165" : "\u5EFA\u8BAE\u70B9\u300C\u7EE7\u7EED\u300D\u540E\u91CD\u65B0\u79BB\u5F00\u5237\u65B0\u79BB\u7EBF\u968F\u673A\u6D41";
+          mainTxt = c.run ? `${hours} \u5C0F\u65F6\u5185\u6301\u7EED\u63A8\u8FDB\u81F3\u7B2C ${o.floor} \u5C42` : `${hours} \u5C0F\u65F6\u79BB\u7EBF\u7A97\u53E3\u5185\u672A\u547D\u4E2D\u51FA\u8D27\uFF08\u9884\u8BA1\u80DC ${o.won || 0} \u573A\uFF09`;
+          subTxt = c.run ? "\u53EF\u7EE7\u7EED\u79BB\u7EBF\u6216\u73B0\u5728\u8FDB\u5165" : `v0.6.401 \u6355\u7403\u8D70\u786E\u5B9A\u6027\u5E8F\u5217\uFF08\u5F53\u524D\u5168\u5C40 #${c.startBossN || 0}\uFF09\uFF0C\u9700\u7EE7\u7EED\u63A8\u8FDB\u6355\u7403\u8BA1\u6570\u6216\u6362\u9AD8\u6548 Boss \u57AB\u7403`;
         }
       }
       if (mainTxt) {
@@ -20619,7 +21652,7 @@
         pillsHost.querySelectorAll('[data-pd-act="raid-filter"]').forEach((btn) => {
           btn.classList.toggle("is-active", btn.dataset.pdVal === val);
         });
-        listHost.innerHTML = renderEliteRowsHtml(uiState.raidScan.rows, val, uiState, getMineStatusMap(T), T);
+        listHost.innerHTML = renderEliteRowsHtml(uiState.raidScan.rows, val, uiState, T);
       } else {
         renderShell(true);
       }
@@ -21375,7 +22408,7 @@
     } else {
       st.dataset.ver = PLUGIN_VERSION;
     }
-    st.textContent = true ? '#pd-app,#pd-fab,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],#pd-fab[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,#pd-fab,#pd-fab *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:none;background:transparent;color:var(--pd-text);cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;user-select:none;touch-action:none;transition:transform .16s ease,opacity .2s ease}#pd-fab .pd-fab-orb{position:relative;width:56px;height:56px;flex:0 0 56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;pointer-events:none}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1}#pd-fab:hover .pd-fab-orb{transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active .pd-fab-orb{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-rotom-svg{width:54px;height:54px;display:block;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-fab .pd-fab-af-tip{display:none}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-head-coin{font-size:11px;font-weight:800;color:#facc15;background:#facc1524;border:1px solid rgba(250,204,21,.36);border-radius:999px;padding:2px 8px;white-space:nowrap}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-head-gear{display:inline-flex}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;border:1.5px solid var(--pd-border-soft);border-radius:6px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-bar-good>i{background:var(--pd-good)}.pd-bar-warn>i{background:var(--pd-warn-strong)}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-mega-row{display:flex;flex-direction:column;gap:5px;padding:8px 10px;border-radius:8px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text)}.pd-mega-row.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-nw-cmax{margin:8px 0;padding:10px 12px;border-radius:10px;background:var(--pd-surface);color:var(--pd-text);border:1.5px solid var(--pd-border);display:flex;flex-direction:column;gap:8px;font-size:12.5px}.pd-nw-slider-wrap{display:flex;align-items:center;gap:8px}.pd-nw-step-btn{width:32px;height:32px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:16px;font-weight:700;cursor:pointer;flex-shrink:0}.pd-nw-track-box{position:relative;flex:1;height:28px;display:flex;align-items:center}.pd-nw-track{position:absolute;left:0;right:0;height:8px;border-radius:999px;overflow:hidden;display:flex;background:var(--pd-surface-3);pointer-events:none}.pd-nw-seg-exp{background:#64748b;height:100%}.pd-nw-seg-green{background:#22c55e;height:100%}.pd-nw-seg-rare{background:#f59e0b;height:100%}.pd-nw-range{position:relative;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;z-index:2}.pd-nw-range::-webkit-slider-runnable-track{height:8px;background:transparent}.pd-nw-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-7px}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-head-coin{display:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}#pd-fab.is-autofarm{width:auto;border-radius:0;justify-content:flex-start}#pd-fab:focus-visible{outline:none}#pd-fab:focus-visible .pd-fab-orb{box-shadow:0 0 0 3px var(--pd-cyan),2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-peek{opacity:.9;transform:none}#pd-fab.is-autofarm .pd-fab-orb{border-color:#22c55e;box-shadow:0 0 0 2.5px #22c55e61,2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-orb{border-color:#f59e0b;box-shadow:0 0 0 2.5px #f59e0b5c,2.5px 2.5px #07080d}#pd-fab.is-autofarm .pd-fab-dot{display:block;background:#22c55e;box-shadow:0 0 0 2px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-dot{background:#f59e0b}#pd-fab.is-autofarm.has-alert .pd-fab-dot{background:#ef4444}#pd-fab.is-autofarm .pd-fab-af-tip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:84px;max-width:158px;padding:5px 10px 5px 9px;border-radius:10px;border:2px solid var(--pd-rotom);border-left:4px solid #22c55e;background:var(--pd-surface);color:var(--pd-text);box-shadow:2.5px 2.5px 0 var(--pd-ink),0 4px 14px #00000057;text-align:left;pointer-events:none;transition:transform .16s ease}#pd-fab[data-pd-theme=dark].is-autofarm .pd-fab-af-tip{background:var(--pd-bezel-bg);color:#f8fafc}#pd-fab.is-autofarm.is-af-paused .pd-fab-af-tip{border-left-color:#f59e0b}#pd-fab.is-autofarm.is-af-pickup .pd-fab-af-tip{border-color:#22c55e;border-left-color:#22c55e}#pd-fab.is-autofarm:hover .pd-fab-af-tip{transform:translateY(-1px)}#pd-fab .pd-fab-af-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:900;line-height:1.1;letter-spacing:.3px;color:var(--pd-good)}#pd-fab.is-af-paused .pd-fab-af-badge{color:var(--pd-warn-strong)}#pd-fab .pd-fab-af-pulse{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 6px #22c55ed9;flex-shrink:0}#pd-fab.is-af-paused .pd-fab-af-pulse{background:#f59e0b;box-shadow:0 0 6px #f59e0bd9}#pd-fab .pd-fab-af-stone{width:100%;font-size:11.5px;font-weight:800;line-height:1.25;color:var(--pd-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-fab[data-pd-theme=dark] .pd-fab-af-stone{color:#f8fafc}@media(max-width:680px){#pd-fab.is-autofarm .pd-fab-af-tip{max-width:136px;padding:4px 8px}}.pd-af-card{gap:8px}#pd-app .pd-af-main-btn{min-height:38px;font-size:13.5px;font-weight:900;letter-spacing:.4px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:2px 2px 0 var(--pd-ink)}#pd-app .pd-af-main-btn.is-running{background:#15803d;border-color:#166534;color:#fff}#pd-app .pd-af-main-btn.is-running:hover{background:#dc2626;border-color:#991b1b}.pd-af-btn-dot{width:8px;height:8px;border-radius:50%;background:#86efac;box-shadow:0 0 6px #86eface6;flex-shrink:0}.pd-af-now{display:flex;flex-direction:column;gap:6px;padding:7px 9px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}.pd-af-now-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-af-now-label{font-size:11px;font-weight:900;color:var(--pd-text-sub)}.pd-af-now-label.is-run{color:var(--pd-good)}.pd-af-now-label.is-warn{color:var(--pd-warn-strong)}.pd-af-now-meta{font-size:11px;font-weight:700;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-stones{display:flex;flex-wrap:wrap;gap:6px}.pd-af-stone{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:7px;background:var(--pd-surface);border:1.5px solid var(--pd-border);box-shadow:1.5px 1.5px 0 var(--pd-ink);font-size:12px;color:var(--pd-text);max-width:100%}.pd-af-stone-ic{width:20px;height:20px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-af-stone-name{font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-empty{font-size:11.5px}.pd-af-team{font-size:11px;font-weight:700;color:var(--pd-text-sub);line-height:1.4;overflow-wrap:anywhere}' : "";
+    st.textContent = true ? '#pd-app,#pd-fab,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],#pd-fab[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,#pd-fab,#pd-fab *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:none;background:transparent;color:var(--pd-text);cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;user-select:none;touch-action:none;transition:transform .16s ease,opacity .2s ease}#pd-fab .pd-fab-orb{position:relative;width:56px;height:56px;flex:0 0 56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;pointer-events:none}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1}#pd-fab:hover .pd-fab-orb{transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active .pd-fab-orb{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-fab .pd-fab-af-tip{display:none}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;border:1.5px solid var(--pd-border-soft);border-radius:6px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}#pd-fab.is-autofarm{width:auto;border-radius:0;justify-content:flex-start}#pd-fab:focus-visible{outline:none}#pd-fab:focus-visible .pd-fab-orb{box-shadow:0 0 0 3px var(--pd-cyan),2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-peek{opacity:.9;transform:none}#pd-fab.is-autofarm .pd-fab-orb{border-color:#22c55e;box-shadow:0 0 0 2.5px #22c55e61,2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-orb{border-color:#f59e0b;box-shadow:0 0 0 2.5px #f59e0b5c,2.5px 2.5px #07080d}#pd-fab.is-autofarm .pd-fab-dot{display:block;background:#22c55e;box-shadow:0 0 0 2px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-dot{background:#f59e0b}#pd-fab.is-autofarm.has-alert .pd-fab-dot{background:#ef4444}#pd-fab.is-autofarm .pd-fab-af-tip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:84px;max-width:158px;padding:5px 10px 5px 9px;border-radius:10px;border:2px solid var(--pd-rotom);border-left:4px solid #22c55e;background:var(--pd-surface);color:var(--pd-text);box-shadow:2.5px 2.5px 0 var(--pd-ink),0 4px 14px #00000057;text-align:left;pointer-events:none;transition:transform .16s ease}#pd-fab[data-pd-theme=dark].is-autofarm .pd-fab-af-tip{background:var(--pd-bezel-bg);color:#f8fafc}#pd-fab.is-autofarm.is-af-paused .pd-fab-af-tip{border-left-color:#f59e0b}#pd-fab.is-autofarm.is-af-pickup .pd-fab-af-tip{border-color:#22c55e;border-left-color:#22c55e}#pd-fab.is-autofarm:hover .pd-fab-af-tip{transform:translateY(-1px)}#pd-fab .pd-fab-af-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:900;line-height:1.1;letter-spacing:.3px;color:var(--pd-good)}#pd-fab.is-af-paused .pd-fab-af-badge{color:var(--pd-warn-strong)}#pd-fab .pd-fab-af-pulse{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 6px #22c55ed9;flex-shrink:0}#pd-fab.is-af-paused .pd-fab-af-pulse{background:#f59e0b;box-shadow:0 0 6px #f59e0bd9}#pd-fab .pd-fab-af-stone{width:100%;font-size:11.5px;font-weight:800;line-height:1.25;color:var(--pd-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-fab[data-pd-theme=dark] .pd-fab-af-stone{color:#f8fafc}@media(max-width:680px){#pd-fab.is-autofarm .pd-fab-af-tip{max-width:136px;padding:4px 8px}}.pd-af-card{gap:8px}#pd-app .pd-af-main-btn{min-height:38px;font-size:13.5px;font-weight:900;letter-spacing:.4px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:2px 2px 0 var(--pd-ink)}#pd-app .pd-af-main-btn.is-running{background:#15803d;border-color:#166534;color:#fff}#pd-app .pd-af-main-btn.is-running:hover{background:#dc2626;border-color:#991b1b}.pd-af-btn-dot{width:8px;height:8px;border-radius:50%;background:#86efac;box-shadow:0 0 6px #86eface6;flex-shrink:0}.pd-af-now{display:flex;flex-direction:column;gap:6px;padding:7px 9px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}.pd-af-now-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-af-now-label{font-size:11px;font-weight:900;color:var(--pd-text-sub)}.pd-af-now-label.is-run{color:var(--pd-good)}.pd-af-now-label.is-warn{color:var(--pd-warn-strong)}.pd-af-now-meta{font-size:11px;font-weight:700;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-stones{display:flex;flex-wrap:wrap;gap:6px}.pd-af-stone{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:7px;background:var(--pd-surface);border:1.5px solid var(--pd-border);box-shadow:1.5px 1.5px 0 var(--pd-ink);font-size:12px;color:var(--pd-text);max-width:100%}.pd-af-stone-ic{width:20px;height:20px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-af-stone-name{font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-empty{font-size:11.5px}.pd-af-team{font-size:11px;font-weight:700;color:var(--pd-text-sub);line-height:1.4;overflow-wrap:anywhere}' : "";
     (document.head || document.documentElement).appendChild(st);
   }
   function bootUI() {
