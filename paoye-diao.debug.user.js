@@ -4,10 +4,10 @@
 // @name:zh      跑爷的水箭龟
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.5.1
+// @version      3.5.2
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
-// @description  跑爷的水箭龟 V3.5.1 · PokeCatch 洛托姆漫画引擎全能辅助（官服搜索器桥接+禁招反超 · 矿洞追至尊多刷主题策略 · 培育屋一键用果塞满蛋槽 · 跨Boss自动垫球修复 · PC喂神奇糖修复 · 糖果零卡顿提速）
+// @description  跑爷的水箭龟 V3.5.2 · PokeCatch 宝可梦图鉴引擎全能辅助（地下多模型最优停时DP换主题策略 · 路闪抓完默认自动回原循环 · 世界首领单传说与禁阿尔宙斯限制 · 全套宝可梦主题SVG图标 · 官服搜索器桥接+禁招反超）
 // @icon         data:image/jpeg;base64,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
 // @match        https://pokecatch-online.app/*
 // @match        https://*.pokecatch-online.app/*
@@ -784,6 +784,20 @@
   };
 
   // src/core/roster.js
+  function isArceusMon(T, mon) {
+    if (!mon || !mon.id) return false;
+    const id = Number(mon.id);
+    if (id === 493 || id >= 49301 && id <= 49317) return true;
+    try {
+      if (T?.Game && typeof T.Game.isArceus === "function") return !!T.Game.isArceus(id);
+    } catch {
+    }
+    try {
+      if (T?.FORMS && typeof T.FORMS.baseOf === "function" && Number(T.FORMS.baseOf(id)) === 493) return true;
+    } catch {
+    }
+    return false;
+  }
   function isMegaMon(T, mon) {
     if (!mon) return false;
     try {
@@ -1042,13 +1056,14 @@
     const uids = (Array.isArray(teamUids) ? teamUids : []).slice(0, maxLen).map(String).filter(Boolean);
     if (!uids.length) return { ok: false, missing: [], reason: "\u63A8\u8350\u9635\u5BB9\u4E3A\u7A7A" };
     const occ = getUndergroundOccupancy(T);
+    const isWorldBoss = zoneId != null && (Number(zoneId) === 493 || !!T?.LegendZones?.get?.(zoneId)?.wb);
     const missing = [];
     const valid = [];
     const resolvedMons = [];
     for (const u of uids) {
       const isLendUid = /^f[l]?:/.test(u);
       if (isLendUid) {
-        if (zoneId != null && T?.LegendZones?.get?.(zoneId)?.wb) {
+        if (isWorldBoss) {
           missing.push({ uid: u, why: "\u4E16\u754CBoss\u7981\u501F\u5BA0" });
           continue;
         }
@@ -1100,6 +1115,10 @@
       const found = typeof G.getMon === "function" ? G.getMon(u) : (G.S.mons || []).find((m) => String(m.uid) === u);
       if (!found) {
         missing.push({ uid: u, why: "\u4E0D\u5728\u7535\u8111\u76D2\u5185" });
+        continue;
+      }
+      if (isWorldBoss && isArceusMon(T, found)) {
+        missing.push({ uid: u, why: "\u4E16\u754C\u9996\u9886\u7981\u963F\u5C14\u5B99\u65AF" });
         continue;
       }
       if (mode !== "underground" && typeof G.godOut === "function") {
@@ -1158,9 +1177,12 @@
           arceusCnt++;
           if (arceusCnt > 1) missing.push({ uid: String(a.uid || ""), why: "\u6BCF\u961F\u96501\u53EA\u963F\u5C14\u5B99\u65AF" });
         }
-        if (checkElite && !allowMultiLegend && typeof G.isLegend === "function" && G.isLegend(a.id)) {
+        if ((checkElite || isWorldBoss) && !allowMultiLegend && typeof G.isLegend === "function" && G.isLegend(a.id)) {
           legCnt++;
-          if (legCnt > 1) missing.push({ uid: String(a.uid || ""), why: "\u8D85\u8FC71\u53EA\u4F20\u8BF4" });
+          if (legCnt > 1) missing.push({ uid: String(a.uid || ""), why: isWorldBoss ? "\u4E16\u754C\u9996\u9886\u96501\u53EA\u4F20\u8BF4" : "\u8D85\u8FC71\u53EA\u4F20\u8BF4" });
+        }
+        if (isWorldBoss && isArceusMon(T, a)) {
+          missing.push({ uid: String(a.uid || ""), why: "\u4E16\u754C\u9996\u9886\u7981\u963F\u5C14\u5B99\u65AF" });
         }
         for (let j = i + 1; j < resolvedMons.length; j++) {
           if (isMonPairConflict(T, a, resolvedMons[j], { uniqueBySpecies: checkElite })) {
@@ -4295,7 +4317,7 @@
   }
 
   // src/core/net.js
-  var PLUGIN_VERSION = "3.5.1" ? "3.5.1" : "3.5.1";
+  var PLUGIN_VERSION = "3.5.2" ? "3.5.2" : "3.5.2";
   var GH_COMMIT_API = "https://api.github.com/repos/xiaoyibin/paoye-diao/commits/main";
   var GH_PROXY_RAW = "https://gh-proxy.com/https://raw.githubusercontent.com/xiaoyibin/paoye-diao/main/paoye-diao.user.js";
   var UPDATE_MIRRORS = [
@@ -7081,6 +7103,70 @@
       adviceTone
     };
   }
+  function recommendShinyJumpChapters(T, { limit = 3 } = {}) {
+    const G = T?.Game, A = T?.Adventure, ST = T?.STORY;
+    if (!G?.S || !A || typeof A.zonePool !== "function" || !Array.isArray(ST?.CHAPTERS)) return [];
+    const unlocked = Number(G.S.adv?.unlocked ?? -1);
+    const curCh = Number(G.S.adv?.chapter ?? -1);
+    const isShinyOwned = (id) => {
+      try {
+        if (typeof G.shinyGot === "function") return !!G.shinyGot(id);
+      } catch {
+      }
+      return !!(G.S.dex?.[id]?.shiny || G.S.dex?.[id]?.s);
+    };
+    const rows = [];
+    for (let ch = 0; ch <= Math.min(unlocked, ST.CHAPTERS.length - 1); ch++) {
+      const chObj = ST.CHAPTERS[ch];
+      if (!chObj || chObj.league || !Array.isArray(chObj.steps)) continue;
+      const reg = typeof ST.regionOf === "function" ? ST.regionOf(ch) : null;
+      if (reg && reg.open === false) {
+        const openBySave = !!(G.S.adv?.open && Number(G.S.adv.open[reg.key]) >= ch || Array.isArray(G.S.travel?.to) && G.S.travel.to.includes(reg.key) || typeof G.regionDone === "function" && G.regionDone(reg.key));
+        if (!openBySave) continue;
+      }
+      if (G.S.link && reg?.key && typeof G.groupOf === "function") {
+        try {
+          const grp = G.groupOf(reg.key);
+          if (grp !== "all" && grp !== G.S.link.side) continue;
+        } catch {
+        }
+      }
+      const routeStep = chObj.steps.find((s) => s && s.kind === "route" && (Number(s.wild) || 0) > 0);
+      if (!routeStep) continue;
+      let pool = [];
+      try {
+        pool = (A.zonePool(routeStep, ch, false, null, false, false) || []).filter((e) => e && e.id && Number(e.w) > 0);
+      } catch {
+        continue;
+      }
+      if (!pool.length) continue;
+      let totalW = 0, unshinyW = 0;
+      const unshinyMons = [];
+      for (const e of pool) {
+        const w = Number(e.w) || 0;
+        totalW += w;
+        if (!isShinyOwned(e.id)) {
+          unshinyW += w;
+          unshinyMons.push({ id: Number(e.id), w, name: monName(T, e.id) });
+        }
+      }
+      if (unshinyW <= 0 || totalW <= 0) continue;
+      unshinyMons.sort((a, b) => b.w - a.w);
+      const ratio = unshinyW / totalW;
+      rows.push({
+        ch,
+        name: chapterName(T, ch),
+        isCurrent: ch === curCh,
+        unshinyPct: Math.round(ratio * 1e3) / 10,
+        unshinyCount: unshinyMons.length,
+        totalCount: pool.length,
+        topMonId: unshinyMons[0]?.id || 0,
+        topMonNames: unshinyMons.slice(0, 3).map((x) => x.name)
+      });
+    }
+    rows.sort((a, b) => b.unshinyPct - a.unshinyPct || b.unshinyCount - a.unshinyCount || a.ch - b.ch);
+    return rows.slice(0, Math.max(1, Number(limit) || 3));
+  }
   function predictNurseryEggs(T) {
     const G = T?.Game, C = T?.CONFIG || {};
     if (!G || !G.S) return null;
@@ -8175,6 +8261,7 @@
       } catch {
       }
       const zObj = T.LegendZones?.get?.(zid) || null;
+      const isWbZone = zid === 493 || !!zObj?.wb;
       const foeId = (zObj && typeof T.LegendZones?.eliteFoe === "function" ? T.LegendZones.eliteFoe(zObj) : null) || zid;
       const foeTypes = G.DEX?.[foeId]?.types || [];
       const chart = T.TYPE_CHART || {};
@@ -8197,6 +8284,7 @@
       };
       const avail = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => {
         if (!m || !m.uid || !m.id || m.lent) return false;
+        if (isWbZone && isArceusMon(T, m)) return false;
         try {
           if (typeof G.can === "function" && G.can(m, "zone", zid)) return false;
         } catch {
@@ -8554,6 +8642,226 @@
     }
   };
   var burnAutoRunner = new BurnAutoRunner();
+  var SHINY_RETURN_STORAGE_KEY = "paoye_v3_shiny_return";
+  var WildShinyReturnRunner = class {
+    constructor() {
+      this._timer = null;
+      this._busy = false;
+      this._booted = false;
+      this._lastFailKey = "";
+      this._lastFailAt = 0;
+      this._state = {
+        active: false,
+        originCh: null,
+        originLabel: "",
+        originIsLeague: false,
+        targetCh: null,
+        targetLabel: "",
+        afterFlashN: null,
+        statusText: "",
+        lastReturnMsg: ""
+      };
+    }
+    getSnapshot() {
+      return Object.assign({}, this._state);
+    }
+    isActive() {
+      return !!this._state.active && this._state.originCh != null;
+    }
+    _persist() {
+      try {
+        if (typeof localStorage === "undefined") return;
+        if (this._state.active && this._state.originCh != null) {
+          localStorage.setItem(SHINY_RETURN_STORAGE_KEY, JSON.stringify({
+            originCh: this._state.originCh,
+            originLabel: this._state.originLabel,
+            originIsLeague: this._state.originIsLeague,
+            targetCh: this._state.targetCh,
+            targetLabel: this._state.targetLabel,
+            afterFlashN: this._state.afterFlashN,
+            savedAt: Date.now()
+          }));
+        } else {
+          localStorage.removeItem(SHINY_RETURN_STORAGE_KEY);
+        }
+      } catch {
+      }
+    }
+    _loadPersisted() {
+      try {
+        if (typeof localStorage === "undefined") return;
+        const raw = localStorage.getItem(SHINY_RETURN_STORAGE_KEY);
+        if (!raw) return;
+        const p = JSON.parse(raw);
+        if (!p || !Number.isInteger(Number(p.originCh)) || !Number.isFinite(Number(p.afterFlashN))) {
+          localStorage.removeItem(SHINY_RETURN_STORAGE_KEY);
+          return;
+        }
+        if (p.savedAt && Date.now() - Number(p.savedAt) > 12 * 3600 * 1e3) {
+          localStorage.removeItem(SHINY_RETURN_STORAGE_KEY);
+          return;
+        }
+        this._state = {
+          active: true,
+          originCh: Number(p.originCh),
+          originLabel: String(p.originLabel || `\u7B2C ${Number(p.originCh) + 1} \u7AE0`),
+          originIsLeague: !!p.originIsLeague,
+          targetCh: p.targetCh != null ? Number(p.targetCh) : null,
+          targetLabel: String(p.targetLabel || ""),
+          afterFlashN: Number(p.afterFlashN),
+          statusText: `\u6293\u5B8C\u540E\u81EA\u52A8\u8FD4\u56DE\u539F\u5FAA\u73AF \xB7 ${String(p.originLabel || `\u7B2C ${Number(p.originCh) + 1} \u7AE0`)}`,
+          lastReturnMsg: ""
+        };
+      } catch {
+      }
+    }
+    _ensureTimer() {
+      if (this._timer) return;
+      this._timer = setInterval(() => {
+        this.tick().catch(() => {
+        });
+      }, 1500);
+    }
+    _clearTimer() {
+      if (this._timer) {
+        clearInterval(this._timer);
+        this._timer = null;
+      }
+    }
+    initOnBoot() {
+      if (this._booted) return;
+      this._booted = true;
+      this._loadPersisted();
+      if (this._state.active) this._ensureTimer();
+      onEvent("api-ready", () => {
+        if (this._state.active) this.tick().catch(() => {
+        });
+      });
+    }
+    // 接闪跳章并默认挂载「抓完自动回原循环」（连续接闪时保留最初的 originCh 不丢原目标！）
+    async jumpForShiny(T, targetCh, { afterFlashN = null } = {}) {
+      const api = T || getApi();
+      if (!api?.Game?.S) return { ok: false, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+      if (megaAutoRunner.isRunning() || burnAutoRunner.isRunning()) {
+        return { ok: false, msg: "\u5F53\u524D\u6B63\u5728\u8FD0\u884C\u81EA\u52A8\u5237\u4EFB\u52A1\uFF0C\u8BF7\u5148\u505C\u6B62\u540E\u518D\u63A5\u95EA\u8DF3\u7AE0" };
+      }
+      const dstCh = Number(targetCh);
+      if (!Number.isInteger(dstCh) || dstCh < 0) return { ok: false, msg: "\u76EE\u6807\u7AE0\u8282\u65E0\u6548" };
+      const adv = api.Game.S.adv || {};
+      const curCh = Number(adv.chapter);
+      const curWildN = Math.max(0, Number(api.Game.S.wildN) || 0);
+      const pred = predictWildShiny(api);
+      const nextDist = pred ? Math.max(1, Number(pred.buffOn ? pred.nextOn : pred.nextOff) || 1) : 1;
+      const computedAfterN = Number.isFinite(Number(afterFlashN)) ? Number(afterFlashN) : curWildN + nextDist;
+      const keepOrigin = this._state.active && this._state.originCh != null;
+      const originCh = keepOrigin ? this._state.originCh : Number.isInteger(curCh) && curCh >= 0 ? curCh : dstCh;
+      const originIsLeague = keepOrigin ? this._state.originIsLeague : !!api.STORY?.CHAPTERS?.[originCh]?.league;
+      const originLabel = keepOrigin ? this._state.originLabel : `${chapterName(api, originCh)}${originIsLeague ? "\uFF08\u8054\u76DF\u5FAA\u73AF\uFF09" : ""}`;
+      const targetLabel = chapterName(api, dstCh);
+      const sw = await switchOrRestartChapter(api, dstCh, { restart: false, silent: false });
+      if (!sw?.ok) return { ok: false, msg: sw?.msg || "\u5207\u6362\u63A5\u95EA\u7AE0\u8282\u5931\u8D25" };
+      if (originCh !== dstCh) {
+        this._state = {
+          active: true,
+          originCh,
+          originLabel,
+          originIsLeague,
+          targetCh: dstCh,
+          targetLabel,
+          afterFlashN: computedAfterN,
+          statusText: `\u6293\u5B8C\u540E\u81EA\u52A8\u8FD4\u56DE\u539F\u5FAA\u73AF \xB7 ${originLabel}`,
+          lastReturnMsg: ""
+        };
+        this._persist();
+        this._ensureTimer();
+        emitEvent("wild-shiny-return-update", this.getSnapshot());
+        return {
+          ok: true,
+          msg: `\u5DF2\u8DF3\u81F3 ${targetLabel} \u63A5\u95EA\uFF0C\u6293\u5B8C/\u8FC7\u95EA\uFF08#${computedAfterN}\uFF09\u540E\u9ED8\u8BA4\u81EA\u52A8\u56DE\u5230\u539F\u5FAA\u73AF\u300C${originLabel}\u300D`
+        };
+      }
+      return { ok: true, msg: `\u5DF2\u5728 ${targetLabel} \u51C6\u5907\u63A5\u95EA` };
+    }
+    cancel(reason = "\u5DF2\u53D6\u6D88\u8DEF\u95EA\u81EA\u52A8\u56DE\u539F\u5FAA\u73AF") {
+      this._clearTimer();
+      this._state = {
+        active: false,
+        originCh: null,
+        originLabel: "",
+        originIsLeague: false,
+        targetCh: null,
+        targetLabel: "",
+        afterFlashN: null,
+        statusText: "",
+        lastReturnMsg: reason
+      };
+      this._persist();
+      emitEvent("wild-shiny-return-update", this.getSnapshot());
+      return this.getSnapshot();
+    }
+    async tick(apiOverride = null) {
+      if (!this._state.active || this._state.originCh == null || this._busy) return null;
+      if (typeof document !== "undefined" && (document.hidden || document.body?.classList?.contains("titled"))) return null;
+      const T = apiOverride || getApi();
+      if (!T?.Game?.S) return null;
+      if (T.TabLock?.lost || T.CatchUp?.busy || T.CatchUp?.pending || T.Sleep?.on) return null;
+      if (megaAutoRunner.isRunning() || burnAutoRunner.isRunning()) return null;
+      const S = T.Game.S;
+      const curWildN = Math.max(0, Number(S.wildN) || 0);
+      if (curWildN < Number(this._state.afterFlashN || 0)) return null;
+      const adv = S.adv || {};
+      const inSpecial = !!(adv.event || adv.zone || adv.league || adv.tower);
+      if (inSpecial || adv.battle || adv.pending) return null;
+      const originCh = Number(this._state.originCh);
+      const originLabel = this._state.originLabel;
+      if (Number(adv.chapter) === originCh) {
+        this._clearTimer();
+        this._state = {
+          active: false,
+          originCh: null,
+          originLabel: "",
+          originIsLeague: false,
+          targetCh: null,
+          targetLabel: "",
+          afterFlashN: null,
+          statusText: "",
+          lastReturnMsg: `\u2713 \u8DEF\u95EA\u5DF2\u8FC7\uFF0C\u5DF2\u4F4D\u4E8E\u539F\u5FAA\u73AF \xB7 ${originLabel}`
+        };
+        this._persist();
+        emitEvent("wild-shiny-return-update", this.getSnapshot());
+        return { ok: true, returned: true, alreadyThere: true };
+      }
+      const failKey = `${originCh}:${curWildN}`;
+      if (this._lastFailKey === failKey && Date.now() - this._lastFailAt < 2e3) return null;
+      this._busy = true;
+      try {
+        const sw = await switchOrRestartChapter(T, originCh, { restart: false, silent: true });
+        if (sw?.ok) {
+          this._clearTimer();
+          this._state = {
+            active: false,
+            originCh: null,
+            originLabel: "",
+            originIsLeague: false,
+            targetCh: null,
+            targetLabel: "",
+            afterFlashN: null,
+            statusText: "",
+            lastReturnMsg: `\u2713 \u8DEF\u95EA\u6293\u5B8C/\u5DF2\u8FC7\uFF0C\u5DF2\u81EA\u52A8\u56DE\u5230\u539F\u5FAA\u73AF \xB7 ${originLabel}`
+          };
+          this._persist();
+          emitEvent("wild-shiny-return-update", this.getSnapshot());
+          return { ok: true, returned: true };
+        }
+        this._lastFailKey = failKey;
+        this._lastFailAt = Date.now();
+        return { ok: false, msg: sw?.msg || "\u56DE\u539F\u5FAA\u73AF\u5931\u8D25" };
+      } finally {
+        this._busy = false;
+      }
+    }
+  };
+  var wildShinyReturnRunner = new WildShinyReturnRunner();
 
   // src/core/scheduler.js
   var activeScrollingUntil = 0;
@@ -11580,6 +11888,207 @@
     }
     return allThemeKeys.slice();
   }
+  function computeShardShadowPrice(shards, legPrice = 1e3, ignoreShardCost = false) {
+    if (ignoreShardCost) return 0;
+    const unit = Math.max(0.5, (Number(legPrice) || 1e3) / 1e3);
+    const s = Math.max(0, Number(shards) || 0);
+    if (s >= 3e3) return 1.2 * unit;
+    if (s >= 1e3) return 1.8 * unit;
+    if (s >= 300) return 2.8 * unit;
+    return 4.5 * unit;
+  }
+  function solveOptimalStoppingRerollDP({
+    curKey,
+    curVal,
+    valByTheme,
+    pool0,
+    resetPool = null,
+    rerollCount = 0,
+    baseCost = 20,
+    shards = 0,
+    shadowPrice = 1.2,
+    maxHorizon = 5
+  } = {}) {
+    const uniqPool = Array.from(new Set((Array.isArray(pool0) ? pool0 : []).filter((k) => k && valByTheme && valByTheme[k])));
+    const n = uniqPool.length;
+    const stepCostOf = (k) => Math.max(0, baseCost * (rerollCount + 1 + k));
+    let H = 0;
+    let spentAcc = 0;
+    const limH = Math.max(1, Math.min(6, Math.trunc(Number(maxHorizon) || 5)));
+    while (H < limH) {
+      const c = stepCostOf(H);
+      if (spentAcc + c > shards) break;
+      spentAcc += c;
+      H++;
+    }
+    const firstCost = stepCostOf(0);
+    if (n === 0 || H === 0) {
+      return {
+        canReroll: false,
+        horizon: H,
+        firstCost,
+        shadowPrice,
+        curVal: Math.round(curVal || 0),
+        oneStepEv: 0,
+        q0: Math.round(curVal || 0),
+        dpNetGain: 0,
+        stopThreshold: Math.round(curVal || 0),
+        expGrossWorth: Math.round(curVal || 0),
+        expRerolls: 0,
+        expShards: 0,
+        pUpgrade: 0,
+        pReachTarget: 0,
+        pDownside: 0,
+        stopThemes: []
+      };
+    }
+    const vals = uniqPool.map((k) => Number(valByTheme[k]?.worth) || 0);
+    const targetFlags = uniqPool.map((k) => valByTheme[k]?.reachesTarget ? 1 : 0);
+    const resetKeys = Array.from(new Set((Array.isArray(resetPool) && resetPool.length ? resetPool : Object.keys(valByTheme || {})).filter((k) => k && valByTheme && valByTheme[k])));
+    const resetMean = resetKeys.length ? resetKeys.reduce((s, k) => s + (Number(valByTheme[k]?.worth) || 0), 0) / resetKeys.length : vals.reduce((s, v) => s + v, 0) / n;
+    const resetTargetProb = resetKeys.length ? resetKeys.reduce((s, k) => s + (valByTheme[k]?.reachesTarget ? 1 : 0), 0) / resetKeys.length : 0;
+    const resetUpProb = resetKeys.length ? resetKeys.reduce((s, k) => s + ((Number(valByTheme[k]?.worth) || 0) > curVal + 1 ? 1 : 0), 0) / resetKeys.length : 0;
+    const meanPool0 = vals.reduce((s, v) => s + v, 0) / n;
+    const oneStepEv = meanPool0 - curVal - firstCost * shadowPrice;
+    const qMemo = /* @__PURE__ */ new Map();
+    function calcQ(mask, k) {
+      if (k >= H) return -Infinity;
+      const mk = mask * 8 + k;
+      const hit = qMemo.get(mk);
+      if (hit !== void 0) return hit;
+      const cWorth = stepCostOf(k) * shadowPrice;
+      if (mask === 0) {
+        const res2 = resetMean - cWorth;
+        qMemo.set(mk, res2);
+        return res2;
+      }
+      let cnt = 0;
+      let sum = 0;
+      for (let i = 0; i < n; i++) {
+        if (!(mask & 1 << i)) continue;
+        cnt++;
+        const vStop = vals[i];
+        const qNext = calcQ(mask & ~(1 << i), k + 1);
+        sum += vStop >= qNext ? vStop : qNext;
+      }
+      const res = -cWorth + (cnt ? sum / cnt : 0);
+      qMemo.set(mk, res);
+      return res;
+    }
+    const fullMask = (1 << n) - 1;
+    const q0 = calcQ(fullMask, 0);
+    const dpNetGain = q0 - curVal;
+    const pMemo = /* @__PURE__ */ new Map();
+    function evalPolicy(mask, k) {
+      const mk = mask * 8 + k;
+      const hit = pMemo.get(mk);
+      if (hit !== void 0) return hit;
+      const cShards = stepCostOf(k);
+      if (mask === 0) {
+        const out2 = {
+          expRerolls: 1,
+          expShards: cShards,
+          expGrossWorth: resetMean,
+          pUpgrade: resetUpProb,
+          pReachTarget: resetTargetProb,
+          pDownside: Math.max(0, 1 - resetUpProb)
+        };
+        pMemo.set(mk, out2);
+        return out2;
+      }
+      let cnt = 0;
+      let sR = 0, sC = 0, sG = 0, sUp = 0, sTg = 0, sDn = 0;
+      for (let i = 0; i < n; i++) {
+        if (!(mask & 1 << i)) continue;
+        cnt++;
+        const nextMask = mask & ~(1 << i);
+        const qNext = calcQ(nextMask, k + 1);
+        if (vals[i] >= qNext || k + 1 >= H) {
+          sR += 1;
+          sC += cShards;
+          sG += vals[i];
+          if (vals[i] > curVal + 1) sUp += 1;
+          if (targetFlags[i]) sTg += 1;
+          if (vals[i] < curVal - 1) sDn += 1;
+        } else {
+          const sub = evalPolicy(nextMask, k + 1);
+          sR += 1 + sub.expRerolls;
+          sC += cShards + sub.expShards;
+          sG += sub.expGrossWorth;
+          sUp += sub.pUpgrade;
+          sTg += sub.pReachTarget;
+          sDn += sub.pDownside;
+        }
+      }
+      const inv = cnt ? 1 / cnt : 0;
+      const out = {
+        expRerolls: sR * inv,
+        expShards: sC * inv,
+        expGrossWorth: sG * inv,
+        pUpgrade: sUp * inv,
+        pReachTarget: sTg * inv,
+        pDownside: sDn * inv
+      };
+      pMemo.set(mk, out);
+      return out;
+    }
+    const pol = evalPolicy(fullMask, 0);
+    const q1List = [];
+    const inPoolSet = new Set(uniqPool);
+    const stopThemes = [];
+    for (let i = 0; i < n; i++) {
+      const q1 = calcQ(fullMask & ~(1 << i), 1);
+      if (Number.isFinite(q1)) q1List.push(q1);
+      const k = uniqPool[i];
+      const info = valByTheme[k];
+      if (vals[i] >= Math.max(curVal + 1, q1)) {
+        stopThemes.push({
+          key: k,
+          name: themeName(k),
+          estFloors: Math.round(info.floors || 0),
+          estWorth: Math.round(vals[i]),
+          deltaWorth: Math.round(vals[i] - curVal),
+          inCurPool: true,
+          reachesTarget: !!info.reachesTarget
+        });
+      }
+    }
+    const stopThreshold = q1List.length ? q1List.reduce((s, x) => s + x, 0) / q1List.length : Math.max(curVal, q0);
+    for (const [k, info] of Object.entries(valByTheme || {})) {
+      if (!info || k === curKey || inPoolSet.has(k)) continue;
+      const w = Number(info.worth) || 0;
+      if (w >= Math.max(curVal + 1, stopThreshold) || info.reachesTarget) {
+        stopThemes.push({
+          key: k,
+          name: themeName(k),
+          estFloors: Math.round(info.floors || 0),
+          estWorth: Math.round(w),
+          deltaWorth: Math.round(w - curVal),
+          inCurPool: false,
+          reachesTarget: !!info.reachesTarget
+        });
+      }
+    }
+    stopThemes.sort((a, b) => (b.reachesTarget ? 1 : 0) - (a.reachesTarget ? 1 : 0) || b.estWorth - a.estWorth || b.estFloors - a.estFloors);
+    return {
+      canReroll: true,
+      horizon: H,
+      firstCost,
+      shadowPrice,
+      curVal: Math.round(curVal || 0),
+      oneStepEv: Math.round(oneStepEv),
+      q0: Math.round(q0),
+      dpNetGain: Math.round(dpNetGain),
+      stopThreshold: Math.round(stopThreshold),
+      expGrossWorth: Math.round(pol.expGrossWorth),
+      expRerolls: Math.max(1, Math.round(pol.expRerolls * 10) / 10),
+      expShards: Math.round(pol.expShards),
+      pUpgrade: Math.round(pol.pUpgrade * 100),
+      pReachTarget: Math.round(pol.pReachTarget * 100),
+      pDownside: Math.round(pol.pDownside * 100),
+      stopThemes
+    };
+  }
   function evaluateUgThemeReroll(T, ctx) {
     const {
       mode,
@@ -11601,6 +12110,12 @@
       // SOLO 模式下各 run 的 prefixes / mineralMap
       port = null,
       // SOLO 模式下用于实测各候选主题能否达到预见至尊层
+      effectiveOwn = null,
+      eligLend = null,
+      powerMap = null,
+      poolCache = null,
+      descStarts = null,
+      job = null,
       ignoreShardCost = settings.ugIgnoreShardCost !== false,
       supGapMax = Math.max(30, Math.min(180, Number(settings.ugSupGapMax) || 80)),
       onlineTargetFloor = Math.max(0, Number(settings.ugOnlineTargetFloor) || 0)
@@ -11616,19 +12131,19 @@
         return null;
       }
     })() : null) || under;
-    const cost = typeof U?.themeCost === "function" ? Math.max(0, Number(U.themeCost()) || 0) : Math.max(0, (Number(UC.THEME_REROLL) || 20) * ((Number(todayUnder?.rr) || 0) + 1));
-    const shards = typeof U?.shards === "function" ? Math.max(0, Number(U.shards()) || 0) : Math.max(0, Number(G?.itemCount?.("event-shard")) || 0);
+    const baseRerollCost = Math.max(1, Number(UC.THEME_REROLL) || 20);
     const rerollCount = Math.max(0, Number(todayUnder?.rr) || 0);
+    const cost = typeof U?.themeCost === "function" ? Math.max(0, Number(U.themeCost()) || 0) : Math.max(0, baseRerollCost * (rerollCount + 1));
+    const shards = typeof U?.shards === "function" ? Math.max(0, Number(U.shards()) || 0) : Math.max(0, Number(G?.itemCount?.("event-shard")) || 0);
     const canAfford = shards >= cost;
-    const shardWorthUnit = Math.max(12, Math.round((legPrice || 1e3) * 0.015));
-    const rawCostWorth = cost * shardWorthUnit;
-    const costWorth = ignoreShardCost ? 0 : rawCostWorth;
+    const shadowPrice = computeShardShadowPrice(shards, legPrice || 1e3, ignoreShardCost);
+    const rawCostWorth = Math.round(cost * computeShardShadowPrice(shards, legPrice || 1e3, false));
+    const costWorth = Math.round(cost * shadowPrice);
     const freeBays = (openBays || []).map((b) => b.bay);
     if (!freeBays.length) return null;
     const bayThemeNow = /* @__PURE__ */ Object.create(null);
     for (const b of openBays) bayThemeNow[b.bay] = b.theme.key;
     const occupiedSlots = [...runningSlots || [], ...claimableSlots || []];
-    const occupiedBaysSet = new Set(occupiedSlots.map((sl) => Number(sl.bay)));
     const seenMap = todayUnder?.seen && typeof todayUnder.seen === "object" ? todayUnder.seen : {};
     let claimOrderTip = "";
     if ((claimableSlots || []).length > 0 && atlas?.byTheme) {
@@ -11670,6 +12185,19 @@
         const p = Math.max(1, atlas?.byTheme?.[thKey]?.mainPower || atlas?.avgScore || 100);
         return baseRatio * Math.pow(p, 0.72);
       };
+      const floorPairs = [];
+      for (const b of openBays) {
+        const st = stepByBay.get(b.bay);
+        const sk = skipByBay.get(b.bay);
+        const fl = st ? Number(st.floors) : Number(sk?.estFloors || 0);
+        const p = atlas?.byTheme?.[b.theme.key]?.mainPower || 0;
+        if (fl > 0 && p > 0) floorPairs.push({ fl, p });
+      }
+      const flRatio = floorPairs.length ? floorPairs.reduce((s, x) => s + x.fl / Math.pow(x.p, 0.52), 0) / floorPairs.length : (deepest || 260) / Math.pow(Math.max(1, atlas?.avgScore || 100), 0.52);
+      const estThemeFloor = (thKey) => {
+        const p = Math.max(1, atlas?.byTheme?.[thKey]?.mainPower || atlas?.avgScore || 100);
+        return Math.min(Number(UC.FLOORS) || 1e3, Math.round(flRatio * Math.pow(p, 0.52)));
+      };
       const mainUidSets = /* @__PURE__ */ Object.create(null);
       for (const k of allThemeKeys) {
         mainUidSets[k] = new Set((atlas?.byTheme?.[k]?.main || []).map((m) => String(m.uid)));
@@ -11702,8 +12230,7 @@
         return { bay, theme: curTh, actW, ceilW, selected: !!st, aceCollided };
       }).sort((a, b) => b.actW - a.actW || b.ceilW - a.ceilW);
       const evalRerollOption = (lockBayIds, rerollBayIds) => {
-        if (!rerollBayIds.length) return { expTotal: curActualTotal, gain: 0, netGain: -costWorth, poolSample: [] };
-        const lockSet = new Set(lockBayIds);
+        if (!rerollBayIds.length) return { expTotal: curActualTotal, gain: 0, netGain: -costWorth, poolSample: [], dp: null };
         const occKeys2 = [];
         const occNextKeys2 = [];
         for (const sl of occupiedSlots) {
@@ -11717,26 +12244,64 @@
         const allCurReroll = rerollBayIds.map((b) => bayThemeNow[b]).filter(Boolean);
         const lockedTotal = lockBayIds.reduce((s, b) => s + (bayPerf.find((x) => x.bay === b)?.actW || 0), 0);
         const remK = Math.max(0, actualK - lockBayIds.length);
-        if (remK <= 0) return { expTotal: curActualTotal, gain: 0, netGain: -costWorth, poolSample: [] };
+        if (remK <= 0) return { expTotal: curActualTotal, gain: 0, netGain: -costWorth, poolSample: [], dp: null };
         const poolSample = rerollBayIds.map((b) => {
           const p = exact5LayerPoolForBay(allThemeKeys, bayThemeNow[b], occKeys2, allCurReroll, [], seenMap[b], occNextKeys2);
           return { bay: b, poolSize: p.length, topThemes: p.slice().sort((a, b2) => estThemeWorth(b2) - estThemeWorth(a)).slice(0, 3) };
         });
         const modelNow = evalBatchConcurrent(freeBays.map((b) => bayThemeNow[b]), actualK);
         const calib = modelNow > 1 ? curActualTotal / modelNow : 1;
-        const N_MC = 240;
-        let seed = 2654435769 ^ rerollCount * 2654435761 ^ rerollBayIds.length * 1597334677;
-        const nextRand = () => {
-          seed = Math.imul(seed, 1664525) + 1013904223 >>> 0;
-          return seed / 4294967296;
-        };
-        let totalSim = 0;
         const lockedThemes = lockBayIds.map((b) => bayThemeNow[b]).filter(Boolean);
         const lockedAces = /* @__PURE__ */ new Set();
         for (const lt of lockedThemes) {
           const s = mainUidSets[lt];
           if (s) for (const u of s) lockedAces.add(u);
         }
+        if (rerollBayIds.length === 1 && remK === 1) {
+          const targetBay = rerollBayIds[0];
+          const curTh = bayThemeNow[targetBay];
+          const curBayVal = curActualTotal - lockedTotal;
+          const valByTheme = /* @__PURE__ */ Object.create(null);
+          for (const k of allThemeKeys) {
+            const w = k === curTh ? curBayVal : evalBatchConcurrent([k], 1, lockedAces) * calib * 0.96;
+            const fl = estThemeFloor(k);
+            valByTheme[k] = {
+              worth: w,
+              floors: fl,
+              reachesTarget: onlineTargetFloor > 0 ? fl >= onlineTargetFloor : false
+            };
+          }
+          const pool0 = exact5LayerPoolForBay(allThemeKeys, curTh, occKeys2, allCurReroll, [], seenMap[targetBay], occNextKeys2);
+          const resetPool = allThemeKeys.filter((k) => !occKeys2.includes(k));
+          const dp = solveOptimalStoppingRerollDP({
+            curKey: curTh,
+            curVal: curBayVal,
+            valByTheme,
+            pool0,
+            resetPool,
+            rerollCount,
+            baseCost: baseRerollCost,
+            shards,
+            shadowPrice,
+            maxHorizon: 5
+          });
+          const expTotal = Math.round(lockedTotal + dp.expGrossWorth);
+          const gain2 = Math.round(expTotal - curActualTotal);
+          return {
+            expTotal,
+            gain: gain2,
+            netGain: dp.dpNetGain,
+            poolSample,
+            dp
+          };
+        }
+        const N_MC = 240;
+        let seed = 2654435769 ^ rerollCount * 2654435761 ^ rerollBayIds.length * 1597334677;
+        const nextRand = () => {
+          seed = Math.imul(seed, 1664525) + 1013904223 >>> 0;
+          return seed / 4294967296;
+        };
+        const samples = new Float64Array(N_MC);
         for (let t = 0; t < N_MC; t++) {
           const drawn = [];
           for (const b of rerollBayIds) {
@@ -11745,19 +12310,53 @@
             drawn.push(pick);
           }
           if (lockBayIds.length === 0) {
-            totalSim += evalBatchConcurrent(drawn, actualK) * calib * 0.96;
+            samples[t] = evalBatchConcurrent(drawn, actualK) * calib * 0.96;
           } else {
             const remVal = evalBatchConcurrent(drawn, remK, lockedAces);
-            totalSim += lockedTotal + Math.max(0, remVal * calib * 0.95);
+            samples[t] = lockedTotal + Math.max(0, remVal * calib * 0.95);
           }
         }
-        const expTotal = totalSim / N_MC;
-        const gain = expTotal - curActualTotal;
+        let maxH = 0, spAcc = 0;
+        while (maxH < 3) {
+          const c = baseRerollCost * (rerollCount + 1 + maxH);
+          if (spAcc + c > shards) break;
+          spAcc += c;
+          maxH++;
+        }
+        if (maxH === 0) {
+          return { expTotal: Math.round(curActualTotal), gain: 0, netGain: -costWorth, poolSample, dp: null };
+        }
+        let qNext = -Infinity;
+        let qCur = curActualTotal;
+        for (let k = maxH - 1; k >= 0; k--) {
+          const cW = baseRerollCost * (rerollCount + 1 + k) * shadowPrice;
+          let acc = 0;
+          for (let t = 0; t < N_MC; t++) acc += samples[t] >= qNext ? samples[t] : qNext;
+          qCur = -cW + acc / N_MC;
+          qNext = qCur;
+        }
+        let sum1 = 0, upCnt = 0;
+        for (let t = 0; t < N_MC; t++) {
+          sum1 += samples[t];
+          if (samples[t] > curActualTotal + 1) upCnt++;
+        }
+        const oneStepMean = sum1 / N_MC;
+        const dpNetGain = Math.round(qCur - curActualTotal);
+        const gain = Math.round(Math.max(oneStepMean, qCur + costWorth) - curActualTotal);
         return {
-          expTotal: Math.round(expTotal),
-          gain: Math.round(gain),
-          netGain: Math.round(gain - costWorth),
-          poolSample
+          expTotal: Math.round(curActualTotal + gain),
+          gain,
+          netGain: dpNetGain,
+          poolSample,
+          dp: {
+            canReroll: true,
+            horizon: maxH,
+            oneStepEv: Math.round(oneStepMean - curActualTotal - costWorth),
+            dpNetGain,
+            expRerolls: maxH > 1 && upCnt < N_MC * 0.6 ? Math.round(1 / Math.max(0.25, upCnt / N_MC) * 10) / 10 : 1,
+            expShards: cost,
+            pUpgrade: Math.round(upCnt / N_MC * 100)
+          }
         };
       };
       let bestOpt = {
@@ -11767,7 +12366,8 @@
         expTotal: Math.round(curActualTotal),
         gain: 0,
         netGain: 0,
-        poolSample: []
+        poolSample: [],
+        dp: null
       };
       const candidates = [];
       const allRes = evalRerollOption([], freeBays);
@@ -11781,28 +12381,16 @@
       }
       candidates.sort((a, b) => b.netGain - a.netGain || b.gain - a.gain);
       const topCand = candidates[0];
-      const minGainThreshold = ignoreShardCost ? 300 : Math.max(250, costWorth * 0.6);
-      if (topCand && !slotRedline && topCand.netGain >= minGainThreshold) {
+      const minGainThreshold = ignoreShardCost ? 240 : Math.max(200, Math.round(costWorth * 0.6));
+      if (topCand && !slotRedline && canAfford && topCand.netGain >= minGainThreshold) {
         bestOpt = topCand;
       }
-      const floorPairs = [];
-      for (const b of openBays) {
-        const st = stepByBay.get(b.bay);
-        const sk = skipByBay.get(b.bay);
-        const fl = st ? Number(st.floors) : Number(sk?.estFloors || 0);
-        const p = atlas?.byTheme?.[b.theme.key]?.mainPower || 0;
-        if (fl > 0 && p > 0) floorPairs.push({ fl, p });
-      }
-      const flRatio = floorPairs.length ? floorPairs.reduce((s, x) => s + x.fl / Math.pow(x.p, 0.52), 0) / floorPairs.length : (deepest || 260) / Math.pow(Math.max(1, atlas?.avgScore || 100), 0.52);
-      const estThemeFloor = (thKey) => {
-        const p = Math.max(1, atlas?.byTheme?.[thKey]?.mainPower || atlas?.avgScore || 100);
-        return Math.min(Number(UC.FLOORS) || 1e3, Math.round(flRatio * Math.pow(p, 0.52)));
-      };
       const rankedThemes = allThemeKeys.map((k) => ({ key: k, name: themeName(k), estFloors: estThemeFloor(k), estWorth: Math.round(estThemeWorth(k)) })).sort((a, b) => b.estFloors - a.estFloors || b.estWorth - a.estWorth);
       let targetThemes = [];
       let targetFloor = 0;
-      let expRerolls = 0;
-      if (onlineTargetFloor > 0 && !slotRedline) {
+      let expRerolls = bestOpt.dp?.expRerolls || 0;
+      let expShards = bestOpt.dp?.expShards || cost;
+      if (onlineTargetFloor > 0 && !slotRedline && canAfford) {
         const qualifying = rankedThemes.filter((t) => t.estFloors >= onlineTargetFloor);
         const goodBays = freeBays.filter((b) => {
           const st = stepByBay.get(b);
@@ -11815,44 +12403,50 @@
           targetThemes = qualifying.slice(0, 6);
           const pHit = Math.min(0.95, Math.max(0.08, qualifying.length / Math.max(1, allThemeKeys.length - 1)));
           expRerolls = Math.max(1, Math.round(1 / pHit * 10) / 10);
+          expShards = Math.round(expRerolls * baseRerollCost * (rerollCount + (expRerolls + 1) / 2));
           bestOpt = {
             action: goodBays.length ? "lock_then_reroll" : "reroll_all",
             lockBays: goodBays,
             rerollBays: weakBays,
             expTotal: Math.max(Math.round(curActualTotal), bestOpt.expTotal),
             gain: Math.max(0, bestOpt.gain),
-            netGain: Math.max(0, bestOpt.gain),
-            poolSample: bestOpt.poolSample || []
+            netGain: Math.max(0, bestOpt.netGain || bestOpt.gain),
+            poolSample: bestOpt.poolSample || [],
+            dp: bestOpt.dp
           };
         }
       } else if (bestOpt.action !== "hold") {
-        targetThemes = rankedThemes.slice(0, 5);
+        targetThemes = bestOpt.dp?.stopThemes?.length ? bestOpt.dp.stopThemes.slice(0, 6) : rankedThemes.slice(0, 5);
       }
       const collidedBays = bayPerf.filter((x) => x.aceCollided).map((x) => x.bay);
       const pctGain = curActualTotal > 0 ? Math.round(bestOpt.gain / curActualTotal * 1e3) / 10 : 0;
-      let headline2 = "\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u5F53\u524D\u7EC4\u5408\u5DF2\u7A33\uFF09";
+      let headline2 = "\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u591A\u6B65\u6700\u4F18\u505C\u65F6 DP \u5DF2\u8FBE\u9AD8\u5206\u4F4D\uFF09";
       let tone2 = "good";
-      let detail2 = `\u5F53\u524D ${actualK} \u5751\u9884\u8BA1\u4F30\u503C ${Math.round(curActualTotal)}${ignoreShardCost ? "\uFF08\u5DF2\u542F\u7528\u4E0D\u8BA1\u788E\u7247\u6210\u672C\u6A21\u5F0F\uFF0C\u5F53\u524D\u7EC4\u5408\u5DF2\u63A5\u8FD1\u4E0A\u9650\uFF09" : `\uFF0C\u6362\u4E3B\u9898\u9700 ${cost} \u788E\u7247\uFF08\u6298\u7B97 ${rawCostWorth} \u4F30\u503C\uFF09\uFF0C\u671F\u671B\u51C0\u63D0\u5347\u4E0D\u8DB3`}\u3002`;
+      let detail2 = `\u5F53\u524D ${actualK} \u5751\u9884\u8BA1\u4F30\u503C ${Math.round(curActualTotal)}\uFF0C\u591A\u6B65\u6700\u4F18\u505C\u65F6 DP \u51C0\u63D0\u5347\u4EC5 ${topCand ? topCand.netGain : 0}\uFF08${ignoreShardCost ? "\u4E0D\u8BA1\u788E\u7247\u6210\u672C" : `\u5F71\u5B50\u6298\u7B97 ${costWorth} \u4F30\u503C`}\uFF09\uFF0C\u76F4\u63A5\u53D1\u8F66\u66F4\u4F18\u3002`;
       if (slotRedline) {
         headline2 = `\u6682\u4E0D\u6362\u4E3B\u9898\uFF08\u672A\u5F00\u9F50 4 \u69FD\u7EA2\u7EBF\uFF1A\u5F53\u524D ${slotsMax}/4 \u69FD\uFF09`;
         tone2 = "warn";
         detail2 = "\u4F18\u5148\u6512\u6D3B\u52A8\u788E\u7247\u5F00\u9F50 4 \u4E2A\u77FF\u69FD\u6536\u76CA\u8FDC\u9AD8\u4E8E\u6362\u4E3B\u9898\uFF0C\u8BF7\u76F4\u63A5\u6309\u65B9\u6848\u53D1\u8F66\u3002";
+      } else if (!canAfford) {
+        headline2 = `\u788E\u7247\u4E0D\u8DB3\uFF08\u9700 ${cost} / \u73B0\u6709 ${shards} \u788E\u7247\uFF09`;
+        tone2 = "warn";
+        detail2 = "\u5F53\u524D\u6D3B\u52A8\u788E\u7247\u4E0D\u8DB3\u4EE5\u5237\u65B0\u4E3B\u9898\uFF0C\u8BF7\u76F4\u63A5\u6309\u5F53\u524D\u6700\u4F18\u65B9\u6848\u53D1\u8F66\u3002";
       } else if (targetFloor > 0 && targetThemes.length) {
         const lockTxt = bestOpt.lockBays.length ? `\u5148\u6D3E\u69FD${bestOpt.lockBays.map((b) => b + 1).join("/")}\u9501\u5B9A\uFF0C` : "";
         const rollTxt = bestOpt.rerollBays.map((b) => `\u69FD${b + 1}`).join("\u3001");
-        headline2 = `\u8FFD ${targetFloor}F \u9608\u503C\uFF1A${lockTxt}\u591A\u5237 ${rollTxt} \u76F4\u5230\u51FA\u63A8\u8350\u4E3B\u9898\uFF08\u5747\u7EA6 ${expRerolls} \u6B21\uFF09`;
+        headline2 = `\u8FFD ${targetFloor}F \u9608\u503C\uFF1A${lockTxt}\u591A\u5237 ${rollTxt} \u81F3\u51FA\u76EE\u6807\u4E3B\u9898\uFF08\u5747\u7EA6 ${expRerolls} \u6B21\uFF09`;
         tone2 = "warn";
-        detail2 = `\u4E0D\u8BA1\u788E\u7247\u6210\u672C\uFF1A\u5237\u51FA ${targetThemes.slice(0, 4).map((t) => `${t.name}(${t.estFloors}F)`).join(" / ")} \u7B49\u53EF\u8FBE \u2265${targetFloor}F \u7684\u4E3B\u9898\u5373\u53EF\u505C\u624B\u53D1\u8F66\uFF01`;
+        detail2 = `\u5237\u51FA ${targetThemes.slice(0, 4).map((t) => `${t.name}(${t.estFloors}F)`).join(" / ")} \u7B49\u53EF\u8FBE \u2265${targetFloor}F \u7684\u4E3B\u9898\u5373\u53EF\u505C\u624B\u53D1\u8F66\uFF01`;
       } else if (bestOpt.action === "reroll_all") {
-        headline2 = `\u63A8\u8350\u300C\u6574\u6279\u6362\u4E3B\u9898\u300D\uFF08${ignoreShardCost ? "\u4E0D\u8BA1\u788E\u7247\u6210\u672C" : `${cost} \u788E\u7247`} \xB7 \u9884\u8BA1 +${bestOpt.gain} / +${pctGain}%\uFF09`;
+        headline2 = `\u63A8\u8350\u300C\u6574\u6279\u6362\u4E3B\u9898\u300D\uFF08\u5747\u5237 ${expRerolls || 1} \u6B21 \xB7 \u51C0\u589E +${bestOpt.netGain} / +${pctGain}%\uFF09`;
         tone2 = "warn";
-        detail2 = `\u5148\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u91CD\u62BD\u5168\u90E8 ${bestOpt.rerollBays.length} \u4E2A\u7A7A\u95F2\u69FD${collidedBays.length ? `\uFF08\u5DF2\u68C0\u6D4B\u5230\u69FD${collidedBays.map((b) => b + 1).join("/")}\u738B\u724C\u649E\u8F66\uFF09` : ""}\uFF0C\u5237\u5230\u4E0B\u65B9\u9AD8\u914D\u4E3B\u9898\u5373\u505C\u624B\u3002`;
+        detail2 = `\u591A\u6B65\u6700\u4F18\u505C\u65F6 DP \u5224\u4F18\uFF1A\u5148\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u91CD\u62BD\u5168\u90E8 ${bestOpt.rerollBays.length} \u4E2A\u7A7A\u95F2\u69FD${collidedBays.length ? `\uFF08\u69FD${collidedBays.map((b) => b + 1).join("/")}\u738B\u724C\u649E\u8F66\uFF09` : ""}\uFF0C\u5237\u51FA\u4E0B\u65B9\u505C\u624B\u4E3B\u9898\u5373\u53D1\u8F66\u3002`;
       } else if (bestOpt.action === "lock_then_reroll") {
         const lockTxt = bestOpt.lockBays.map((b) => `\u69FD${b + 1}`).join("\u3001");
         const rollTxt = bestOpt.rerollBays.map((b) => `\u69FD${b + 1}`).join("\u3001");
-        headline2 = `\u63A8\u8350\u300C\u9501\u597D\u6362\u5DEE\u300D\uFF1A\u5148\u6D3E ${lockTxt}\uFF0C\u518D\u6362 ${rollTxt}\uFF08${ignoreShardCost ? "\u4E0D\u8BA1\u788E\u7247" : `${cost} \u788E\u7247`} \xB7 +${bestOpt.gain} / +${pctGain}%\uFF09`;
+        headline2 = `\u63A8\u8350\u300C\u9501\u597D\u6362\u5DEE\u300D\uFF1A\u5148\u6D3E ${lockTxt}\uFF0C\u518D\u6362 ${rollTxt}\uFF08\u5747\u5237 ${expRerolls || 1} \u6B21 \xB7 \u51C0\u589E +${bestOpt.netGain}\uFF09`;
         tone2 = "warn";
-        detail2 = `\u5148\u5C06\u4F18\u8D28 ${lockTxt} \u586B\u5165\u5E76\u51FA\u53D1\u9501\u5B9A\uFF0C\u518D\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u53CD\u590D\u5237\u5DEE\u69FD ${rollTxt} \u81F3\u51FA\u73B0\u63A8\u8350\u4E3B\u9898\u3002`;
+        detail2 = `\u591A\u6B65\u6700\u4F18\u505C\u65F6 DP \u5224\u4F18\uFF1A\u5148\u5C06\u4F18\u8D28 ${lockTxt} \u586B\u5165\u51FA\u53D1\u9501\u5B9A\uFF0C\u518D\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u5237\u5DEE\u69FD ${rollTxt} \u81F3\u51FA\u73B0\u505C\u624B\u4E3B\u9898\u3002`;
       }
       return {
         mode: "online",
@@ -11872,6 +12466,8 @@
         targetFloor,
         targetThemes,
         expRerolls,
+        expShards,
+        dpSummary: bestOpt.dp || topCand?.dp || null,
         lockBays: bestOpt.lockBays,
         rerollBays: bestOpt.rerollBays,
         curWorth: Math.round(curActualTotal),
@@ -11905,88 +12501,235 @@
       if (under?.next?.[b]) occNextKeys.push(under.next[b]);
     }
     const allCurFree = freeBays.map((b) => bayThemeNow[b]).filter(Boolean);
-    const maxReachCap = Math.min(Number(UC.FLOORS) || 1e3, Math.max(320, (deepest || 280) + supGapMax));
+    const maxReachCap = Math.min(Number(UC.FLOORS) || 1e3, Math.max(400, (deepest || 280) + supGapMax));
+    const effAtlas = atlas && atlas.byTheme && Object.keys(atlas.byTheme).length > 0 ? atlas : Array.isArray(effectiveOwn) && effectiveOwn.length ? compute12ThemeAtlas(T, effectiveOwn) : atlas || { byTheme: {} };
+    const hasLivePool = Array.isArray(effectiveOwn) && effectiveOwn.length > 0;
+    const effPowerMap = powerMap || /* @__PURE__ */ new Map();
+    const effPoolCache = poolCache || /* @__PURE__ */ new Map();
+    const effJob = job || { simMemo: /* @__PURE__ */ new Map(), maxFloors: maxReachCap };
+    const baseFriendUsed = hasLivePool ? initFriendUsedMap(T) : null;
     let bestSoloTrigger = null;
+    let bestHoldDiag = null;
     let allDry = (finalSteps || []).length > 0;
-    const triggerScore = (t) => t ? t.netGain + (t.kind === "cliff_save" ? 5e3 : t.kind === "plate_snipe" ? 400 : 0) : -1e9;
+    const triggerScore = (t) => t ? t.netGain + (t.kind === "cliff_save" ? 3500 : t.kind === "dp_optimal" ? 1200 : t.kind === "plate_snipe" ? 400 : 0) : -1e9;
     for (const st of finalSteps || []) {
       const mm = st.mineralMap || { sup: [], leg: [], plates: [] };
       const rObj = runByBay.get(Number(st.bay));
       const pfx = rObj?.prefixes?.[st.start];
-      const curPow = Math.max(1, atlas?.byTheme?.[st.theme]?.mainPower || 100);
-      const pool = exact5LayerPoolForBay(allThemeKeys, st.theme, occKeys, allCurFree, [], seenMap[st.bay], occNextKeys);
+      const curPow = Math.max(1, effAtlas?.byTheme?.[st.theme]?.mainPower || 100);
+      const lockBaysOther = freeBays.filter((b) => b !== st.bay);
+      const lockKeysOther = lockBaysOther.map((b) => bayThemeNow[b]).filter(Boolean);
+      const effOccKeys = [...occKeys, ...lockKeysOther];
+      const pool = exact5LayerPoolForBay(allThemeKeys, st.theme, effOccKeys, [st.theme], [], seenMap[st.bay], occNextKeys);
+      const resetPool = allThemeKeys.filter((k) => !effOccKeys.includes(k));
       const poolSet = new Set(pool);
       const hasReachableSup = (mm.sup || []).some((f) => f <= maxReachCap);
       const reachableLegs = (mm.leg || []).filter((f) => f <= maxReachCap).length;
       if (hasReachableSup || reachableLegs >= 2) allDry = false;
       const cliffSups = (mm.sup || []).filter((f) => f > st.floors && f <= st.floors + supGapMax);
-      const cliffLegs = (mm.leg || []).filter((f) => f > st.floors && f <= st.floors + Math.min(50, supGapMax));
-      if ((cliffSups.length > 0 || cliffLegs.length >= 2) && pfx && allThemeKeys.length > 1) {
-        const targetFloor = cliffSups.length ? cliffSups[0] : cliffLegs[1];
-        const themeResults = [];
-        let gainSumPool = 0;
-        let hitCountPool = 0;
-        for (const thK of allThemeKeys) {
-          if (thK === st.theme) continue;
-          const thPow = Math.max(1, atlas?.byTheme?.[thK]?.mainPower || curPow);
-          let estFl = Math.min(maxReachCap, Math.round(st.floors * Math.pow(thPow / curPow, 0.56)));
-          const thObj = themeObjByKey[thK];
-          const thMains = atlas?.byTheme?.[thK]?.main || [];
-          if (port?.ugSim && thObj && thMains.length >= 3 && st.seed != null) {
-            try {
-              const sim = port.ugSim(thMains.slice(0, 3), thObj, st.start || 1, st.seed, {}, true, true);
-              if (sim && Number.isFinite(sim.floors) && sim.floors > 0) {
-                estFl = Math.max(st.start || 1, Math.round(sim.floors));
-              }
-            } catch {
+      const cliffLegs = (mm.leg || []).filter((f) => f > st.floors && f <= st.floors + Math.min(60, supGapMax));
+      const targetFloor = cliffSups.length ? cliffSups[0] : cliffLegs.length >= 2 ? cliffLegs[1] : 0;
+      const lockedUids = /* @__PURE__ */ new Set();
+      const lockedFriendUsed = baseFriendUsed ? new Map(baseFriendUsed) : null;
+      if (hasLivePool) {
+        for (const other of finalSteps || []) {
+          if (other.bay === st.bay) continue;
+          for (const tm of other.team || []) {
+            lockedUids.add(tm.uid);
+            if (tm.lent && lockedFriendUsed) {
+              const fid = String(tm.uid).split(":")[1] || "f";
+              lockedFriendUsed.set(fid, (lockedFriendUsed.get(fid) || 0) + 1);
             }
           }
-          const inCurPool = poolSet.has(thK);
-          const reachesTarget = cliffSups.length ? cliffSups.some((f) => f <= estFl) : cliffLegs.filter((f) => f <= estFl).length >= 2;
-          if (reachesTarget) {
-            themeResults.push({ key: thK, name: themeName(thK), estFloors: estFl, inCurPool });
+        }
+      }
+      const valByTheme = /* @__PURE__ */ Object.create(null);
+      const curStartWorth = pfx ? Number(pfx.worth[Math.min(st.floors, pfx.worth.length - 1)] || st.worth) : Number(st.worth || 0);
+      valByTheme[st.theme] = {
+        key: st.theme,
+        floors: st.floors,
+        worth: curStartWorth,
+        start: st.start,
+        reachesTarget: false,
+        simulated: true
+      };
+      const altStartCand = Array.isArray(descStarts) && descStarts[0] && descStarts[0] !== st.start && rObj?.prefixes?.[descStarts[0]] ? descStarts[0] : null;
+      let simulatedCount = 0;
+      let bestAltTheme = null;
+      if (pfx && allThemeKeys.length > 1) {
+        const sortedAltKeys = allThemeKeys.filter((k) => k !== st.theme).sort((a, b) => (effAtlas?.byTheme?.[b]?.mainPower || 0) - (effAtlas?.byTheme?.[a]?.mainPower || 0));
+        const isFocusBay = finalSteps.length <= 2 || targetFloor > 0;
+        const simLimit = isFocusBay ? sortedAltKeys.length : Math.min(6, sortedAltKeys.length);
+        let simRatioAcc = 0, simRatioCnt = 0;
+        for (let ki = 0; ki < sortedAltKeys.length; ki++) {
+          const thK = sortedAltKeys[ki];
+          const thPow = Math.max(1, effAtlas?.byTheme?.[thK]?.mainPower || curPow);
+          const rawEstFl = Math.min(maxReachCap, Math.round(st.floors * Math.pow(thPow / curPow, 0.56)));
+          let estFl = simRatioCnt > 0 ? Math.min(maxReachCap, Math.max(st.start || 1, Math.round(rawEstFl * (simRatioAcc / simRatioCnt)))) : rawEstFl;
+          let bestW = Number(pfx.worth[Math.min(estFl, pfx.worth.length - 1)] || curStartWorth);
+          let bestStart = st.start;
+          let wasSim = false;
+          const thObj = themeObjByKey[thK];
+          if (port?.ugSim && thObj && st.seed != null && ki < simLimit) {
+            const candTeams = [];
+            if (hasLivePool) {
+              const cPool = buildPrunedPool(T, effectiveOwn, eligLend || [], thObj, lockedUids, effPoolCache, effPowerMap, 10, 5);
+              const cSeeds = buildDiverseSeeds(T, cPool, effPowerMap, lockedFriendUsed);
+              if (cSeeds[0]) candTeams.push(cSeeds[0]);
+              if (isFocusBay && ki < 3 && cSeeds.length > 1) {
+                const lendSeed = cSeeds.find((sd, idx) => idx > 0 && sd.some((m) => m.lent));
+                if (lendSeed) candTeams.push(lendSeed);
+              }
+            } else {
+              const thMains = effAtlas?.byTheme?.[thK]?.main || [];
+              if (thMains.length >= 3) candTeams.push(thMains.slice(0, 3));
+            }
+            if (candTeams.length) {
+              let simBestFl = 0;
+              let simBestW = -1;
+              let simBestStart = st.start;
+              for (const tm of candTeams) {
+                try {
+                  const sim = port.ugSim(tm, thObj, st.start || 1, st.seed, effJob, true, true);
+                  if (sim && Number.isFinite(sim.floors) && sim.floors > 0) {
+                    const fl = Math.min(pfx.worth.length - 1, Math.max(st.start || 1, Math.round(sim.floors)));
+                    const w = Number(pfx.worth[fl] || 0);
+                    if (w > simBestW || w === simBestW && fl > simBestFl) {
+                      simBestW = w;
+                      simBestFl = fl;
+                      simBestStart = st.start;
+                    }
+                    wasSim = true;
+                  }
+                } catch {
+                }
+                if (isFocusBay && altStartCand && ki < 2) {
+                  try {
+                    const pAlt = rObj.prefixes[altStartCand];
+                    const simA = port.ugSim(tm, thObj, altStartCand, st.seed, effJob, true, true);
+                    if (simA && Number.isFinite(simA.floors) && simA.floors > 0) {
+                      const flA = Math.min(pAlt.worth.length - 1, Math.max(altStartCand, Math.round(simA.floors)));
+                      const wA = Number(pAlt.worth[flA] || 0);
+                      if (wA > simBestW + 200) {
+                        simBestW = wA;
+                        simBestFl = flA;
+                        simBestStart = altStartCand;
+                      }
+                    }
+                  } catch {
+                  }
+                }
+              }
+              if (wasSim && simBestW >= 0) {
+                estFl = simBestFl;
+                bestW = simBestW;
+                bestStart = simBestStart;
+                simulatedCount++;
+                if (rawEstFl > 0 && simBestStart === st.start) {
+                  simRatioAcc += Math.max(0.75, Math.min(1.25, simBestFl / rawEstFl));
+                  simRatioCnt++;
+                }
+              }
+            }
           }
-          if (inCurPool && estFl > st.floors) {
-            const dw = Math.max(0, (pfx.worth[Math.min(estFl, pfx.worth.length - 1)] || 0) - (pfx.worth[Math.min(st.floors, pfx.worth.length - 1)] || st.worth));
-            gainSumPool += dw;
-            if (reachesTarget) hitCountPool++;
+          const reachesTarget = targetFloor > 0 ? bestStart === st.start ? cliffSups.length ? cliffSups.some((f) => f <= estFl) : cliffLegs.filter((f) => f <= estFl).length >= 2 : bestW >= Number(pfx.worth[Math.min(targetFloor, pfx.worth.length - 1)] || 0) : bestW >= curStartWorth + (legPrice || 1e3);
+          valByTheme[thK] = {
+            key: thK,
+            floors: estFl,
+            worth: bestW,
+            start: bestStart,
+            reachesTarget,
+            simulated: wasSim
+          };
+          if (!bestAltTheme || bestW > bestAltTheme.worth || bestW === bestAltTheme.worth && estFl > bestAltTheme.floors) {
+            bestAltTheme = {
+              key: thK,
+              name: themeName(thK),
+              floors: estFl,
+              worth: Math.round(bestW),
+              deltaWorth: Math.round(bestW - curStartWorth),
+              inCurPool: poolSet.has(thK)
+            };
           }
         }
-        themeResults.sort((a, b) => b.estFloors - a.estFloors);
-        const expGain2 = pool.length ? Math.round(gainSumPool / pool.length) : 0;
-        const targetWorthGain = Math.max(
-          expGain2,
-          Math.round(Math.max(0, (pfx.worth[Math.min(targetFloor, pfx.worth.length - 1)] || 0) - (pfx.worth[Math.min(st.floors, pfx.worth.length - 1)] || st.worth)))
-        );
-        const netGain2 = (ignoreShardCost ? targetWorthGain : expGain2) - costWorth;
-        const hitPct = pool.length ? Math.round(hitCountPool / pool.length * 100) : 0;
-        const expRerolls = hitCountPool > 0 ? Math.max(1, Math.round(pool.length / hitCountPool * 10) / 10) : themeResults.length > 0 ? Math.max(2, Math.round((allThemeKeys.length - 1) / themeResults.length * 10) / 10) : 0;
-        const shouldRecommend = themeResults.length > 0 && (ignoreShardCost ? cliffSups.length > 0 || targetWorthGain >= 1e3 : expGain2 > costWorth && hitCountPool > 0);
-        if (shouldRecommend) {
+        const dpRes = solveOptimalStoppingRerollDP({
+          curKey: st.theme,
+          curVal: curStartWorth,
+          valByTheme,
+          pool0: pool,
+          resetPool,
+          rerollCount,
+          baseCost: baseRerollCost,
+          shards,
+          shadowPrice,
+          maxHorizon: 5
+        });
+        const reachTargetList = Object.values(valByTheme).filter((x) => x.key !== st.theme && x.reachesTarget).map((x) => ({
+          key: x.key,
+          name: themeName(x.key),
+          estFloors: Math.round(x.floors),
+          estWorth: Math.round(x.worth),
+          deltaWorth: Math.round(x.worth - curStartWorth),
+          inCurPool: poolSet.has(x.key),
+          reachesTarget: true
+        })).sort((a, b) => b.estWorth - a.estWorth || b.estFloors - a.estFloors);
+        const holdDiag = {
+          bay: st.bay,
+          theme: st.theme,
+          curFloors: st.floors,
+          curWorth: Math.round(curStartWorth),
+          targetFloor,
+          isSupreme: cliffSups.length > 0,
+          bestAltTheme,
+          simulatedCount,
+          dpRes
+        };
+        if (!bestHoldDiag || holdDiag.targetFloor > 0 && !bestHoldDiag.targetFloor || holdDiag.dpRes.dpNetGain > bestHoldDiag.dpRes.dpNetGain) {
+          bestHoldDiag = holdDiag;
+        }
+        const minGainThreshold = ignoreShardCost ? 200 : Math.max(220, Math.round(costWorth * 0.5));
+        const hasCliffTarget = (cliffSups.length > 0 || cliffLegs.length >= 2) && reachTargetList.length > 0;
+        const dpRecommends = dpRes.canReroll && dpRes.dpNetGain >= minGainThreshold && dpRes.stopThemes.length > 0;
+        const ignoreCostCliff = ignoreShardCost && canAfford && hasCliffTarget;
+        if (dpRecommends || ignoreCostCliff) {
+          const useThemes = hasCliffTarget ? reachTargetList : dpRes.stopThemes.slice(0, 6);
+          const effExpGain = Math.max(
+            Math.round(dpRes.expGrossWorth - curStartWorth),
+            hasCliffTarget ? reachTargetList[0]?.deltaWorth || 0 : 0
+          );
+          const effNetGain = dpRecommends ? dpRes.dpNetGain : Math.max(0, effExpGain - costWorth);
+          const poolHitCnt = useThemes.filter((x) => x.inCurPool).length;
+          const hitPct = pool.length ? Math.round(poolHitCnt / pool.length * 100) : 0;
+          const expRerolls = dpRes.expRerolls || (poolHitCnt > 0 ? Math.max(1, Math.round(pool.length / poolHitCnt * 10) / 10) : Math.max(2, Math.round((allThemeKeys.length - 1) / Math.max(1, useThemes.length) * 10) / 10));
           const cand = {
-            kind: "cliff_save",
+            kind: hasCliffTarget ? "cliff_save" : "dp_optimal",
+            strong: effNetGain >= 1500 || cliffSups.length > 0 && hasCliffTarget && effNetGain >= 400,
             bay: st.bay,
             curFloors: st.floors,
-            targetFloor,
-            isSupreme: cliffSups.length > 0,
-            expGain: ignoreShardCost ? targetWorthGain : expGain2,
-            netGain: netGain2,
+            targetFloor: hasCliffTarget ? targetFloor : useThemes[0]?.estFloors || 0,
+            isSupreme: cliffSups.length > 0 && hasCliffTarget,
+            expGain: effExpGain,
+            netGain: effNetGain,
             hitPct,
             expRerolls,
-            targetThemes: themeResults,
-            targetTxt: cliffSups.length ? `${cliffSups[0]}F \u81F3\u5C0A\u6676\u6D1E\uFF08\u5F53\u524D ${st.floors}F \u2192 \u9700\u591A\u5237\u51FA\u53EF\u8FBE \u2265${cliffSups[0]}F \u7684\u4E3B\u9898\uFF09` : `${cliffLegs.slice(0, 2).join("/")}F \u5BC6\u96C6\u4F20\u8BF4`,
-            lockBays: freeBays.filter((b) => b !== st.bay),
+            expShards: dpRes.expShards || cost,
+            dpSummary: dpRes,
+            simulatedCount,
+            bestAltTheme,
+            targetThemes: useThemes,
+            targetTxt: hasCliffTarget && cliffSups.length ? `${cliffSups[0]}F \u81F3\u5C0A\u6676\u6D1E\uFF08\u5F53\u524D ${st.floors}F \u2192 \u6362\u51FA \u2265${cliffSups[0]}F \u4E3B\u9898\uFF09` : hasCliffTarget ? `${cliffLegs.slice(0, 2).join("/")}F \u5BC6\u96C6\u4F20\u8BF4` : `\u591A\u6B65\u6700\u4F18\u505C\u65F6 DP \u8FFD\u9AD8\u81F3 ${useThemes[0]?.estFloors || st.floors}F`,
+            lockBays: lockBaysOther,
             rerollBays: [st.bay]
           };
           if (triggerScore(cand) > triggerScore(bestSoloTrigger)) bestSoloTrigger = cand;
         }
       }
       if (st.yieldedToFuture && st.ceilingWorth - st.worth >= Math.max(800, costWorth * 1.4) && pool.length) {
-        const curMainSet = new Set((atlas?.byTheme?.[st.theme]?.main || []).map((m) => String(m.uid)));
+        const curMainSet = new Set((effAtlas?.byTheme?.[st.theme]?.main || []).map((m) => String(m.uid)));
         const altGood = pool.filter((thK) => {
-          const mains = atlas?.byTheme?.[thK]?.main || [];
+          const mains = effAtlas?.byTheme?.[thK]?.main || [];
           const overlap = mains.filter((m) => curMainSet.has(String(m.uid))).length;
-          return overlap <= 1 && (atlas?.byTheme?.[thK]?.mainPower || 0) >= curPow * 0.85;
+          return overlap <= 1 && (effAtlas?.byTheme?.[thK]?.mainPower || 0) >= curPow * 0.85;
         });
         if (altGood.length >= Math.max(2, Math.floor(pool.length * 0.35))) {
           const expGain2 = Math.round((st.ceilingWorth - st.worth) * (altGood.length / pool.length) * 0.65);
@@ -11998,8 +12741,10 @@
               expGain: expGain2,
               netGain: netGain2,
               hitPct: Math.round(altGood.length / pool.length * 100),
+              expRerolls: Math.max(1, Math.round(pool.length / altGood.length * 10) / 10),
+              expShards: cost,
               targetTxt: "\u907F\u5F00\u738B\u724C\u51B2\u7A81\u4FDD\u540E\u6392 SSS",
-              lockBays: freeBays.filter((b) => b !== st.bay),
+              lockBays: lockBaysOther,
               rerollBays: [st.bay]
             };
             if (triggerScore(cand) > triggerScore(bestSoloTrigger)) bestSoloTrigger = cand;
@@ -12007,21 +12752,23 @@
         }
       }
       const reachablePlate = (mm.plates || []).some((f) => f <= st.floors);
-      if (reachablePlate && missingPlates.length > 0 && cost <= 40 && pool.length) {
-        const curTypes = atlas?.byTheme?.[st.theme]?.types || [];
+      if (reachablePlate && missingPlates.length > 0 && cost <= 60 && pool.length) {
+        const curTypes = effAtlas?.byTheme?.[st.theme]?.types || [];
         const curHitsMissing = curTypes.some((tp) => missingPlates.includes(tp));
         if (!curHitsMissing) {
-          const poolHitCnt = pool.filter((thK) => (atlas?.byTheme?.[thK]?.types || []).some((tp) => missingPlates.includes(tp))).length;
+          const poolHitCnt = pool.filter((thK) => (effAtlas?.byTheme?.[thK]?.types || []).some((tp) => missingPlates.includes(tp))).length;
           const hitPct = Math.round(poolHitCnt / pool.length * 100);
           if (hitPct >= 50) {
             const cand = {
               kind: "plate_snipe",
               bay: st.bay,
-              expGain: Math.round(costWorth * 1.6),
-              netGain: Math.round(costWorth * 0.6),
+              expGain: Math.max(300, Math.round(costWorth * 2.2)),
+              netGain: Math.max(180, Math.round(costWorth * 1.2)),
               hitPct,
+              expRerolls: Math.max(1, Math.round(pool.length / Math.max(1, poolHitCnt) * 10) / 10),
+              expShards: cost,
               targetTxt: `\u77F3\u677F 4\xD7 \u72D9\u51FB\uFF08\u7F3A ${missingPlates.length} \u677F \xB7 \u547D\u4E2D\u7387 ${hitPct}%\uFF09`,
-              lockBays: freeBays.filter((b) => b !== st.bay),
+              lockBays: lockBaysOther,
               rerollBays: [st.bay]
             };
             if (triggerScore(cand) > triggerScore(bestSoloTrigger)) bestSoloTrigger = cand;
@@ -12031,16 +12778,21 @@
     }
     let action = "hold";
     let tone = "good";
-    let headline = "\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u5F53\u524D\u7CBE\u51C6\u79CD\u5B50\u5DF2\u662F\u6700\u4F18\u53D1\u8F66\uFF09";
-    let detail = `\u5355\u673A\u7CBE\u51C6\u79CD\u5B50\u6389\u843D\u8868\u56FA\u5B9A\uFF0C\u5F53\u524D\u65E0\u9700\u82B1\u8D39 ${cost} \u788E\u7247\u6362\u4E3B\u9898\u3002`;
+    let headline = "\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u5168 12 \u4E3B\u9898\u6700\u4F18\u505C\u65F6 DP \u5DF2\u786E\u8BA4\uFF09";
+    let detail = `\u5DF2\u8BC4\u4F30\u5168 12 \u4E3B\u9898\u5728\u5F53\u524D\u79CD\u5B50\u4E0A\u7684\u53EF\u8FBE\u6DF1\u5EA6\u4E0E\u591A\u6B65\u671F\u671B\uFF0C\u7EE7\u7EED\u82B1\u8D39 ${cost} \u788E\u7247\u6362\u4E3B\u9898\u65E0\u6B63\u51C0\u6536\u76CA\u3002`;
     let lockBays = [];
     let rerollBays = [];
     let expGain = 0;
     let netGain = 0;
-    if (slotRedline && (!bestSoloTrigger || bestSoloTrigger.kind !== "cliff_save")) {
+    const curTotalWorth = Math.round((finalSteps || []).reduce((s, x) => s + (Number(x.worth) || 0), 0));
+    if (slotRedline && (!bestSoloTrigger || bestSoloTrigger.kind !== "cliff_save" && !bestSoloTrigger.strong)) {
       headline = `\u6682\u4E0D\u6362\u4E3B\u9898\uFF08\u672A\u5F00\u9F50 4 \u69FD\u7EA2\u7EBF\uFF1A\u5F53\u524D ${slotsMax}/4 \u69FD\uFF09`;
       tone = "warn";
-      detail = "\u4F18\u5148\u6512\u788E\u7247\u5F00\u9F50 4 \u69FD\u6536\u76CA\u66F4\u9AD8\uFF0C\u9664\u975E\u89E6\u53D1\u8FFD\u81F3\u5C0A\u6676\u6D1E\u3002";
+      detail = "\u4F18\u5148\u6512\u788E\u7247\u5F00\u9F50 4 \u69FD\u6536\u76CA\u66F4\u9AD8\uFF0C\u9664\u975E\u89E6\u53D1\u9AD8\u51C0\u6536\u76CA\u8FFD\u81F3\u5C0A\u6676\u6D1E\u3002";
+    } else if (!canAfford && bestSoloTrigger) {
+      headline = `\u788E\u7247\u4E0D\u8DB3\u6682\u4E0D\u6362\uFF08\u9700 ${cost} / \u73B0\u6709 ${shards} \u788E\u7247\uFF09`;
+      tone = "warn";
+      detail = `\u867D\u68C0\u6D4B\u5230\u6F5C\u5728\u63D0\u5C42\u7A7A\u95F4\uFF08\u76EE\u6807 ${bestSoloTrigger.targetFloor || ""}F\uFF09\uFF0C\u4F46\u5F53\u524D\u788E\u7247\u4E0D\u8DB3\uFF0C\u8BF7\u76F4\u63A5\u53D1\u8F66\u3002`;
     } else if (bestSoloTrigger) {
       action = bestSoloTrigger.lockBays.length ? "lock_then_reroll" : "reroll_all";
       tone = "warn";
@@ -12048,13 +12800,20 @@
       rerollBays = bestSoloTrigger.rerollBays;
       expGain = bestSoloTrigger.expGain;
       netGain = bestSoloTrigger.netGain;
-      const tagMap = { cliff_save: bestSoloTrigger.isSupreme ? "\u8FFD\u81F3\u5C0A\u6362\u4E3B\u9898" : "\u60AC\u5D16\u6551\u77FF", ace_save: "\u7701\u738B\u724C\u907F\u649E\u8F66", plate_snipe: "\u77F3\u677F 4\xD7 \u72D9\u51FB" };
+      const tagMap = {
+        cliff_save: bestSoloTrigger.isSupreme ? bestSoloTrigger.strong ? "\u5F3A\u70C8\u5EFA\u8BAE\u8FFD\u81F3\u5C0A" : "\u8FFD\u81F3\u5C0A\u6362\u4E3B\u9898" : "\u60AC\u5D16\u6551\u77FF",
+        dp_optimal: bestSoloTrigger.strong ? "\u5F3A\u70C8\u5EFA\u8BAE\u6362\u4E3B\u9898" : "\u6700\u4F18\u505C\u65F6\u6362\u4E3B\u9898",
+        ace_save: "\u7701\u738B\u724C\u907F\u649E\u8F66",
+        plate_snipe: "\u77F3\u677F 4\xD7 \u72D9\u51FB"
+      };
       const lockStr = lockBays.length ? `\u5148\u6D3E\u69FD${lockBays.map((b) => b + 1).join("/")}\u9501\u5B9A\uFF0C\u518D` : "";
       const tList = Array.isArray(bestSoloTrigger.targetThemes) ? bestSoloTrigger.targetThemes : [];
-      if (bestSoloTrigger.kind === "cliff_save" && tList.length) {
+      const dpInfo = bestSoloTrigger.dpSummary;
+      if ((bestSoloTrigger.kind === "cliff_save" || bestSoloTrigger.kind === "dp_optimal") && tList.length) {
         const topNames = tList.slice(0, 3).map((x) => `${x.name}(${x.estFloors}F)`).join("/");
-        headline = `\u63A8\u8350\u300C${tagMap[bestSoloTrigger.kind]}\u300D\uFF1A\u69FD${bestSoloTrigger.bay + 1}(${bestSoloTrigger.curFloors}F) \u51B2 ${bestSoloTrigger.targetFloor}F\uFF01\u76EE\u6807\u4E3B\u9898\uFF1A${topNames}`;
-        detail = `${ignoreShardCost ? "\u4E0D\u8BA1\u788E\u7247\u6210\u672C\u591A\u5237\u7B56\u7565\uFF1A" : ""}${lockStr}\u53CD\u590D\u5237\u65B0\u69FD${bestSoloTrigger.bay + 1}\uFF08\u5355\u6B21\u547D\u4E2D ${bestSoloTrigger.hitPct}% \xB7 \u7EA6\u5237 ${bestSoloTrigger.expRerolls} \u6B21\uFF09\uFF0C\u5237\u51FA\u4E0B\u65B9\u4EFB\u4E00\u53EF\u8FBE ${bestSoloTrigger.targetFloor}F \u7684\u4E3B\u9898\u5373\u53EF\u505C\u624B\u53D1\u8F66\uFF01`;
+        headline = `\u63A8\u8350\u300C${tagMap[bestSoloTrigger.kind]}\u300D\uFF1A\u69FD${bestSoloTrigger.bay + 1}(${bestSoloTrigger.curFloors}F) \u51B2 ${bestSoloTrigger.targetFloor}F\uFF01\u505C\u624B\u4E3B\u9898\uFF1A${topNames}`;
+        const dpNote = dpInfo ? `\u591A\u6B65\u6700\u4F18\u505C\u65F6 DP\uFF1A\u5747\u5237 ${dpInfo.expRerolls} \u6B21\uFF08\u7EA6\u8017 ${dpInfo.expShards} \u788E\u7247 \xB7 \u5347\u7EA7\u80DC\u7387 ${dpInfo.pUpgrade}%\uFF09\uFF0C\u51C0\u589E\u4F30\u503C +${bestSoloTrigger.netGain}\u3002` : "";
+        detail = `${dpNote}${lockStr}\u5237\u65B0\u69FD${bestSoloTrigger.bay + 1}\uFF0C\u5237\u51FA\u4E0B\u65B9\u4EFB\u4E00\u505C\u624B\u4E3B\u9898\u5373\u523B\u53D1\u8F66\uFF01`;
       } else {
         headline = `\u63A8\u8350\u300C${tagMap[bestSoloTrigger.kind]}\u300D\uFF1A${lockStr}\u6362\u69FD${bestSoloTrigger.bay + 1}\uFF08${cost} \u788E\u7247 \xB7 \u547D\u4E2D ${bestSoloTrigger.hitPct}%\uFF09`;
         detail = `\u76EE\u6807\uFF1A${bestSoloTrigger.targetTxt}\uFF0C\u9884\u8BA1\u51C0\u589E\u4F30\u503C +${bestSoloTrigger.expGain}\u3002`;
@@ -12062,11 +12821,23 @@
     } else if (allDry) {
       headline = "\u4E0D\u6362\u4E3B\u9898\uFF08\u8D2B\u77FF\u9632\u5446\u5DF2\u89E6\u53D1\uFF09";
       tone = "good";
-      detail = `\u672C\u6279\u7CBE\u51C6\u79CD\u5B50 1~${maxReachCap}F \u65E0\u81F3\u5C0A\u4E14\u5C11\u4F20\u8BF4\uFF0C\u6362\u4E3B\u9898\u4E0D\u6539\u5E95\u5C42\u77FF\u7269\u8868\uFF0C\u5207\u52FF\u6D6A\u8D39\u788E\u7247\uFF01`;
+      detail = `\u672C\u6279\u7CBE\u51C6\u79CD\u5B50 1~${maxReachCap}F \u65E0\u81F3\u5C0A\u4E14\u5C11\u4F20\u8BF4\uFF0C\u5373\u4F7F\u6362\u5230\u76D2\u5185\u6700\u5F3A\u4E3B\u9898\u4E5F\u65E0\u5927\u77FF\u53EF\u6316\uFF0C\u5207\u52FF\u6D6A\u8D39\u788E\u7247\uFF01`;
+    } else if (bestHoldDiag && bestHoldDiag.bestAltTheme) {
+      const ba = bestHoldDiag.bestAltTheme;
+      const dpR = bestHoldDiag.dpRes;
+      const simTag = bestHoldDiag.simulatedCount > 0 ? `\u5DF2\u771F\u6A21\u62DF\u5B9E\u6D4B\u5176\u4F59 ${bestHoldDiag.simulatedCount} \u4E3B\u9898` : "\u5DF2\u8BC4\u4F30\u5176\u4F59 11 \u4E3B\u9898";
+      if (bestHoldDiag.targetFloor > 0 && ba.floors < bestHoldDiag.targetFloor) {
+        headline = `\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u5176\u4F59 11 \u4E3B\u9898\u6700\u9AD8 ${ba.name} ${ba.floors}F\uFF0C\u4ECD\u591F\u4E0D\u5230 ${bestHoldDiag.targetFloor}F\uFF09`;
+        detail = `${simTag}\uFF1A\u69FD${bestHoldDiag.bay + 1} \u5F53\u524D ${themeName(bestHoldDiag.theme)}(${bestHoldDiag.curFloors}F \xB7 \u4F30 ${bestHoldDiag.curWorth})\uFF0C\u6700\u5F3A\u5907\u9009 ${ba.name} \u4EC5\u80FD\u63A8\u81F3 ${ba.floors}F\uFF08\u4F30 ${ba.worth}\uFF09\uFF0C\u65E0\u6CD5\u89E6\u53CA ${bestHoldDiag.targetFloor}F ${bestHoldDiag.isSupreme ? "\u81F3\u5C0A" : "\u4F20\u8BF4"}\uFF1B\u591A\u6B65 DP \u51C0\u6536\u76CA ${dpR?.dpNetGain ?? 0}\uFF0C\u76F4\u63A5\u53D1\u8F66\u6700\u4F18\u3002`;
+      } else {
+        headline = `\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u5F53\u524D ${themeName(bestHoldDiag.theme)} ${bestHoldDiag.curFloors}F \u5DF2\u63A5\u8FD1\u76D2\u5185\u4E0A\u9650\uFF09`;
+        detail = `${simTag}\uFF1A\u5176\u4F59\u6700\u5F3A ${ba.name}(${ba.floors}F \xB7 \u4F30 ${ba.worth}\uFF0C\u5DEE\u503C ${ba.deltaWorth >= 0 ? "+" : ""}${ba.deltaWorth})\uFF0C\u591A\u6B65\u6700\u4F18\u505C\u65F6 DP \u51C0\u6536\u76CA ${dpR?.dpNetGain ?? 0}\uFF081\u6B65 EV ${dpR?.oneStepEv ?? 0}\uFF09\uFF0C\u76F4\u63A5\u53D1\u8F66\u66F4\u7A33\u3002`;
+      }
     }
     return {
       mode: "offline",
       action,
+      strong: !!bestSoloTrigger?.strong,
       tone,
       headline,
       detail,
@@ -12082,14 +12853,17 @@
       targetFloor: bestSoloTrigger?.targetFloor || 0,
       targetThemes: bestSoloTrigger?.targetThemes || [],
       expRerolls: bestSoloTrigger?.expRerolls || 0,
+      expShards: bestSoloTrigger?.expShards || 0,
+      dpSummary: bestSoloTrigger?.dpSummary || bestHoldDiag?.dpRes || null,
+      bestAltTheme: bestSoloTrigger?.bestAltTheme || bestHoldDiag?.bestAltTheme || null,
       dryGuard: allDry && !bestSoloTrigger,
       lockBays,
       rerollBays,
-      curWorth: Math.round((finalSteps || []).reduce((s, x) => s + (Number(x.worth) || 0), 0)),
-      expWorth: Math.round((finalSteps || []).reduce((s, x) => s + (Number(x.worth) || 0), 0) + expGain),
+      curWorth: curTotalWorth,
+      expWorth: Math.round(curTotalWorth + expGain),
       expGain,
       netGain,
-      pctGain: 0,
+      pctGain: curTotalWorth > 0 ? Math.round(expGain / curTotalWorth * 1e3) / 10 : 0,
       collidedBays: [],
       poolSample: []
     };
@@ -12398,7 +13172,7 @@
     const poolCache = /* @__PURE__ */ new Map();
     const job = { simMemo: /* @__PURE__ */ new Map(), maxFloors };
     let simCount = 0;
-    const atlas = serverSeeded ? compute12ThemeAtlas(T, effectiveOwn) : { byTheme: {}, monCoverage: /* @__PURE__ */ new Map(), weakThemes: [], avgScore: 0 };
+    const atlas = compute12ThemeAtlas(T, effectiveOwn);
     if (serverSeeded) {
       let evalTeamSample = function(team, themeObj, st, seedStr, needEnd = false) {
         const sim = port.ugSim(team, themeObj, st, seedStr, job, !needEnd, !needEnd);
@@ -13498,7 +14272,13 @@
       deepest,
       isPreviewMode,
       runsData: runs,
-      port
+      port,
+      effectiveOwn,
+      eligLend,
+      powerMap,
+      poolCache,
+      descStarts,
+      job
     });
     if (onProgress) onProgress("\u7CBE\u51C6\u79CD\u5B50\u5168\u5C40\u65B9\u6848\u8BA1\u7B97\u5B8C\u6210", 1);
     return {
@@ -15480,7 +16260,8 @@
     maxMega = 1,
     maxLent = 1,
     uniqueSpecies = true,
-    uniqueBySpecies = false
+    uniqueBySpecies = false,
+    banArceus = false
   } = {}) {
     if (!list || !list.length || list.length > maxLen) return false;
     let leg = 0, meg = 0, lent = 0;
@@ -15489,6 +16270,7 @@
     for (let i = 0; i < list.length; i++) {
       const m = list[i];
       if (!m || uids.has(m.uid)) return false;
+      if (banArceus && isArceusMon(T, m)) return false;
       uids.add(m.uid);
       if (uniqueSpecies) {
         const k = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf(T, m);
@@ -15505,7 +16287,7 @@
     return leg <= maxLegend && meg <= maxMega && lent <= maxLent;
   }
   function buildSeedTeam(T, scoredPool, opts = {}) {
-    const { maxLen = 6, maxLegend = 1, maxMega = 1, maxLent = 1, uniqueSpecies = true, uniqueBySpecies = false } = opts;
+    const { maxLen = 6, maxLegend = 1, maxMega = 1, maxLent = 1, uniqueSpecies = true, uniqueBySpecies = false, banArceus = false } = opts;
     const team = [];
     let leg = 0, meg = 0, lent = 0;
     const keys = /* @__PURE__ */ new Set();
@@ -15513,6 +16295,7 @@
       if (team.length >= maxLen) break;
       const m = item?.mon || item;
       if (!m || !m.uid) continue;
+      if (banArceus && isArceusMon(T, m)) continue;
       const lg = isLegend(T, m) ? 1 : 0;
       const mg = isMegaMon(T, m) ? 1 : 0;
       const lt = m.lent ? 1 : 0;
@@ -15954,8 +16737,11 @@
     const arena = buildZoneArena(ctx, zoneId, foeId, tier);
     if (!arena) return null;
     const reg = arena.z?.region || null;
+    const isWorldBoss = Number(zoneId) === 493 || !!arena.z?.wb;
+    const effIncludeLend = !!includeLend && !isWorldBoss;
     const canInZone = (m) => {
       if (!m || !m.id) return false;
+      if (isWorldBoss && isArceusMon(T, m)) return false;
       try {
         if (typeof G.can === "function" && G.can(m, "zone", zoneId)) return false;
       } catch {
@@ -15973,7 +16759,7 @@
       const highOwned = zoneOwned.filter((m) => (Number(m.level) || 1) >= 60);
       const ownedBase = highOwned.length >= 6 ? highOwned : zoneOwned;
       const owned = ownedBase.length > 160 ? pruneBattlePool(T, ownedBase) : ownedBase;
-      const lends = includeLend ? (Array.isArray(lendPool) ? lendPool : getFriendLends(T, { region: reg, zoneId, mode: "raid" })).filter((m) => m && m.id && (Number(m.level) || 1) >= 80 && canInZone(m)) : [];
+      const lends = effIncludeLend ? (Array.isArray(lendPool) ? lendPool : getFriendLends(T, { region: reg, zoneId, mode: "raid" })).filter((m) => m && m.id && (Number(m.level) || 1) >= 80 && canInZone(m)) : [];
       ownedForBridge = owned;
       lendsForBridge = lends;
       pool = lends.length ? [...owned, ...lends] : owned;
@@ -15987,8 +16773,8 @@
     }
     if (!scored.length) return null;
     scored.sort((a, b) => b.score - a.score);
-    const teamRules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend ? 1 : 0, uniqueSpecies: true, uniqueBySpecies: true };
-    const buckets = buildSlotBuckets(T, scored, { quick, includeLend, uniqueBySpecies: true });
+    const teamRules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: effIncludeLend ? 1 : 0, uniqueSpecies: true, uniqueBySpecies: true, banArceus: isWorldBoss };
+    const buckets = buildSlotBuckets(T, scored, { quick, includeLend: effIncludeLend, uniqueBySpecies: true });
     const candidateSeeds = [];
     const seedSigSet = /* @__PURE__ */ new Set();
     const pushSeed = (tm) => {
@@ -17854,7 +18640,7 @@
       let autoTeam = [];
       try {
         const rawTeam = typeof WB.autoTeam === "function" ? WB.autoTeam(active) : [];
-        if (Array.isArray(rawTeam)) autoTeam = rawTeam.filter((m) => m && m.id);
+        if (Array.isArray(rawTeam)) autoTeam = rawTeam.filter((m) => m && m.id && !isArceusMon(T, m));
       } catch {
       }
       let meanDmg = 0;
@@ -18194,11 +18980,12 @@
     }
     if (bestEv.winRate < 0.96) {
       if (onProgress) onProgress("\u6B63\u5728\u8054\u5408\u68C0\u6D4B\u7981\u62DB\u8D28\u53D8\u66FF\u8865\u5BA0\u2026");
-      const ownedPool = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 80 && !(typeof G.can === "function" && G.can(m, "zone", targetZoneId)));
+      const isWbTarget = targetZoneId === 493 || !!z.wb;
+      const ownedPool = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 80 && !(isWbTarget && isArceusMon(T, m)) && !(typeof G.can === "function" && G.can(m, "zone", targetZoneId)));
       const pruned = ownedPool.length > 140 ? pruneBattlePool(T, ownedPool) : ownedPool;
       const scoreFoes = arena.foeF.trio && arena.foeF.trio.length > 1 ? arena.foeF.trio : [arena.foeF];
       const bench = pruned.filter((m) => !work.some((w) => w.uid === m.uid)).map((m) => ({ mon: m, sc: preScoreMonMetrics(T, m, arena.fighterOf, scoreFoes, arena.sky).score })).sort((a, b) => b.sc - a.sc).slice(0, 8);
-      const rules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: allowLend ? 1 : 0, uniqueSpecies: true, uniqueBySpecies: true };
+      const rules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: allowLend ? 1 : 0, uniqueSpecies: true, uniqueBySpecies: true, banArceus: isWbTarget };
       for (const item of bench) {
         if (budget) await budget.maybeYield();
         const cands = buildSmartBanCandidates(T, item.mon, foeTypesList, arena.sky);
@@ -18890,54 +19677,97 @@
   }
   var ROTOM_FAB_SVG = `<span class="pd-fab-avatar" aria-hidden="true"><img class="pd-fab-sp" src="assets/pokemon/9.png" alt="\u8DD1\u7237\u7684\u6C34\u7BAD\u9F9F"><svg class="pd-fab-fallback" style="display:none" width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="32" cy="34" r="21" fill="#1d6de5" stroke="#07080d" stroke-width="3"/><path d="M16 20L10 8L22 14M48 20L54 8L42 14" fill="#cbd5e1" stroke="#07080d" stroke-width="3" stroke-linejoin="round"/><ellipse cx="25" cy="31" rx="3.2" ry="4" fill="#ffffff"/><ellipse cx="39" cy="31" rx="3.2" ry="4" fill="#ffffff"/><circle cx="25.8" cy="31.5" r="1.8" fill="#0f172a"/><circle cx="38.2" cy="31.5" r="1.8" fill="#0f172a"/><path d="M23 43C27 46 37 46 41 43" stroke="#fde68a" stroke-width="3" stroke-linecap="round"/></svg></span>`;
   var ICONS = {
-    home: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/><path d="M9 21v-6h6v6"/></svg>',
-    monitor: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>',
-    explore: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><polygon points="16.2 7.8 14.1 14.1 7.8 16.2 9.9 9.9 16.2 7.8"/></svg>',
-    combat: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M13 19l6-6"/><path d="M16 16l4 4"/><path d="M19 21l2-2"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/></svg>',
-    growth: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></svg>',
-    menuGrid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.5" cy="6.5" r="2.5"/><circle cx="17.5" cy="6.5" r="2.5"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>',
-    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>',
-    refresh: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>',
+    // 宝可梦中心圆顶 + 精灵球招牌
+    home: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13a9 9 0 0 1 18 0v7a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 20v-7z" fill="rgba(239,68,68,0.16)"/><path d="M2.5 13h19"/><circle cx="12" cy="13" r="3.4" fill="rgba(255,255,255,0.22)"/><circle cx="12" cy="13" r="1.2" fill="currentColor" stroke="none"/><path d="M9.5 21.5v-3.2a2.5 2.5 0 0 1 5 0v3.2"/></svg>',
+    // 洛托姆图鉴掌机（摄像头蓝镜 + 指示灯 + 图鉴屏，彻底替代 Windows 4 格瓷砖！）
+    monitor: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="3.2" fill="rgba(239,68,68,0.16)"/><circle cx="8.5" cy="6.8" r="2.1" fill="rgba(56,189,248,0.5)"/><circle cx="13.2" cy="6.2" r="0.9" fill="currentColor" stroke="none"/><circle cx="16.2" cy="6.2" r="0.9" fill="currentColor" stroke="none"/><rect x="7" y="11" width="10" height="7.2" rx="1.4" fill="rgba(56,189,248,0.22)"/><path d="M9.5 14.6h5"/></svg>',
+    // 神奥地下探险套装（棱面晶石 + 寻宝星芒）
+    explore: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2.2 19.8 8.5 16.6 20.8 7.4 20.8 4.2 8.5 12 2.2" fill="rgba(245,158,11,0.2)"/><path d="M4.2 8.5h15.6M12 2.2l-2.8 6.3L12 20.8l2.8-12.3L12 2.2z"/><circle cx="12" cy="11.2" r="1.4" fill="currentColor" stroke="none"/></svg>',
+    // 对战大师球 / 高级球（顶部 M 纹 + 对战能量环）
+    combat: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0" fill="rgba(239,68,68,0.24)"/><circle cx="12" cy="12" r="9"/><path d="M3 12h5.8m6.4 0H21"/><circle cx="12" cy="12" r="3.2" fill="rgba(255,255,255,0.24)"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><path d="M7.5 6.4c1.3 1.4 2.5 1.8 4.5 1.8s3.2-.4 4.5-1.8"/></svg>',
+    // 进化之石 / 神奇糖果星徽（棱角光石 + 闪光星核）
+    growth: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l6.5 4.2v10.6L12 21.5l-6.5-4.2V6.7L12 2.5z" fill="rgba(52,211,153,0.18)"/><path d="M12 7l1.3 3.7L17 12l-3.7 1.3L12 17l-1.3-3.7L7 12l3.7-1.3L12 7z" fill="rgba(250,204,21,0.34)"/></svg>',
+    // 2×2 四颗迷你精灵球菜单
+    menuGrid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.8" cy="6.8" r="3.8" fill="rgba(239,68,68,0.18)"/><path d="M3 6.8h7.6"/><circle cx="6.8" cy="6.8" r="1.1" fill="currentColor" stroke="none"/><circle cx="17.2" cy="6.8" r="3.8" fill="rgba(56,189,248,0.18)"/><path d="M13.4 6.8H21"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/><circle cx="6.8" cy="17.2" r="3.8" fill="rgba(245,158,11,0.18)"/><path d="M3 17.2h7.6"/><circle cx="6.8" cy="17.2" r="1.1" fill="currentColor" stroke="none"/><circle cx="17.2" cy="17.2" r="3.8" fill="rgba(52,211,153,0.18)"/><path d="M13.4 17.2H21"/><circle cx="17.2" cy="17.2" r="1.1" fill="currentColor" stroke="none"/></svg>',
+    // 齿轮儿 / 宝可装置（齿轮 + 精灵球核心）
+    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5" fill="rgba(148,163,184,0.18)"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/><path d="M5.6 12h4m4.8 0h4"/><circle cx="12" cy="12" r="2.3" fill="rgba(239,68,68,0.28)"/></svg>',
+    // 精灵球环绕刷新
+    refresh: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4.5v5.2h-5.2"/><path d="M19.8 14.5A8.5 8.5 0 1 1 18.6 6.8L21 9.7"/><circle cx="12" cy="12" r="2.4" fill="rgba(239,68,68,0.25)"/></svg>',
     close: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
   };
   var FEATURE_ICONS = {
-    daily: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6M7 17h4"/></svg>',
-    train: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>',
-    shiny: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>',
-    nursery: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c4.4 0 7-3.4 7-8.2C19 8.2 15.6 2 12 2S5 8.2 5 13.8C5 18.6 7.6 22 12 22z"/><path d="M8.5 13.5l2.5 2 4.5-4"/></svg>',
-    underground: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>',
-    mega: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8.5 14.5c0-4 2-6.5 3.5-6.5s3.5 2.5 3.5 6.5"/><path d="M7.5 10.5c3-2 6-2 9 0"/></svg>',
-    raid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/><path d="M5 19l3-3M19 19l-3-3"/></svg>',
-    tower: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21h12M8 21V8l4-5 4 5v13M10 13h4M10 17h4"/></svg>',
-    candy: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><path d="M7 7L3 5l2 4M17 17l4 2-2-4M17 7l4-2-2 4M7 17l-4 2 2-4"/></svg>',
-    bloc: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>',
-    cult: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 3 18 3 22 9 12 22 2 9 6 3"/><line x1="2" y1="9" x2="22" y2="9"/></svg>',
-    mega_prep: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>',
-    trade: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>',
-    sell: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5c0-1.4 1.1-2.5 2.5-2.5s2.5 1.1 2.5 2.5c0 2-2.5 2-2.5 4M12 17h.01"/></svg>',
-    ban: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/></svg>',
-    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>'
+    // 每日总览：宝可梦图鉴
+    daily: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="3" fill="rgba(239,68,68,0.18)"/><circle cx="8.5" cy="6.6" r="2" fill="rgba(56,189,248,0.45)"/><circle cx="13.5" cy="6.2" r="0.9" fill="currentColor" stroke="none"/><circle cx="16.3" cy="6.2" r="0.9" fill="currentColor" stroke="none"/><rect x="7" y="10.8" width="10" height="7.4" rx="1.3" fill="rgba(56,189,248,0.2)"/><path d="M9.5 14.5h5"/></svg>',
+    // 练级进度：学习装置（Exp. Share 弧冠 + 经验电核）
+    train: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a7 7 0 0 1 14 0"/><rect x="3.5" y="12.5" width="3.8" height="6.5" rx="1.8" fill="rgba(56,189,248,0.28)"/><rect x="16.7" y="12.5" width="3.8" height="6.5" rx="1.8" fill="rgba(56,189,248,0.28)"/><path d="M12.6 9.5L9.5 14.2h2.7l-.8 4.3 3.4-5h-2.7l.5-4z" fill="rgba(250,204,21,0.45)"/></svg>',
+    // 野生闪光：宝可梦经典三星遇闪特效（1大2小四角星）
+    shiny: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3l2.1 5.9L18.5 11l-5.9 2.1L10.5 19l-2.1-5.9L2.5 11l5.9-2.1L10.5 3z" fill="rgba(250,204,21,0.34)"/><path d="M18.8 3.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z" fill="rgba(250,204,21,0.4)"/><path d="M18.2 15.2l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8z" fill="rgba(250,204,21,0.4)"/></svg>',
+    // 培育屋：经典斑点宝可梦蛋
+    nursery: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8C8.3 2.8 5.2 8.8 5.2 14.2a6.8 6.8 0 0 0 13.6 0c0-5.4-3.1-11.4-6.8-11.4z" fill="rgba(52,211,153,0.22)"/><circle cx="9.6" cy="11.4" r="1.7" fill="rgba(52,211,153,0.45)"/><circle cx="14.5" cy="15.2" r="1.5" fill="rgba(52,211,153,0.45)"/><circle cx="13.8" cy="9.2" r="1" fill="currentColor" stroke="none"/></svg>',
+    // 地下探险：神奥地下镐 + 晶洞矿脉
+    underground: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5l9-9"/><path d="M8.5 5c3.5-2.2 7.8-1.8 10.5.9s3.1 7 .9 10.5l-3.6-3.6-4.2-4.2L8.5 5z" fill="rgba(245,158,11,0.28)"/><polygon points="17.2 15.5 20.5 17.8 19.3 21.2 15.5 21.2 14.5 17.8" fill="rgba(56,189,248,0.32)"/></svg>',
+    // Mega 石：超进化钥石 DNA 双螺旋
+    mega: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2" fill="rgba(168,85,247,0.22)"/><path d="M8.2 7.2c4.8 1.8 2.8 7.8 7.6 9.6"/><path d="M15.8 7.2c-4.8 1.8-2.8 7.8-7.6 9.6"/><path d="M9.4 9.6h5.2M9.4 14.4h5.2"/></svg>',
+    // 团战：极巨/精英对战精灵球 + 爆发光刺
+    raid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14a7 7 0 0 1 14 0" fill="rgba(239,68,68,0.26)"/><circle cx="12" cy="14" r="7"/><path d="M5 14h4.5m5 0H19"/><circle cx="12" cy="14" r="2.2" fill="rgba(255,255,255,0.3)"/><path d="M12 2.5v2.8M6.5 4.5l1.6 2.1M17.5 4.5l-1.6 2.1"/></svg>',
+    // 塔层：对战塔 + 顶部精灵球徽章
+    tower: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5.2" r="2.6" fill="rgba(239,68,68,0.26)"/><path d="M9.5 5.2h5"/><path d="M6 21h12M8 21V11.5l1.5-2.5h5l1.5 2.5V21"/><path d="M10.5 14.5h3M10.5 18h3" fill="rgba(99,102,241,0.25)"/></svg>',
+    // 糖果：经典神奇糖果（Rare Candy）
+    candy: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5.2" fill="rgba(56,189,248,0.28)"/><path d="M7.8 7.8L3.5 5l1.8 4.6M16.2 16.2L20.5 19l-1.8-4.6M16.2 7.8L20.5 5l-1.8 4.6M7.8 16.2L3.5 19l1.8-4.6"/><path d="M9.8 10.2c1.2-.8 2.8-.8 4.4 0"/></svg>',
+    // 方块：宝可方块（Pokéblock 彩糖立方）
+    bloc: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8.2 4.6v9.2L12 21.2l-8.2-4.6V7.4L12 2.8z" fill="rgba(45,212,191,0.24)"/><path d="M3.8 7.4L12 12l8.2-4.6M12 12v9.2"/><circle cx="12" cy="7.4" r="1.3" fill="currentColor" stroke="none"/></svg>',
+    // 晶石：神奥升阶至尊晶石
+    cult: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6.5 3 17.5 3 21.5 9.2 12 21.2 2.5 9.2 6.5 3" fill="rgba(56,189,248,0.24)"/><path d="M2.5 9.2h19M9.5 3l-1.5 6.2L12 21.2l4-12L14.5 3"/></svg>',
+    // 超团备战：坚盾剑怪 / Mega 备战盾徽
+    mega_prep: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3.3v5.7c0 5-3.2 8.7-7.5 10-4.3-1.3-7.5-5-7.5-10V5.8L12 2.5z" fill="rgba(244,63,94,0.2)"/><path d="M9.5 8.5c2.6 1 2.4 5 5 6M14.5 8.5c-2.6 1-2.4 5-5 6"/></svg>',
+    // 交易：奇迹交换双精灵球
+    trade: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="4.2" fill="rgba(245,158,11,0.24)"/><path d="M2.8 7h8.4"/><circle cx="7" cy="7" r="1.2" fill="currentColor" stroke="none"/><circle cx="17" cy="17" r="4.2" fill="rgba(56,189,248,0.24)"/><path d="M12.8 17h8.4"/><circle cx="17" cy="17" r="1.2" fill="currentColor" stroke="none"/><path d="M14 5h4.5v4.5M10 19H5.5v-4.5"/></svg>',
+    // 出售：宝可币（₽ 金币）
+    sell: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(245,158,11,0.24)"/><path d="M9.5 17.5V7h3.6a2.8 2.8 0 0 1 0 5.6H8.2M8.2 14.8h5.5"/></svg>',
+    // 禁招：封印技能机器（TM 光盘 + 封禁斜线）
+    ban: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(239,68,68,0.16)"/><circle cx="12" cy="12" r="2.8" fill="rgba(255,255,255,0.22)"/><line x1="5.8" y1="5.8" x2="18.2" y2="18.2"/></svg>',
+    // 设置：齿轮儿 / 宝可装置
+    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5" fill="rgba(148,163,184,0.2)"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/><path d="M5.6 12h4m4.8 0h4"/><circle cx="12" cy="12" r="2.2" fill="rgba(239,68,68,0.28)"/></svg>'
   };
   var ROTOM_ICONS = {
-    bolt: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 11 14 10 22 21 10 13 10 13 2" fill="rgba(255,59,48,0.18)"/></svg>',
-    ball: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h6.5m6 0h6.5"/><circle cx="12" cy="12" r="3" fill="rgba(255,59,48,0.28)"/></svg>',
-    radar: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5" stroke-dasharray="3 2"/><path d="M12 12l5.5-5.5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>',
-    crystal: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 20 8.5 16.5 21 7.5 21 4 8.5 12 2" fill="rgba(56,189,248,0.18)"/><path d="M4 8.5h16M12 2l-2.5 6.5L12 21l2.5-12.5L12 2z"/></svg>',
-    berry: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-4 0-7 3.2-7 7.5S8 21 12 21s7-3.2 7-7.5S16 6 12 6z" fill="rgba(52,211,153,0.18)"/><path d="M12 6V2.5M12 5c1.5-2 4-2.5 5-1.5M12 5c-1.5-2-4-2.5-5-1.5"/></svg>',
-    egg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5C8.5 2.5 5.5 8.5 5.5 14a6.5 6.5 0 0 0 13 0c0-5.5-3-11.5-6.5-11.5z" fill="rgba(250,204,21,0.18)"/><circle cx="10" cy="12" r="1.4"/><circle cx="14.5" cy="15.5" r="1.2"/></svg>',
-    mine: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19l9.5-9.5"/><path d="M9.5 5.5c3.2-2.2 7-2 9.5.5s2.7 6.3.5 9.5l-3.5-3.5-6.5-6.5z" fill="rgba(245,158,11,0.2)"/></svg>',
-    mega: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(168,85,247,0.18)"/><path d="M7.5 15.5c0-4.2 2-7 4.5-7s4.5 2.8 4.5 7"/><path d="M7.5 10.5c2.8-2 6.2-2 9 0"/></svg>',
-    sword: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/><path d="M5 19l3-3M19 19l-3-3"/></svg>',
-    shield: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5L4.5 5.8v5.7c0 5 3.2 8.7 7.5 10 4.3-1.3 7.5-5 7.5-10V5.8L12 2.5z" fill="rgba(56,189,248,0.18)"/><path d="M9.2 12l2 2 3.8-4"/></svg>',
-    sparkle: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l2.3 6.7 6.7 2.3-6.7 2.3-2.3 6.7-2.3-6.7-6.7-2.3 6.7-2.3L12 2.5z" fill="rgba(250,204,21,0.22)"/></svg>',
-    trade: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l4 4-4 4"/><path d="M4 7h16"/><path d="M8 21l-4-4 4-4"/><path d="M20 17H4"/></svg>',
-    crown: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18l-1.5-10-4.5 4-3-6-3 6-4.5-4L3 18z" fill="rgba(245,158,11,0.22)"/></svg>',
-    candy: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5" fill="rgba(244,114,182,0.22)"/><path d="M7.5 7.5L3.5 5l1.5 4.5M16.5 16.5L20.5 19 19 14.5M16.5 7.5L20.5 5 19 9.5M7.5 16.5L3.5 19 5 14.5"/></svg>',
-    tower: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21h12M8 21V9l4-6 4 6v12"/><path d="M10.5 13h3M10.5 17h3"/></svg>',
-    cube: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8.5 4.8v9.4L12 21.5l-8.5-4.8V7.3L12 2.5z" fill="rgba(45,212,191,0.18)"/><path d="M3.5 7.3L12 12l8.5-4.7M12 12v9.5"/></svg>',
-    ban: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(239,68,68,0.14)"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
-    rotomEye: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z" fill="rgba(56,189,248,0.18)"/><circle cx="12" cy="12" r="3" fill="rgba(255,59,48,0.35)"/></svg>',
-    coin: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(245,158,11,0.2)"/><path d="M9.5 9.5c0-1.3 1.1-2.2 2.5-2.2s2.5.9 2.5 2.2c0 1.8-2.5 1.8-2.5 3.6M12 16.5h.01"/></svg>'
+    // 皮卡丘锯齿闪电尾
+    bolt: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19l4.5-4-2-2.2 5.2-4.3-2-2.3L19.5 3 16 10.8l2 2-5.4 4.2 1.8 2L7.2 21 4 19z" fill="rgba(250,204,21,0.34)"/></svg>',
+    // 经典精灵球（上红半弧 + 中线 + 中心按钮）
+    ball: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 12a9.2 9.2 0 0 1 18.4 0" fill="rgba(239,68,68,0.3)"/><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h6.2m6 0h6.2"/><circle cx="12" cy="12" r="3" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/></svg>',
+    // 神奥宝可雷达（天线 + 扫描波 + 精灵球盘）
+    radar: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5" fill="rgba(56,189,248,0.18)"/><path d="M12 6V2.5M8 4.2a6.2 6.2 0 0 1 8 0"/><path d="M4.8 13.5h4.7m5 0h4.7"/><circle cx="12" cy="13.5" r="2.3" fill="rgba(245,158,11,0.35)"/></svg>',
+    // 神奥升阶晶石
+    crystal: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="6.5 3 17.5 3 21.5 9.2 12 21.2 2.5 9.2 6.5 3" fill="rgba(56,189,248,0.24)"/><path d="M2.5 9.2h19M9.5 3l-1.5 6.2L12 21.2l4-12L14.5 3"/></svg>',
+    // 橙橙果 / 文柚果（双叶宝可梦树果）
+    berry: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5c-4.2 0-7.2 3-7.2 7.2S7.8 21 12 21s7.2-3.1 7.2-7.3S16.2 6.5 12 6.5z" fill="rgba(52,211,153,0.24)"/><path d="M12 6.5V3M12 5.5c1.8-2.2 4.6-2.6 5.6-1.4-.6 1.6-2.8 2.4-5.6 1.4zM12 5.5c-1.8-2.2-4.6-2.6-5.6-1.4.6 1.6 2.8 2.4 5.6 1.4z"/><path d="M9.2 11.5c-.7 1-.9 2.2-.6 3.4"/></svg>',
+    // 斑点宝可梦蛋
+    egg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5C8.3 2.5 5.2 8.6 5.2 14a6.8 6.8 0 0 0 13.6 0c0-5.4-3.1-11.5-6.8-11.5z" fill="rgba(250,204,21,0.24)"/><circle cx="9.6" cy="11.8" r="1.6" fill="rgba(52,211,153,0.4)"/><circle cx="14.6" cy="15.2" r="1.4" fill="rgba(52,211,153,0.4)"/></svg>',
+    // 地下通道探险镐 + 晶石
+    mine: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 19.8l9-9"/><path d="M8.5 5c3.5-2.2 7.8-1.8 10.5.9s3.1 7 .9 10.5l-3.6-3.6-4.2-4.2L8.5 5z" fill="rgba(245,158,11,0.28)"/><polygon points="17.2 15.8 20.4 18 19.2 21.2 15.5 21.2 14.5 18" fill="rgba(56,189,248,0.34)"/></svg>',
+    // Mega 超进化钥石 DNA
+    mega: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2" fill="rgba(168,85,247,0.22)"/><path d="M8.2 7.2c4.8 1.8 2.8 7.8 7.6 9.6"/><path d="M15.8 7.2c-4.8 1.8-2.8 7.8-7.6 9.6"/><path d="M9.4 9.6h5.2M9.4 14.4h5.2"/></svg>',
+    // 对战精灵球 + 突刺光束
+    sword: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14a7 7 0 0 1 14 0" fill="rgba(239,68,68,0.26)"/><circle cx="12" cy="14" r="7"/><path d="M5 14h4.5m5 0H19"/><circle cx="12" cy="14" r="2.2"/><path d="M12 2.5v2.8M6.5 4.5l1.6 2.1M17.5 4.5l-1.6 2.1"/></svg>',
+    // 道馆徽章 / 坚盾剑怪护盾
+    shield: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3.3v5.7c0 5-3.2 8.7-7.5 10-4.3-1.3-7.5-5-7.5-10V5.8L12 2.5z" fill="rgba(56,189,248,0.22)"/><polygon points="12 7.8 15 11.8 12 15.8 9 11.8" fill="rgba(250,204,21,0.38)"/></svg>',
+    // 经典三星遇闪星芒
+    sparkle: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3l2.1 5.9L18.5 11l-5.9 2.1L10.5 19l-2.1-5.9L2.5 11l5.9-2.1L10.5 3z" fill="rgba(250,204,21,0.35)"/><path d="M18.8 3.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z" fill="rgba(250,204,21,0.4)"/><path d="M18.2 15.2l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8z" fill="rgba(250,204,21,0.4)"/></svg>',
+    // 奇迹交换双精灵球
+    trade: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="4.2" fill="rgba(245,158,11,0.26)"/><path d="M2.8 7h8.4"/><circle cx="17" cy="17" r="4.2" fill="rgba(56,189,248,0.26)"/><path d="M12.8 17h8.4"/><path d="M14 5h4.5v4.5M10 19H5.5v-4.5"/></svg>',
+    // 冠军王冠（中央精灵宝玉）
+    crown: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18.5h18l-1.6-10.5-4.4 4.2-3-6.2-3 6.2-4.4-4.2L3 18.5z" fill="rgba(245,158,11,0.28)"/><circle cx="12" cy="14.2" r="1.6" fill="rgba(239,68,68,0.5)"/></svg>',
+    // 神奇糖果
+    candy: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5.2" fill="rgba(56,189,248,0.28)"/><path d="M7.8 7.8L3.5 5l1.8 4.6M16.2 16.2L20.5 19l-1.8-4.6M16.2 7.8L20.5 5l-1.8 4.6M7.8 16.2L3.5 19l1.8-4.6"/></svg>',
+    // 对战塔 + 精灵球
+    tower: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5.2" r="2.6" fill="rgba(239,68,68,0.26)"/><path d="M6 21h12M8 21V11.5l1.5-2.5h5l1.5 2.5V21"/><path d="M10.5 14.5h3M10.5 18h3"/></svg>',
+    // 宝可方块
+    cube: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8.2 4.6v9.2L12 21.2l-8.2-4.6V7.4L12 2.8z" fill="rgba(45,212,191,0.24)"/><path d="M3.8 7.4L12 12l8.2-4.6M12 12v9.2"/></svg>',
+    // 招式学习器 TM 封印盘
+    ban: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(239,68,68,0.18)"/><circle cx="12" cy="12" r="2.6"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+    // 洛托姆图鉴电眼（闪电头冠 + 蓝眼）
+    rotomEye: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l-1.5 3.8h3L12 2.5z" fill="rgba(250,204,21,0.45)"/><rect x="3.5" y="6.8" width="17" height="13.2" rx="4.2" fill="rgba(239,68,68,0.2)"/><circle cx="9.2" cy="13.4" r="2.2" fill="rgba(56,189,248,0.55)"/><circle cx="14.8" cy="13.4" r="2.2" fill="rgba(56,189,248,0.55)"/></svg>',
+    // 宝可币（₽）
+    coin: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(245,158,11,0.24)"/><path d="M9.5 17.5V7h3.6a2.8 2.8 0 0 1 0 5.6H8.2M8.2 14.8h5.5"/></svg>'
   };
   function rotomIcon(key, tone = "") {
     const svg = ROTOM_ICONS[key];
@@ -21425,7 +22255,27 @@
       </div>
     </div>`;
     }
-    return heroCard + compareCard + berryCard + trackCard + specialShinyCard;
+    const retSnap = wildShinyReturnRunner.getSnapshot();
+    const jumpRecs = recommendShinyJumpChapters(T, { limit: 3 });
+    const returnTipHtml = retSnap.active ? `<div class="pd-row" style="margin-top:4px;padding:4px 7px;border-radius:6px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:11px">
+        <span class="pd-t-good">\u21BB \u6293\u5B8C\u540E\u81EA\u52A8\u8FD4\u56DE\u539F\u5FAA\u73AF \xB7 <b>${escHtml(retSnap.originLabel)}</b>\uFF08\u8FC7 #${retSnap.afterFlashN}\uFF09</span>
+        <button class="pd-btn-link" type="button" data-pd-act="shiny-return-cancel">\u53D6\u6D88</button>
+      </div>` : retSnap.lastReturnMsg ? `<div class="pd-muted" style="margin-top:4px;font-size:11px">${escHtml(retSnap.lastReturnMsg)}</div>` : "";
+    const jumpCard = jumpRecs.length ? `<div class="pd-card">
+        <div class="pd-row">
+          <span class="pd-card-title">${rotomIcon("bolt", "warn")}<span>\u8DEF\u95EA\u5FEB\u901F\u63A5\u95EA \xB7 \u6293\u5B8C\u81EA\u52A8\u56DE\u539F\u5FAA\u73AF</span></span>
+          <span class="pd-badge pd-badge-good">\u9ED8\u8BA4\u56DE\u539F\u5FAA\u73AF</span>
+        </div>
+        ${jumpRecs.map((c) => `<div class="pd-muted-row">
+          <span class="pd-row-wrap" style="gap:5px">
+            ${c.topMonId ? monSpriteImg(T, c.topMonId, true, "pd-mini-sp", c.name) : ""}
+            <span><b>${escHtml(c.name)}</b> <span class="pd-num pd-t-warn">${c.unshinyPct}% \u672A\u95EA</span> <span class="pd-muted">(${escHtml(c.topMonNames.join("/"))})</span></span>
+          </span>
+          <button class="pd-btn pd-btn-sm ${c.isCurrent ? "" : "pd-btn-pri"}" type="button" data-pd-act="shiny-jump-ch" data-pd-ch="${c.ch}" ${c.isCurrent ? "disabled" : ""}>${c.isCurrent ? "\u5F53\u524D\u7AE0" : "\u63A5\u95EA\u8DF3\u7AE0 \u2197"}</button>
+        </div>`).join("")}
+        ${returnTipHtml}
+      </div>` : returnTipHtml ? `<div class="pd-card">${returnTipHtml}</div>` : "";
+    return heroCard + jumpCard + compareCard + berryCard + trackCard + specialShinyCard;
   }
   function renderNurseryView(T, state = {}) {
     const G = T.Game;
@@ -21805,7 +22655,7 @@
       const ra = plan.rerollAdvice;
       if (ra && !isPreview) {
         const raCardCls = ra.action === "hold" ? ra.slotRedline ? "pd-card-warn" : "pd-card-good" : "pd-card-warn";
-        const raActionTag = ra.targetFloor > 0 && ra.targetThemes?.length ? `\u8FFD ${ra.targetFloor}F \u63A8\u8350\u6362` : ra.action === "lock_then_reroll" ? "\u9501\u597D\u6362\u5DEE" : ra.action === "reroll_all" ? "\u6574\u6279\u6362\u4E3B\u9898" : ra.dryGuard ? "\u8D2B\u77FF\u9632\u5446" : ra.slotRedline ? "\u672A\u6EE14\u69FD\u7EA2\u7EBF" : "\u5EFA\u8BAE\u4E0D\u6362";
+        const raActionTag = ra.strong && ra.action !== "hold" ? ra.targetFloor > 0 ? `\u5F3A\u70C8\u8FFD ${ra.targetFloor}F` : "\u5F3A\u70C8\u5EFA\u8BAE\u6362" : ra.targetFloor > 0 && ra.targetThemes?.length ? `\u8FFD ${ra.targetFloor}F \u63A8\u8350\u6362` : ra.action === "lock_then_reroll" ? "\u9501\u597D\u6362\u5DEE" : ra.action === "reroll_all" ? "\u6574\u6279\u6362\u4E3B\u9898" : ra.dryGuard ? "\u8D2B\u77FF\u9632\u5446" : ra.slotRedline ? "\u672A\u6EE14\u69FD\u7EA2\u7EBF" : "\u5EFA\u8BAE\u4E0D\u6362";
         const canRerollNow = ra.canAfford && freeCount > 0 && !busy;
         const ignoreCost = settings.ugIgnoreShardCost !== false;
         const supGapMax = Number(settings.ugSupGapMax) || 80;
@@ -21813,12 +22663,17 @@
         const targetThemes = Array.isArray(ra.targetThemes) ? ra.targetThemes : [];
         const targetThemesHtml = targetThemes.length ? `<div class="pd-ug-target-box">
             <div class="pd-row" style="margin-bottom:3px">
-              <span class="pd-muted" style="font-size:11px;font-weight:700">${ra.targetFloor > 0 ? `\u{1F3AF} \u5237\u51FA\u4EE5\u4E0B\u4EFB\u4E00\u53EF\u8FBE \u2265${ra.targetFloor}F \u4E3B\u9898\u7ACB\u5373\u505C\u624B\uFF1A` : "\u{1F3AF} \u63A8\u8350\u5237\u51FA\u4EE5\u4E0B\u9AD8\u914D\u4E3B\u9898\u505C\u624B\uFF1A"}</span>
-              ${ra.expRerolls > 0 ? `<span class="pd-badge pd-badge-accent pd-num">\u7EA6\u5237 ${ra.expRerolls} \u6B21</span>` : ""}
+              <span class="pd-muted" style="font-size:11px;font-weight:700">${ra.targetFloor > 0 ? `\u{1F3AF} \u5237\u51FA\u4EE5\u4E0B\u4EFB\u4E00\u53EF\u8FBE \u2265${ra.targetFloor}F \u505C\u624B\u4E3B\u9898\u5373\u53D1\u8F66\uFF1A` : "\u{1F3AF} \u5237\u51FA\u4EE5\u4E0B\u4EFB\u4E00\u6700\u4F18\u505C\u624B\u4E3B\u9898\u5373\u53D1\u8F66\uFF1A"}</span>
+              ${ra.expRerolls > 0 ? `<span class="pd-badge pd-badge-accent pd-num">\u5747\u5237 ${ra.expRerolls} \u6B21${ra.expShards > 0 ? `\xB7\u7EA6${ra.expShards}\u788E\u7247` : ""}</span>` : ""}
             </div>
-            <div class="pd-row-wrap">${targetThemes.map((t2) => `<span class="pd-badge ${t2.inCurPool === false ? "" : "pd-badge-good"} pd-num">${THEME_ICON[t2.key] || ""}${escHtml(t2.name || themeName(t2.key))} <b>${t2.estFloors}F</b>${t2.inCurPool === false ? "\xB7\u591A\u5237\u53EF\u8FBE" : ""}</span>`).join("")}</div>
+            <div class="pd-row-wrap">${targetThemes.map((t2) => `<span class="pd-badge ${t2.inCurPool === false ? "" : "pd-badge-good"} pd-num">${THEME_ICON[t2.key] || ""}${escHtml(t2.name || themeName(t2.key))} <b>${t2.estFloors}F</b>${t2.deltaWorth > 0 ? ` +${t2.deltaWorth}` : ""}${t2.inCurPool === false ? "\xB7\u591A\u5237" : ""}</span>`).join("")}</div>
           </div>` : "";
-        const gainStrip = ra.expGain > 0 ? `<div class="pd-row pd-muted pd-num"><span>\u5F53\u524D\u5E76\u53D1\u4F30 <b>${ra.curWorth}</b> \u2192 \u9884\u8BA1 <b class="pd-t-good">${ra.expWorth}</b></span><span class="pd-badge pd-badge-good">+${ra.expGain}${ra.pctGain > 0 ? ` (+${ra.pctGain}%)` : ""}</span></div>` : "";
+        const dpSum = ra.dpSummary;
+        const dpMetaHtml = dpSum && dpSum.canReroll ? `<div class="pd-row pd-muted pd-num" style="font-size:11px">
+            <span>\u6700\u4F18\u505C\u65F6DP\uFF1A\u51C0\u589E <b class="${dpSum.dpNetGain > 0 ? "pd-t-good" : ""}">${dpSum.dpNetGain >= 0 ? "+" : ""}${dpSum.dpNetGain}</b>\uFF081\u6B65EV ${dpSum.oneStepEv >= 0 ? "+" : ""}${dpSum.oneStepEv}\uFF09</span>
+            <span>\u5347\u7EA7\u7387 <b>${dpSum.pUpgrade}%</b>${ra.bestAltTheme ? ` \xB7 \u6700\u5F3A\u5907\u9009 ${escHtml(ra.bestAltTheme.name)} ${ra.bestAltTheme.floors}F` : ""}</span>
+          </div>` : "";
+        const gainStrip = ra.expGain > 0 ? `<div class="pd-row pd-muted pd-num"><span>\u5F53\u524D\u4F30 <b>${ra.curWorth}</b> \u2192 \u671F\u671B <b class="pd-t-good">${ra.expWorth}</b></span><span class="pd-badge pd-badge-good">+${ra.expGain}${ra.pctGain > 0 ? ` (+${ra.pctGain}%)` : ""}</span></div>` : "";
         const claimTipHtml = ra.claimOrderTip ? `<div class="pd-alert pd-alert-warn" style="padding:4px 8px"><span>\u{1F4CC} ${escHtml(ra.claimOrderTip)}</span></div>` : "";
         const thresholdCtrl = isOnline ? `<div class="pd-row-wrap" style="font-size:11px">
             <span class="pd-muted">\u76EE\u6807\u5C42\u9608\u503C</span>
@@ -21841,6 +22696,7 @@
         </div>
         <div style="font-size:12.5px;font-weight:700">${escHtml(ra.headline)}</div>
         <div class="pd-muted" style="font-size:11.5px">${escHtml(ra.detail)}</div>
+        ${dpMetaHtml}
         ${targetThemesHtml}
         ${gainStrip}
         ${claimTipHtml}
@@ -22163,7 +23019,7 @@
       ${autoStrip}
     </div>
     <div class="pd-row">
-      <span class="pd-muted pd-num" style="font-size:11px">\u7CBE\u82F1\u6218\u8FDB\u5EA6\uFF1A\u5DF2\u901A ${wb.eliteBest}/5${wb.eliteOpen ? "\uFF08\u5DF2\u89E3\u9501\uFF09" : "\uFF08\u5F85\u89E3\u9501\uFF09"}</span>
+      <span class="pd-muted pd-num" style="font-size:11px">\u7CBE\u82F1\u6218\u8FDB\u5EA6\uFF1A\u5DF2\u901A ${wb.eliteBest}/5${wb.eliteOpen ? "\uFF08\u5DF2\u89E3\u9501\uFF09" : "\uFF08\u5F85\u89E3\u9501\uFF09"} \xB7 \u5355\u4F20\u8BF4/\u7981\u963F\u5C14\u5B99\u65AF</span>
       <button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="arceus-elite-sim" ${busy ? "disabled" : ""}>${busy ? "\u6F14\u7B97\u4E2D\u2026" : "\u6F14\u7B97\u7CBE\u82F1\u6218 493"}</button>
     </div>
     ${simHtml}
@@ -25914,6 +26770,18 @@
       }
       return;
     }
+    if (act === "shiny-jump-ch" && T) {
+      const targetCh = Number(el.dataset.pdCh);
+      if (isIsolatedMode()) collapseOnMobileJump();
+      await wildShinyReturnRunner.jumpForShiny(T, targetCh);
+      renderShell(true);
+      return;
+    }
+    if (act === "shiny-return-cancel") {
+      wildShinyReturnRunner.cancel();
+      renderShell(true);
+      return;
+    }
     if (act === "belue-auto-toggle") {
       belueAutoRunner.setEnabled(!!el.checked);
       uiState.belueToast = el.checked ? "\u2713 \u5DF2\u5F00\u542F\u57F9\u80B2\u5C4B\u81EA\u52A8\u5582\u975B\u8393\u679C\uFF08\u5E26\u5E93\u5B58\u4FDD\u7559\u7EBF\u4FDD\u62A4\uFF09" : "\u5DF2\u5173\u95ED\u81EA\u52A8\u5582\u975B\u8393\u679C";
@@ -26850,6 +27718,12 @@
     megaAutoRunner.initOnBoot();
     belueAutoRunner.initOnBoot();
     burnAutoRunner.initOnBoot();
+    wildShinyReturnRunner.initOnBoot();
+    onEvent("wild-shiny-return-update", () => {
+      if (settings.open && !uiState.onHome && settings.group === "monitor" && settings.tab === "shiny") {
+        refreshBodyPreservingUi();
+      }
+    });
     onEvent("belue-auto-update", () => {
       if (settings.open && !uiState.onHome && settings.group === "monitor" && settings.tab === "nursery") {
         refreshBodyPreservingUi();
