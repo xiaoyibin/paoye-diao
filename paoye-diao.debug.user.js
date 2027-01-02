@@ -4,10 +4,10 @@
 // @name:zh      跑爷的水箭龟
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.4.1
+// @version      3.5.0
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
-// @description  跑爷的水箭龟 V3.4.1 · PokeCatch 洛托姆漫画引擎全能辅助（v0.6.401 全量零误差适配 · 离线抓 Boss 确定性预报 · 地下 5:1 至尊高权排班 · 超团可交易推荐 · 零延迟实时更新）
+// @description  跑爷的水箭龟 V3.5.0 · PokeCatch 洛托姆漫画引擎全能辅助（v0.6.421 全量零误差适配 · 地下换主题策略 · 禁招联合寻优 · 跨Boss自动垫球 · 基拉祈7次预报 · 培育屋靛莓果精准标注）
 // @icon         data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAQDAwQDAwQEAwQFBAQFBgoHBgYGBg0JCggKDw0QEA8NDw4RExgUERIXEg4PFRwVFxkZGxsbEBQdHx0aHxgaGxr/2wBDAQQFBQYFBgwHBwwaEQ8RGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhr/wAARCACAAIADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0F7RuBnsKjNo3v+ddI9mMjjsKjNn6Cvf5z5h0jm3s296gazf1JrpmtPamNZ57VamQ6RyzWjd9w/GomtGHrXUtZA9qiax9qrnM3SOWNoT3NQtZt2JrqjYA9VqNtP64FWpkOkcm1m3vULWbHua61rD1GKifT/QVSqGbpHHyWT+9Vns2HrXYPYH0qrJYeq1oqhk6RyT2jAHk1A9q31rq5LDjpVSSyx2/KrUzJ0l2OXe2PqRULW7dMkjBrpJLM+lVjZ8nKkcGrUzF0j6EeyGeB2H8qhaywOldG9ouenYfyqF7UjpyK+e5z7FwOce09qha29q6N7b1GDUDWntWikZumYBth6Uw2vtmtx7M9qhNqR2q+YzcDI+yj0pptAe1bItweoxQYQByKfMQ4GGbHPbNRtYZ7VuhVJ44pxgBFVzEciOZfTj6VXk031FdUbf2pDag9RTUyHTRxcumg9qpyabjOBXcvYBugqnLp3WtFMzdI4aTTv8AZqq1hyRjHBrt5dOPPy1UfTuT8vY1opmEqR7O9tyOOw/lUbW3tWw0IOCOhUHI+lRtDjtXh3PqOVGK9t7VC1t7VuGEelQvBiqUjNxMNrb0GageEDrxW1JCBzXKeNvEEXhLw5qWtXMD3MNjEJXhRwrONwGATxnnvWsXcykrFH/hJdFOrPpR1G3XUEnW38hmwzSmPzNij+IhPmOOgIzjNYvxQ8QXnhHwdfalpNqbq/GI4F2FlVjn52A7AAmvCvgNrk2sfFzVru703fc6sLm4Nz5Zma3GQdm/PyKehOOSFXgYr6d8VaLDq/hy/s7+5a1tJbeRZWC53AowxgfXtz6VopW1Zk43dj490aL4r36XPiWPX79Wtykpt2mLF0YnDeUPlCZUrg856gcV9HfDvx7D408OG+uIfst9aDZfQp821x1YAc4PUDrj6V8j+I/ipfXNvpcHh67uIJNNkkVL1GKGWM4GCnfO0ZDDHJGKg+HfxM1LwJr+oa3C6ajLe2zw3FpPKY4XPVXYgYBXnAx3PrW0qlO3ItXffyMVRq83M3pbbz/rufesYSVQ8bB0boynINVLa8W41m608eWTBCsnBO7kkH24NeE/C/8AaX02+SWz8d20Hh5LWJBbzxM8yS84I2quV7HPIPtW/Z/Eew1nXrKe2n/tHazRW80Y4Ybs8gjPAz156VGhXK/uPaDa/wCzTTZbuq0alrkGnKsqn7VHNAs0IAK7xuAfBxycEHFad1cQ22nPfqRJAsfmA5xlfWpuyuRGNJp/+zVZtOGenY/yrP8AB/j3/hJdeu9Lmtoo1SBriCVGJLIDzketdlaPa6jC81nIs0abgxUjggU+ZoTppnnumfE6/wBNm0wahu2pN5E8RzllMakcHvnJz2HavS/AGur4g8M21xLOJLhQRLk8jnIz+Bxn2r5KvdcndI42u5pIY2EqoWICPhQT78AD8uK9E+CfxC07w/c39tqM6rHeKoUkEskinAGOmDuJrnmk9EdUG1q2fSrKm3cWXbjOc8YrNn1axhhu5WmBS1VWlwDkBuhHrk5HHcGvEvF3xRbQUmsba5L/AGUmzmEeCkgV2G7rweMH169DXLeIfibcw+Exqwu7fztXb+z5bfaC7RpgCTHXhlb0zv471CiurNHJu1kfTcsJOeP0r59/aA1xpvButWmnPHc28hg3BXIdFDqXbHcDC8HHUntXWeA/jFpWt6M9ld3Ev22NGjEsy4yBGAD1PO7t2zXgmu6/Hq02raLbm4mNyJIkEfUFVI5AzwSEz2xyTVx90mS5rl79l28Sy8R6rh1MtwLeAxNgbkYvzn2YJ+de567qWoweHLm1uIRNdW2oCDzM4G5jlDz/AN8gZ5yPXFfGfh7XdS8Fa7HqNkq+bb5yu4EH8R3Hr2NN8b/FTxJ4yiWG71C4jsInV0txMWzIpO2Qt1LDI68cDGK2kmYwa3Ol+LPw98Ot4hMvh/U9F8MST2zTXlhdzkrHIueYmRWHz7eE/vZHBrxe3gt4Y8y759pwBtxgepFaK3U13ZIPOmdVZuGJIVict+Zyfqa0Y/DN7d6KdWkjjtdOEvlLPK+wTSYyURerkdyOBxk1FKnyqy19SpzvvoZH2JLpgbRk2sMAeh7fnWl4Z1B7G6glS6WKZj5RilH7uV8gbWOflyOjdjjPBJFNNO8tRJbOVkTnGeo+lQXGlXYSfWoFU2aTKLhM/Mrkc8eh65reV4rUyi03oe8WXjmfXNOuElvTNDBAwjWY4IHGY2I5PIXOCAQvejQ/jHrVvpVzok98kttOjWJnlfhIQTjbk8YBwCe2PSvD9L1F4LvahXyLkFOTgDcOD7V2fh7wRfeK79re1vY7Kcwh43mjPluwOGG7sQRjp1rCfO3aJvBwSvIWLxXPpGr2dzJdzyRxuGYQylSEBOUyhBB6Zx616V4O+Lo8MeIbZ7mWeLTppy1xGGLCWNhjB6k4z168V53418EappWpwW05W8luEVkNnbYWSQA71XgAsU5wueUrqfCPgC78T6TYX2o2d48MKyW6wFQoSRTtfJ6hcqeOxJ6cmlGNS/KOVSnbm6Ci0vNVdbaztzLO/wAiqRgsQobqeOldnoPwi8SX0LTT2klsrcfKVY7cjcTtJ7V9djQNEnIh0y0aMRKDGYoQsaYHABK89eBz14rCuNPsrKCeC4a9luotzMDCyxxq33WAUbm64HXBGT0qIzi3sEoSS3Pn2f4K6vql1fNJbtb2dxMrxrbo+IgG5wCpySB64ySavw/s/wBvc2FrZar/AGs5gZiZIkxuBJI4YHaQD269a9win06O3U6faajEQgXcqSp82Pfjn1xSRapqUk4+yWGqRR5ALy3DFR9OMVpv0I2t733Hn3hb4WWXhCN5ms44GSEm4ubsAqAF+Z/m4TjOa+Y/iH4m0qfU7+w8CRNaaG0pMtxvbzL988uxPIj/ALidB1PJ49Y+MX7Qs88Go+FvDDl4C0kF7eykMG7MsQA575c/gO9fNylZvlRgcfpWkfMiXkME+9HBPK9RVW2ksLS9im1S0a8s1fMsUcvll19jggH8DXqXgv4L6n438LanrmmXUIvbS6WJNOchTcJsViQ5OMjPTvk15z4h0C80W6ubbULaW2uLZiJo5YyhUZ7g+lU3cSSWxq+KPEPgHUYba3+HGjaxo02WN3aXoWdJumHWXcSjDnjGGyBxW/8AF7W4ppNC0CxIeLQ9NhhuHBU/6QyAugK8YjAVPchieTXGxWFz4KubK8vbN4tVljivbOOZcCOMndFI69TnG4KcZGCeDg5U11Lc3M090xklnkaSVj1Z2OS34kmnBWQpu7HRTlI1kADmJt2D3A5wfwr1L4IjTNS8YtoPiGzE+ma3A0DjCndJ83lrzzg+3ciuSfT7Ky0C1Gbe5u5gbqedM5jVhtWDnuAGZuOpHOBWFaeIJPCmoaXqVo5SSzuIZckdFWZGOT24GPxq5aLUiKu9C/8AFj4bap8NvE91p11bGPTZpHk065JyrQnlR/vAEAg19e/BZNO8afD3QNZ/sqKa8t4XtZpsKv71Xw7A9fmKqx9Sa88/aq0OLVmsNSOn392YrJ1tpYXRbeIb9zmRz8xOCCFGBUP7L3jOOTwfqeiyQLH/AGddrNH5n8SSj+77FD+dZK70RcrWuz6Lm0WAFWNnbB1OQ0mwMp6ZySecHtjqauW/hqMkhJIIUCnn7x/JVrIiuLjU0f7JaSuq5PyQttK+ucf1q9b6P4glGItOkVcEhnAUDj35pNNbuxKae0bnXR+GJF8u4h1m6uNo4VztVuPfp+Vcp8Sfi5b/AA30iKWS2+23UrhIY/OZsjOCzHAAAJ9eamtZdXkmktbe9eO7tcebFnLFCPvqDwRWD46+GafEhrL/AISG8ug1tGQklm4VWVjzvRgQ3PGeOlcTWvvHu/VrQUoNa+ev4/5mb4K+Nml+NPtGnajqkvhvVJ5Qxt5ZkVZWbgrCxwduR93g/N3rM+KXjvR/DPgbXBputJr+vzbraNWmRmgz8rNhSSNo5wa4bxZ+ypq0089zpfiS0uQ5+WK+tmiKjsNylh+grkJ/gj8QNNij83S476KKNVP2CdJd20nnGQxPPcZrSM4N2TscM6FWK5pRf9fgeGtIHHynIx1rpvBPhpdc1K3k1G9g0nR0kH2zULk4iiX0PqT6Dnmmad8OPFera7/Zg0K+024kMkpN9bvBHDEuWZ2dgAFUZJ/SvcvFOreFrHw1beGNCvYDpmmWSKWiUJ9uu2YCQsMZI5JGfQ49aTk1qKMFLQ948KWGiJ4b0628G6rp9xo5DmCWJQxnYcuxbqW7n0HsK5/x7pPhaC4i1TxLBaX2paXEt25YhY2iBwomLDBUkcL944Pavkjwf4xu/Cs1utvey2p0u+Mhh3ny3bBxuTODkFlz6HrTviH40uviBC8MkkVpCt20qRWpKxCZlX922eSoCqF7DFaXb2Y/ZRVL2j72t8jjPGPiO58W+KdV1jWbpL67vbgyvKv3cHoq+gAwAPassQMsbNa5LqN6qeQw9MVizTm2meOcGKSNirBxjmuq8F3IfX9DBtxeiS/t4zCBnzN0ijbjvnNdEXFnJJM09T1qxggtrKFyzRKDKDjPmY5H4dKzfBPg3UPil4qstCjV9P0+a5VtT1G4Xy4bW3B3OSzYGSBtA7nFfdmpfBPwxcaek2gWlodQjl2XFxPMGRWHX7o5Pt2xWbafBueyu5bm3tIPEq5KwAqiRwL1+4xwPqKnnjUWsrCanTekbmL8dJ7K+8JWvh3wSdN1e1uka2vJIpmnktdoGyYBSd2ACu3jrXmP7PWmeIPhF431u58TWyR2F1Z/ZfNt2S48xgwcOEYqduMjPXn0ya+g7j4Z6xcOrXl9o9lhdzQwEloxjgbsYz06V51qfgXWmvJoDAdSlAPEb5BGfVsFuvQVrTp0p6ORzVa1enqoHq1v+0DoHzpf2t8qKQEZYlJf1+UN8v5mpI/jx4buwGmtb+FnOFOArLnIJPoAPrXg194Y1rT1Y3mlXNgqjmR4H/mRiti1vdH/ALE8qe2L3ysdhU42jHr3HsTW7wlDdJv5nKsdidpNL1R9BrZXUpspNO06S2ubWLy1uZblZmkXqVfHU5zz2qzdatLYKXFk+1RvkcMPkbuCO6n1FbEdlY+FbFnRdo+UuqOTk46jJrnPFBTVNNmt45FVp1K7u/PQD2Arxk+Zn1VOXIlBk9t4nhvRHJMqNYzfIGYZaJ+hRvp6+mKuWsVsbmSAI0Lg5AByK8Rsvh7qv9tj+wvErwWbRF5oZRuSYKMsMdnHb2zUI+LepaZPBbajpU6/ZyBHcA7iydg2O4rlq058t3G9vmfS0cPRxMuTC1NX3dvTfTyZ7ff6RLcF5LC7ZSR8yBiAT9K4nWvhxpGtKx1zw7pd+7jBZ7UK3/faYP61u+H/AIg6JrtrFdwTos2cSIGwwPrjuK6yK7jLrJGwe3l4z6GuBQi5Xpza9H+hhVdfD/u8TSvb+Zdul/yPnPUv2cfBV7cXE1nBqGj3UkPklra9MgC+ySA8/jXFXX7LEltbX0eh+KLa4E+1okvrVoSjL0+ZNw7DsK+u7xbJ3ZLyDZ6SL/Osu58NqUMtjP5iHkZP9aHXxdH4WpJff92hkqOX4jWcXC/3fqfDXiX9mjxfq2sWMDpZWyXUginvo7pZYLdOSZGAIY8DgYyTgV6p8BP2aND8GeL5dSuvEDeKtXsl3WNoLZ7SCF+hmJJcsQDgDjGSeuMez6ppVx5h86JgQDnC5B/Gq+n28EMb7/k3jDEscj8fSnTzP2krSj+P6f8ABOyeQ05U1KlU+Vr/AI3/AEOmW78F+D5Vt9RvbK2vmy74lZVZgeRgseRnq1SH4gaZqFzcWum6nYW9gLckTSblUMTjrjB79K87vfhr4euzI401Y55AS0sbFCw9MqcH8qwpfhlY2LvJbS3WEYH95iUDHbsQK9BY3BRV60pL1V1+Fzw62T5lF2oqMl5Oz/Gx6Rp+t6D4Z1NpI/Ej3UF0M3Eawh0LL0IwSV/ImtW3+KHh8SXEge7jhA3s32cELgdFHXJ9SK8Q1PQ9VMjy6fFaXIbkrHIYm/JuP1rjtRvtVsHjivbK4tppDgo6kD8+h/CvVw6wmNV6VRS9GvyPnMU8dlztWouK807ffsfUdr488Oav5LX99d5jYMEuItinjjIXII+tWmfwPrUX2uaCxLMWyFQCQ9eoHr718evrt7NdGBVeN4z868g+4+leneDbywmtv9DkBuDCxIY7iCe1dFTBqmrps5KWYSqu0oo7/WtauNUka6tPtskOVV3ELMgcjgf4DnpW5Z+HdQvdHW4e+hRzCHMJ4YMeise2R+VUYfFGp+K54baF9r7x5PkZjYZGCMg/dx1qzrtxPpay6Bp8LLk5mnkyzTt257CuN8ytFaM9eNpe9e5yOo6Jd2l8gkcWgHK+TN5hPbK7fxqKPQdpElujyE/fJU7h+PauuttNaaLffu/m7du4HDKAMDB7Vr2tylha+Tb25kjQZZj/ADPrW31iSWhtGTicH/wgVrfxSTy2ZSfdkTQjym/Fh1/Kqsl34l8EJMYJv7U0rGXhnX94gHcHv+H5V3N/rN9YtlYdiMu4BVDYz3xWFf6pfaqiIlkZJGXdgDble5/OuKrhYYp3krPutH/Xqe1hc2r0Pcl78P5Zar5dvlYn8N/EzTPEsa2t65tbpfuMxyD7Guv025ks5cZWW1l/iRtwHvXnNl4A0cX0V5q1tFDKreaUiZgWbr857/SqPiOWfw9PFeeFLkxDLebbSsTFNzn/AICR2I/GvLeCq0pc1+e21tH6dn+Hqb1sbg6yapJwvunrFPye6+49bmkaObapDIx4zUE1nZXGfOiEUndk4z9a8u8PeNNe8TK32LTJomgUNKt1GY9gPTkjnPUYzkc12V+Nefwuuq2EB/tBIy8lm4yr4JBUN1BIHBrwnQqSnOdGDa3109UvQujWUFFSmk9tP1Nb+xY4zm1m2g849aDp5RDhULd8cA1zel63qb6NbajqWk3djDOnmFHGXi/3lHI/Wnw+KYrgf6NcLKCOCrZrKpiJUoL2kHG/c9ulGrWvyTUrGnF4ejG/MeQ38JxiqF/4XE6sqquw9Y3+ZT+BqeLW5WwRnPtT5NWmIIKk++Oa8apXo8vuqzXVf5nT/tSbUrNM838WfDdLGFtX02CINEMXcIJIeI/eIHYgc8V5G2vrpGrvLpJDRI37th0I9/WvpDUdVuY7Sd4I/OkEbFI24DHHAz79K+dL+3s7TVXmaBVsryIXMKn+AMMlPwOR+FffcM5vLFqWHrttrZvdrs/6/I/OOJMo+r2xVFKKb1S0Sfdfqf/Z
 // @match        https://pokecatch-online.app/*
 // @match        https://*.pokecatch-online.app/*
@@ -39,7 +39,7 @@
     "master-ball": "\u5927\u5E08\u7403",
     // 糖果与经验
     "rare-candy": "\u795E\u5947\u7CD6\u679C",
-    "mystery-candy": "\u795E\u79D8\u7CD6\u679C",
+    "mystery-candy": "\u5F69\u8679\u5B9D\u53EF\u65B9\u5757",
     "exp-candy-s": "\u7ECF\u9A8C\u7CD6\u679CS",
     "exp-candy-m": "\u7ECF\u9A8C\u7CD6\u679CM",
     "exp-candy-xl": "\u7ECF\u9A8C\u7CD6\u679CXL",
@@ -130,7 +130,7 @@
     "pinap-berry": "\u51F0\u68A8\u679C",
     "lansat-berry": "\u5170\u8428\u679C",
     "starf-berry": "\u661F\u6843\u679C",
-    "rowap-berry": "\u5609\u73CD\u679C",
+    "rowap-berry": "\u96FE\u83B2\u679C",
     "pomeg-berry": "\u69B4\u77F3\u679C",
     "belue-berry": "\u975B\u8393\u679C",
     // 货币、碎片与化石
@@ -580,8 +580,8 @@
     // 'both'(普通+闪光全刷，缺普通优先) | 'normal-only' | 'shiny-only'
     megaAutoWildCount: 2,
     // 1 | 2（每轮互补野生章数）
-    megaAutoMaxSpots: 4,
-    // 0..6（每轮联动定点上限）
+    megaAutoMaxSpots: 6,
+    // 0..6（每轮联动定点上限，V3.5.0 升至 6）
     megaAutoRareBerry: true,
     // 自动吃稀有度果（樱/墨/蕉）
     megaAutoRareReserve: 10,
@@ -594,6 +594,18 @@
     // 'safe'(省果安全档：2.5~4.5s防抖 + 仅旧果0%或剩≤2分才覆盖) | 'fast'(效率优先档)
     megaAutoSilentSwitch: true,
     // 非冒险页静默切章不抢焦点
+    belueAutoFeed: false,
+    // 培育屋可选自动喂靛莓果（默认关闭，兼容 PC + iOS 隔离模式）
+    belueAutoReserve: 5,
+    // 靛莓果库存安全保留线
+    burnAutoEnabled: false,
+    // 跨 Boss 自动垫球（默认关闭，与 Mega 自动刷严格互斥）
+    burnTargetZoneId: 0,
+    // 自动垫球目标 Boss 区域 ID
+    burnTargetMode: "zone",
+    // 'zone'(普通区抓神兽) | 'mcap'(超团捕获) | 'cx'(异色精英捕获)
+    burnUseBerry: true,
+    // 垫球快到货时联动捕球果（金蔓莓/蔓莓）
     mpIncludeLend: true,
     gistToken: "",
     gistId: "",
@@ -638,6 +650,13 @@
       merged.megaAlert = saved.giftAlert;
     }
     delete merged.giftAlert;
+    if (!saved._v350MigratedMaxSpots) {
+      if (saved.megaAutoMaxSpots == null || Number(saved.megaAutoMaxSpots) < 6) {
+        merged.megaAutoMaxSpots = 6;
+      }
+      merged._v350MigratedMaxSpots = true;
+      writeLS(STORE_PREFIX + "settings", merged);
+    }
     try {
       if (!saved.gistToken) {
         const lt = localStorage.getItem(LEGACY_KEYS.gistToken);
@@ -704,6 +723,11 @@
     ugBay: (bay) => `.ug-bay[data-bay="${bay}"]`,
     ugFromSelect: (bay) => `select[data-ug-from="${bay}"]`,
     ugSlotBtn: (bay) => `.ug-bay[data-bay="${bay}"] [data-ug-slot^="${bay}."]`,
+    ugRerollThemesBtn: "#ug-root [data-ug-themes]:not([disabled]), [data-ug-themes]:not([disabled])",
+    ugTakeBtn: "#ug-root [data-ug-take]:not([disabled]), [data-ug-take]:not([disabled])",
+    // 培育屋靛莓果（iOS 隔离模式）
+    penBerries: "#pen-berries",
+    penBelueBtn: '#pen-berries [data-berry="belue-berry"]:not(:disabled)',
     // 通用选宠弹窗（#evt-pick）
     evtPickOpen: "#evt-pick.open",
     evtPickClose: "#evt-pick .btn-close, #evt-pick [data-close], #evt-pick .x",
@@ -3415,10 +3439,14 @@
         if (!row) return { ok: false, isolated: true, msg: `\u5730\u56FE\u4E2D\u672A\u627E\u5230\u7B2C ${targetCh + 1} \u7AE0` };
         row.click();
         await domSleep(140);
-        const chapTab = document.querySelector(OFFICIAL_DOM.mapChapterTab);
+        const chapTab = await domWaitFor(() => document.querySelector(OFFICIAL_DOM.mapChapterTab), 420);
         if (chapTab && !chapTab.classList.contains("on")) {
           chapTab.click();
-          await domSleep(120);
+          await domWaitFor(() => {
+            const cur = document.querySelector(OFFICIAL_DOM.mapChapterTab);
+            return cur && cur.classList.contains("on");
+          }, 500);
+          await domSleep(80);
         }
         const curCh = Number(G?.S?.adv?.chapter);
         const isSameCh = curCh === targetCh && !G?.S?.adv?.zone && !G?.S?.adv?.event && !G?.S?.adv?.tower && !G?.S?.adv?.league;
@@ -3895,9 +3923,156 @@
       return { ok: false, started: false, msg: e?.message || "\u5199\u5165\u9635\u5BB9\u5931\u8D25" };
     }
   }
+  async function executeUgThemeReroll(T) {
+    const U = T?.Underground, G = T?.Game;
+    if (!U || !G?.S) return { ok: false, msg: "\u5730\u4E0B\u6A21\u5757\u5C1A\u672A\u5C31\u7EEA" };
+    const cost = typeof U.themeCost === "function" ? Number(U.themeCost()) : 20;
+    const shards = typeof U.shards === "function" ? Number(U.shards()) : Number(G.itemCount?.("event-shard")) || 0;
+    if (shards < cost) return { ok: false, msg: `\u6D3B\u52A8\u788E\u7247\u4E0D\u8DB3\uFF08\u9700\u8981 ${cost}\uFF0C\u5F53\u524D ${shards}\uFF09` };
+    if (_isolated) {
+      try {
+        await domDismissOfflineModal();
+        domClickScreen("underground");
+        await domSleep(220);
+        const expTab = document.querySelector(`${OFFICIAL_DOM.ugRoot} ${OFFICIAL_DOM.ugExpTab}, ${OFFICIAL_DOM.ugExpTab}`);
+        if (expTab && !expTab.classList.contains("active")) {
+          expTab.click();
+          await domSleep(160);
+        }
+        const btn = await domWaitFor(() => document.querySelector(OFFICIAL_DOM.ugRerollThemesBtn), 1e3);
+        if (!btn) return { ok: false, isolated: true, msg: "\u672A\u627E\u5230\u53EF\u7528\u7684\u6362\u4E3B\u9898\u6309\u94AE\uFF08\u53EF\u80FD\u65E0\u7A7A\u95F2\u69FD\u6216\u788E\u7247\u4E0D\u8DB3\uFF09" };
+        btn.click();
+        await domSleep(300);
+        refreshIsolatedSaveIfNeeded(true);
+        return { ok: true, isolated: true, cost, msg: `\u2713 \u5DF2\u6D88\u8017 ${cost} \u788E\u7247\u66F4\u6362\u5168\u90E8\u7A7A\u95F2\u69FD\u4E3B\u9898` };
+      } catch (e) {
+        return { ok: false, isolated: true, msg: e?.message || "\u624B\u673A\u7AEF\u6362\u4E3B\u9898\u5931\u8D25" };
+      }
+    }
+    try {
+      if (typeof U.rerollThemes !== "function") return { ok: false, msg: "\u5F53\u524D\u7248\u672C\u4E0D\u652F\u6301\u5730\u4E0B\u6362\u4E3B\u9898\u63A5\u53E3" };
+      const res = U.rerollThemes();
+      if (res && res.error) return { ok: false, msg: String(res.error) };
+      try {
+        T.App?.refreshHeader?.();
+        T.App?.refresh?.();
+      } catch {
+      }
+      const count = res && typeof res === "object" ? Object.keys(res).length : 0;
+      return { ok: true, cost, count, res, msg: `\u2713 \u5DF2\u6D88\u8017 ${cost} \u788E\u7247\u66F4\u6362 ${count || "\u7A7A\u95F2"} \u4E2A\u77FF\u69FD\u4E3B\u9898\uFF0C\u6B63\u5728\u540C\u6B65\u65B0\u65B9\u6848` };
+    } catch (e) {
+      return { ok: false, msg: e?.message || "\u6362\u4E3B\u9898\u5931\u8D25" };
+    }
+  }
+  async function collectAllUgSlots(T) {
+    const U = T?.Underground, G = T?.Game;
+    if (!U || !G?.S) return { ok: false, count: 0, msg: "\u5730\u4E0B\u6A21\u5757\u5C1A\u672A\u5C31\u7EEA" };
+    const occ = getUndergroundOccupancy(T);
+    const claimable = occ.claimableSlots || [];
+    if (!claimable.length) return { ok: false, count: 0, msg: "\u5F53\u524D\u6682\u65E0\u53EF\u9886\u53D6\u7684\u77FF\u69FD" };
+    if (_isolated) {
+      try {
+        await domDismissOfflineModal();
+        domClickScreen("underground");
+        await domSleep(220);
+        const expTab = document.querySelector(`${OFFICIAL_DOM.ugRoot} ${OFFICIAL_DOM.ugExpTab}, ${OFFICIAL_DOM.ugExpTab}`);
+        if (expTab && !expTab.classList.contains("active")) {
+          expTab.click();
+          await domSleep(160);
+        }
+        let taken = 0;
+        for (let i = 0; i < claimable.length + 2; i++) {
+          const btn = document.querySelector(OFFICIAL_DOM.ugTakeBtn);
+          if (!btn) break;
+          btn.click();
+          taken++;
+          await domSleep(240);
+          const paidBtn = document.querySelector("[data-ug-paid]");
+          if (paidBtn) {
+            paidBtn.click();
+            await domSleep(140);
+          }
+        }
+        refreshIsolatedSaveIfNeeded(true);
+        return { ok: taken > 0, isolated: true, count: taken, msg: taken > 0 ? `\u2713 \u624B\u673A\u7AEF\u5DF2\u4E00\u952E\u9886\u53D6 ${taken} \u4E2A\u5B8C\u6210\u77FF\u69FD` : "\u672A\u627E\u5230\u53EF\u70B9\u51FB\u7684\u9886\u53D6\u6309\u94AE\uFF0C\u8BF7\u5728\u5730\u4E0B\u9875\u9762\u624B\u52A8\u9886\u53D6" };
+      } catch (e) {
+        return { ok: false, isolated: true, count: 0, msg: e?.message || "\u624B\u673A\u7AEF\u4E00\u952E\u9886\u53D6\u5931\u8D25" };
+      }
+    }
+    try {
+      if (typeof U.collect !== "function") return { ok: false, count: 0, msg: "\u5B98\u670D\u9886\u53D6\u63A5\u53E3\u4E0D\u53EF\u7528" };
+      let taken = 0;
+      const orderedSlots = claimable.slice().sort((a, b) => (Number(a.bay) || 0) - (Number(b.bay) || 0));
+      for (const sl of orderedSlots) {
+        const slotId = sl?.id != null ? sl.id : sl?.bay;
+        if (slotId == null) continue;
+        const r = U.collect(slotId);
+        if (r && !r.error) taken++;
+      }
+      try {
+        if (typeof G.save === "function") G.save();
+        T.App?.refreshHeader?.();
+        T.App?.refresh?.();
+      } catch {
+      }
+      return { ok: taken > 0, count: taken, msg: taken > 0 ? `\u2713 \u5DF2\u4E00\u952E\u5168\u90E8\u9886\u53D6 ${taken} \u4E2A\u77FF\u69FD\u6536\u83B7\uFF0C\u7CBE\u7075\u5DF2\u8FD4\u76D2\uFF01` : "\u9886\u53D6\u672A\u751F\u6548\uFF0C\u8BF7\u68C0\u67E5\u77FF\u69FD\u72B6\u6001" };
+    } catch (e) {
+      return { ok: false, count: 0, msg: e?.message || "\u4E00\u952E\u9886\u53D6\u5931\u8D25" };
+    }
+  }
+  async function feedBelueBerrySafely(T, count = 1, { silent = true } = {}) {
+    const G = T?.Game;
+    if (!G?.S) return { ok: false, fed: 0, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+    const want = Math.max(1, Math.min(4, Math.floor(Number(count) || 1)));
+    const maxQueue = Number(T.CONFIG?.PENSION?.SHINY_BERRY_MAX) || 4;
+    const curBx = Math.max(0, Number(G.S?.pension?.bx) || 0);
+    const canAdd = Math.max(0, Math.min(want, maxQueue - curBx));
+    if (canAdd <= 0) return { ok: true, fed: 0, msg: `\u57F9\u80B2\u5C4B\u5DF2\u5F85\u751F\u6548 ${curBx} \u9897\u975B\u8393\u679C\uFF0C\u65E0\u9700\u91CD\u590D\u5582` };
+    if (_isolated) {
+      try {
+        let btn = document.querySelector(OFFICIAL_DOM.penBelueBtn);
+        if (!btn && !silent) {
+          domClickScreen("pension");
+          await domSleep(240);
+          btn = await domWaitFor(() => document.querySelector(OFFICIAL_DOM.penBelueBtn), 800);
+        }
+        if (!btn) return { ok: false, isolated: true, fed: 0, msg: "\u624B\u673A\u7AEF\u8BF7\u5728\u57F9\u80B2\u5C4B\u9875\u9762\u505C\u7559\u6216\u624B\u52A8\u70B9\u975B\u8393\u679C" };
+        let fed = 0;
+        for (let i = 0; i < canAdd; i++) {
+          const curBtn = document.querySelector(OFFICIAL_DOM.penBelueBtn);
+          if (!curBtn) break;
+          curBtn.click();
+          fed++;
+          await domSleep(160);
+        }
+        refreshIsolatedSaveIfNeeded(true);
+        return { ok: fed > 0, isolated: true, fed, msg: fed > 0 ? `\u2713 \u624B\u673A\u7AEF\u5DF2\u81EA\u52A8\u5582 ${fed} \u9897\u975B\u8393\u679C` : "\u672A\u80FD\u89E6\u53D1\u975B\u8393\u679C\u6309\u94AE" };
+      } catch (e) {
+        return { ok: false, isolated: true, fed: 0, msg: e?.message || "\u624B\u673A\u7AEF\u5582\u679C\u5931\u8D25" };
+      }
+    }
+    try {
+      if (typeof G.feedDittoBerry !== "function") return { ok: false, fed: 0, msg: "\u5F53\u524D\u7248\u672C\u4E0D\u652F\u6301 feedDittoBerry" };
+      let fed = 0;
+      for (let i = 0; i < canAdd; i++) {
+        if (G.feedDittoBerry()) fed++;
+        else break;
+      }
+      if (fed > 0) {
+        try {
+          if (typeof G.save === "function") G.save();
+          T.App?.refresh?.();
+        } catch {
+        }
+      }
+      return { ok: fed > 0, fed, msg: fed > 0 ? `\u2713 \u5DF2\u7CBE\u51C6\u5582\u5165 ${fed} \u9897\u975B\u8393\u679C\uFF08\u5F53\u524D\u5F85\u751F\u6548 ${Number(G.S?.pension?.bx) || fed} \u9897\uFF09` : "\u5582\u975B\u8393\u679C\u672A\u751F\u6548\uFF08\u8BF7\u68C0\u67E5\u767E\u53D8\u602A\u4E0E\u5E93\u5B58\uFF09" };
+    } catch (e) {
+      return { ok: false, fed: 0, msg: e?.message || "\u5582\u975B\u8393\u679C\u5931\u8D25" };
+    }
+  }
 
   // src/core/net.js
-  var PLUGIN_VERSION = "3.4.1" ? "3.4.1" : "3.4.1";
+  var PLUGIN_VERSION = "3.5.0" ? "3.5.0" : "3.5.0";
   var GH_COMMIT_API = "https://api.github.com/repos/xiaoyibin/paoye-diao/commits/main";
   var GH_PROXY_RAW = "https://gh-proxy.com/https://raw.githubusercontent.com/xiaoyibin/paoye-diao/main/paoye-diao.user.js";
   var UPDATE_MIRRORS = [
@@ -4231,8 +4406,8 @@
     // 'both'(缺普通优先于缺闪) | 'normal-only' | 'shiny-only'
     wildCount: 2,
     // 1 | 2（每轮互补野生章数）
-    maxSpots: 4,
-    // 0..6（每轮联动定点上限）
+    maxSpots: 6,
+    // 0..6（每轮联动定点上限，V3.5.0 升至 6）
     autoRareBerry: true,
     // 自动吃稀有果
     rareReserve: 10,
@@ -4253,7 +4428,7 @@
   function normalizeConfig(raw = {}) {
     const targetMode = ["both", "normal-only", "shiny-only"].includes(raw.targetMode) ? raw.targetMode : "both";
     const wildCount = Number(raw.wildCount) === 1 ? 1 : 2;
-    const maxSpots = Math.max(0, Math.min(6, Number.isFinite(Number(raw.maxSpots)) ? Number(raw.maxSpots) : 4));
+    const maxSpots = Math.max(0, Math.min(6, Number.isFinite(Number(raw.maxSpots)) ? Number(raw.maxSpots) : 6));
     const rareReserve = Math.max(0, Math.floor(Number.isFinite(Number(raw.rareReserve)) ? Number(raw.rareReserve) : 10));
     const hordeReserve = Math.max(0, Math.floor(Number.isFinite(Number(raw.hordeReserve)) ? Number(raw.hordeReserve) : 10));
     const paceMode = raw.paceMode === "fast" ? "fast" : "safe";
@@ -4357,21 +4532,46 @@
   }
   function getLiveWeatherSig(T) {
     let slot = "";
+    let phase = "";
     const parts = [];
     try {
       if (typeof T?.WEATHER?.slot === "function") slot = String(T.WEATHER.slot());
     } catch {
     }
     try {
+      if (typeof T?.DAYTIME?.phase === "function") phase = String(T.DAYTIME.phase()?.key || "");
+    } catch {
+    }
+    try {
       if (typeof T?.WEATHER?.current === "function") {
-        parts.push(String(T.WEATHER.current({}) || ""));
-        for (const climate of ["temperate", "arid", "volcanic", "mountain", "polar", "tropical", "coastal"]) {
-          parts.push(String(T.WEATHER.current({ climate }) || ""));
+        const climatesObj = T?.CONFIG?.WEATHER?.CLIMATES;
+        const realClimates = climatesObj && typeof climatesObj === "object" ? Object.keys(climatesObj).sort() : ["prairie", "forest", "mountain", "sea", "desert", "snow", "cave", "city"];
+        for (const cl of realClimates) {
+          parts.push(String(T.WEATHER.current({ climate: cl, bg: cl, ch: 0 }) || ""));
+        }
+        const seenCh = /* @__PURE__ */ new Set();
+        const M = T?.Mega;
+        const list = [...M?.DROPS || [], ...M?.SPOTS || []];
+        for (const entry of list) {
+          if (!entry || !entry.when || entry.when === "day" || entry.when === "night") continue;
+          const gk = Array.isArray(entry.gem) ? entry.gem[0] : entry.gem;
+          let ch = null;
+          try {
+            const h = typeof M?.homeOf === "function" ? M.homeOf(gk) : null;
+            ch = h != null ? Number(typeof h === "object" ? h.ch : h) : null;
+          } catch {
+          }
+          if (!Number.isInteger(ch) || ch < 0 || seenCh.has(ch)) continue;
+          seenCh.add(ch);
+          const steps = T?.STORY?.CHAPTERS?.[ch]?.steps || [];
+          const outStep = steps.find((s) => s && s.kind === "route" && !s.indoor);
+          const probeNode = outStep ? Object.assign({}, outStep, { ch }) : { climate: realClimates[0] || "prairie", bg: "prairie", ch };
+          parts.push(`${ch}:${String(T.WEATHER.current(probeNode) || "")}`);
         }
       }
     } catch {
     }
-    return `${slot}|${parts.join(",")}`;
+    return `${slot}|${phase}|${parts.join(",")}`;
   }
   function buildChapterRouteSteps(T, ch) {
     const ST = T?.STORY, DT = T?.DAYTIME;
@@ -5129,40 +5329,6 @@
     }
     wildChapters.sort((a, b) => a.highestTier - b.highestTier || (cfg.targetMode === "both" && a.hasMissingNormal !== b.hasMissingNormal ? a.hasMissingNormal ? -1 : 1 : 0) || b.weightedRate - a.weightedRate);
     const activeBossAlerts = [];
-    for (const r of MC?.RAIDS || []) {
-      const key = r.key || r.gem;
-      if (!key) continue;
-      const hasN = hasGem(T, key, false);
-      const hasS = hasGem(T, key, true);
-      if (!needsStone(hasN, hasS, cfg.targetMode)) continue;
-      let active = false;
-      let ch = null;
-      let until = null;
-      try {
-        if (typeof MC.chapterOf === "function") ch = MC.chapterOf(key);
-        if (typeof MC.active === "function") active = !!MC.active(key);
-        const here = ch != null && typeof MC.here === "function" ? MC.here(ch) : null;
-        if (here && here.key === key) {
-          active = true;
-          until = here.until || null;
-        }
-      } catch {
-      }
-      if (active) {
-        activeBossAlerts.push({
-          gem: key,
-          gemName: itemName(T, key),
-          monId: Number(r.mega) || 0,
-          monName: r.mega ? monName(T, r.mega) : itemName(T, key),
-          ch,
-          when: r.when || null,
-          condLabel: r.when ? `\u8D85Boss\xB7${weatherName(r.when)}` : "\u7AE0\u8282\u8D85\u7EA7Boss",
-          endsAt: until ?? (r.when ? weatherEndsAt : null),
-          missingN: !hasN,
-          missingS: !hasS
-        });
-      }
-    }
     const allDone = kalosOpen && remainingSpotCount === 0 && remainingWildCount === 0;
     return {
       kalosOpen,
@@ -5579,7 +5745,12 @@
         reason: `\u6B63\u5728 ${waitingSpot.chapterLabel} \u524D\u5F80\u62FE\u53D6 ${waitingSpot.gemName}\uFF08\u8282\u70B9 ${(Number(adv.node) || 0) + 1}/${gemNodeIdx + 1}\uFF09`
       }, meta);
     }
-    const readySpot = plan.spots.find((s) => s.status === "ready" && !(backoffMap && Number(backoffMap[s.gem]) > now));
+    const curWildIdxPre = plan.wilds.findIndex((w) => w.ch === curCh);
+    const curNodeIdxPre = Number(adv.node) || 0;
+    const curWildCutoffPre = curWildIdxPre >= 0 ? computeLiveNodeCutoff(T, curCh, plan.wilds[curWildIdxPre]) : null;
+    const inMidWildRun = curWildIdxPre >= 0 && curWildCutoffPre?.matched && curNodeIdxPre > 0 && curNodeIdxPre <= curWildCutoffPre.cutoffNodeIdx;
+    const readySpotsAll = plan.spots.filter((s) => s.status === "ready" && !(backoffMap && Number(backoffMap[s.gem]) > now));
+    const readySpot = !inMidWildRun ? readySpotsAll[0] || null : null;
     if (readySpot) {
       const debounceMs = opts.spotDebounceMs != null ? Number(opts.spotDebounceMs) : cfg.paceMode === "fast" ? 1100 : 3200;
       const elapsed = now - (Number(runtimeState.lastSpotSwitchAt) || 0);
@@ -5591,6 +5762,8 @@
           reason: `\u5B9A\u70B9\u5207\u6362\u5B89\u5168\u9632\u6296\u4E2D\uFF08\u51C6\u5907\u68C0\u9A8C ${readySpot.gemName}\uFF09`
         }, meta);
       }
+      const nextWildIdx = plan.wilds.length ? curWildIdxPre >= 0 && plan.wilds.length >= 2 ? (curWildIdxPre + 1) % plan.wilds.length : (Number(runtimeState.wildCursor) || 0) % plan.wilds.length : -1;
+      const returnWildCh = nextWildIdx >= 0 ? plan.wilds[nextWildIdx].ch : null;
       if (!isIso) {
         const combo = buildComboAutoTeam(T, activeCarrySpots, {
           focusSpot: readySpot,
@@ -5599,6 +5772,23 @@
         });
         const comboTeamUids = combo.ok && combo.teamUids.length ? combo.teamUids : readySpot.spotTeamUids;
         const spotLabel = (combo.ok && combo.spotMonNames.length ? combo.spotMonNames : readySpot.spotTeamNames).join("+");
+        const includedSet = new Set((combo.ok && combo.includedSpots.length ? combo.includedSpots : [readySpot]).map((s) => s.gem));
+        const batchSpots = readySpotsAll.filter((s) => includedSet.has(s.gem));
+        if (batchSpots.length >= 2) {
+          return Object.assign({
+            type: "roll-spots-batch",
+            spots: batchSpots,
+            spot: batchSpots[0],
+            comboTeamUids,
+            locomotiveUid: combo.locomotiveUid || "",
+            locomotiveName: combo.locomotiveName || "",
+            spotMonNames: combo.ok ? combo.spotMonNames : readySpot.spotTeamNames,
+            returnWildCh,
+            returnWildIndex: nextWildIdx >= 0 ? nextWildIdx : null,
+            silent: cfg.silentSwitch,
+            reason: `\u540C\u5E27 0ms \u6279\u91CF\u68C0\u9A8C ${batchSpots.length} \u4E2A\u5B9A\u70B9\uFF08${batchSpots.map((s) => s.gemName).join("\u3001")}\uFF09${returnWildCh != null ? "\u5E76\u7ACB\u5373\u5207\u56DE\u91CE\u751F\u7AE0" : ""}`
+          }, meta);
+        }
         return Object.assign({
           type: "roll-spot",
           spot: readySpot,
@@ -5606,18 +5796,21 @@
           locomotiveUid: combo.locomotiveUid || "",
           locomotiveName: combo.locomotiveName || "",
           spotMonNames: combo.ok ? combo.spotMonNames : readySpot.spotTeamNames,
+          returnWildCh,
+          returnWildIndex: nextWildIdx >= 0 ? nextWildIdx : null,
           restart: curCh === readySpot.ch,
           silent: cfg.silentSwitch,
           reason: `\u81EA\u52A8\u4E0A\u9635 ${spotLabel}${combo.locomotiveName ? `\uFF08\u706B\u8F66\u5934 ${combo.locomotiveName}\uFF09` : ""} \u5E76\u524D\u5F80 ${readySpot.chapterLabel} \u68C0\u9A8C ${readySpot.gemName}`
         }, meta);
       }
-      if (readySpot.curTeamValid) {
+      const isoReadySpot = readySpotsAll.find((s) => s.curTeamValid);
+      if (isoReadySpot) {
         return Object.assign({
           type: "roll-spot-iso",
-          spot: readySpot,
-          restart: curCh === readySpot.ch,
+          spot: isoReadySpot,
+          restart: curCh === isoReadySpot.ch,
           silent: false,
-          reason: `\u5F53\u524D\u961F\u4F0D\u5DF2\u542B ${readySpot.spotTeamNames.join("+")}\uFF0C\u5207\u5F80 ${readySpot.chapterLabel} \u68C0\u9A8C ${readySpot.gemName}`
+          reason: `\u5F53\u524D\u961F\u4F0D\u5DF2\u542B ${isoReadySpot.spotTeamNames.join("+")}\uFF0C\u5207\u5F80 ${isoReadySpot.chapterLabel} \u68C0\u9A8C ${isoReadySpot.gemName}`
         }, meta);
       }
     }
@@ -5838,12 +6031,14 @@
           });
         }
       }
+      const isIsoView = !!s.isolated;
       for (const sp of p.spots || []) {
         if (seen.has(sp.gem)) continue;
         const hasN = hasGem(T, sp.gem, false);
         const hasS = hasGem(T, sp.gem, true);
         if (!needsStone(hasN, hasS, cfg.targetMode)) continue;
         seen.add(sp.gem);
+        const needManualIso = isIsoView && !sp.curTeamValid;
         out.push({
           key: sp.gem,
           gemName: sp.gemName,
@@ -5851,7 +6046,8 @@
           missingN: !hasN,
           missingS: !hasS,
           kind: "spot",
-          tag: !hasN ? "\u5B9A\u70B9\xB7\u7F3A\u77F3" : "\u5B9A\u70B9\xB7\u7F3A\u95EA"
+          needManualIso,
+          tag: needManualIso ? "\u5B9A\u70B9\xB7\u9700\u624B\u5E26" : !hasN ? "\u5B9A\u70B9\xB7\u7F3A\u77F3" : "\u5B9A\u70B9\xB7\u7F3A\u95EA"
         });
       }
       return out;
@@ -5942,6 +6138,7 @@
       chapterLabel,
       teamSummary,
       stones,
+      blockedSpots: Array.isArray(plan.blockedSpots) ? plan.blockedSpots : [],
       fabText,
       plan
     };
@@ -5953,7 +6150,17 @@
   var FAST_BATTLE_TICK_MS = 150;
   var CHAIN_TICK_MS = 120;
   function readConfigFromSettings() {
-    return normalizeConfig(DEFAULT_AUTOFARM_CONFIG);
+    return normalizeConfig({
+      targetMode: settings.megaAutoTargetMode ?? DEFAULT_AUTOFARM_CONFIG.targetMode,
+      wildCount: settings.megaAutoWildCount ?? DEFAULT_AUTOFARM_CONFIG.wildCount,
+      maxSpots: settings.megaAutoMaxSpots ?? DEFAULT_AUTOFARM_CONFIG.maxSpots,
+      autoRareBerry: settings.megaAutoRareBerry ?? DEFAULT_AUTOFARM_CONFIG.autoRareBerry,
+      rareReserve: settings.megaAutoRareReserve ?? DEFAULT_AUTOFARM_CONFIG.rareReserve,
+      autoHordeBerry: settings.megaAutoHordeBerry ?? DEFAULT_AUTOFARM_CONFIG.autoHordeBerry,
+      hordeReserve: settings.megaAutoHordeReserve ?? DEFAULT_AUTOFARM_CONFIG.hordeReserve,
+      paceMode: settings.megaAutoPaceMode ?? DEFAULT_AUTOFARM_CONFIG.paceMode,
+      silentSwitch: settings.megaAutoSilentSwitch ?? DEFAULT_AUTOFARM_CONFIG.silentSwitch
+    });
   }
   function hasGemNow(T, key, shiny) {
     try {
@@ -5974,7 +6181,7 @@
     if (!T?.Game?.S) return false;
     if (!state.lastPlan) return true;
     const la = state.lastActionType;
-    if (la === "starting" || la === "wait-debounce" || la === "roll-spot" || la === "sync-team" || la === "restore-team" || la === "eat-berry" || la === "switch-chapter") {
+    if (la === "starting" || la === "wait-debounce" || la === "roll-spot" || la === "roll-spots-batch" || la === "sync-team" || la === "restore-team" || la === "eat-berry" || la === "switch-chapter") {
       return true;
     }
     const S = T.Game.S;
@@ -6164,6 +6371,10 @@
     }
     start({ fromRestore = false } = {}) {
       if (this._running) return this.getSnapshot();
+      if (settings.burnAutoEnabled) {
+        updateSettings({ burnAutoEnabled: false });
+        emitEvent("burn-auto-stop-req", { reason: "Mega \u4E00\u952E\u5237\u542F\u52A8\uFF0C\u5DF2\u81EA\u52A8\u6682\u505C\u8DE8 Boss \u57AB\u7403" });
+      }
       this._running = true;
       const T = getApi();
       const cfg = readConfigFromSettings();
@@ -6334,6 +6545,86 @@
           this._emit();
           return act;
         }
+        if (act.type === "roll-spots-batch") {
+          const spotsList = Array.isArray(act.spots) ? act.spots : [];
+          const nowTs = getClockNow(T);
+          const prevBattles = Math.max(0, Math.floor(Number(T.Game.S.stats?.battles) || 0));
+          const swapRes = swapMainTeamSafely(T, act.comboTeamUids);
+          if (!swapRes.ok) {
+            for (const sp of spotsList) this._state.spotBackoffUntil[sp.gem] = nowTs + 3e4;
+            this._pushLog(`\u6279\u91CF\u5B9A\u70B9\u6362\u961F\u53D7\u963B\uFF08\u5DF2\u9000\u907F 30s\uFF09\uFF1A${swapRes.msg}`, "warn");
+            this._state.statusText = `\u6362\u961F\u53D7\u963B\uFF1A${swapRes.msg}`;
+            this._emit();
+            return act;
+          }
+          this._state.teamSyncBackoffUntil = 0;
+          let hitSpot = null;
+          const rolledNames = [];
+          const missedNames = [];
+          const A = T.Adventure;
+          for (const sp of spotsList) {
+            let okSw = false;
+            try {
+              if (typeof A?.setChapter === "function") okSw = !!A.setChapter(sp.ch);
+            } catch {
+            }
+            if (okSw) {
+              const hitNow = !!(T.Game.S.mega?.wait && Object.prototype.hasOwnProperty.call(T.Game.S.mega.wait, sp.gem));
+              const qbNow = Number(T.Game.S.mega?.qb?.[sp.gem]);
+              const rolledNow = hitNow || Number.isFinite(qbNow) && qbNow >= prevBattles;
+              if (rolledNow) {
+                delete this._state.spotBackoffUntil[sp.gem];
+                this._state.stats.spotRolls++;
+                this._state.stats.switches++;
+                rolledNames.push(sp.gemName);
+                if (hitNow && !hitSpot) {
+                  hitSpot = sp;
+                  break;
+                }
+              } else {
+                this._state.spotBackoffUntil[sp.gem] = nowTs + 3e4;
+                missedNames.push(sp.gemName);
+              }
+            } else {
+              this._state.spotBackoffUntil[sp.gem] = nowTs + 3e4;
+              missedNames.push(sp.gemName);
+            }
+          }
+          if (!hitSpot && act.returnWildCh != null && typeof A?.setChapter === "function") {
+            try {
+              if (A.setChapter(act.returnWildCh)) {
+                this._state.stats.switches++;
+                if (act.returnWildIndex != null) this._state.wildCursor = act.returnWildIndex;
+                this._state.lastSeenCh = Number(act.returnWildCh);
+                this._state.lastSeenNodeIdx = 0;
+                this._state.lastCutoffNodeIdx = -1;
+              }
+            } catch {
+            }
+          }
+          try {
+            T.App?.refreshHeader?.();
+            if (T.App?.current === "adventure") T.App?.refresh?.();
+          } catch {
+          }
+          this._state.lastSpotSwitchAt = getClockNow(T);
+          this._nextDebounceMs = randomDebounceMs(cfg.paceMode);
+          if (hitSpot) {
+            this._state.activeSpotGem = hitSpot.gem || "";
+            this._pushLog(`\u2728 \u540C\u5E27\u6279\u91CF\u5B9A\u70B9\u547D\u4E2D\u300C${hitSpot.gemName}\u300D\uFF01\u7ACB\u5373\u5B89\u6392\u62FE\u53D6`, "good");
+            this._state.statusText = `\u2728 \u547D\u4E2D ${hitSpot.gemName}\uFF0C\u51C6\u5907\u62FE\u53D6\uFF01`;
+            nextDelayMs = CHAIN_TICK_MS;
+          } else if (rolledNames.length) {
+            this._state.activeSpotGem = "";
+            this._pushLog(`\u540C\u5E27 0ms \u6279\u91CF\u68C0\u9A8C ${rolledNames.join("\u3001")}\uFF08\u672A\u4E2D\u5DF2\u540C\u6B65\u56DE\u91CE\u751F\u7AE0\uFF0C\u96F6\u5E9F\u6218\uFF09`, "info");
+            this._state.statusText = `\u5DF2\u6279\u91CF\u68C0\u9A8C ${rolledNames.length} \u4E2A\u5B9A\u70B9\u5E76\u5207\u56DE\u91CE\u751F\u7AE0`;
+          } else {
+            this._pushLog(`\u6279\u91CF\u5B9A\u70B9\u6682\u672A\u89E6\u53D1\u68C0\u9A8C\uFF08${missedNames.join("\u3001")}\uFF09\uFF0C\u9000\u907F 30s`, "warn");
+            this._state.statusText = "\u6279\u91CF\u5B9A\u70B9\u6682\u9000\u907F\uFF0C\u7EE7\u7EED\u5237\u91CE\u751F\u56FE";
+          }
+          this._emit();
+          return act;
+        }
         if (act.type === "roll-spot") {
           const sp = act.spot;
           this._state.activeSpotGem = sp.gem || "";
@@ -6364,11 +6655,23 @@
               if (hitNow) {
                 this._pushLog(`\u2728 \u5B9A\u70B9\u300C${sp.gemName}\u300D\u547D\u4E2D\u89E6\u53D1\uFF01\u6B63\u5728\u5B89\u6392\u62FE\u53D6`, "good");
                 this._state.statusText = `\u2728 \u547D\u4E2D ${sp.gemName}\uFF0C\u51C6\u5907\u62FE\u53D6\uFF01`;
+                nextDelayMs = CHAIN_TICK_MS;
               } else {
-                this._pushLog(`\u5DF2\u643A ${carriedNames.join("+")} \u68C0\u9A8C ${sp.gemName}\uFF08\u672A\u4E2D\uFF0C\u8FDB\u5165 ${sp.spotGap} \u573A\u51B7\u5374\uFF09`, "info");
-                this._state.statusText = `\u5DF2\u68C0\u9A8C ${sp.gemName}\uFF0C\u7EE7\u7EED\u4E0B\u4E00\u76EE\u6807`;
+                if (act.returnWildCh != null && Number(act.returnWildCh) !== Number(sp.ch) && typeof T.Adventure?.setChapter === "function") {
+                  try {
+                    if (T.Adventure.setChapter(act.returnWildCh)) {
+                      this._state.stats.switches++;
+                      if (act.returnWildIndex != null) this._state.wildCursor = act.returnWildIndex;
+                      this._state.lastSeenCh = Number(act.returnWildCh);
+                      this._state.lastSeenNodeIdx = 0;
+                      this._state.lastCutoffNodeIdx = -1;
+                    }
+                  } catch {
+                  }
+                }
+                this._pushLog(`\u5DF2\u643A ${carriedNames.join("+")} \u68C0\u9A8C ${sp.gemName}\uFF08\u672A\u4E2D\uFF0C\u5DF2\u5207\u56DE\u91CE\u751F\u7AE0\u5E76\u8FDB\u5165 ${sp.spotGap} \u573A\u51B7\u5374\uFF09`, "info");
+                this._state.statusText = `\u5DF2\u68C0\u9A8C ${sp.gemName}\uFF0C\u5DF2\u5207\u56DE\u91CE\u751F\u7AE0`;
               }
-              nextDelayMs = CHAIN_TICK_MS;
             } else {
               this._state.spotBackoffUntil[sp.gem] = getClockNow(T) + 3e4;
               this._pushLog(`\u5B9A\u70B9\u300C${sp.gemName}\u300D\u8FDB\u7AE0\u672A\u89E6\u53D1\u68C0\u9A8C\uFF08\u53EF\u80FD\u5929\u6C14\u521A\u53D8\u5316\uFF09\uFF0C\u6682\u9000\u907F 30s`, "warn");
@@ -6469,6 +6772,1319 @@
     }
   };
   var megaAutoRunner = new MegaAutoFarmRunner();
+
+  // src/engine/shiny-predict.js
+  var _wildShinyCache = /* @__PURE__ */ new WeakMap();
+  function predictWildShiny(T) {
+    const G = T?.Game, C = T?.CONFIG || {}, ST = T?.STORY;
+    if (!G || !G.S || typeof G.fixedRoll !== "function") return null;
+    const S = G.S;
+    const now = getClockNow(T);
+    const start = Math.max(0, Number(S.wildN) || 0);
+    const ch = Number(S.adv?.chapter) || 0;
+    const regObj = ST && typeof ST.regionOf === "function" ? ST.regionOf(ch) : null;
+    const regKey = regObj?.key || "kanto";
+    let baseRate = Number(C.SHINY_RATE) || 1 / 512;
+    try {
+      if (typeof G.wildShinyRate === "function") {
+        const r = Number(G.wildShinyRate(regKey));
+        if (Number.isFinite(r) && r > 0) baseRate = r;
+      } else if (typeof G.shinyRate === "function") {
+        const r = Number(G.shinyRate(regKey));
+        if (Number.isFinite(r) && r > 0) baseRate = r;
+      }
+    } catch {
+    }
+    const buffUntil = Number(S.buffs?.shiny?.until) || 0;
+    const buffOn = buffUntil > now;
+    const buffLeftMs = buffOn ? Math.max(0, buffUntil - now) : 0;
+    const starfMult = Number(C.BUFF_BERRIES?.["starf-berry"]?.mult) || Number(C.SHINY_BERRY_MULT) || 2;
+    const buffRate = Math.min(1, baseRate * starfMult);
+    const starfCnt = Number(G.itemCount?.("starf-berry")) || Number(S.items?.["starf-berry"]) || 0;
+    const cacheKey = `${start}|${regKey}|${baseRate}|${buffRate}`;
+    const prev = _wildShinyCache.get(T);
+    let hitsOff, hitsOn;
+    if (prev && prev.key === cacheKey) {
+      hitsOff = prev.hitsOff;
+      hitsOn = prev.hitsOn;
+    } else {
+      hitsOff = [];
+      hitsOn = [];
+      const maxNeed = 5;
+      const limitOff = Math.min(2e5, Math.ceil(14 / Math.max(1e-6, baseRate)));
+      const limitOn = Math.min(2e5, Math.ceil(14 / Math.max(1e-6, buffRate)));
+      const maxLim = Math.max(limitOff, limitOn);
+      for (let i = 0; i < maxLim && (hitsOff.length < maxNeed || hitsOn.length < maxNeed); i++) {
+        const r = G.fixedRoll("wild", start + i, 0);
+        if (hitsOff.length < maxNeed && i < limitOff && r < baseRate) hitsOff.push(i + 1);
+        if (hitsOn.length < maxNeed && i < limitOn && r < buffRate) hitsOn.push(i + 1);
+      }
+      _wildShinyCache.set(T, { key: cacheKey, hitsOff, hitsOn });
+    }
+    const nextOff = hitsOff[0] ?? null;
+    const nextOn = hitsOn[0] ?? null;
+    const curNext = buffOn ? nextOn : nextOff;
+    let advice = "\u5F53\u524D\u8DDD\u4E0B\u6B21\u51FA\u95EA\u8F83\u8FDC\uFF0C\u6682\u53EF\u7701\u679C";
+    let adviceTone = "muted";
+    if (buffOn) {
+      advice = curNext != null ? `\u661F\u6843\u679C\u751F\u6548\u4E2D\uFF01\u518D\u9047 ${curNext} \u53EA\u91CE\u751F\u5FC5\u51FA\u95EA` : "\u661F\u6843\u679C\u751F\u6548\u4E2D";
+      adviceTone = "good";
+    } else if (nextOn != null && nextOff != null) {
+      const saved = nextOff - nextOn;
+      if (nextOn <= 40 && saved >= 60) {
+        advice = `\u5F3A\u70C8\u5EFA\u8BAE\u73B0\u5728\u5403\u661F\u6843\u679C\uFF01\u53EF\u628A\u9047\u95EA\u4ECE ${nextOff} \u53EA\u63D0\u524D\u5230 ${nextOn} \u53EA\uFF08\u7ACB\u7701 ${saved} \u6B21\u9047\u654C\uFF09`;
+        adviceTone = "warn";
+      } else if (nextOff <= 30) {
+        advice = `\u4E0D\u5F00\u679C\u4E5F\u4EC5\u5269 ${nextOff} \u53EA\u5FC5\u51FA\u95EA\uFF01\u76F4\u63A5\u6293\u5373\u53EF\uFF0C\u65E0\u9700\u6D6A\u8D39\u661F\u6843\u679C`;
+        adviceTone = "good";
+      } else if (saved >= 120 && nextOn <= 100) {
+        advice = `\u5403\u661F\u6843\u679C\u53EF\u63D0\u524D ${saved} \u53EA\u51FA\u95EA\uFF08${nextOff} \u2192 ${nextOn} \u53EA\uFF09\uFF0C\u624B\u5934\u5BBD\u88D5\u53EF\u5403`;
+        adviceTone = "accent";
+      }
+    }
+    return {
+      start,
+      baseRate,
+      buffRate,
+      buffOn,
+      buffLeftMs,
+      hitsOff,
+      hitsOn,
+      nextOff,
+      nextOn,
+      curNext,
+      starfCnt,
+      advice,
+      adviceTone
+    };
+  }
+  function predictNurseryEggs(T) {
+    const G = T?.Game, C = T?.CONFIG || {};
+    if (!G || !G.S) return null;
+    const S = G.S;
+    const P = C.PENSION || {};
+    const serverEgg = !!(T.Cloud && T.Cloud.eggServer);
+    const pen = S.pension || {};
+    const rawSlots = Array.isArray(pen.mons) ? pen.mons : [];
+    const layerSlots = typeof G.pensionLayers === "function" ? (() => {
+      try {
+        return G.pensionLayers() || [];
+      } catch {
+        return [];
+      }
+    })() : rawSlots.filter((x) => x && !x.sup && x.mon);
+    const layers = layerSlots.map((x) => x?.mon || x).filter((m) => m && m.id);
+    const eggs = Array.isArray(pen.eggs) ? pen.eggs : [];
+    const now = getClockNow(T);
+    const curK = Number.isFinite(Number(pen.laid)) ? Math.max(0, Math.floor(Number(pen.laid))) : Math.max(0, (Number(S.stats?.hatched) || 0) + eggs.length);
+    const belueCnt = Number(G.itemCount?.("belue-berry")) || Number(S.items?.["belue-berry"]) || 0;
+    const belueCountActive = Math.max(0, Number(pen.bx) || 0);
+    const belueOn = !!(belueCountActive > 0 || pen.belue || pen.belueNext || (Number(pen.belueUntil) || 0) > now);
+    let baseRate = Number(P.SHINY_RATE) || 1 / 512;
+    try {
+      if (typeof G.pensionShinyRate === "function") {
+        const r = Number(G.pensionShinyRate());
+        if (Number.isFinite(r) && r > 0) baseRate = r;
+      }
+    } catch {
+    }
+    const shinyParentRate = Number(P.SHINY_PARENT_RATE) || 1 / 16;
+    const berryMult = Number(P.SHINY_BERRY_MULT) || (Number(C.SHINY_BERRY_MULT) || 2);
+    let dittoShinyBoost = 1;
+    try {
+      if (typeof G.support === "function") {
+        const sd = Number(G.support("eggs"));
+        if (Number.isFinite(sd) && sd > 1) dittoShinyBoost = sd;
+      }
+    } catch {
+    }
+    let twinPct = 0;
+    let spareActive = false;
+    try {
+      if (typeof G.penSupports === "function" && typeof G.supportKey === "function") {
+        const sups = G.penSupports() || [];
+        const hatchSup = sups.find((x) => x?.mon && G.supportKey(x.mon.id) === "hatch");
+        if (hatchSup && typeof G.twinRate === "function" && typeof G.supportRank === "function") {
+          twinPct = Math.max(0, Number(G.twinRate(G.supportRank(hatchSup.mon))) || 0);
+        }
+      }
+      if (typeof G.support === "function") spareActive = !!G.support("spare");
+    } catch {
+    }
+    const eggSlotsMax = typeof G.penOpen === "function" ? Number(G.penOpen("eggs")) || Number(P.INCUBATOR) || 4 : Number(P.INCUBATOR) || 4;
+    const hasShinyParent = layers.some((m) => !!m.shiny);
+    const shinyLocks = new Set((P.SHINY_LOCK || [490]).map(Number));
+    const oneOnly = new Set((P.ONE_ONLY || [17201]).map(Number));
+    const spikyCfg = P.SPIKY_PICHU || { egg: 172, parents: [25, 26], form: 17201, rate: 0.01 };
+    const eggSpeciesOf = (parent, k) => {
+      let te = P.LAYS?.[parent.id] ?? T.FORMS?.eggOf?.(parent.id) ?? (typeof G.famHead === "function" ? G.famHead(parent.id) : parent.id);
+      te = Number(te) || Number(parent.id);
+      if (spikyCfg && te === Number(spikyCfg.egg || 172) && (spikyCfg.parents || [25, 26]).includes(Number(parent.id))) {
+        if (typeof G.fixedRoll === "function" && G.fixedRoll("egg", k, 2) < (Number(spikyCfg.rate) || 0.01)) {
+          te = Number(spikyCfg.form || 17201);
+        }
+      }
+      return te;
+    };
+    const allLocked = layers.length > 0 && layers.every((m) => {
+      const eid = Number(P.LAYS?.[m.id] ?? T.FORMS?.eggOf?.(m.id) ?? (typeof G.famHead === "function" ? G.famHead(m.id) : m.id));
+      return shinyLocks.has(eid);
+    });
+    const hasPikachuParent = layers.some((m) => (spikyCfg.parents || [25, 26]).includes(Number(m.id)));
+    const hasSpikyAlready = getAllOwnedMons(T).some((m) => Number(m.id) === Number(spikyCfg.form || 17201));
+    const effectiveBase = (hasShinyParent ? Math.max(shinyParentRate, baseRate) : baseRate) * dittoShinyBoost;
+    const rateOff = Math.min(1, effectiveBase);
+    const rateOn = Math.min(1, effectiveBase * berryMult);
+    const hitsOff = [];
+    const hitsOn = [];
+    const hitDetails = [];
+    let nextEggPreview = null;
+    if (!serverEgg && typeof G.fixedRoll === "function" && layers.length > 0 && !allLocked) {
+      const scanMax = hasShinyParent || dittoShinyBoost > 1 ? 80 : 400;
+      let kCursor = curK;
+      for (let step = 1; step <= scanMax && (hitsOff.length < 4 || hitsOn.length < 4); step++) {
+        const k1 = kCursor;
+        const pIdx = Math.floor(G.fixedRoll("egg", k1, 1) * layers.length);
+        const parent = layers[Math.min(layers.length - 1, Math.max(0, pIdx))];
+        const eggId = eggSpeciesOf(parent, k1);
+        const isTwin = twinPct > 0 && !oneOnly.has(eggId) && G.fixedRoll("two", k1, 0) * 100 < twinPct;
+        kCursor += isTwin ? 2 : 1;
+        const isLockedEgg = shinyLocks.has(eggId);
+        const pBase = (parent.shiny ? Math.max(shinyParentRate, baseRate) : baseRate) * dittoShinyBoost;
+        const pOff = isLockedEgg ? 0 : Math.min(1, pBase);
+        const pOn = isLockedEgg ? 0 : Math.min(1, pBase * berryMult);
+        const r1 = G.fixedRoll("egg", k1, 0);
+        const r2 = isTwin ? G.fixedRoll("egg", k1 + 1, 0) : 1;
+        const e1Off = !isLockedEgg && r1 < pOff;
+        const e1On = !isLockedEgg && r1 < pOn;
+        const e2Off = !isLockedEgg && isTwin && r2 < pOff;
+        const e2On = !isLockedEgg && isTwin && r2 < pOn;
+        const offHit = e1Off || e2Off;
+        const onHit = e1On || e2On;
+        let belueNeed = 0;
+        let belueForDouble = 0;
+        let twinSecondOnly = false;
+        if (e1On && !e1Off) {
+          belueNeed = 1;
+          if (e2On && !e2Off) belueForDouble = 2;
+        } else if (!e1On && e2On && !e2Off) {
+          belueNeed = 2;
+          twinSecondOnly = true;
+        } else if (e1Off && e2On && !e2Off) {
+          belueNeed = 0;
+          belueForDouble = 2;
+        }
+        if (step === 1) {
+          nextEggPreview = {
+            step: 1,
+            k: k1,
+            eggId,
+            name: monName(T, eggId),
+            twin: isTwin,
+            locked: isLockedEgg,
+            offHit,
+            onHit,
+            e1Off,
+            e1On,
+            e2Off,
+            e2On,
+            belueNeed,
+            belueForDouble,
+            twinSecondOnly,
+            recommendedFeed: belueForDouble > 0 ? belueForDouble : belueNeed
+          };
+        }
+        if (isLockedEgg) continue;
+        if (hitsOff.length < 4 && offHit) hitsOff.push(step);
+        if (hitsOn.length < 4 && onHit) {
+          hitsOn.push(step);
+          hitDetails.push({
+            step,
+            eggId,
+            name: monName(T, eggId),
+            twin: isTwin,
+            offHit,
+            k: k1,
+            e1Off,
+            e1On,
+            e2Off,
+            e2On,
+            belueNeed,
+            belueForDouble,
+            twinSecondOnly
+          });
+        }
+      }
+    }
+    const incubating = eggs.map((e, idx) => {
+      const id = Number(e.id || e.species || 0);
+      const hatchAt = Number(e.at || e.hatchAt || e.end || 0);
+      const remMs = hatchAt > now ? hatchAt - now : 0;
+      const evalEggShiny = (eggObj) => {
+        if (!eggObj) return false;
+        if (eggObj.shiny || eggObj.s || Number(eggObj.so) === 1) return true;
+        if (!serverEgg && eggObj.k != null && typeof G.fixedRoll === "function" && !shinyLocks.has(id)) {
+          let er = rateOff;
+          try {
+            if (typeof G.eggRate === "function") er = Number(G.eggRate(eggObj)) || er;
+          } catch {
+          }
+          return G.fixedRoll("egg", Number(eggObj.k), 0) < er;
+        }
+        return false;
+      };
+      const isShiny = evalEggShiny(e);
+      const hasTwin = !!e.two;
+      let twinShiny = false;
+      if (hasTwin) {
+        const { two: _t, so: _so, sg: _sg, sig: _sig, bx: _bx, shiny: _sh, s: _s, ...baseEgg } = e;
+        twinShiny = evalEggShiny(Object.assign({}, baseEgg, e.two));
+      }
+      return {
+        idx: idx + 1,
+        id,
+        name: id ? monName(T, id) : "\u672A\u77E5\u86CB",
+        isShiny: isShiny || twinShiny,
+        hasTwin,
+        twinShiny,
+        remMs,
+        ready: remMs <= 0
+      };
+    });
+    const firstOnDetail = hitDetails[0] || null;
+    const belueNeedNote = (d) => {
+      if (!d) return "";
+      if (d.belueForDouble === 2 && d.offHit) return "\uFF08\u65E0\u679C\u51FA1\u95EA\uFF0C\u55822\u9897\u975B\u8393\u679C\u5347\u7EA7\u53CC\u80DE\u80CE\u53CC\u95EA\uFF01\uFF09";
+      if (d.belueForDouble === 2) return "\uFF08\u53CC\u80DE\u80CE\uFF1A\u55821\u9897\u51FA1\u95EA\uFF0C\u55822\u9897\u53CC\u95EA\uFF01\uFF09";
+      if (d.twinSecondOnly) return "\uFF08\u53CC\u80DE\u80CE\u6B21\u86CB\u51FA\u95EA\uFF1A\u9996\u86CB\u5148\u80171\u9897\uFF0C\u987B\u5582\u6EE1 2 \u9897\u975B\u8393\u679C\uFF01\uFF09";
+      if (d.belueNeed === 1) return "\uFF08\u7CBE\u51C6\u9700\u5582 1 \u9897\u975B\u8393\u679C\uFF09";
+      return "";
+    };
+    let advice = "\u5F53\u524D\u5728\u56ED\u4EB2\u672C\u5DF2\u5F00\u59CB\u63A8\u6F14\u4E0B\u4E00\u9897\u95EA\u5149\u86CB";
+    let adviceTone = "muted";
+    if (serverEgg) {
+      advice = "\u5F53\u524D\u670D\u52A1\u5668\u542F\u7528\u4E86\u4E91\u7AEF\u751F\u86CB\u5224\u5B9A\uFF0C\u4EC5\u5C55\u793A\u5728\u5B75\u86CB\u4E0E\u4EB2\u672C\u72B6\u6001";
+    } else if (!layers.length) {
+      advice = "\u5F53\u524D\u57F9\u80B2\u5C4B\u65E0\u4EA7\u86CB\u4EB2\u672C\uFF08\u652F\u63F4\u4F4D\u4E0D\u4EA7\u86CB\uFF09\uFF0C\u653E\u5165\u4EB2\u672C\u4E0E\u767E\u53D8\u602A\u540E\u81EA\u52A8\u63A8\u6F14";
+    } else if (allLocked) {
+      advice = "\u5F53\u524D\u4EB2\u672C\u6240\u4EA7\u86CB\u7269\u79CD\u5747\u4E3A\u9501\u95EA\u7269\u79CD\uFF08\u5982\u739B\u7EB3\u970F\uFF09\uFF0C\u4EA7\u86CB\u4E0D\u4F1A\u51FA\u95EA";
+      adviceTone = "warn";
+    } else if (nextEggPreview && !nextEggPreview.locked && (nextEggPreview.belueNeed > 0 || nextEggPreview.belueForDouble > 0)) {
+      const spareNote = spareActive ? "\uFF08\u8C22\u7C73\u652F\u63F4\u751F\u6548\u4E2D\uFF09" : "";
+      const needCnt = nextEggPreview.belueForDouble > 0 ? nextEggPreview.belueForDouble : nextEggPreview.belueNeed;
+      const alreadyFed = belueCountActive >= needCnt;
+      advice = alreadyFed ? `\u4E0B 1 \u9897\u86CB\uFF08${nextEggPreview.name}${nextEggPreview.twin ? "\xB7\u53CC\u80DE\u80CE" : ""}\uFF09\u5DF2\u5582\u8DB3 ${belueCountActive}/${needCnt} \u9897\u975B\u8393\u679C\uFF0C\u9759\u5F85\u843D\u86CB\u51FA\u95EA\uFF01${spareNote}` : `\u4E0B 1 \u9897\u86CB\uFF08${nextEggPreview.name}${nextEggPreview.twin ? "\xB7\u53CC\u80DE\u80CE" : ""}\uFF09\u9700\u5582 ${needCnt} \u9897\u975B\u8393\u679C${belueNeedNote(nextEggPreview)}${spareNote}`;
+      adviceTone = alreadyFed ? "good" : "warn";
+    } else if (hitsOn[0] != null && hitsOff[0] != null) {
+      const spareNote = spareActive ? "\uFF08\u8C22\u7C73\u81EA\u52A8\u5582\u679C\u652F\u63F4\u751F\u6548\u4E2D\uFF09" : "";
+      if (hitsOff[0] <= 2) {
+        advice = `\u4E0D\u5F00\u975B\u8393\u679C\uFF0C\u63A5\u4E0B\u6765\u7B2C ${hitsOff[0]} \u9897\u86CB\u5C31\u5FC5\u51FA\u95EA\u5149\uFF01\u65E0\u9700\u5403\u679C${spareNote}`;
+        adviceTone = "good";
+      } else if (hitsOn[0] <= 5 && hitsOn[0] < hitsOff[0]) {
+        advice = `\u7B2C ${hitsOn[0]} \u9897\u86CB\uFF08${firstOnDetail?.name || ""}\uFF09\u53EF\u9760\u975B\u8393\u679C\u63D0\u524D\u51FA\u95EA\uFF08\u539F\u7B2C ${hitsOff[0]} \u9897\uFF09${belueNeedNote(firstOnDetail)}${spareNote}`;
+        adviceTone = "warn";
+      } else {
+        advice = `\u65E0\u679C\u7B2C ${hitsOff[0]} \u9897\u5FC5\u95EA \xB7 \u5F00\u975B\u8393\u679C\u7B2C ${hitsOn[0]} \u9897\u5FC5\u95EA${belueNeedNote(firstOnDetail)}${spareNote}`;
+        adviceTone = "accent";
+      }
+    } else if (hitsOn[0] != null) {
+      advice = `\u5F00\u975B\u8393\u679C\u540E\u7B2C ${hitsOn[0]} \u9897\u86CB\u5FC5\u51FA\u95EA\u5149${belueNeedNote(firstOnDetail)}${spareActive ? "\uFF08\u8C22\u7C73\u81EA\u52A8\u5582\u679C\u652F\u63F4\u751F\u6548\u4E2D\uFF09" : ""}`;
+      adviceTone = "warn";
+    }
+    return {
+      serverEgg,
+      curK,
+      belueCnt,
+      belueOn,
+      belueCountActive,
+      hasShinyParent,
+      hasLockedSpecies: allLocked,
+      dittoShinyBoost,
+      twinPct,
+      spareActive,
+      eggSlotsMax,
+      spikyStatus: hasPikachuParent ? hasSpikyAlready ? "\u5DF2\u62E5\u6709\u523A\u523A\u8033\u76AE\u4E18\uFF08\u96501\u53EA\uFF09" : "\u5728\u56ED\u76AE\u5361\u4E18/\u96F7\u4E18\u53EF\u4EA7\u523A\u523A\u8033\u76AE\u4E18 (1%)" : "",
+      rateOff,
+      rateOn,
+      hitsOff,
+      hitsOn,
+      hitDetails,
+      nextEggPreview,
+      incubating,
+      advice,
+      adviceTone
+    };
+  }
+  function predictJirachiWishes(T, count = 7) {
+    const G = T?.Game, C = T?.CONFIG || {};
+    if (!G || !G.S || typeof G.fixedRoll !== "function") return null;
+    const wishMon = typeof G.wishMon === "function" ? G.wishMon() : null;
+    if (!wishMon) {
+      return { owned: false, readyToday: false, leftMs: null, curN: 0, rank: 0, hasRoom: true, rows: [], alerts: [] };
+    }
+    const rank = typeof G.wishRank === "function" ? Number(G.wishRank(wishMon)) || 0 : Number(wishMon.rank) || 0;
+    const leftMs = typeof G.wishLeft === "function" ? G.wishLeft() : null;
+    const readyToday = leftMs === 0;
+    const curN = Math.max(0, Math.floor(Number(G.S?.wish?.n) || 0));
+    const hasRoom = typeof G.hasRoom === "function" ? !!G.hasRoom() : true;
+    const pool = typeof G.wishGifts === "function" ? G.wishGifts(rank) || [] : [];
+    let poolWithRoom = pool;
+    if (!hasRoom && C.WISH?.gifts && T.Tower?.eggList) {
+      try {
+        const rareKeys = Array.isArray(C.WISH.rare) ? C.WISH.rare : [];
+        const rawEntries = Object.entries(C.WISH.gifts).filter(([k, cfg]) => {
+          if (!((cfg?.w?.[rank] || 0) > 0)) return false;
+          if (k === "egg") return true;
+          return pool.some((p) => p.key === k);
+        });
+        const sumRare = rawEntries.reduce((s, [k, cfg]) => s + (rareKeys.includes(k) ? cfg.w[rank] : 0), 0);
+        const sumNorm = rawEntries.reduce((s, [k, cfg]) => s + (!rareKeys.includes(k) ? cfg.w[rank] : 0), 0);
+        const normScale = (100 - sumRare) / (sumNorm || 1);
+        const geodeCap = pool.find((p) => p.key === "geode")?.t ?? Math.min(4, Number(C.WISH.gifts.geode?.n?.[rank]) || 0);
+        poolWithRoom = rawEntries.map(([k, cfg]) => ({
+          key: k,
+          ...k === "geode" ? { t: geodeCap, n: 1 } : { n: cfg.n?.[rank] || 1 },
+          w: rareKeys.includes(k) ? cfg.w[rank] : cfg.w[rank] * normScale
+        }));
+      } catch {
+        poolWithRoom = pool;
+      }
+    }
+    let eggList = [];
+    try {
+      eggList = typeof T.Tower?.eggList === "function" ? T.Tower.eggList() || [] : [];
+    } catch {
+    }
+    const evalWish = (usePool, d) => {
+      if (!usePool.length) return null;
+      const totalW = usePool.reduce((s, x) => s + (Number(x.w) || 0), 0);
+      if (totalW <= 0) return null;
+      let z = G.fixedRoll("wish", d, 0) * totalW;
+      const picked = usePool.find((x) => (z -= Number(x.w) || 0) < 0) || usePool[0];
+      let eggId = 0;
+      let eggName = "";
+      let eggShinyOwned = false;
+      if (picked.key === "egg" && eggList.length) {
+        eggId = Number(eggList[Math.min(eggList.length - 1, Math.floor(G.fixedRoll("wish", d, 1) * eggList.length))]) || 0;
+        eggName = eggId ? monName(T, eggId) : "\u672A\u77E5\u5F02\u8272\u86CB";
+        try {
+          eggShinyOwned = eggId ? !!(G.shinyGot ? G.shinyGot(eggId) : G.S?.dex?.[eggId]?.shiny || G.S?.dex?.[eggId]?.s) : false;
+        } catch {
+        }
+      }
+      let label = "";
+      if (picked.key === "money") label = `${Number(picked.n || 0).toLocaleString("zh-CN")} \u20BD`;
+      else if (picked.key === "hatch") label = "\u57F9\u80B2\u5C4B\u5168\u90E8\u86CB\u7ACB\u523B\u5B75\u5316";
+      else if (picked.key === "levels") label = Number(picked.n) > 99 ? "\u57F9\u80B2\u5C4B\u5168\u5458\u76F4\u8FBE\u6EE1\u7EA7" : `\u57F9\u80B2\u5C4B\u5168\u5458 +${picked.n} \u7EA7`;
+      else if (picked.key === "egg") label = `\u5FC5\u95EA\u86CB \xB7 ${eggName}\u2726`;
+      else if (picked.t != null) label = `${GEODE_ZH[picked.t] || "\u6676\u6D1E"}\u6676\u6D1E${picked.n > 1 ? ` \xD7${picked.n}` : ""}`;
+      else label = `${itemName(T, picked.key)}${picked.n > 1 ? ` \xD7${picked.n}` : ""}`;
+      return {
+        d,
+        key: picked.key,
+        n: picked.n,
+        t: picked.t ?? null,
+        label,
+        eggId,
+        eggName,
+        eggShinyOwned,
+        isRare: picked.key === "egg" || picked.key === "hatch" || picked.key === "levels" || picked.t != null && picked.t >= 3
+      };
+    };
+    const rows = [];
+    const lim = Math.max(1, Math.min(14, Number(count) || 7));
+    for (let step = 1; step <= lim; step++) {
+      const d = curN + step;
+      const item = evalWish(poolWithRoom, d);
+      if (!item) continue;
+      const liveItem = hasRoom ? item : evalWish(pool, d);
+      rows.push(Object.assign({ step, blockedByFullBox: !hasRoom && item.key === "egg" && liveItem?.key !== "egg" }, item));
+    }
+    const alerts = [];
+    const next1 = rows[0] || null;
+    const eggCountNow = Array.isArray(G.S?.pension?.eggs) ? G.S.pension.eggs.length : 0;
+    const penLayersNow = (G.S?.pension?.mons || []).filter((x) => x && !x.sup && x.mon);
+    const under100Layers = penLayersNow.filter((x) => (Number(x.mon?.level) || 1) < (Number(C.MAX_LEVEL) || 100)).length;
+    if (next1) {
+      if (next1.key === "egg" && !hasRoom) {
+        alerts.push({ tone: "danger", text: `\u26A0 \u4E0B\u6B21\u5FC3\u613F\u5FC5\u51FA\u300C${next1.eggName}\u2726\u300D\uFF0C\u4F46\u5F53\u524D\u7535\u8111\u76D2\u5DF2\u6EE1\u4F1A\u88AB\u8DF3\u8FC7\uFF01\u8BF7\u5148\u817E\u51FA\u7A7A\u4F4D\u518D\u8BB8\u613F\uFF01` });
+      } else if (next1.key === "egg") {
+        alerts.push({ tone: "good", text: `\u2605 ${readyToday ? "\u4ECA\u65E5" : "\u4E0B\u6B21"}\u5FC3\u613F\u9501\u5B9A\u5FC5\u95EA\u86CB\u300C${next1.eggName}\u2726\u300D\uFF08${next1.eggShinyOwned ? "\u56FE\u9274\u5DF2\u95EA" : "\u672A\u5F00\u95EA\u56FE\u9274\uFF01"}\uFF09\uFF0C\u7535\u8111\u76D2\u6709\u7A7A\u4F4D\u53EF\u76F4\u63A5\u8BB8\u613F\uFF01` });
+      } else if (next1.key === "hatch" && eggCountNow < 2) {
+        alerts.push({ tone: "warn", text: `\u{1F4E6} ${readyToday ? "\u4ECA\u65E5" : "\u4E0B\u6B21"}\u5FC3\u613F\u4E3A\u300C\u5168\u90E8\u86CB\u7ACB\u523B\u5B75\u5316\u300D\uFF0C\u5F53\u524D\u4EC5 ${eggCountNow} \u9897\u86CB\uFF0C\u5EFA\u8BAE\u5148\u6512\u6EE1\u5B75\u5316\u69FD\u518D\u8BB8\u613F\uFF01` });
+      } else if (next1.key === "levels" && under100Layers === 0) {
+        alerts.push({ tone: "warn", text: `\u{1F4C8} ${readyToday ? "\u4ECA\u65E5" : "\u4E0B\u6B21"}\u5FC3\u613F\u4E3A\u300C${next1.label}\u300D\uFF0C\u57F9\u80B2\u5C4B\u6682\u65E0\u672A\u6EE1\u7EA7\u4EB2\u672C\uFF0C\u5EFA\u8BAE\u5148\u653E\u5165\u5F85\u7EC3\u7EA7\u4E3B\u529B\u518D\u8BB8\u613F\uFF01` });
+      }
+    }
+    const upcomingEgg = rows.find((r) => r.step > 1 && r.key === "egg");
+    if (upcomingEgg) {
+      alerts.push({ tone: "accent", text: `\u{1F52E} \u7B2C ${upcomingEgg.step} \u6B21\u5FC3\u613F\u5C06\u51FA\u5FC5\u95EA\u86CB\u300C${upcomingEgg.eggName}\u2726\u300D\uFF0C\u5C4A\u65F6\u8BB0\u5F97\u9884\u7559 1 \u683C\u7535\u8111\u76D2\u7A7A\u4F4D` });
+    }
+    return {
+      owned: true,
+      monId: Number(wishMon.id) || 385,
+      monShiny: !!wishMon.shiny,
+      rank,
+      readyToday,
+      leftMs,
+      curN,
+      hasRoom,
+      rows,
+      alerts
+    };
+  }
+  var FOSSIL_ITEM_KEYS = [
+    "dome-fossil",
+    "helix-fossil",
+    "old-amber",
+    "root-fossil",
+    "claw-fossil",
+    "skull-fossil",
+    "armor-fossil",
+    "cover-fossil",
+    "plume-fossil",
+    "jaw-fossil",
+    "sail-fossil"
+  ];
+  function predictSpecialShinies(T) {
+    const G = T?.Game, ST = T?.STORY, C = T?.CONFIG || {};
+    if (!G || !G.S || typeof G.fixedRoll !== "function") return null;
+    let baseShinyRate = Number(C.SHINY_RATE) || 1 / 512;
+    try {
+      if (typeof G.shinyRate === "function") {
+        const r = Number(G.shinyRate());
+        if (Number.isFinite(r) && r > 0) baseShinyRate = r;
+      }
+    } catch {
+    }
+    const fossilN = Number.isFinite(Number(G.S.fossilN)) ? Math.max(0, Math.floor(Number(G.S.fossilN))) : 0;
+    const fossilHits = [];
+    const fossilScanMax = Math.min(4e3, Math.ceil(12 / Math.max(1e-6, baseShinyRate)));
+    for (let step = 1; step <= fossilScanMax && fossilHits.length < 3; step++) {
+      const idx = fossilN + step - 1;
+      if (G.fixedRoll("fossil", idx) < baseShinyRate) fossilHits.push(step);
+    }
+    const heldFossils = [];
+    let totalFossilItems = 0;
+    for (const fk of FOSSIL_ITEM_KEYS) {
+      const cnt = Number(G.keyHeld?.(fk)) || Number(G.itemCount?.(fk)) || Number(G.S.items?.[fk]) || 0;
+      if (cnt > 0) {
+        heldFossils.push({ key: fk, name: itemName(T, fk), count: cnt });
+        totalFossilItems += cnt;
+      }
+    }
+    const doneNpcSet = new Set(Array.isArray(G.S.npcTrades) ? G.S.npcTrades.map(String) : []);
+    const offersList = Array.isArray(G.S.npcOffers) ? G.S.npcOffers : [];
+    const npcTrades = [];
+    const seenNpc = /* @__PURE__ */ new Set();
+    const pushNpc = (town, giveId, getId, offered = false) => {
+      const key = `${giveId}>${getId}`;
+      if (seenNpc.has(key)) return;
+      seenNpc.add(key);
+      const done = doneNpcSet.has(key);
+      const willShiny = G.fixedRoll("npc", key) < baseShinyRate;
+      npcTrades.push({
+        key,
+        town,
+        townZh: placeName(T, town),
+        giveId: Number(giveId),
+        getId: Number(getId),
+        giveName: monName(T, giveId),
+        getName: monName(T, getId),
+        done,
+        offered,
+        willShiny
+      });
+    };
+    for (const o of offersList) {
+      if (o && o.give && o.get) pushNpc(o.town || "", o.give, o.get, true);
+    }
+    if (ST?.TOWN_TRADES && typeof ST.TOWN_TRADES === "object") {
+      for (const [town, pairs] of Object.entries(ST.TOWN_TRADES)) {
+        if (!Array.isArray(pairs)) continue;
+        for (const [giveId, getId] of pairs) pushNpc(town, giveId, getId, false);
+      }
+    }
+    const pendingNpcShiny = npcTrades.filter((x) => !x.done && x.willShiny);
+    const pendingNpcCount = npcTrades.filter((x) => !x.done).length;
+    const claimedGifts = G.S.adv?.gifts && typeof G.S.adv.gifts === "object" ? G.S.adv.gifts : {};
+    const storyGifts = [];
+    const seenGiftKey = /* @__PURE__ */ new Set();
+    for (let ch = 0; ch < (ST?.CHAPTERS?.length || 0); ch++) {
+      const steps = ST.CHAPTERS[ch]?.steps || [];
+      for (const st of steps) {
+        if (!st || st.kind !== "gift" || !st.key || st.items || st.trade) continue;
+        if (seenGiftKey.has(st.key)) continue;
+        seenGiftKey.add(st.key);
+        const claimed = !!claimedGifts[st.key];
+        const willShiny = G.fixedRoll("gift", st.key) < baseShinyRate;
+        const choices = Array.isArray(st.choices) ? st.choices.map(Number).filter(Boolean) : [];
+        storyGifts.push({
+          key: st.key,
+          ch,
+          placeZh: placeName(T, st.name || "", ch),
+          choices,
+          choiceNames: choices.map((id) => monName(T, id)),
+          claimed,
+          willShiny
+        });
+      }
+    }
+    const pendingGiftShiny = storyGifts.filter((x) => !x.claimed && x.willShiny);
+    const pendingGiftCount = storyGifts.filter((x) => !x.claimed).length;
+    return {
+      baseShinyRate,
+      fossil: {
+        curN: fossilN,
+        nextHit: fossilHits[0] ?? null,
+        hits: fossilHits,
+        heldFossils,
+        totalFossilItems,
+        canHitNow: fossilHits[0] != null && totalFossilItems >= fossilHits[0]
+      },
+      npc: {
+        total: npcTrades.length,
+        pendingCount: pendingNpcCount,
+        shinyPending: pendingNpcShiny,
+        allPending: npcTrades.filter((x) => !x.done)
+      },
+      gift: {
+        total: storyGifts.length,
+        pendingCount: pendingGiftCount,
+        shinyPending: pendingGiftShiny
+      }
+    };
+  }
+
+  // src/engine/boss-burn.js
+  var MAX_BOSS_BALL_SCAN = 2500;
+  var CAPTURE_BERRIES = ["golden-razz-berry", "razz-berry"];
+  function getItemStock(T, key) {
+    const G = T?.Game;
+    if (!G?.S) return 0;
+    try {
+      if (typeof G.itemCount === "function") return Math.max(0, Number(G.itemCount(key)) || 0);
+    } catch {
+    }
+    return Math.max(0, Number(G.S.items?.[key]) || 0);
+  }
+  function getZoneCatchRateSpec(T, z, mode = "zone") {
+    const G = T?.Game, C = T?.CONFIG || {}, LZ = T?.LegendZones, MR = T?.MegaRaid;
+    if (!G || !z) return { rateAt: () => 0.01, capMaxFor: () => 1, supportsBerry: false };
+    const foeId = (typeof LZ?.foe === "function" && mode === "zone" ? LZ.foe(z) : null) || (typeof LZ?.eliteFoe === "function" ? LZ.eliteFoe(z) : null) || z.id;
+    if (mode === "cx") {
+      const base = Number(C.ELITE?.CHROMA?.CATCH) || 0.01;
+      if (z.mega) {
+        const up = C.MEGA_RAID?.PITY || null;
+        const tries = Math.max(0, Number(G.S?.elite?.[z.id]?.cx?.tries) || 0);
+        return {
+          rateAt: (more = 0) => {
+            if (more === 0 && typeof MR?.odds === "function") {
+              const exact = Number(MR.odds(z.id, true));
+              if (Number.isFinite(exact) && exact > 0) return exact;
+            }
+            const extra = up ? Math.max(0, tries + more - Number(up.FROM) + 1) * Number(up.STEP) : 0;
+            return Math.min(1, base + extra);
+          },
+          capMaxFor: () => 1,
+          supportsBerry: false
+        };
+      }
+      return {
+        rateAt: () => Math.min(1, base),
+        capMaxFor: () => 1,
+        supportsBerry: false
+      };
+    }
+    if (mode === "mcap") {
+      const base = Number(C.ELITE?.CHROMA?.CATCH) || 0.01;
+      const up = C.MEGA_RAID?.PITY || null;
+      const tries = Math.max(0, Number(G.S?.elite?.[z.id]?.mc?.tries) || 0);
+      return {
+        rateAt: (more = 0) => {
+          if (more === 0 && typeof MR?.odds === "function") {
+            const exact = Number(MR.odds(z.id, false));
+            if (Number.isFinite(exact) && exact > 0) return exact;
+          }
+          const extra = up ? Math.max(0, tries + more - Number(up.FROM) + 1) * Number(up.STEP) : 0;
+          return Math.min(1, base + extra);
+        },
+        capMaxFor: () => 1,
+        supportsBerry: false
+      };
+    }
+    if (z.wb) {
+      const wbCatch = Number(C.WORLDBOSS?.CATCH) || 0.01;
+      return {
+        rateAt: () => Math.min(1, wbCatch),
+        capMaxFor: () => 1,
+        supportsBerry: false
+      };
+    }
+    const dex = G.DEX?.[foeId];
+    const isLeg = !!(dex?.legendary || dex?.mythical);
+    const legCr = Number(C.LEGENDARY_CAPTURE_RATE) || 3;
+    const capBonus = Number(C.CAPTURE_BONUS) || 0.6;
+    const baseProb = isLeg ? legCr / 255 : (Number(dex?.captureRate) || 45) * capBonus / 255;
+    const pity = C.LEGEND_PITY || null;
+    const curTries = Math.max(0, Number(G.S?.legTries?.[foeId]) || 0);
+    const capMaxBase = Number(C.CAPTURE_MAX) || 0.6;
+    return {
+      rateAt: (more = 0) => {
+        const extra = pity && isLeg ? Math.max(0, curTries + more - Number(pity.FROM) + 1) * Number(pity.STEP) : 0;
+        return Math.min(1, baseProb + extra);
+      },
+      capMaxFor: (mult = 1) => Math.min(1, capMaxBase * Math.max(1, mult)),
+      supportsBerry: true
+    };
+  }
+  function scanBossBallHit(T, rateSpecOrFn, mult = 1, maxScanOrOpts = MAX_BOSS_BALL_SCAN) {
+    const G = T?.Game;
+    if (!G?.S || typeof G.fixedRoll !== "function") return null;
+    const opts = typeof maxScanOrOpts === "object" && maxScanOrOpts !== null ? maxScanOrOpts : { maxScan: Number(maxScanOrOpts) || MAX_BOSS_BALL_SCAN, crossBoss: true };
+    const maxScan = Math.max(1, Number(opts.maxScan) || MAX_BOSS_BALL_SCAN);
+    const crossBoss = opts.crossBoss !== false;
+    const rateAt = typeof rateSpecOrFn === "function" ? rateSpecOrFn : rateSpecOrFn.rateAt;
+    const capMax = typeof rateSpecOrFn === "function" ? Math.min(1, (Number(T.CONFIG?.CAPTURE_MAX) || 0.6) * Math.max(1, mult)) : rateSpecOrFn.capMaxFor(mult);
+    const bossN = Math.max(0, Math.floor(Number(G.S.bossN) || 0));
+    for (let k = 1; k <= maxScan; k++) {
+      const more = crossBoss ? 0 : k - 1;
+      const raw = Math.min(capMax, Math.max(1e-4, Number(rateAt(more)) * Math.max(1, mult)));
+      const hold = Math.pow(raw, 0.25);
+      if (G.fixedRoll("bosscatch", bossN + k, 0) < hold && G.fixedRoll("bosscatch", bossN + k, 1) < hold && G.fixedRoll("bosscatch", bossN + k, 2) < hold && G.fixedRoll("bosscatch", bossN + k, 3) < hold) {
+        return k;
+      }
+    }
+    return null;
+  }
+  function predictBossCatchBall(T, { zoneId, mode = "zone", useBerry = true, crossBoss = true } = {}) {
+    const G = T?.Game, LZ = T?.LegendZones, C = T?.CONFIG || {};
+    if (!G?.S || !LZ) return null;
+    const z = typeof LZ.get === "function" ? LZ.get(Number(zoneId)) : null;
+    if (!z) return null;
+    const bossN = Math.max(0, Math.floor(Number(G.S.bossN) || 0));
+    const spec = getZoneCatchRateSpec(T, z, mode);
+    const baseRate = Math.min(spec.capMaxFor(1), Number(spec.rateAt(0)) || 0.01);
+    const plainBall = scanBossBallHit(T, spec, 1, { crossBoss });
+    let berryKey = null;
+    let berryName = "";
+    let berryBall = plainBall;
+    let berryMult = 1;
+    const canUseBerry = !!useBerry && !!spec.supportsBerry;
+    if (canUseBerry) {
+      const curBuff = typeof G.buff === "function" ? G.buff("capture") : null;
+      for (const bk of CAPTURE_BERRIES) {
+        const stock = getItemStock(T, bk);
+        const isOn = curBuff?.key === bk;
+        if (!isOn && stock <= 0) continue;
+        const mult = Number(C.BUFF_BERRIES?.[bk]?.mult) || (bk === "golden-razz-berry" ? 2.5 : 1.5);
+        const hit = scanBossBallHit(T, spec, mult, { crossBoss });
+        if (hit != null && (berryBall == null || hit < berryBall)) {
+          berryBall = hit;
+          berryKey = bk;
+          berryName = itemName(T, bk);
+          berryMult = mult;
+        }
+      }
+    }
+    const useBall = berryKey && berryBall != null && (plainBall == null || berryBall < plainBall) ? berryBall : plainBall;
+    const savedByBerry = plainBall != null && berryBall != null && berryBall < plainBall ? plainBall - berryBall : 0;
+    return {
+      zoneId: z.id,
+      name: monName(T, z.id),
+      mode,
+      bossN,
+      baseRate,
+      plainBall,
+      berryKey: savedByBerry > 0 ? berryKey : null,
+      berryName: savedByBerry > 0 ? berryName : "",
+      berryMult: savedByBerry > 0 ? berryMult : 1,
+      berryBall,
+      savedByBerry,
+      useBall,
+      burnNeeded: useBall != null ? Math.max(0, useBall - 1) : 0
+    };
+  }
+  function analyzeCrossBossBurn(T, { targetZoneId = 0, targetMode = "zone", useBerry = true } = {}) {
+    const G = T?.Game, LZ = T?.LegendZones, MR = T?.MegaRaid, R = T?.Raids, WB = T?.WorldBoss;
+    if (!G?.S || !LZ) return null;
+    const bossN = Math.max(0, Math.floor(Number(G.S.bossN) || 0));
+    const zones = [...LZ.ZONES || [], ...LZ.MEGA_ZONES || []].filter((z) => z && !z.mch);
+    const wbZone = typeof LZ.get === "function" ? LZ.get(493) : null;
+    if (wbZone && !zones.some((z) => z.id === 493)) zones.push(wbZone);
+    const targets = [];
+    const burnSpots = [];
+    const seenTarget = /* @__PURE__ */ new Set();
+    for (const z of zones) {
+      const zState = typeof LZ.state === "function" ? LZ.state(z) : "";
+      const isNormalOpen = !z.wb && !z.mega && zState === "open";
+      const isMegaOpen = !!(z.mega && MR?.open?.(z.id));
+      const isWbCatchable = !!(z.wb && WB?.catchable?.() && !WB?.caught?.());
+      const chStage = typeof LZ.chromaStage === "function" ? Number(LZ.chromaStage(z.id)) : 0;
+      const isChromaOpen = chStage === 2 && (z.mega ? isMegaOpen : typeof LZ.eliteOpen === "function" ? !!LZ.eliteOpen(z) : true);
+      if (isWbCatchable) {
+        const tk = `${z.id}:zone`;
+        if (!seenTarget.has(tk)) {
+          seenTarget.add(tk);
+          const pred = predictBossCatchBall(T, { zoneId: z.id, mode: "zone", useBerry: false });
+          if (pred) targets.push(Object.assign(pred, { label: `${pred.name}\uFF08\u4E16\u754C\u9996\u9886\u6355\u83B7\uFF09`, estSecPerBall: 22 }));
+        }
+      } else if (isMegaOpen) {
+        const capDone = !!MR?.capDone?.(z.id);
+        if (!capDone) {
+          const tk = `${z.id}:mcap`;
+          if (!seenTarget.has(tk)) {
+            seenTarget.add(tk);
+            const pred = predictBossCatchBall(T, { zoneId: z.id, mode: "mcap", useBerry: false });
+            if (pred) targets.push(Object.assign(pred, { label: `${pred.name}\uFF08\u8D85\u56E2\u6355\u83B7\u6218\uFF09`, estSecPerBall: 24 }));
+          }
+        } else if (isChromaOpen) {
+          const tk = `${z.id}:cx`;
+          if (!seenTarget.has(tk)) {
+            seenTarget.add(tk);
+            const pred = predictBossCatchBall(T, { zoneId: z.id, mode: "cx", useBerry: false });
+            if (pred) targets.push(Object.assign(pred, { label: `${pred.name}\u2726\uFF08\u8D85\u56E2\u5F02\u8272\u6355\u83B7\uFF09`, estSecPerBall: 28 }));
+          }
+        }
+      } else if (!z.wb && !z.mega) {
+        if (isNormalOpen) {
+          const tk = `${z.id}:zone`;
+          if (!seenTarget.has(tk)) {
+            seenTarget.add(tk);
+            const pred = predictBossCatchBall(T, { zoneId: z.id, mode: "zone", useBerry });
+            if (pred) targets.push(Object.assign(pred, { label: `${pred.name}\uFF08\u4F20\u8BF4\u533A\u6355\u83B7\uFF09`, estSecPerBall: Math.max(10, Math.round((Number(z.level) || 70) * 0.22)) }));
+          }
+        }
+        if (isChromaOpen) {
+          const tk = `${z.id}:cx`;
+          if (!seenTarget.has(tk)) {
+            seenTarget.add(tk);
+            const pred = predictBossCatchBall(T, { zoneId: z.id, mode: "cx", useBerry: false });
+            if (pred) targets.push(Object.assign(pred, { label: `${pred.name}\u2726\uFF08\u7CBE\u82F1\u5F02\u8272\u6355\u83B7\uFF09`, estSecPerBall: 26 }));
+          }
+        }
+      }
+      if (isNormalOpen) {
+        const lv = Number(z.level) || 70;
+        const secPerBall = Math.max(5, Math.round(5 + Math.max(0, lv - 45) * 0.14));
+        const spec = getZoneCatchRateSpec(T, z, "zone");
+        burnSpots.push({
+          kind: "zone",
+          key: `zone:${z.id}`,
+          zoneId: z.id,
+          tier: 0,
+          name: `${monName(T, z.id)}\u4F20\u8BF4\u533A\uFF08\u672A\u6355\u53EF\u8FDB\uFF09`,
+          regionZh: z.region ? regionName(z.region) : "",
+          level: lv,
+          secPerBall,
+          catchRate: spec.rateAt(0),
+          spec,
+          note: `Lv.${lv} \u672A\u6355\u533A \xB7 \u7EA6 ${secPerBall}s/\u7403`
+        });
+      } else if (isMegaOpen && !MR?.capDone?.(z.id)) {
+        burnSpots.push({
+          kind: "mcap",
+          key: `mcap:${z.id}`,
+          zoneId: z.id,
+          tier: 7,
+          name: `${monName(T, z.id)}\uFF08\u8D85\u56E2\u6355\u83B7 1%\uFF09`,
+          regionZh: z.region ? regionName(z.region) : "",
+          level: 100,
+          secPerBall: 16,
+          catchRate: 0.01,
+          spec: getZoneCatchRateSpec(T, z, "mcap"),
+          note: "1% \u6781\u4F4E\u8BEF\u6355 \xB7 \u7EA6 16s/\u7403"
+        });
+      } else if (!z.wb && isChromaOpen) {
+        burnSpots.push({
+          kind: "cx",
+          key: `cx:${z.id}`,
+          zoneId: z.id,
+          tier: 6,
+          name: `${monName(T, z.id)}\u2726\uFF08\u5F02\u8272\u7CBE\u82F1 1%\uFF09`,
+          regionZh: z.region ? regionName(z.region) : "",
+          level: 100,
+          secPerBall: 18,
+          catchRate: 0.01,
+          spec: getZoneCatchRateSpec(T, z, "cx"),
+          note: "1% \u6781\u4F4E\u8BEF\u6355 \xB7 \u7EA6 18s/\u7403"
+        });
+      }
+    }
+    try {
+      const offers = typeof R?.offers === "function" ? R.offers() || [] : [];
+      const caughtToday = typeof R?.caughtToday === "function" ? !!R.caughtToday() : false;
+      const dateKey = typeof R?.dateKey === "function" ? R.dateKey() : "";
+      if (!caughtToday && offers.length) {
+        for (const ofr of offers) {
+          if (!ofr?.reg) continue;
+          const pityOn = typeof R?.pityReady === "function" && dateKey ? !!R.pityReady(ofr.reg, dateKey) : false;
+          if (pityOn) continue;
+          burnSpots.unshift({
+            kind: "raid",
+            key: `raid:${ofr.reg}`,
+            reg: ofr.reg,
+            name: `\u4ECA\u65E5\u56E2\u4F53\u6218\uFF08${regionName(ofr.reg)}\uFF09`,
+            regionZh: regionName(ofr.reg),
+            level: 50,
+            secPerBall: 5,
+            catchRate: 0.03,
+            spec: null,
+            note: "\u4ECA\u65E5\u56E2\u6218 \xB7 \u6781\u901F 5s/\u7403"
+          });
+          break;
+        }
+      }
+    } catch {
+    }
+    targets.sort((a, b) => b.burnNeeded - a.burnNeeded || a.zoneId - b.zoneId);
+    const selectedTarget = targets.find((t) => t.zoneId === Number(targetZoneId) && t.mode === targetMode) || targets.find((t) => t.zoneId === Number(targetZoneId)) || targets[0] || null;
+    const validBurnSpots = burnSpots.filter((s) => !(selectedTarget && s.zoneId === selectedTarget.zoneId && (s.kind === selectedTarget.mode || s.kind === "zone" && selectedTarget.mode === "zone"))).map((s) => {
+      let earlyCatchBall = null;
+      if (selectedTarget && selectedTarget.burnNeeded > 0 && s.spec && s.catchRate > selectedTarget.baseRate + 1e-3) {
+        const hit = scanBossBallHit(T, s.spec, 1, { maxScan: selectedTarget.burnNeeded, crossBoss: false });
+        if (hit != null && hit <= selectedTarget.burnNeeded) earlyCatchBall = hit;
+      }
+      return Object.assign({}, s, {
+        earlyCatchBall,
+        note: earlyCatchBall != null ? `${s.note} \xB7 \u26A0\u7B2C${earlyCatchBall}\u7403\u53EF\u80FD\u63D0\u524D\u6355\u83B7` : s.note
+      });
+    }).sort((a, b) => {
+      const ra = a.earlyCatchBall != null ? 1 : 0;
+      const rb = b.earlyCatchBall != null ? 1 : 0;
+      if (ra !== rb) return ra - rb;
+      return a.secPerBall - b.secPerBall || a.level - b.level;
+    });
+    const bestBurnSpot = validBurnSpots[0] || null;
+    let savedSec = 0;
+    let recommendBurn = false;
+    let advice = "\u5F53\u524D\u6682\u672A\u68C0\u6D4B\u5230\u9700\u8981\u57AB\u7403\u7684\u672A\u6355\u83B7\u4F20\u8BF4 Boss";
+    if (selectedTarget) {
+      if (selectedTarget.useBall == null) {
+        advice = `${selectedTarget.label} 2500 \u7403\u5185\u672A\u6D4B\u5230\u51FA\u8D27\u70B9\uFF0C\u5EFA\u8BAE\u68C0\u67E5\u6355\u7403\u7387`;
+      } else if (selectedTarget.burnNeeded <= 0) {
+        advice = `\u2728 ${selectedTarget.label} \u4E0B\u4E00\u7403\uFF08\u7B2C 1 \u7403\uFF09\u5373\u5FC5\u6293\uFF01${selectedTarget.berryKey ? `\u8BB0\u5F97\u5148\u5403\u300C${selectedTarget.berryName}\u300D\u518D\u8FDB\u573A\uFF01` : "\u65E0\u9700\u57AB\u7403\uFF0C\u76F4\u63A5\u5207\u53BB\u6293\uFF01"}`;
+      } else if (selectedTarget.burnNeeded === 1) {
+        advice = `\u26A1 ${selectedTarget.label} \u4EC5\u5DEE 1 \u9897\u57AB\u7403\uFF08\u7B2C 2 \u7403\u5FC5\u6293\uFF09\uFF0C${bestBurnSpot ? `\u53EF\u5728\u300C${bestBurnSpot.name}\u300D\u57AB 1 \u7403\u540E\u5207\u56DE` : "\u76F4\u63A5\u6253\u76EE\u6807\u533A\u5373\u53EF"}\uFF01`;
+      } else if (bestBurnSpot && selectedTarget.estSecPerBall > bestBurnSpot.secPerBall + 2) {
+        savedSec = Math.round(selectedTarget.burnNeeded * (selectedTarget.estSecPerBall - bestBurnSpot.secPerBall));
+        recommendBurn = selectedTarget.burnNeeded >= 3 && savedSec >= 20;
+        const saveMin = savedSec >= 60 ? `${(savedSec / 60).toFixed(1)} \u5206\u949F` : `${savedSec} \u79D2`;
+        advice = recommendBurn ? `\u63A8\u8350\u5148\u53BB\u300C${bestBurnSpot.name}\u300D\u6781\u901F\u57AB\u6389 ${selectedTarget.burnNeeded} \u7403\uFF08\u7EA6\u7701 ${saveMin}\uFF09\uFF0C\u5269\u6700\u540E 1 \u7403\u65F6${selectedTarget.berryKey ? `\u5403${selectedTarget.berryName}\u5E76` : ""}\u5207\u56DE\u6293\u300C${selectedTarget.name}\u300D\uFF01` : `\u76EE\u6807\u8FD8\u5DEE ${selectedTarget.burnNeeded} \u7403\u51FA\u8D27\uFF0C\u76F4\u63A5\u5237\u76EE\u6807\u533A\u4E0E\u57AB\u7403\u8017\u65F6\u76F8\u8FD1`;
+      } else {
+        advice = `${selectedTarget.label} \u9884\u8BA1\u7B2C ${selectedTarget.useBall} \u7403\u5FC5\u4E2D\uFF08\u8FD8\u9700\u57AB ${selectedTarget.burnNeeded} \u7403${bestBurnSpot ? "" : " \xB7 \u6682\u65E0\u66F4\u5FEB\u5916\u533A\u57AB\u7403\u70B9\uFF0C\u76F4\u63A5\u5237\u76EE\u6807\u533A\u5373\u53EF"}\uFF09`;
+      }
+    }
+    return {
+      bossN,
+      targets,
+      selectedTarget,
+      burnSpots: validBurnSpots.slice(0, 6),
+      bestBurnSpot,
+      recommendBurn,
+      savedSec,
+      advice,
+      now: getClockNow(T)
+    };
+  }
+
+  // src/core/auto-assist-runner.js
+  var BelueAutoRunner = class {
+    constructor() {
+      this._timer = null;
+      this._busy = false;
+      this._booted = false;
+      this._lastFedK = null;
+      this._state = {
+        statusText: "\u672A\u5F00\u542F",
+        fedTotal: 0,
+        lastMsg: ""
+      };
+    }
+    isRunning() {
+      return !!settings.belueAutoFeed;
+    }
+    getSnapshot() {
+      const rawRes = Number(settings.belueAutoReserve);
+      return {
+        running: this.isRunning(),
+        reserve: Number.isFinite(rawRes) ? Math.max(0, Math.floor(rawRes)) : 5,
+        ...this._state
+      };
+    }
+    initOnBoot() {
+      if (this._booted) return;
+      this._booted = true;
+      const sync = () => {
+        if (settings.belueAutoFeed) this._ensureTimer();
+        else this._clearTimer();
+      };
+      onEvent("api-ready", sync);
+      onEvent("save-ready", sync);
+      onEvent("settings", (patch) => {
+        if (patch && ("belueAutoFeed" in patch || "belueAutoReserve" in patch)) sync();
+      });
+      sync();
+    }
+    setEnabled(flag) {
+      const on = !!flag;
+      updateSettings({ belueAutoFeed: on });
+      this._lastFedK = null;
+      this._state.statusText = on ? "\u5DF2\u5F00\u542F\uFF08\u76D1\u63A7\u4E0B\u9897\u95EA\u5149\u86CB\uFF09" : "\u672A\u5F00\u542F";
+      if (on) {
+        this._ensureTimer();
+        this.tick().catch(() => {
+        });
+      } else {
+        this._clearTimer();
+      }
+      emitEvent("belue-auto-update", this.getSnapshot());
+      return this.getSnapshot();
+    }
+    _ensureTimer() {
+      if (this._timer) return;
+      this._timer = setInterval(() => {
+        this.tick().catch(() => {
+        });
+      }, 3500);
+    }
+    _clearTimer() {
+      if (this._timer) {
+        clearInterval(this._timer);
+        this._timer = null;
+      }
+    }
+    async tick() {
+      if (!settings.belueAutoFeed || this._busy) return null;
+      if (typeof document !== "undefined" && (document.hidden || document.body?.classList?.contains("titled"))) return null;
+      const T = getApi();
+      if (!T?.Game?.S) return null;
+      if (T.TabLock?.lost || T.CatchUp?.busy || T.CatchUp?.pending || T.Sleep?.on) return null;
+      this._busy = true;
+      try {
+        if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
+        const pred = predictNurseryEggs(T);
+        if (!pred || pred.serverEgg) {
+          this._state.statusText = "\u4E91\u7AEF\u751F\u86CB\u6A21\u5F0F\uFF0C\u6682\u4E0D\u652F\u6301\u81EA\u52A8\u5582\u679C";
+          return null;
+        }
+        const nxt = pred.nextEggPreview;
+        if (!nxt || nxt.locked) {
+          this._state.statusText = "\u76D1\u542C\u4E2D\uFF1A\u4E0B\u9897\u86CB\u65E0\u9700\u975B\u8393\u679C";
+          return null;
+        }
+        const needTotal = nxt.belueForDouble > 0 ? nxt.belueForDouble : nxt.belueNeed;
+        if (!needTotal || needTotal <= 0) {
+          this._state.statusText = `\u76D1\u542C\u4E2D\uFF1A\u4E0B\u9897\u86CB\uFF08${nxt.name}\uFF09\u65E0\u9700\u5582\u679C`;
+          return null;
+        }
+        const activeBx = Math.max(0, Number(pred.belueCountActive) || 0);
+        const delta = needTotal - activeBx;
+        if (delta <= 0) {
+          this._state.statusText = `\u2713 \u5DF2\u5582\u8DB3 ${activeBx}/${needTotal} \u9897\u975B\u8393\u679C\uFF0C\u9759\u5F85 ${nxt.name} \u843D\u86CB\u51FA\u95EA`;
+          return null;
+        }
+        const rawRes = Number(settings.belueAutoReserve);
+        const reserve = Number.isFinite(rawRes) ? Math.max(0, Math.floor(rawRes)) : 5;
+        const stock = Math.max(0, Number(pred.belueCnt) || 0);
+        if (stock - delta < reserve) {
+          this._state.statusText = `\u5DF2\u89E6\u53D1\u5E93\u5B58\u4FDD\u7559\u7EBF\uFF08\u73B0\u5B58 ${stock} \u9897\uFF0C\u4FDD\u7559\u7EBF ${reserve} \u9897\uFF0C\u6682\u4E0D\u81EA\u52A8\u5582\uFF09`;
+          return null;
+        }
+        if (this._lastFedK === pred.curK && activeBx >= needTotal) return null;
+        if (isIsolatedMode() && typeof document !== "undefined") {
+          const btn = document.querySelector('#pen-berries [data-berry="belue-berry"]:not(:disabled)');
+          if (!btn) {
+            this._state.statusText = `\u4E0B\u9897 ${nxt.name} \u9700\u5582 ${delta} \u9897\uFF08\u624B\u673A\u7AEF\u5207\u81F3\u57F9\u80B2\u5C4B\u9875\u540E\u81EA\u52A8\u70B9\u51FB\uFF09`;
+            return null;
+          }
+        }
+        const r = await feedBelueBerrySafely(T, delta, { silent: true });
+        if (r.ok && r.fed > 0) {
+          if (activeBx + r.fed >= needTotal) this._lastFedK = pred.curK;
+          this._state.fedTotal += r.fed;
+          this._state.lastMsg = `\u5DF2\u4E3A\u7B2C #${pred.curK + 1} \u86CB\uFF08${nxt.name}${nxt.twin ? "\xB7\u53CC\u80DE\u80CE" : ""}\uFF09\u7CBE\u51C6\u5582\u5165 ${r.fed} \u9897\u975B\u8393\u679C`;
+          this._state.statusText = `\u2713 ${this._state.lastMsg}`;
+          emitEvent("belue-auto-update", this.getSnapshot());
+        } else {
+          this._state.statusText = r.msg || "\u7B49\u5F85\u5582\u679C\u65F6\u673A";
+        }
+        return r;
+      } finally {
+        this._busy = false;
+      }
+    }
+  };
+  var belueAutoRunner = new BelueAutoRunner();
+  var BurnAutoRunner = class {
+    constructor() {
+      this._running = false;
+      this._busy = false;
+      this._timer = null;
+      this._booted = false;
+      this._visBound = false;
+      this._lossStreak = 0;
+      this._lastBattles = -1;
+      this._lastBossN = -1;
+      this._state = {
+        statusText: "\u672A\u5F00\u542F",
+        phase: "idle",
+        // 'idle' | 'burning' | 'catching' | 'paused' | 'done'
+        targetZoneId: 0,
+        targetMode: "zone",
+        targetName: "",
+        burnSpotName: "",
+        burnRemaining: 0,
+        useBall: null,
+        berryKey: null,
+        lastLog: ""
+      };
+    }
+    isRunning() {
+      return this._running;
+    }
+    getSnapshot() {
+      return {
+        running: this._running,
+        ...this._state
+      };
+    }
+    initOnBoot() {
+      if (this._booted) return;
+      this._booted = true;
+      onEvent("burn-auto-stop-req", (d) => {
+        if (this._running) this.stop(d?.reason || "\u5DF2\u56E0\u4E92\u65A5\u4EFB\u52A1\u81EA\u52A8\u505C\u6B62");
+      });
+      if (!this._visBound && typeof document !== "undefined") {
+        this._visBound = true;
+        const safeReturnToTarget = () => {
+          if (!this._running || this._state.phase !== "burning") return;
+          const T = getApi();
+          if (!T?.Game?.S || isIsolatedMode()) return;
+          this._switchToTargetBoss(T, true).catch(() => {
+          });
+        };
+        document.addEventListener("visibilitychange", () => {
+          if (document.hidden) safeReturnToTarget();
+        });
+        if (typeof window !== "undefined") {
+          window.addEventListener("pagehide", safeReturnToTarget);
+        }
+      }
+    }
+    start({ zoneId, mode = "zone" } = {}) {
+      const T = getApi();
+      if (!T?.Game?.S) return { ok: false, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+      if (megaAutoRunner.isRunning()) {
+        megaAutoRunner.stop({ reason: "\u8DE8 Boss \u81EA\u52A8\u57AB\u7403\u542F\u52A8\uFF0C\u5DF2\u5B89\u5168\u6682\u505C Mega \u81EA\u52A8\u5237" });
+      }
+      const targetZid = Number(zoneId) || Number(settings.burnTargetZoneId) || 0;
+      const targetMd = mode || settings.burnTargetMode || "zone";
+      const plan = analyzeCrossBossBurn(T, { targetZoneId: targetZid, targetMode: targetMd, useBerry: settings.burnUseBerry !== false });
+      if (!plan?.selectedTarget) {
+        return { ok: false, msg: "\u5F53\u524D\u6682\u65E0\u53EF\u81EA\u52A8\u57AB\u7403\u7684\u672A\u6355\u83B7\u4F20\u8BF4 Boss" };
+      }
+      this._running = true;
+      this._lossStreak = 0;
+      this._lastBattles = Number(T.Game.S.stats?.battles) || 0;
+      this._lastBossN = Number(T.Game.S.bossN) || 0;
+      this._state = {
+        statusText: `\u6B63\u5728\u521D\u59CB\u5316\u57AB\u7403\u76EE\u6807\uFF1A${plan.selectedTarget.label}`,
+        phase: "burning",
+        targetZoneId: plan.selectedTarget.zoneId,
+        targetMode: plan.selectedTarget.mode,
+        targetName: plan.selectedTarget.name,
+        burnSpotName: plan.bestBurnSpot?.name || "",
+        burnRemaining: plan.selectedTarget.burnNeeded,
+        useBall: plan.selectedTarget.useBall,
+        berryKey: plan.selectedTarget.berryKey,
+        lastLog: `\u542F\u52A8\u8DE8 Boss \u81EA\u52A8\u57AB\u7403\uFF1A\u76EE\u6807 ${plan.selectedTarget.label}\uFF08\u8FD8\u5DEE ${plan.selectedTarget.burnNeeded} \u7403\uFF09`
+      };
+      updateSettings({
+        burnAutoEnabled: true,
+        burnTargetZoneId: plan.selectedTarget.zoneId,
+        burnTargetMode: plan.selectedTarget.mode
+      });
+      if (this._timer) clearInterval(this._timer);
+      this._timer = setInterval(() => {
+        this.tick().catch(() => {
+        });
+      }, 1600);
+      emitEvent("burn-auto-update", this.getSnapshot());
+      this.tick().catch(() => {
+      });
+      return { ok: true, msg: this._state.lastLog };
+    }
+    stop(reason = "\u5DF2\u624B\u52A8\u505C\u6B62\u8DE8 Boss \u81EA\u52A8\u57AB\u7403") {
+      if (this._timer) {
+        clearInterval(this._timer);
+        this._timer = null;
+      }
+      this._running = false;
+      this._state.phase = "idle";
+      this._state.statusText = reason;
+      this._state.lastLog = reason;
+      updateSettings({ burnAutoEnabled: false });
+      emitEvent("burn-auto-update", this.getSnapshot());
+      return this.getSnapshot();
+    }
+    async _switchToTargetBoss(T, silent = false) {
+      const zid = this._state.targetZoneId;
+      const mode = this._state.targetMode;
+      if (!zid) return false;
+      if (!isIsolatedMode()) {
+        try {
+          if (mode === "cx") {
+            await launchRaidZone(T, { zoneId: zid, tier: 6, teamUids: T.Game.S.eventTeams?.[`zone:${zid}`] || [] });
+            return true;
+          }
+          if (mode === "mcap") {
+            await launchRaidZone(T, { zoneId: zid, tier: 7, teamUids: T.Game.S.eventTeams?.[`zone:${zid}`] || [] });
+            return true;
+          }
+          if (typeof T.Adventure?.startZone === "function") {
+            const ok = !!T.Adventure.startZone(zid);
+            if (ok && !silent && typeof T.App?.refresh === "function") T.App.refresh();
+            return ok;
+          }
+        } catch {
+        }
+      }
+      return false;
+    }
+    async tick() {
+      if (!this._running || this._busy) return null;
+      if (typeof document !== "undefined" && (document.hidden || document.body?.classList?.contains("titled"))) {
+        this._state.phase = "paused";
+        this._state.statusText = "\u540E\u53F0/\u6807\u9898\u9875\u81EA\u52A8\u6302\u8D77";
+        return null;
+      }
+      const T = getApi();
+      if (!T?.Game?.S) return null;
+      if (T.TabLock?.lost || T.CatchUp?.busy || T.CatchUp?.pending || T.Sleep?.on) {
+        this._state.phase = "paused";
+        this._state.statusText = "\u68C0\u6D4B\u5230\u4F11\u7720/\u591A\u5F00/\u8FFD\u8D76\uFF0C\u5DF2\u5B89\u5168\u8BA9\u8DEF";
+        return null;
+      }
+      const adv = T.Game.S.adv || {};
+      if (adv.paused || adv.pending) return null;
+      const isAtTargetNow = () => {
+        const az = T.Game.S.adv?.zone;
+        if (!az || Number(az.id) !== Number(this._state.targetZoneId)) return false;
+        if (this._state.targetMode === "cx") return !!az.chroma;
+        if (this._state.targetMode === "mcap") return !!az.mcap;
+        return !az.chroma && !az.mcap && !az.elite;
+      };
+      const quickPred = predictBossCatchBall(T, {
+        zoneId: this._state.targetZoneId,
+        mode: this._state.targetMode,
+        useBerry: settings.burnUseBerry !== false
+      });
+      const urgentLastBall = !!(quickPred && quickPred.burnNeeded <= 0 && !isAtTargetNow());
+      if (adv.battle && !urgentLastBall) return null;
+      this._busy = true;
+      try {
+        if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
+        const G = T.Game;
+        const curBattles = Number(G.S.stats?.battles) || 0;
+        const curBossN = Number(G.S.bossN) || 0;
+        if (this._lastBattles >= 0 && curBattles > this._lastBattles) {
+          if (curBossN === this._lastBossN && this._state.phase === "burning") {
+            this._lossStreak++;
+            if (this._lossStreak >= 3) {
+              this.stop("\u26A0 \u57AB\u7403\u70B9\u8FDE\u7EED 3 \u573A\u672A\u51FA\u7403\uFF08\u53EF\u80FD\u6218\u8D25\uFF09\uFF0C\u5DF2\u89E6\u53D1\u7194\u65AD\u4FDD\u62A4\u505C\u6B62");
+              return null;
+            }
+          } else {
+            this._lossStreak = 0;
+          }
+        }
+        this._lastBattles = curBattles;
+        this._lastBossN = curBossN;
+        const pred = quickPred || predictBossCatchBall(T, {
+          zoneId: this._state.targetZoneId,
+          mode: this._state.targetMode,
+          useBerry: settings.burnUseBerry !== false
+        });
+        const z = T.LegendZones?.get?.(this._state.targetZoneId);
+        const zState = z && typeof T.LegendZones?.state === "function" ? T.LegendZones.state(z) : "";
+        const targetCaught = !z || this._state.targetMode === "zone" && (z.wb ? !!T.WorldBoss?.caught?.() : zState === "done") || this._state.targetMode === "mcap" && !!T.MegaRaid?.capDone?.(z.id) || this._state.targetMode === "cx" && Number(T.LegendZones?.chromaStage?.(z.id)) === 3;
+        if (targetCaught) {
+          this.stop(`\u{1F389} \u76EE\u6807\u300C${this._state.targetName}\u300D\u5DF2\u6210\u529F\u6355\u83B7\uFF0C\u81EA\u52A8\u57AB\u7403\u5706\u6EE1\u7ED3\u675F\uFF01`);
+          return null;
+        }
+        const burnLeft = pred ? pred.burnNeeded : 0;
+        this._state.burnRemaining = burnLeft;
+        this._state.useBall = pred?.useBall ?? null;
+        this._state.berryKey = pred?.berryKey || null;
+        if (burnLeft <= 0) {
+          this._state.phase = "catching";
+          if (pred?.berryKey && settings.burnUseBerry !== false) {
+            const curCapBuff = typeof G.buff === "function" ? G.buff("capture") : null;
+            if (!curCapBuff || curCapBuff.key !== pred.berryKey) {
+              await eatBuffBerrySafely(T, pred.berryKey, { allowReplace: false });
+            }
+          }
+          if (!isAtTargetNow()) {
+            await this._switchToTargetBoss(T, false);
+          }
+          this._state.statusText = `\u2728 \u7403\u5DF2\u57AB\u591F\uFF01\u4E0B\u4E00\u7403\u5FC5\u6293\u300C${this._state.targetName}\u300D${pred?.berryName ? `\uFF08\u542B${pred.berryName}\uFF09` : ""}\uFF0C\u6B63\u5728\u6536\u5272\uFF01`;
+          emitEvent("burn-auto-update", this.getSnapshot());
+          return null;
+        }
+        const plan = analyzeCrossBossBurn(T, {
+          targetZoneId: this._state.targetZoneId,
+          targetMode: this._state.targetMode,
+          useBerry: settings.burnUseBerry !== false
+        });
+        const spot = plan?.bestBurnSpot;
+        this._state.phase = "burning";
+        this._state.burnSpotName = spot?.name || "";
+        if (spot && !isIsolatedMode()) {
+          let entered = true;
+          if (spot.kind === "raid") {
+            if (adv.event?.reg !== spot.reg) {
+              try {
+                entered = !!T.Adventure?.startRaid?.(spot.reg);
+              } catch {
+                entered = false;
+              }
+            }
+          } else if (spot.kind === "zone") {
+            if (Number(adv.zone?.id) !== Number(spot.zoneId) || adv.zone?.elite || adv.zone?.chroma || adv.zone?.mcap) {
+              try {
+                entered = !!T.Adventure?.startZone?.(spot.zoneId);
+              } catch {
+                entered = false;
+              }
+            }
+          } else if (spot.kind === "mcap" || spot.kind === "cx") {
+            const wantTier = spot.kind === "mcap" ? 7 : 6;
+            const alreadyHere = Number(adv.zone?.id) === Number(spot.zoneId) && (spot.kind === "mcap" ? !!adv.zone?.mcap : !!adv.zone?.chroma);
+            if (!alreadyHere) {
+              try {
+                const lr = await launchRaidZone(T, { zoneId: spot.zoneId, tier: wantTier, teamUids: G.S.eventTeams?.[`zone:${spot.zoneId}`] || [] });
+                entered = !!lr?.ok;
+              } catch {
+                entered = false;
+              }
+            }
+          }
+          if (!entered && !isAtTargetNow()) {
+            await this._switchToTargetBoss(T, true);
+          }
+        } else if (!spot && !isIsolatedMode() && !isAtTargetNow()) {
+          await this._switchToTargetBoss(T, true);
+        }
+        this._state.statusText = spot ? `\u5728\u300C${spot.name}\u300D\u9AD8\u901F\u57AB\u7403\u4E2D \xB7 \u8FD8\u5DEE ${burnLeft} \u7403\u5207\u56DE\u6293\u300C${this._state.targetName}\u300D` : `\u6682\u65E0\u66F4\u5FEB\u5916\u533A\u57AB\u7403\u70B9\uFF0C\u76F4\u63A5\u5728\u76EE\u6807\u533A\u63A8\u8FDB\u7403\u5E8F\uFF08\u8FD8\u5DEE ${burnLeft} \u7403\uFF09`;
+        emitEvent("burn-auto-update", this.getSnapshot());
+        return null;
+      } finally {
+        this._busy = false;
+      }
+    }
+  };
+  var burnAutoRunner = new BurnAutoRunner();
 
   // src/core/scheduler.js
   var activeScrollingUntil = 0;
@@ -9406,6 +11022,428 @@
     const weakThemes = themeScores.slice(0, Math.min(3, themeScores.length)).map((x) => x.key);
     return { byTheme, monCoverage, weakThemes, avgScore };
   }
+  function exact5LayerPoolForBay(allThemeKeys, curKey, occupiedKeys, allRerollCurKeys, alreadyDrawnKeys, seenKeys, occupiedNextKeys) {
+    const layers = [
+      [curKey].filter(Boolean),
+      [...occupiedKeys, ...alreadyDrawnKeys].filter(Boolean),
+      allRerollCurKeys.filter(Boolean),
+      Array.isArray(seenKeys) ? seenKeys.filter(Boolean) : [],
+      occupiedNextKeys.filter(Boolean)
+    ];
+    for (let u = layers.length; u >= 0; u--) {
+      const blocked = /* @__PURE__ */ new Set();
+      for (let i = 0; i < u; i++) for (const k of layers[i]) blocked.add(k);
+      const pool = allThemeKeys.filter((k) => !blocked.has(k));
+      if (pool.length) return pool;
+    }
+    return allThemeKeys.slice();
+  }
+  function evaluateUgThemeReroll(T, ctx) {
+    const {
+      mode,
+      // 'online' | 'offline'
+      under,
+      themes,
+      atlas,
+      slotsMax,
+      openBays,
+      runningSlots,
+      claimableSlots,
+      finalSteps,
+      skippedBays,
+      leftToday,
+      legPrice,
+      deepest,
+      isPreviewMode,
+      runsData = null
+      // SOLO 模式下各 run 的 prefixes / mineralMap
+    } = ctx;
+    const U = T?.Underground, G = T?.Game, UC = T?.CONFIG?.UNDERGROUND || {};
+    const allThemeKeys = (themes || []).map((t) => t.key).filter(Boolean);
+    if (!allThemeKeys.length || isPreviewMode || leftToday <= 0) return null;
+    const todayUnder = (typeof U?.today === "function" ? (() => {
+      try {
+        return U.today();
+      } catch {
+        return null;
+      }
+    })() : null) || under;
+    const cost = typeof U?.themeCost === "function" ? Math.max(0, Number(U.themeCost()) || 0) : Math.max(0, (Number(UC.THEME_REROLL) || 20) * ((Number(todayUnder?.rr) || 0) + 1));
+    const shards = typeof U?.shards === "function" ? Math.max(0, Number(U.shards()) || 0) : Math.max(0, Number(G?.itemCount?.("event-shard")) || 0);
+    const rerollCount = Math.max(0, Number(todayUnder?.rr) || 0);
+    const canAfford = shards >= cost;
+    const shardWorthUnit = Math.max(12, Math.round((legPrice || 1e3) * 0.015));
+    const costWorth = cost * shardWorthUnit;
+    const freeBays = (openBays || []).map((b) => b.bay);
+    if (!freeBays.length) return null;
+    const bayThemeNow = /* @__PURE__ */ Object.create(null);
+    for (const b of openBays) bayThemeNow[b.bay] = b.theme.key;
+    const occupiedSlots = [...runningSlots || [], ...claimableSlots || []];
+    const occupiedBaysSet = new Set(occupiedSlots.map((sl) => Number(sl.bay)));
+    const seenMap = todayUnder?.seen && typeof todayUnder.seen === "object" ? todayUnder.seen : {};
+    let claimOrderTip = "";
+    if ((claimableSlots || []).length > 0 && atlas?.byTheme) {
+      const powers = allThemeKeys.map((k) => atlas.byTheme[k]?.mainPower || 0).sort((a, b) => a - b);
+      const medPow = powers[Math.floor(powers.length / 2)] || 1;
+      const weakClaim = [];
+      const strongClaim = [];
+      for (const sl of claimableSlots) {
+        const bay = Number(sl.bay);
+        const nk = under?.next?.[bay];
+        if (!nk) continue;
+        const p = atlas.byTheme[nk]?.mainPower || 0;
+        if (p < medPow * 0.92) weakClaim.push(`\u69FD${bay + 1}(${nk})`);
+        else if (p >= medPow * 1.04) strongClaim.push(`\u69FD${bay + 1}(${nk})`);
+      }
+      if (weakClaim.length && !strongClaim.length) {
+        claimOrderTip = `\u5F85\u9886\u69FD\u4E0B\u8F6E\u4E3B\u9898\u504F\u5F31\uFF0C\u5EFA\u8BAE\u300C\u5148\u9886\u53D6\u518D\u6362\u4E3B\u9898\u300D\uFF08\u540C\u6279\u514D\u8D39\u4E00\u8D77\u6362\u6389\uFF09`;
+      } else if (strongClaim.length && !weakClaim.length) {
+        claimOrderTip = `\u5F85\u9886\u69FD\u4E0B\u8F6E\u4E3B\u9898\u4F18\u8D28\uFF0C\u5EFA\u8BAE\u300C\u5148\u6362\u4E3B\u9898\u518D\u9886\u53D6\u300D\uFF08\u4FDD\u7559\u5176\u4F18\u8D28\u4E3B\u9898\u4E0D\u88AB\u8986\u76D6\uFF09`;
+      } else if (weakClaim.length && strongClaim.length) {
+        claimOrderTip = `\u5F85\u9886\u69FD\u597D\u574F\u53C2\u534A\uFF1A\u5148\u9886\u5F31\u4E3B\u9898\u69FD\u518D\u6362\u3001\u597D\u4E3B\u9898\u69FD\u5148\u7559\u7740\u4E0D\u9886`;
+      }
+    }
+    const slotRedline = slotsMax < 4;
+    if (mode === "online") {
+      const stepByBay = new Map((finalSteps || []).map((s) => [Number(s.bay), s]));
+      const skipByBay = new Map((skippedBays || []).map((s) => [Number(s.bay), s]));
+      const actualK = Math.min(freeBays.length, leftToday);
+      const knownPairs = [];
+      for (const b of openBays) {
+        const st = stepByBay.get(b.bay);
+        const sk = skipByBay.get(b.bay);
+        const w = st ? Number(st.ceilingWorth || st.worth) : Number(sk?.estWorth || 0);
+        const p = atlas?.byTheme?.[b.theme.key]?.mainPower || 0;
+        if (w > 0 && p > 0) knownPairs.push({ w, p });
+      }
+      const baseRatio = knownPairs.length ? knownPairs.reduce((s, x) => s + x.w / Math.pow(x.p, 0.72), 0) / knownPairs.length : (legPrice || 1e3) * 3.8 / Math.pow(Math.max(1, atlas?.avgScore || 100), 0.72);
+      const estThemeWorth = (thKey) => {
+        const p = Math.max(1, atlas?.byTheme?.[thKey]?.mainPower || atlas?.avgScore || 100);
+        return baseRatio * Math.pow(p, 0.72);
+      };
+      const mainUidSets = /* @__PURE__ */ Object.create(null);
+      for (const k of allThemeKeys) {
+        mainUidSets[k] = new Set((atlas?.byTheme?.[k]?.main || []).map((m) => String(m.uid)));
+      }
+      const evalBatchConcurrent = (themeList, takeK, preUsedAces = null) => {
+        const items = themeList.map((k) => ({ k, w: estThemeWorth(k) })).sort((a, b) => b.w - a.w);
+        const chosen = items.slice(0, Math.max(0, takeK));
+        const usedAces = new Set(preUsedAces || []);
+        let sum = 0;
+        for (const it of chosen) {
+          const s = mainUidSets[it.k];
+          let overlap = 0;
+          if (s && s.size) {
+            for (const u of s) if (usedAces.has(u)) overlap++;
+            for (const u of s) usedAces.add(u);
+          }
+          const pen = overlap > 0 ? Math.max(0.76, 1 - overlap * 0.085) : 1;
+          sum += it.w * pen;
+        }
+        return sum;
+      };
+      const curActualTotal = (finalSteps || []).reduce((s, x) => s + (Number(x.worth) || 0), 0);
+      const bayPerf = freeBays.map((bay) => {
+        const st = stepByBay.get(bay);
+        const sk = skipByBay.get(bay);
+        const curTh = bayThemeNow[bay];
+        const ceilW = st ? Number(st.ceilingWorth || st.worth) : Number(sk?.estWorth || estThemeWorth(curTh));
+        const actW = st ? Number(st.worth) : 0;
+        const aceCollided = !!(st && ceilW > 0 && actW < ceilW * 0.88);
+        return { bay, theme: curTh, actW, ceilW, selected: !!st, aceCollided };
+      }).sort((a, b) => b.actW - a.actW || b.ceilW - a.ceilW);
+      const evalRerollOption = (lockBayIds, rerollBayIds) => {
+        if (!rerollBayIds.length) return { expTotal: curActualTotal, gain: 0, netGain: -costWorth, poolSample: [] };
+        const lockSet = new Set(lockBayIds);
+        const occKeys2 = [];
+        const occNextKeys2 = [];
+        for (const sl of occupiedSlots) {
+          const b = Number(sl.bay);
+          if (sl.theme) occKeys2.push(sl.theme);
+          if (under?.next?.[b]) occNextKeys2.push(under.next[b]);
+        }
+        for (const lb of lockBayIds) {
+          if (bayThemeNow[lb]) occKeys2.push(bayThemeNow[lb]);
+        }
+        const allCurReroll = rerollBayIds.map((b) => bayThemeNow[b]).filter(Boolean);
+        const lockedTotal = lockBayIds.reduce((s, b) => s + (bayPerf.find((x) => x.bay === b)?.actW || 0), 0);
+        const remK = Math.max(0, actualK - lockBayIds.length);
+        if (remK <= 0) return { expTotal: curActualTotal, gain: 0, netGain: -costWorth, poolSample: [] };
+        const poolSample = rerollBayIds.map((b) => {
+          const p = exact5LayerPoolForBay(allThemeKeys, bayThemeNow[b], occKeys2, allCurReroll, [], seenMap[b], occNextKeys2);
+          return { bay: b, poolSize: p.length, topThemes: p.slice().sort((a, b2) => estThemeWorth(b2) - estThemeWorth(a)).slice(0, 3) };
+        });
+        const modelNow = evalBatchConcurrent(freeBays.map((b) => bayThemeNow[b]), actualK);
+        const calib = modelNow > 1 ? curActualTotal / modelNow : 1;
+        const N_MC = 240;
+        let seed = 2654435769 ^ rerollCount * 2654435761 ^ rerollBayIds.length * 1597334677;
+        const nextRand = () => {
+          seed = Math.imul(seed, 1664525) + 1013904223 >>> 0;
+          return seed / 4294967296;
+        };
+        let totalSim = 0;
+        const lockedThemes = lockBayIds.map((b) => bayThemeNow[b]).filter(Boolean);
+        const lockedAces = /* @__PURE__ */ new Set();
+        for (const lt of lockedThemes) {
+          const s = mainUidSets[lt];
+          if (s) for (const u of s) lockedAces.add(u);
+        }
+        for (let t = 0; t < N_MC; t++) {
+          const drawn = [];
+          for (const b of rerollBayIds) {
+            const pool = exact5LayerPoolForBay(allThemeKeys, bayThemeNow[b], occKeys2, allCurReroll, drawn, seenMap[b], occNextKeys2);
+            const pick = pool[Math.min(pool.length - 1, Math.floor(nextRand() * pool.length))];
+            drawn.push(pick);
+          }
+          if (lockBayIds.length === 0) {
+            totalSim += evalBatchConcurrent(drawn, actualK) * calib * 0.96;
+          } else {
+            const remVal = evalBatchConcurrent(drawn, remK, lockedAces);
+            totalSim += lockedTotal + Math.max(0, remVal * calib * 0.95);
+          }
+        }
+        const expTotal = totalSim / N_MC;
+        const gain = expTotal - curActualTotal;
+        return {
+          expTotal: Math.round(expTotal),
+          gain: Math.round(gain),
+          netGain: Math.round(gain - costWorth),
+          poolSample
+        };
+      };
+      let bestOpt = {
+        action: "hold",
+        lockBays: [],
+        rerollBays: [],
+        expTotal: Math.round(curActualTotal),
+        gain: 0,
+        netGain: 0,
+        poolSample: []
+      };
+      const candidates = [];
+      const allRes = evalRerollOption([], freeBays);
+      candidates.push({ action: "reroll_all", lockBays: [], rerollBays: freeBays.slice(), ...allRes });
+      for (let lockN = 1; lockN < freeBays.length; lockN++) {
+        const lockBays2 = bayPerf.slice(0, lockN).map((x) => x.bay);
+        const rerollBays2 = bayPerf.slice(lockN).map((x) => x.bay);
+        if (!rerollBays2.length) continue;
+        const r = evalRerollOption(lockBays2, rerollBays2);
+        candidates.push({ action: "lock_then_reroll", lockBays: lockBays2, rerollBays: rerollBays2, ...r });
+      }
+      candidates.sort((a, b) => b.netGain - a.netGain || b.gain - a.gain);
+      const topCand = candidates[0];
+      if (topCand && !slotRedline && topCand.netGain >= Math.max(250, costWorth * 0.6)) {
+        bestOpt = topCand;
+      }
+      const collidedBays = bayPerf.filter((x) => x.aceCollided).map((x) => x.bay);
+      const pctGain = curActualTotal > 0 ? Math.round(bestOpt.gain / curActualTotal * 1e3) / 10 : 0;
+      let headline2 = "\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u5F53\u524D\u7EC4\u5408\u5DF2\u7A33\uFF09";
+      let tone2 = "good";
+      let detail2 = `\u5F53\u524D ${actualK} \u5751\u9884\u8BA1\u4F30\u503C ${Math.round(curActualTotal)}\uFF0C\u6362\u4E3B\u9898\u9700 ${cost} \u788E\u7247\uFF08\u6298\u7B97 ${costWorth} \u4F30\u503C\uFF09\uFF0C\u671F\u671B\u51C0\u63D0\u5347\u4E0D\u8DB3\u3002`;
+      if (slotRedline) {
+        headline2 = `\u6682\u4E0D\u6362\u4E3B\u9898\uFF08\u672A\u5F00\u9F50 4 \u69FD\u7EA2\u7EBF\uFF1A\u5F53\u524D ${slotsMax}/4 \u69FD\uFF09`;
+        tone2 = "warn";
+        detail2 = "\u4F18\u5148\u6512\u6D3B\u52A8\u788E\u7247\u5F00\u9F50 4 \u4E2A\u77FF\u69FD\u6536\u76CA\u8FDC\u9AD8\u4E8E\u6362\u4E3B\u9898\uFF0C\u8BF7\u76F4\u63A5\u6309\u65B9\u6848\u53D1\u8F66\u3002";
+      } else if (bestOpt.action === "reroll_all") {
+        headline2 = `\u63A8\u8350\u300C\u6574\u6279\u6362\u4E3B\u9898\u300D\uFF08${cost} \u788E\u7247 \xB7 \u9884\u8BA1 +${bestOpt.gain} / +${pctGain}%\uFF09`;
+        tone2 = "warn";
+        detail2 = `\u5148\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u91CD\u62BD\u5168\u90E8 ${bestOpt.rerollBays.length} \u4E2A\u7A7A\u95F2\u69FD${collidedBays.length ? `\uFF08\u5DF2\u68C0\u6D4B\u5230\u69FD${collidedBays.map((b) => b + 1).join("/")}\u738B\u724C\u649E\u8F66\uFF09` : ""}\uFF0C\u518D\u91CD\u65B0\u89C4\u5212\u53D1\u8F66\u3002`;
+      } else if (bestOpt.action === "lock_then_reroll") {
+        const lockTxt = bestOpt.lockBays.map((b) => `\u69FD${b + 1}`).join("\u3001");
+        const rollTxt = bestOpt.rerollBays.map((b) => `\u69FD${b + 1}`).join("\u3001");
+        headline2 = `\u63A8\u8350\u300C\u9501\u597D\u6362\u5DEE\u300D\uFF1A\u5148\u6D3E ${lockTxt}\uFF0C\u518D\u6362 ${rollTxt}\uFF08${cost} \u788E\u7247 \xB7 +${bestOpt.gain} / +${pctGain}%\uFF09`;
+        tone2 = "warn";
+        detail2 = `\u5148\u5C06\u4F18\u8D28 ${lockTxt} \u586B\u5165\u5E76\u51FA\u53D1\u9501\u5B9A\uFF0C\u518D\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u4EC5\u91CD\u62BD\u5DEE\u69FD ${rollTxt}\uFF0C\u5B9E\u73B0\u96F6\u8BEF\u4F24\u767D\u5AD6\u63D0\u5347\uFF01`;
+      }
+      return {
+        mode: "online",
+        action: bestOpt.action,
+        tone: tone2,
+        headline: headline2,
+        detail: detail2,
+        cost,
+        shards,
+        canAfford,
+        rerollCount,
+        slotRedline,
+        claimOrderTip,
+        lockBays: bestOpt.lockBays,
+        rerollBays: bestOpt.rerollBays,
+        curWorth: Math.round(curActualTotal),
+        expWorth: bestOpt.expTotal,
+        expGain: bestOpt.gain,
+        netGain: bestOpt.netGain,
+        pctGain,
+        collidedBays,
+        poolSample: bestOpt.poolSample
+      };
+    }
+    const runByBay = new Map((runsData || []).map((r) => [Number(r.bay), r]));
+    const ownedPlates = /* @__PURE__ */ new Set();
+    for (const k of Object.keys(G?.S?.plates || {})) if (G.S.plates[k]) ownedPlates.add(String(k));
+    for (const k of Object.keys(G?.S?.under?.plates || {})) if (G.S.under.plates[k]) ownedPlates.add(String(k));
+    for (const m of getAllOwnedMons(T)) {
+      if (!m || m.shiny) continue;
+      const id = Number(m.id);
+      if (id >= 49301 && id <= 49317) {
+        const pt = T.FORMS?.plateOf?.(id) || G?.DEX?.[id]?.types?.[0];
+        if (pt) ownedPlates.add(String(pt));
+      }
+    }
+    const ALL_PLATE_TYPES = Object.keys(UC.PLATES || { fire: 1, water: 1, grass: 1, electric: 1, ice: 1, fighting: 1, poison: 1, ground: 1, flying: 1, psychic: 1, bug: 1, rock: 1, ghost: 1, dragon: 1, dark: 1, steel: 1, fairy: 1 });
+    const missingPlates = ALL_PLATE_TYPES.filter((tp) => !ownedPlates.has(tp));
+    const occKeys = [];
+    const occNextKeys = [];
+    for (const sl of occupiedSlots) {
+      const b = Number(sl.bay);
+      if (sl.theme) occKeys.push(sl.theme);
+      if (under?.next?.[b]) occNextKeys.push(under.next[b]);
+    }
+    const allCurFree = freeBays.map((b) => bayThemeNow[b]).filter(Boolean);
+    const maxReachCap = Math.min(Number(UC.FLOORS) || 1e3, Math.max(280, (deepest || 260) + 30));
+    let bestSoloTrigger = null;
+    let allDry = (finalSteps || []).length > 0;
+    const triggerScore = (t) => t ? t.netGain + (t.kind === "cliff_save" ? 2e3 : t.kind === "plate_snipe" ? 400 : 0) : -1e9;
+    for (const st of finalSteps || []) {
+      const mm = st.mineralMap || { sup: [], leg: [], plates: [] };
+      const rObj = runByBay.get(Number(st.bay));
+      const pfx = rObj?.prefixes?.[st.start];
+      const curPow = Math.max(1, atlas?.byTheme?.[st.theme]?.mainPower || 100);
+      const pool = exact5LayerPoolForBay(allThemeKeys, st.theme, occKeys, allCurFree, [], seenMap[st.bay], occNextKeys);
+      const hasReachableSup = (mm.sup || []).some((f) => f <= maxReachCap);
+      const reachableLegs = (mm.leg || []).filter((f) => f <= maxReachCap).length;
+      if (hasReachableSup || reachableLegs >= 2) allDry = false;
+      const cliffSups = (mm.sup || []).filter((f) => f > st.floors && f <= st.floors + 45);
+      const cliffLegs = (mm.leg || []).filter((f) => f > st.floors && f <= st.floors + 35);
+      if ((cliffSups.length > 0 || cliffLegs.length >= 2) && pfx && pool.length) {
+        let gainSum = 0;
+        let hitCount = 0;
+        for (const thK of pool) {
+          const thPow = Math.max(1, atlas?.byTheme?.[thK]?.mainPower || curPow);
+          const estFl = Math.min(maxReachCap, Math.round(st.floors * Math.pow(thPow / curPow, 0.52)));
+          if (estFl > st.floors) {
+            const dw = Math.max(0, (pfx.worth[estFl] || 0) - (pfx.worth[st.floors] || st.worth));
+            gainSum += dw;
+            if (cliffSups.some((f) => f <= estFl) || cliffLegs.filter((f) => f <= estFl).length >= 2) hitCount++;
+          }
+        }
+        const expGain2 = Math.round(gainSum / pool.length);
+        const netGain2 = expGain2 - costWorth;
+        const hitPct = Math.round(hitCount / pool.length * 100);
+        if (expGain2 > costWorth && hitCount > 0) {
+          const cand = {
+            kind: "cliff_save",
+            bay: st.bay,
+            expGain: expGain2,
+            netGain: netGain2,
+            hitPct,
+            targetTxt: cliffSups.length ? `${cliffSups[0]}F \u81F3\u5C0A\u6676\u6D1E` : `${cliffLegs.slice(0, 2).join("/")}F \u5BC6\u96C6\u4F20\u8BF4`,
+            lockBays: freeBays.filter((b) => b !== st.bay),
+            rerollBays: [st.bay]
+          };
+          if (triggerScore(cand) > triggerScore(bestSoloTrigger)) bestSoloTrigger = cand;
+        }
+      }
+      if (st.yieldedToFuture && st.ceilingWorth - st.worth >= Math.max(800, costWorth * 1.4) && pool.length) {
+        const curMainSet = new Set((atlas?.byTheme?.[st.theme]?.main || []).map((m) => String(m.uid)));
+        const altGood = pool.filter((thK) => {
+          const mains = atlas?.byTheme?.[thK]?.main || [];
+          const overlap = mains.filter((m) => curMainSet.has(String(m.uid))).length;
+          return overlap <= 1 && (atlas?.byTheme?.[thK]?.mainPower || 0) >= curPow * 0.85;
+        });
+        if (altGood.length >= Math.max(2, Math.floor(pool.length * 0.35))) {
+          const expGain2 = Math.round((st.ceilingWorth - st.worth) * (altGood.length / pool.length) * 0.65);
+          const netGain2 = expGain2 - costWorth;
+          if (netGain2 > 120) {
+            const cand = {
+              kind: "ace_save",
+              bay: st.bay,
+              expGain: expGain2,
+              netGain: netGain2,
+              hitPct: Math.round(altGood.length / pool.length * 100),
+              targetTxt: "\u907F\u5F00\u738B\u724C\u51B2\u7A81\u4FDD\u540E\u6392 SSS",
+              lockBays: freeBays.filter((b) => b !== st.bay),
+              rerollBays: [st.bay]
+            };
+            if (triggerScore(cand) > triggerScore(bestSoloTrigger)) bestSoloTrigger = cand;
+          }
+        }
+      }
+      const reachablePlate = (mm.plates || []).some((f) => f <= st.floors);
+      if (reachablePlate && missingPlates.length > 0 && cost <= 40 && pool.length) {
+        const curTypes = atlas?.byTheme?.[st.theme]?.types || [];
+        const curHitsMissing = curTypes.some((tp) => missingPlates.includes(tp));
+        if (!curHitsMissing) {
+          const poolHitCnt = pool.filter((thK) => (atlas?.byTheme?.[thK]?.types || []).some((tp) => missingPlates.includes(tp))).length;
+          const hitPct = Math.round(poolHitCnt / pool.length * 100);
+          if (hitPct >= 50) {
+            const cand = {
+              kind: "plate_snipe",
+              bay: st.bay,
+              expGain: Math.round(costWorth * 1.6),
+              netGain: Math.round(costWorth * 0.6),
+              hitPct,
+              targetTxt: `\u77F3\u677F 4\xD7 \u72D9\u51FB\uFF08\u7F3A ${missingPlates.length} \u677F \xB7 \u547D\u4E2D\u7387 ${hitPct}%\uFF09`,
+              lockBays: freeBays.filter((b) => b !== st.bay),
+              rerollBays: [st.bay]
+            };
+            if (triggerScore(cand) > triggerScore(bestSoloTrigger)) bestSoloTrigger = cand;
+          }
+        }
+      }
+    }
+    let action = "hold";
+    let tone = "good";
+    let headline = "\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u5F53\u524D\u7CBE\u51C6\u79CD\u5B50\u5DF2\u662F\u6700\u4F18\u53D1\u8F66\uFF09";
+    let detail = `\u5355\u673A\u7CBE\u51C6\u79CD\u5B50\u6389\u843D\u8868\u56FA\u5B9A\uFF0C\u5F53\u524D\u65E0\u9700\u82B1\u8D39 ${cost} \u788E\u7247\u6362\u4E3B\u9898\u3002`;
+    let lockBays = [];
+    let rerollBays = [];
+    let expGain = 0;
+    let netGain = 0;
+    if (slotRedline && (!bestSoloTrigger || bestSoloTrigger.kind !== "cliff_save")) {
+      headline = `\u6682\u4E0D\u6362\u4E3B\u9898\uFF08\u672A\u5F00\u9F50 4 \u69FD\u7EA2\u7EBF\uFF1A\u5F53\u524D ${slotsMax}/4 \u69FD\uFF09`;
+      tone = "warn";
+      detail = "\u4F18\u5148\u6512\u788E\u7247\u5F00\u9F50 4 \u69FD\u6536\u76CA\u66F4\u9AD8\uFF0C\u9664\u975E\u89E6\u53D1\u60AC\u5D16\u6551\u81F3\u5C0A\u6676\u6D1E\u3002";
+    } else if (bestSoloTrigger) {
+      action = bestSoloTrigger.lockBays.length ? "lock_then_reroll" : "reroll_all";
+      tone = "warn";
+      lockBays = bestSoloTrigger.lockBays;
+      rerollBays = bestSoloTrigger.rerollBays;
+      expGain = bestSoloTrigger.expGain;
+      netGain = bestSoloTrigger.netGain;
+      const tagMap = { cliff_save: "\u60AC\u5D16\u6551\u77FF", ace_save: "\u7701\u738B\u724C\u907F\u649E\u8F66", plate_snipe: "\u77F3\u677F 4\xD7 \u72D9\u51FB" };
+      const lockStr = lockBays.length ? `\u5148\u6D3E\u69FD${lockBays.map((b) => b + 1).join("/")}\u9501\u5B9A\uFF0C\u518D` : "";
+      headline = `\u63A8\u8350\u300C${tagMap[bestSoloTrigger.kind]}\u300D\uFF1A${lockStr}\u6362\u69FD${bestSoloTrigger.bay + 1}\uFF08${cost} \u788E\u7247 \xB7 \u547D\u4E2D ${bestSoloTrigger.hitPct}%\uFF09`;
+      detail = `\u76EE\u6807\uFF1A${bestSoloTrigger.targetTxt}\uFF0C\u9884\u8BA1\u51C0\u589E\u4F30\u503C +${bestSoloTrigger.expGain}\u3002`;
+    } else if (allDry) {
+      headline = "\u4E0D\u6362\u4E3B\u9898\uFF08\u8D2B\u77FF\u9632\u5446\u5DF2\u89E6\u53D1\uFF09";
+      tone = "good";
+      detail = "\u672C\u6279\u7CBE\u51C6\u79CD\u5B50 1~320F \u65E0\u81F3\u5C0A\u4E14\u5C11\u4F20\u8BF4\uFF0C\u6362\u4E3B\u9898\u4E0D\u6539\u5E95\u5C42\u77FF\u7269\u8868\uFF0C\u5207\u52FF\u6D6A\u8D39\u788E\u7247\uFF01";
+    }
+    return {
+      mode: "offline",
+      action,
+      tone,
+      headline,
+      detail,
+      cost,
+      shards,
+      canAfford,
+      rerollCount,
+      slotRedline,
+      claimOrderTip,
+      dryGuard: allDry && !bestSoloTrigger,
+      lockBays,
+      rerollBays,
+      curWorth: Math.round((finalSteps || []).reduce((s, x) => s + (Number(x.worth) || 0), 0)),
+      expWorth: Math.round((finalSteps || []).reduce((s, x) => s + (Number(x.worth) || 0), 0) + expGain),
+      expGain,
+      netGain,
+      pctGain: 0,
+      collidedBays: [],
+      poolSample: []
+    };
+  }
   function buildLootPrefix(port, themeObj, start, seed, maxFloors, weights, plateWorth, job) {
     const noPlates = Array.isArray(job.plates) && job.plates.length === 0;
     const key = noPlates ? `pfx|*|${start}|${seed}` : `pfx|${themeObj.key}|${start}|${seed}`;
@@ -9517,7 +11555,7 @@
     const out = [];
     const pushMon = (m, cap) => {
       if (!m || seen.has(m.uid) || out.length >= cap) return;
-      const bk = beingKeyOf(T, m);
+      const bk = isMegaMon(T, m) ? `mega:${m.id}` : beingKeyOf(T, m);
       const cnt = beingCount.get(bk) || 0;
       if (cnt >= 3) return;
       beingCount.set(bk, cnt + 1);
@@ -9984,7 +12022,7 @@
             for (let sa = 0; sa < 3; sa++) {
               for (let sb = 0; sb < 3; sb++) {
                 const monA = a.ev.team[sa], monB = b.ev.team[sb];
-                if (beingKeyOf(T, monA) === beingKeyOf(T, monB)) continue;
+                if (beingKeyOf(T, monA) === beingKeyOf(T, monB) && !(isMegaMon(T, monA) && isMegaMon(T, monB) && monA.id !== monB.id)) continue;
                 const oldFit = getThemeCounterScore(T, monA, a.theme, poolCache, powerMap) + getThemeCounterScore(T, monB, b.theme, poolCache, powerMap);
                 const newFit = getThemeCounterScore(T, monB, a.theme, poolCache, powerMap) + getThemeCounterScore(T, monA, b.theme, poolCache, powerMap);
                 if (newFit < oldFit * 0.96) continue;
@@ -10174,6 +12212,22 @@
       const avgKnownWorth = dayOverview2.length ? Math.round(dayOverview2.reduce((s, x) => s + x.worth, 0) / dayOverview2.length) : Math.round(tierUnit * 5.2);
       const avgHiddenTier = classifyMineTier(avgKnownWorth, tierUnit, { mode: "online" });
       const earliestReturnAt2 = runningSlots.length ? Math.min(...runningSlots.map((s) => Number(s.end) || Infinity)) : 0;
+      const rerollAdvice2 = evaluateUgThemeReroll(T, {
+        mode: "online",
+        under,
+        themes,
+        atlas,
+        slotsMax,
+        openBays,
+        runningSlots,
+        claimableSlots,
+        finalSteps: finalSteps2,
+        skippedBays: skippedBays2,
+        leftToday,
+        legPrice,
+        deepest,
+        isPreviewMode
+      });
       if (onProgress) onProgress("\u8054\u673A\u7A33\u5065\u65B9\u6848\u8BA1\u7B97\u5B8C\u6210", 1);
       return {
         mode: "online",
@@ -10183,6 +12237,7 @@
         steps: finalSteps2,
         skippedBays: skippedBays2,
         waitBetterTip: waitBetterTip2,
+        rerollAdvice: rerollAdvice2,
         allInMode,
         allBusy: runningSlots.length >= slotsMax,
         isTomorrowPreview,
@@ -10756,6 +12811,23 @@
       }
     }
     const earliestReturnAt = runningSlots.length ? Math.min(...runningSlots.map((s) => Number(s.end) || Infinity)) : 0;
+    const rerollAdvice = evaluateUgThemeReroll(T, {
+      mode: "offline",
+      under,
+      themes,
+      atlas,
+      slotsMax,
+      openBays,
+      runningSlots,
+      claimableSlots,
+      finalSteps,
+      skippedBays,
+      leftToday,
+      legPrice,
+      deepest,
+      isPreviewMode,
+      runsData: runs
+    });
     if (onProgress) onProgress("\u7CBE\u51C6\u79CD\u5B50\u5168\u5C40\u65B9\u6848\u8BA1\u7B97\u5B8C\u6210", 1);
     return {
       mode: "offline",
@@ -10768,6 +12840,7 @@
       steps: finalSteps,
       skippedBays,
       waitBetterTip,
+      rerollAdvice,
       allInMode,
       allBusy: runningSlots.length >= slotsMax,
       isTomorrowPreview,
@@ -10887,6 +12960,17 @@
         domStartVal,
         hasConflict: !!conflictMon
       }));
+    }
+    if (!isPreview && !staleReason && Array.isArray(cachedPlan.skippedBays) && cachedPlan.skippedBays.length) {
+      for (const sk of cachedPlan.skippedBays) {
+        const bay = Number(sk.bay);
+        if (busyBays.has(bay)) continue;
+        const curTheme = under.next?.[bay];
+        if (curTheme && sk.theme && curTheme !== sk.theme) {
+          staleReason = `\u8F6E\u7A7A\u69FD${bay + 1} \u5DF2\u66F4\u6362\u65B0\u4E3B\u9898\uFF0C\u8BF7\u70B9\u51FB\u91CD\u65B0\u89C4\u5212\u4EE5\u91CD\u6392\u6700\u4F18\u5751\u4F4D`;
+          break;
+        }
+      }
     }
     const totGeodes = [0, 0, 0, 0, 0];
     let totFloors = 0, totWorth = 0, totHigh = 0, totMoney = 0, totShards = 0;
@@ -12699,6 +14783,25 @@
   function isLegend(T, m) {
     return !!(T.Game.isLegend && T.Game.isLegend(m.id));
   }
+  function poolDedupKey(T, m, bySpecies = true) {
+    if (!m) return "";
+    if (isMegaMon(T, m)) return `mega:${m.id}`;
+    return bySpecies ? speciesKeyOf(T, m) : beingKeyOf(T, m);
+  }
+  function resolveIncumbentTeam(T, teamKey, pool, rules) {
+    const saved = T?.Game?.S?.eventTeams?.[teamKey];
+    if (!Array.isArray(saved) || !saved.length) return null;
+    const byUid = /* @__PURE__ */ new Map();
+    for (const m of pool) if (m && m.uid != null) byUid.set(String(m.uid), m);
+    const resolved = [];
+    for (const u of saved) {
+      const m = byUid.get(String(u));
+      if (m) resolved.push(m);
+    }
+    if (resolved.length < Math.min(rules.maxLen || 6, pool.length)) return null;
+    const trimmed = resolved.slice(0, rules.maxLen || 6);
+    return isValidEventTeam(T, trimmed, rules) ? trimmed : null;
+  }
   function isValidEventTeam(T, list, {
     maxLen = 6,
     maxLegend = 1,
@@ -12806,8 +14909,8 @@
       ailScore: totalAil / foes.length
     };
   }
-  function pruneBattlePool(T, rawList, { maxOverall = 68, perType = 6, maxLegend = 24, maxMega = 20, maxStatus = 16 } = {}) {
-    if (!Array.isArray(rawList) || rawList.length <= 160) return rawList || [];
+  function pruneBattlePool(T, rawList, { maxOverall = 84, perType = 8, maxLegend = 28, maxMega = 26, maxStatus = 24, maxTank = 18 } = {}) {
+    if (!Array.isArray(rawList) || rawList.length <= 180) return rawList || [];
     const G = T.Game;
     const ST_MOVES = T.STATUS?.MOVES || {};
     const powerOf = (m) => {
@@ -12818,6 +14921,13 @@
       const rk = G.rankOf ? Number(G.rankOf(m)) || 0 : Number(m.rank) || 0;
       const tasteBonus = m.taste?.n ? 1 + Math.min(0.18, Number(m.taste.n) * 8e-3) : 1;
       return bst * (lv / 100) * Math.pow(1.16, rk) * (m.shiny ? 1.15 : 1) * tasteBonus;
+    };
+    const bulkOf = (m) => {
+      const st = G.DEX?.[m.id]?.stats;
+      if (!st) return 0;
+      const lv = Math.max(1, Number(m.level) || 1);
+      const rk = G.rankOf ? Number(G.rankOf(m)) || 0 : Number(m.rank) || 0;
+      return (st.hp || 0) * ((st.def || 0) + (st.spd || 0)) * (lv / 100) * Math.pow(1.16, rk) * (m.shiny ? 1.15 : 1);
     };
     const hasPureStatus = (m) => {
       try {
@@ -12833,15 +14943,15 @@
     const bestBySp = /* @__PURE__ */ new Map();
     for (const m of rawList) {
       if (!m || !m.id) continue;
-      const sp = speciesKeyOf(T, m);
+      const sp = poolDedupKey(T, m, true);
       const banKey = Array.isArray(m.ban) && m.ban.length ? m.ban.slice().sort().join(",") : "";
       const k = `${sp}|${banKey}`;
       const p = powerOf(m);
       const cur = bestBySp.get(k);
-      if (!cur || p > cur.p) bestBySp.set(k, { m, p });
+      if (!cur || p > cur.p) bestBySp.set(k, { m, p, b: bulkOf(m) });
     }
     const deduped = Array.from(bestBySp.values()).sort((a, b) => b.p - a.p);
-    if (deduped.length <= 160) return deduped.map((x) => x.m);
+    if (deduped.length <= 180) return deduped.map((x) => x.m);
     const picked = [];
     const seenUid = /* @__PURE__ */ new Set();
     const add = (m) => {
@@ -12893,6 +15003,8 @@
         statusN++;
       }
     }
+    const byBulk = deduped.filter((it) => !seenUid.has(it.m.uid) && !isMegaMon(T, it.m) && !isLegend(T, it.m)).sort((a, b) => b.b - a.b);
+    for (let i = 0; i < Math.min(maxTank, byBulk.length); i++) add(byBulk[i].m);
     return picked;
   }
   function preScoreMonAgainstFoes(T, m, fighterFn, foes, sky) {
@@ -12907,7 +15019,7 @@
         if (out.length >= lim) break;
         const m = it.mon;
         if (!m || seen.has(m.uid)) continue;
-        const sk = uniqueBySpecies ? speciesKeyOf(T, m) : beingKeyOf(T, m);
+        const sk = poolDedupKey(T, m, uniqueBySpecies);
         if (seenKey.has(sk)) continue;
         seen.add(m.uid);
         seenKey.add(sk);
@@ -12916,24 +15028,29 @@
       return out;
     };
     const legends = dedupBucket(scored.filter((x) => !x.mon.lent && isLegend(T, x.mon) && !isMegaMon(T, x.mon)), quick ? 6 : 8);
-    const megas = dedupBucket(scored.filter((x) => !x.mon.lent && isMegaMon(T, x.mon)), quick ? 6 : 8);
+    const megas = dedupBucket(scored.filter((x) => !x.mon.lent && isMegaMon(T, x.mon)), quick ? 8 : 10);
     const regulars = dedupBucket(scored.filter((x) => !x.mon.lent && !isLegend(T, x.mon) && !isMegaMon(T, x.mon)), quick ? 18 : 26);
+    const tanks = dedupBucket(
+      scored.filter((x) => !x.mon.lent && !isLegend(T, x.mon) && !isMegaMon(T, x.mon)).sort((a, b) => (b.tankScore || 0) - (a.tankScore || 0)),
+      quick ? 6 : 8
+    );
     const lends = includeLend ? dedupBucket(scored.filter((x) => !!x.mon.lent), quick ? 6 : 8) : [];
     const ailmenters = dedupBucket(
       scored.filter((x) => (x.ailScore || 0) > 0 && !x.mon.lent && !isLegend(T, x.mon) && !isMegaMon(T, x.mon)).sort((a, b) => (b.ailScore || 0) - (a.ailScore || 0)),
       6
     );
-    return { legends, megas, regulars, lends, ailmenters };
+    return { legends, megas, regulars, tanks, lends, ailmenters };
   }
   function candidatesForSlot(T, team, slotIdx, buckets) {
     const cur = team[slotIdx];
     const curIsLeg = cur && isLegend(T, cur) && !isMegaMon(T, cur);
     const curIsMega = cur && isMegaMon(T, cur);
     const curIsLend = cur && !!cur.lent;
-    const order = curIsLeg ? [buckets.legends, buckets.regulars, buckets.ailmenters, buckets.megas, buckets.lends] : curIsMega ? [buckets.megas, buckets.regulars, buckets.ailmenters, buckets.legends, buckets.lends] : curIsLend ? [buckets.lends, buckets.regulars, buckets.ailmenters, buckets.legends, buckets.megas] : [buckets.regulars, buckets.ailmenters, buckets.lends, buckets.megas, buckets.legends];
+    const order = curIsLeg ? [buckets.legends, buckets.regulars, buckets.tanks, buckets.ailmenters, buckets.megas, buckets.lends] : curIsMega ? [buckets.megas, buckets.regulars, buckets.tanks, buckets.ailmenters, buckets.legends, buckets.lends] : curIsLend ? [buckets.lends, buckets.regulars, buckets.tanks, buckets.ailmenters, buckets.legends, buckets.megas] : [buckets.regulars, buckets.tanks, buckets.ailmenters, buckets.lends, buckets.megas, buckets.legends];
     const out = [];
     const seen = /* @__PURE__ */ new Set();
     for (const arr of order) {
+      if (!arr) continue;
       for (const m of arr) {
         if (!m || seen.has(m.uid)) continue;
         seen.add(m.uid);
@@ -12997,6 +15114,8 @@
       seedSigSet.add(sig);
       candidateSeeds.push(tm);
     };
+    const incumbentTeam = !poolOverride ? resolveIncumbentTeam(T, `zone:${zoneId}`, pool, teamRules) : null;
+    if (incumbentTeam) pushSeed(incumbentTeam);
     pushSeed(buildSeedTeam(T, scored, teamRules));
     const tankScored = scored.slice().sort((a, b) => b.tankScore - a.tankScore);
     if (buckets.ailmenters.length) {
@@ -13061,12 +15180,30 @@
       }
     }
     let confirmed;
+    let keptExisting = false;
+    let incumbentDelta = 0;
     if (quick && !wantTally && bestRes.winRate === 0 && bestRes.avgFar < 0.65) {
       confirmed = bestRes;
     } else {
       const isSuspense = bestRes.winRate >= 0.35 && bestRes.winRate <= 0.85;
       const effFinalRuns = isSuspense ? Math.max(finalRuns, quick ? 64 : 80) : quick && !wantTally && bestRes.winRate >= 1 && bestRes.avgHpLeft >= 0.35 ? Math.min(finalRuns, 20) : finalRuns;
       confirmed = arena.evaluate(bestTeam, effFinalRuns, "final", 0, wantTally);
+      if (incumbentTeam) {
+        const incSig = teamSig(incumbentTeam);
+        if (incSig === teamSig(bestTeam)) {
+          keptExisting = true;
+        } else {
+          const incEv = arena.evaluate(incumbentTeam, effFinalRuns, "final", 0, wantTally);
+          incumbentDelta = confirmed.winRate - incEv.winRate;
+          const smallGain = incumbentDelta < 0.02 && !(confirmed.winRate >= 0.98 && incEv.winRate >= 0.98 && confirmed.avgHpLeft - incEv.avgHpLeft >= 0.06) && !(confirmed.winRate === 0 && incEv.winRate === 0 && confirmed.avgFar - incEv.avgFar >= 0.05);
+          if (smallGain) {
+            bestTeam = incumbentTeam;
+            confirmed = incEv;
+            keptExisting = true;
+            incumbentDelta = 0;
+          }
+        }
+      }
     }
     let dmgShares = null;
     if (wantTally && confirmed.tally) {
@@ -13082,6 +15219,8 @@
     return {
       arena,
       team: bestTeam,
+      keptExisting,
+      incumbentDelta,
       wins: confirmed.wins,
       attempts: confirmed.attempts,
       winRate: confirmed.winRate,
@@ -13401,6 +15540,9 @@
         name: monName(T, tg.foeId),
         tier: tg.tier,
         isMega: tg.isMega,
+        isWorldBoss: !!tg.z?.wb,
+        keptExisting: !!res.keptExisting,
+        incumbentDelta: Number(res.incumbentDelta) || 0,
         winRate: res.winRate,
         wins: res.wins,
         attempts: res.attempts,
@@ -13471,9 +15613,25 @@
       const pool = [...regOwn, ...regLends];
       if (!pool.length) continue;
       const scored = [];
+      const totalStages = arena.stages.length || 1;
       for (const m of pool) {
-        const mt = preScoreMonMetrics(T, m, arena.fighterOf, arena.sampleFoes.slice(0, 12), arena.skies[0]);
-        if (mt.score > 0) scored.push({ mon: m, score: mt.score, tankScore: mt.tankScore, ailScore: mt.ailScore });
+        let sBal = 0, sTank = 0, sAil = 0, validStages = 0;
+        for (let stIdx = 0; stIdx < arena.stages.length; stIdx++) {
+          const st = arena.stages[stIdx];
+          if (!st?.foes?.length) continue;
+          const sky = arena.skies?.[stIdx] || arena.skies?.[0] || null;
+          const mt = preScoreMonMetrics(T, m, arena.fighterOf, st.foes, sky);
+          if (mt.score > 0) {
+            const w = stIdx === totalStages - 1 ? 1.25 : 1;
+            sBal += mt.score * w;
+            sTank += mt.tankScore * w;
+            sAil += mt.ailScore * w;
+            validStages += w;
+          }
+        }
+        if (validStages > 0) {
+          scored.push({ mon: m, score: sBal / validStages, tankScore: sTank / validStages, ailScore: sAil / validStages });
+        }
       }
       if (!scored.length) continue;
       scored.sort((a, b) => b.score - a.score);
@@ -13488,6 +15646,8 @@
         sSeen.add(sig);
         seeds.push(tm);
       };
+      const incumbentLg = resolveIncumbentTeam(T, `league:${tg.reg}`, pool, rules);
+      if (incumbentLg) addSeed(incumbentLg);
       addSeed(buildSeedTeam(T, scored, rules));
       addSeed(buildSeedTeam(T, scored.slice().sort((a, b) => b.tankScore - a.tankScore), rules));
       if (!seeds.length) continue;
@@ -13527,7 +15687,21 @@
         }
       }
       const lgFinalRuns = bestRes.winRate >= 0.35 && bestRes.winRate <= 0.85 ? 64 : 36;
-      const conf = arena.evaluate(bestTeam, lgFinalRuns, "lg_final");
+      let conf = arena.evaluate(bestTeam, lgFinalRuns, "lg_final");
+      let keptExisting = false;
+      if (incumbentLg) {
+        if (lgSig(incumbentLg) === lgSig(bestTeam)) {
+          keptExisting = true;
+        } else {
+          const incConf = arena.evaluate(incumbentLg, lgFinalRuns, "lg_final");
+          const delta = conf.winRate - incConf.winRate;
+          if (delta < 0.02 && !(conf.winRate >= 0.98 && incConf.winRate >= 0.98 && conf.avgHpLeft - incConf.avgHpLeft >= 0.06)) {
+            bestTeam = incumbentLg;
+            conf = incConf;
+            keptExisting = true;
+          }
+        }
+      }
       const chain = [];
       if (conf.winRate >= 0.5 && tg.tier < 5) {
         for (let nt = tg.tier + 1; nt <= 5; nt++) {
@@ -13559,6 +15733,7 @@
         name: tg.name,
         tier: tg.tier,
         best: tg.best,
+        keptExisting,
         winRate: conf.winRate,
         wins: conf.wins,
         attempts: conf.attempts,
@@ -14336,9 +16511,20 @@
       return { mon: m, score: sc };
     }).sort((a, b) => b.score - a.score);
     const rules = { maxLen: 6, maxLegend: 6, maxMega: 1, maxLent: 0, uniqueSpecies: true, uniqueBySpecies: false };
+    const pickDistinct = (arr, lim) => {
+      const out = [], seen = /* @__PURE__ */ new Set();
+      for (const it of arr) {
+        if (out.length >= lim) break;
+        const k = poolDedupKey(T, it.mon, false);
+        if (seen.has(k)) continue;
+        seen.add(k);
+        out.push(it);
+      }
+      return out;
+    };
     const candyCands = [
-      ...scored.filter((x) => isMegaMon(T, x.mon)).slice(0, 4),
-      ...scored.filter((x) => !isMegaMon(T, x.mon)).slice(0, 20)
+      ...pickDistinct(scored.filter((x) => isMegaMon(T, x.mon)), 8),
+      ...pickDistinct(scored.filter((x) => !isMegaMon(T, x.mon)), 28)
     ];
     const fighterCache = /* @__PURE__ */ new Map();
     const compileAlly = (m) => {
@@ -14353,19 +16539,28 @@
     };
     const stepMod = Number(cfg.STEP) || 5;
     const campMod = Number(cfg.CAMP) || 5;
-    const evalTeam = (team, seeds = 2) => {
+    const evalTeam = (team, seeds = 4) => {
       const allies = team.map(compileAlly).filter(Boolean);
-      if (!allies.length) return { floors: 0, steps: 0 };
+      if (!allies.length) return { floors: 0, exactFloors: 0, steps: 0 };
       let fSum = 0, sSum = 0;
       for (let s = 0; s < seeds; s++) {
         const r = ctx.core.candyRun(allies, getFloorFighters, 1337 + s * 9973, stepMod, campMod, sky, 320);
         fSum += r.floors;
         sSum += r.steps;
       }
-      return { floors: Math.round(fSum / seeds), steps: Math.round(sSum / seeds) };
+      return { floors: Math.round(fSum / seeds), exactFloors: fSum / seeds, steps: Math.round(sSum / seeds) };
     };
+    const incumbentCandy = resolveIncumbentTeam(T, CR.TEAM_KEY || "candy", owned, rules);
     let bestTeam = buildSeedTeam(T, scored, rules);
-    let bestRes = evalTeam(bestTeam, 2);
+    let bestRes = evalTeam(bestTeam, 6);
+    if (incumbentCandy) {
+      const incEv = evalTeam(incumbentCandy, 6);
+      if (incEv.exactFloors > bestRes.exactFloors || incEv.exactFloors === bestRes.exactFloors && incEv.steps < bestRes.steps) {
+        bestTeam = incumbentCandy;
+        bestRes = incEv;
+      }
+    }
+    const testedCandy = /* @__PURE__ */ new Set([bestTeam.map((m) => m.uid).sort().join("|")]);
     for (let slot = 0; slot < bestTeam.length; slot++) {
       if (budget) await budget.maybeYield();
       if (onProgress) onProgress(`\u7CD6\u679C\u5DE5\u5382\u5BFB\u4F18 ${slot + 1}/${bestTeam.length}\u2026`);
@@ -14375,14 +16570,33 @@
         const trial = bestTeam.slice();
         trial[slot] = cand;
         if (!isValidEventTeam(T, trial, rules)) continue;
-        const res = evalTeam(trial, 2);
-        if (res.floors > bestRes.floors || res.floors === bestRes.floors && res.steps < bestRes.steps) {
+        const sig = trial.map((m) => m.uid).sort().join("|");
+        if (testedCandy.has(sig)) continue;
+        testedCandy.add(sig);
+        const q3 = evalTeam(trial, 3);
+        if (q3.exactFloors < bestRes.exactFloors - 2.5) continue;
+        const res = evalTeam(trial, 6);
+        if (res.exactFloors > bestRes.exactFloors + 0.05 || Math.abs(res.exactFloors - bestRes.exactFloors) <= 0.05 && res.steps < bestRes.steps) {
           bestTeam = trial;
           bestRes = res;
         }
       }
     }
-    const finalEv = evalTeam(bestTeam, 4);
+    let finalEv = evalTeam(bestTeam, 8);
+    let keptExisting = false;
+    if (incumbentCandy) {
+      const incSig = incumbentCandy.map((m) => m.uid).sort().join("|");
+      if (incSig === bestTeam.map((m) => m.uid).sort().join("|")) {
+        keptExisting = true;
+      } else {
+        const inc8 = evalTeam(incumbentCandy, 8);
+        if (finalEv.exactFloors <= inc8.exactFloors * 1.02 && finalEv.exactFloors - inc8.exactFloors < 2) {
+          bestTeam = incumbentCandy;
+          finalEv = inc8;
+          keptExisting = true;
+        }
+      }
+    }
     const predFloor = finalEv.floors;
     let rareCandies = 0;
     const sbAt = Number(cfg.SB_AT) || 10, sbEv = Number(cfg.SB_EVERY) || 10;
@@ -14403,6 +16617,7 @@
       leftRuns: Math.max(0, perDay - runsToday),
       bestEver: typeof CR.best === "function" ? Number(CR.best()) || 0 : 0,
       teamKey: CR.TEAM_KEY || "candy",
+      keptExisting,
       team: bestTeam.map((m, idx) => ({
         slot: idx + 1,
         uid: m.uid,
@@ -14453,10 +16668,22 @@
       return { mon: m, score: bst * ((Number(m.level) || 1) / 100) * Math.pow(1.15, rk) * (m.shiny ? 1.15 : 1) * Math.max(0.5, eff) };
     }).sort((a, b) => b.score - a.score);
     const rules = { maxLen: teamSize, maxLegend: teamSize, maxMega: 1, maxLent: 0, uniqueSpecies: true, uniqueBySpecies: false };
+    const pickBlocDistinct = (arr, lim) => {
+      const out = [], seen = /* @__PURE__ */ new Set();
+      for (const it of arr) {
+        if (out.length >= lim) break;
+        const k = poolDedupKey(T, it.mon, false);
+        if (seen.has(k)) continue;
+        seen.add(k);
+        out.push(it);
+      }
+      return out;
+    };
     const blocCands = [
-      ...pool.filter((x) => isMegaMon(T, x.mon)).slice(0, 4),
-      ...pool.filter((x) => !isMegaMon(T, x.mon)).slice(0, 24)
+      ...pickBlocDistinct(pool.filter((x) => isMegaMon(T, x.mon)), 6),
+      ...pickBlocDistinct(pool.filter((x) => !isMegaMon(T, x.mon)), 26)
     ];
+    const incumbentBloc = resolveIncumbentTeam(T, BB.TEAM_KEY || "bloc", owned, rules);
     let bestTeam = buildSeedTeam(T, pool, rules);
     const memo = /* @__PURE__ */ new Map();
     const evalTeam = (team) => {
@@ -14496,6 +16723,14 @@
       return a.dmg - b.dmg;
     };
     let bestEv = evalTeam(bestTeam);
+    let incBlocEv = null;
+    if (incumbentBloc) {
+      incBlocEv = evalTeam(incumbentBloc);
+      if (cmpPlan(incBlocEv, bestEv) > 0) {
+        bestTeam = incumbentBloc;
+        bestEv = incBlocEv;
+      }
+    }
     for (let slot = 0; slot < bestTeam.length; slot++) {
       if (budget) await budget.maybeYield();
       if (onProgress) onProgress(`\u65B9\u5757\u9996\u9886 10 \u5BA0\u5BFB\u4F18 ${slot + 1}/${bestTeam.length}\u2026`);
@@ -14526,6 +16761,17 @@
         }
       }
     }
+    let keptExisting = false;
+    if (incumbentBloc && incBlocEv) {
+      const sameOrder = incumbentBloc.length === bestTeam.length && incumbentBloc.every((m, idx) => m.uid === bestTeam[idx]?.uid);
+      if (sameOrder) {
+        keptExisting = true;
+      } else if (bestEv.step === incBlocEv.step && bestEv.dmg <= incBlocEv.dmg * 1.02) {
+        bestTeam = incumbentBloc;
+        bestEv = incBlocEv;
+        keptExisting = true;
+      }
+    }
     let stepLabel = `\u7B2C ${bestEv.step + 1} \u9636`;
     try {
       if (typeof BB.stepName === "function") {
@@ -14554,6 +16800,7 @@
       runsToday,
       leftRuns: Math.max(0, perDay - runsToday),
       teamKey: BB.TEAM_KEY || "bloc",
+      keptExisting,
       tested: memo.size,
       team: bestTeam.map((m, idx) => ({
         slot: idx + 1,
@@ -14566,6 +16813,415 @@
         earlyBurst: idx < 3,
         spSec: (12 * (0.35 + 0.65 * idx / Math.max(1, teamSize))).toFixed(1)
       })),
+      ms: Math.round(performance.now() - t0)
+    };
+  }
+  function analyzeArceusWorldBoss(T) {
+    const G = T?.Game, WB = T?.WorldBoss, LZ = T?.LegendZones;
+    if (!G?.S || !WB) return null;
+    try {
+      const st = typeof WB.state === "function" ? WB.state() || null : null;
+      const s2 = typeof WB.second === "function" ? WB.second() || null : null;
+      const active = s2 || st;
+      if (!active) return null;
+      let strongTypes = [];
+      try {
+        const raw = typeof WB.strongTypes === "function" ? WB.strongTypes(active) : [];
+        if (Array.isArray(raw)) strongTypes = raw.filter(Boolean);
+      } catch {
+      }
+      let autoTeam = [];
+      try {
+        const rawTeam = typeof WB.autoTeam === "function" ? WB.autoTeam(active) : [];
+        if (Array.isArray(rawTeam)) autoTeam = rawTeam.filter((m) => m && m.id);
+      } catch {
+      }
+      let meanDmg = 0;
+      try {
+        if (autoTeam.length && typeof WB.mean === "function") {
+          meanDmg = Math.round(Number(WB.mean(autoTeam, active)) || 0);
+        }
+      } catch {
+      }
+      const caught = typeof WB.caught === "function" ? !!WB.caught() : false;
+      const catchable = typeof WB.catchable === "function" ? !!WB.catchable() : false;
+      const leftAttacks = typeof WB.left === "function" ? Math.max(0, Number(WB.left()) || 0) : 0;
+      const wbZone = typeof LZ?.get === "function" ? LZ.get(493) : null;
+      const eliteOpen = !!(wbZone && typeof LZ?.eliteOpen === "function" && LZ.eliteOpen(wbZone));
+      const eliteBest = typeof LZ?.eliteBest === "function" ? Number(LZ.eliteBest(493)) || 0 : 0;
+      const chromaStage = typeof LZ?.chromaStage === "function" ? Number(LZ.chromaStage(493)) || 0 : 0;
+      const nextEliteTier = eliteBest < 5 ? eliteBest + 1 : chromaStage === 2 ? 6 : 0;
+      const ownedPlateTypes = /* @__PURE__ */ new Set();
+      for (const k of Object.keys(G.S?.plates || {})) if (G.S.plates[k]) ownedPlateTypes.add(String(k));
+      for (const k of Object.keys(G.S?.under?.plates || {})) if (G.S.under.plates[k]) ownedPlateTypes.add(String(k));
+      const allOwned = getAllOwnedMons(T);
+      for (const m of allOwned) {
+        if (!m || m.shiny) continue;
+        const id = Number(m.id);
+        if (id >= 49301 && id <= 49317) {
+          const pt = T.FORMS?.plateOf?.(id) || G.DEX?.[id]?.types?.[0] || `form:${id}`;
+          ownedPlateTypes.add(String(pt));
+        }
+      }
+      return {
+        isSecondShield: !!s2,
+        phase: String(active.phase || st?.phase || ""),
+        shieldType: String(active.type || ""),
+        shieldTypeZh: active.type ? typeName(active.type) : "",
+        bars: Number(active.bars) || 0,
+        barsLeft: Number(active.barsLeft) || 0,
+        hp: Number(active.hp) || 0,
+        dealt: Number(active.dealt) || 0,
+        leftHp: Number(active.left) || 0,
+        pctLeft: Math.max(0, Math.min(100, Math.round((Number(active.pct) || 0) * 100))),
+        strongTypes,
+        strongTypesZh: strongTypes.map((tp) => typeName(tp)),
+        autoTeam: autoTeam.map((m) => ({
+          uid: m.uid,
+          id: m.id,
+          name: monName(T, m.id),
+          level: Number(m.level) || 1,
+          rank: G.rankOf ? G.rankOf(m) : Number(m.rank) || 0,
+          shiny: !!m.shiny
+        })),
+        meanDmg,
+        caught,
+        catchable,
+        leftAttacks,
+        platesCount: Math.min(17, ownedPlateTypes.size),
+        eliteOpen,
+        eliteBest,
+        chromaStage,
+        nextEliteTier
+      };
+    } catch {
+      return null;
+    }
+  }
+  async function scanArceusElite(T, { tier = null, budget = null } = {}) {
+    const G = T?.Game, LZ = T?.LegendZones;
+    if (!G?.S || !LZ) return { error: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+    const wbZone = typeof LZ.get === "function" ? LZ.get(493) : null;
+    if (!wbZone) return { error: "\u672A\u627E\u5230\u963F\u5C14\u5B99\u65AF\u7CBE\u82F1\u6218\u914D\u7F6E" };
+    const best = typeof LZ.eliteBest === "function" ? Number(LZ.eliteBest(493)) || 0 : 0;
+    const chromaStage = typeof LZ.chromaStage === "function" ? Number(LZ.chromaStage(493)) || 0 : 0;
+    const targetTier = Number(tier) || (best < 5 ? best + 1 : chromaStage === 2 ? 6 : 5);
+    const foeId = typeof LZ.eliteFoe === "function" ? LZ.eliteFoe(wbZone) || 493 : 493;
+    const t0 = performance.now();
+    const ctx = createArenaContext(T);
+    const res = await huntRaidTeam(ctx, 493, foeId, targetTier, {
+      includeLend: false,
+      // 阿尔宙斯精英战禁好友借宠
+      quick: false,
+      finalRuns: 48,
+      budget
+    });
+    if (!res) return { error: "\u6682\u65E0\u53EF\u7528\u9635\u5BB9\u53C2\u4E0E\u963F\u5C14\u5B99\u65AF\u7CBE\u82F1\u6218\u6F14\u7B97" };
+    return {
+      zoneId: 493,
+      foeId,
+      name: monName(T, foeId),
+      tier: targetTier,
+      keptExisting: !!res.keptExisting,
+      incumbentDelta: Number(res.incumbentDelta) || 0,
+      winRate: res.winRate,
+      wins: res.wins,
+      attempts: res.attempts,
+      avgSteps: Math.round(res.avgSteps),
+      team: res.team.map((m) => ({
+        uid: m.uid,
+        id: m.id,
+        name: monName(T, m.id),
+        level: m.level,
+        rank: G.rankOf ? G.rankOf(m) : m.rank || 0,
+        shiny: !!m.shiny
+      })),
+      ms: Math.round(performance.now() - t0)
+    };
+  }
+  function buildSmartBanCandidates(T, mon, foeTypesList, sky = null) {
+    const G = T.Game, MV = T.MOVES || {}, ST_MOVES = T.STATUS?.MOVES || {}, chart = T.TYPE_CHART || {};
+    const types = Object.keys(chart);
+    const lv = Number(mon.level) || 1;
+    const learn = (typeof G.learnOf === "function" ? G.learnOf(Object.assign({}, mon, { ban: [] })) : []) || [];
+    const seen = /* @__PURE__ */ new Set();
+    const dmgMoves = [];
+    const pureStatusMoves = [];
+    const uselessStatusMoves = [];
+    const s = typeof G.statsOf === "function" ? G.statsOf(mon) || {} : {};
+    const ownTypes = G.DEX?.[mon.id]?.types || [];
+    for (const [atLv, key] of learn) {
+      if (atLv > lv || seen.has(key) || !MV[key]) continue;
+      seen.add(key);
+      const pow = Number(G.movePower?.(key, mon)) || 0;
+      if (pow > 0) {
+        const mv = MV[key];
+        const stab = ownTypes.includes(mv.type) ? 1.5 : 1;
+        const isPhys = mv.cat === "phys" || mv.cat === "physical" || !!mv.phys;
+        const stat = isPhys ? Number(s.atk) || 100 : Number(s.spa) || 100;
+        const skyMul = sky ? sky[types.indexOf(mv.type)] ?? 1 : 1;
+        let avgEff = 1;
+        if (foeTypesList.length) {
+          let sumE = 0;
+          for (const fts of foeTypesList) {
+            let e = 1;
+            for (const dt of fts) e *= chart[mv.type]?.[dt] ?? 1;
+            sumE += Math.min(4, Math.max(0.25, e));
+          }
+          avgEff = sumE / foeTypesList.length;
+        }
+        const acc = Math.min(100, Number(mv.acc) || 100) / 100;
+        const score = pow * stab * avgEff * acc * skyMul * (stat / 100);
+        dmgMoves.push({ key, score });
+      } else if (ST_MOVES[key]) {
+        pureStatusMoves.push(key);
+      } else {
+        uselessStatusMoves.push(key);
+      }
+    }
+    dmgMoves.sort((a, b) => b.score - a.score);
+    const curBan = Array.isArray(mon.ban) ? mon.ban.slice().sort() : [];
+    const out = [];
+    const seenSig = /* @__PURE__ */ new Set();
+    const push = (arr) => {
+      const clean = Array.from(new Set(arr)).sort();
+      const sig = clean.join(",");
+      if (seenSig.has(sig)) return;
+      seenSig.add(sig);
+      out.push(clean);
+    };
+    push(curBan);
+    push([]);
+    push(uselessStatusMoves);
+    if (pureStatusMoves.length) push([...uselessStatusMoves, ...pureStatusMoves]);
+    for (const keepK of [1, 2, 3]) {
+      if (dmgMoves.length > keepK) {
+        const banWeak = dmgMoves.slice(keepK).map((x) => x.key);
+        push([...uselessStatusMoves, ...banWeak]);
+        if (pureStatusMoves.length) push([...uselessStatusMoves, ...pureStatusMoves, ...banWeak]);
+      }
+    }
+    return out;
+  }
+  async function optimizeTeamWithBans(T, {
+    mode = "raid",
+    // 'raid' | 'candy'
+    zoneId = null,
+    tier = 6,
+    includeLend = false,
+    budget = null,
+    onProgress = null
+  } = {}) {
+    const G = T?.Game;
+    if (!G?.S) return { error: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+    const t0 = performance.now();
+    if (mode === "candy") {
+      const CR = T.CandyRun, cfg = T.CONFIG?.CANDY_RUN || {};
+      if (!CR) return { error: "\u7CD6\u679C\u5DE5\u5382\u6A21\u5757\u672A\u5C31\u7EEA" };
+      const base = await solveCandyRun(T, { budget, onProgress: (m) => onProgress && onProgress(`\u57FA\u51C6\u914D\u961F\uFF1A${m}`) });
+      if (!base || base.error || !base.team?.length) return base || { error: "\u7CD6\u679C\u5DE5\u5382\u914D\u961F\u5931\u8D25" };
+      const ctx2 = createArenaContext(T);
+      const today = resolveCandyToday(T) || { type: base.dayType || "normal", day: "fallback" };
+      const dayType = today.type || base.dayType || "normal";
+      const types = Object.keys(T.TYPE_CHART || {});
+      const sky = types.map(() => 1);
+      const floorCache = /* @__PURE__ */ new Map();
+      const getFloorFighters = (f) => {
+        if (floorCache.has(f)) return floorCache.get(f);
+        let fl = null;
+        try {
+          fl = typeof CR.floorOf === "function" ? CR.floorOf(f, today) : null;
+        } catch {
+        }
+        if (!fl?.team?.length) {
+          floorCache.set(f, null);
+          return null;
+        }
+        const foes = [];
+        for (let i = 0; i < fl.team.length; i++) {
+          const [fid, flv] = fl.team[i];
+          const compiled = compileFighter(T, { uid: `crb_${f}_${i}_${fid}`, id: fid, level: flv || fl.level || 50, xp: 0, foe: true, rank: fl.rank || 0, statMult: fl.statMult || 1, hp: 1 }, [], null, null);
+          if (compiled) foes.push(compiled);
+        }
+        floorCache.set(f, foes);
+        return foes;
+      };
+      const stepMod = Number(cfg.STEP) || 5;
+      const campMod = Number(cfg.CAMP) || 5;
+      const evalMons = (mons, seeds = 4) => {
+        const allies = mons.map((m) => {
+          const cp = Object.assign({}, m);
+          delete cp.hp;
+          delete cp.status;
+          return compileFighter(T, cp, [], null, null);
+        }).filter(Boolean);
+        if (!allies.length) return { floors: 0, exactFloors: 0 };
+        let sum = 0;
+        for (let s = 0; s < seeds; s++) sum += ctx2.core.candyRun(allies, getFloorFighters, 1337 + s * 9973, stepMod, campMod, sky, 320).floors;
+        return { floors: Math.round(sum / seeds), exactFloors: sum / seeds };
+      };
+      const teamMons = base.team.map((x) => G.getMon?.(x.uid)).filter(Boolean);
+      if (!teamMons.length) return { error: "\u672A\u627E\u5230\u53EF\u4F18\u5316\u7684\u961F\u4F0D\u6210\u5458" };
+      const beforeEv2 = evalMons(teamMons, 6);
+      const work2 = teamMons.map((m) => Object.assign({}, m, { ban: Array.isArray(m.ban) ? m.ban.slice() : [] }));
+      let bestEv2 = beforeEv2;
+      for (let i = 0; i < work2.length; i++) {
+        if (budget) await budget.maybeYield();
+        if (onProgress) onProgress(`\u7CD6\u679C\u7981\u62DB\u5BFB\u4F18 ${i + 1}/${work2.length} \xB7 ${monName(T, work2[i].id)}\u2026`);
+        const cands = buildSmartBanCandidates(T, work2[i], [[dayType]], sky);
+        for (const banSet of cands) {
+          const prev = work2[i].ban;
+          work2[i].ban = banSet;
+          const ev = evalMons(work2, 4);
+          if (ev.exactFloors > bestEv2.exactFloors + 0.15) {
+            const conf = evalMons(work2, 6);
+            if (conf.exactFloors > bestEv2.exactFloors + 0.15) bestEv2 = conf;
+            else work2[i].ban = prev;
+          } else {
+            work2[i].ban = prev;
+          }
+        }
+      }
+      const finalEv2 = evalMons(work2, 8);
+      const banPlan2 = work2.map((m, idx) => {
+        const orig = Array.isArray(teamMons[idx].ban) ? teamMons[idx].ban.slice().sort() : [];
+        const next = Array.isArray(m.ban) ? m.ban.slice().sort() : [];
+        return {
+          uid: m.uid,
+          id: m.id,
+          name: monName(T, m.id),
+          shiny: !!m.shiny,
+          rank: G.rankOf ? G.rankOf(m) : m.rank || 0,
+          prevBan: orig,
+          nextBan: next,
+          changed: orig.join(",") !== next.join(",")
+        };
+      });
+      return {
+        mode: "candy",
+        targetLabel: `\u7CD6\u679C\u5DE5\u5382\uFF08${typeName(dayType)}\u7CFB\uFF09`,
+        teamKey: base.teamKey || "candy",
+        beforeVal: beforeEv2.floors,
+        afterVal: finalEv2.floors,
+        beforeLabel: `${beforeEv2.floors} \u5C42`,
+        afterLabel: `${finalEv2.floors} \u5C42`,
+        gainLabel: finalEv2.floors > beforeEv2.floors ? `+${finalEv2.floors - beforeEv2.floors} \u5C42` : "\u5DF2\u8FBE\u6700\u4F18",
+        improved: finalEv2.floors > beforeEv2.floors || banPlan2.some((x) => x.changed),
+        team: banPlan2,
+        banPlan: banPlan2,
+        ms: Math.round(performance.now() - t0)
+      };
+    }
+    const LZ = T.LegendZones;
+    const autoTarget = resolveDefaultMegaPrepTarget(T);
+    const targetZoneId = Number(zoneId) || autoTarget.zoneId || 493;
+    const z = LZ?.get?.(targetZoneId);
+    if (!z) return { error: "\u672A\u627E\u5230\u76EE\u6807\u56E2\u6218\u5173\u5361" };
+    const foeId = typeof LZ.eliteFoe === "function" ? LZ.eliteFoe(z) || z.id : z.id;
+    const targetTier = Number(tier) || 6;
+    const ctx = createArenaContext(T);
+    const allowLend = !!includeLend && !z.wb;
+    if (onProgress) onProgress(`\u6B63\u5728\u6C42\u89E3 ${monName(T, foeId)} \u57FA\u51C6\u961F\u4F0D\u2026`);
+    const baseRes = await huntRaidTeam(ctx, targetZoneId, foeId, targetTier, {
+      includeLend: allowLend,
+      quick: true,
+      finalRuns: 32,
+      budget
+    });
+    if (!baseRes || !baseRes.team?.length) return { error: "\u65E0\u6CD5\u751F\u6210\u57FA\u51C6\u961F\u4F0D" };
+    const arena = baseRes.arena;
+    const foeTypesList = (arena.foeF.trio && arena.foeF.trio.length > 1 ? arena.foeF.trio : [arena.foeF]).map((f) => (f.t || []).map((ti) => Object.keys(T.TYPE_CHART || {})[ti]).filter(Boolean));
+    const origTeam = baseRes.team.map((m) => Object.assign({}, m));
+    const beforeEv = arena.evaluate(origTeam, 40, "ban_cmp");
+    const work = origTeam.map((m) => Object.assign({}, m, { ban: Array.isArray(m.ban) ? m.ban.slice() : [] }));
+    let bestEv = beforeEv;
+    const cmpEv = (a, b) => Math.abs(a.winRate - b.winRate) > 0.01 ? a.winRate - b.winRate : a.winRate >= 0.95 ? a.avgHpLeft - b.avgHpLeft : a.avgFar - b.avgFar;
+    for (let i = 0; i < work.length; i++) {
+      if (work[i].lent) continue;
+      if (budget) await budget.maybeYield();
+      if (onProgress) onProgress(`\u8054\u5408\u7981\u62DB\u5BFB\u4F18 ${i + 1}/${work.length} \xB7 ${monName(T, work[i].id)}\u2026`);
+      const cands = buildSmartBanCandidates(T, work[i], foeTypesList, arena.sky);
+      for (const banSet of cands) {
+        const prev = work[i].ban;
+        if (prev.slice().sort().join(",") === banSet.join(",")) continue;
+        work[i].ban = banSet;
+        const quickEv = arena.evaluate(work, 16, "ban_q");
+        if (cmpEv(quickEv, bestEv) > 0 || quickEv.winRate >= bestEv.winRate - 0.02 && bestEv.winRate < 0.95) {
+          const fullEv = arena.evaluate(work, 40, "ban_cmp");
+          if (cmpEv(fullEv, bestEv) > 0.015 || fullEv.winRate - bestEv.winRate >= 0.025) {
+            bestEv = fullEv;
+          } else {
+            work[i].ban = prev;
+          }
+        } else {
+          work[i].ban = prev;
+        }
+      }
+    }
+    if (bestEv.winRate < 0.96) {
+      if (onProgress) onProgress("\u6B63\u5728\u8054\u5408\u68C0\u6D4B\u7981\u62DB\u8D28\u53D8\u66FF\u8865\u5BA0\u2026");
+      const ownedPool = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 80 && !(typeof G.can === "function" && G.can(m, "zone", targetZoneId)));
+      const pruned = ownedPool.length > 140 ? pruneBattlePool(T, ownedPool) : ownedPool;
+      const scoreFoes = arena.foeF.trio && arena.foeF.trio.length > 1 ? arena.foeF.trio : [arena.foeF];
+      const bench = pruned.filter((m) => !work.some((w) => w.uid === m.uid)).map((m) => ({ mon: m, sc: preScoreMonMetrics(T, m, arena.fighterOf, scoreFoes, arena.sky).score })).sort((a, b) => b.sc - a.sc).slice(0, 8);
+      const rules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: allowLend ? 1 : 0, uniqueSpecies: true, uniqueBySpecies: true };
+      for (const item of bench) {
+        if (budget) await budget.maybeYield();
+        const cands = buildSmartBanCandidates(T, item.mon, foeTypesList, arena.sky);
+        const topBan = cands.length > 2 ? cands[cands.length - 1] : cands.find((b) => b.length > 0) || [];
+        const boosted = Object.assign({}, item.mon, { ban: topBan });
+        for (let slot = 0; slot < work.length; slot++) {
+          if (work[slot].lent) continue;
+          const trial = work.slice();
+          trial[slot] = boosted;
+          if (!isValidEventTeam(T, trial, rules)) continue;
+          const q = arena.evaluate(trial, 16, "ban_q");
+          if (q.winRate > bestEv.winRate + 0.02 || q.winRate >= bestEv.winRate && q.avgFar > bestEv.avgFar + 0.05) {
+            const f = arena.evaluate(trial, 40, "ban_cmp");
+            if (f.winRate > bestEv.winRate + 0.025) {
+              work[slot] = boosted;
+              bestEv = f;
+              break;
+            }
+          }
+        }
+      }
+    }
+    const finalEv = arena.evaluate(work, 48, "ban_final");
+    const beforeFinal = arena.evaluate(origTeam, 48, "ban_final");
+    const gainPct = Math.round((finalEv.winRate - beforeFinal.winRate) * 100);
+    const banPlan = work.map((m) => {
+      const live = G.getMon?.(m.uid);
+      const orig = Array.isArray(live?.ban) ? live.ban.slice().sort() : Array.isArray(m.ban) ? [] : [];
+      const next = Array.isArray(m.ban) ? m.ban.slice().sort() : [];
+      return {
+        uid: m.uid,
+        id: m.id,
+        name: monName(T, m.id),
+        shiny: !!m.shiny,
+        lent: !!m.lent,
+        rank: G.rankOf ? G.rankOf(m) : m.rank || 0,
+        prevBan: orig,
+        nextBan: next,
+        changed: !m.lent && orig.join(",") !== next.join(",")
+      };
+    });
+    const tierTxt = targetTier === 6 ? "\u2726\u5F02\u8272" : targetTier === 7 ? "\u6355\u83B7\u6218" : `\u7CBE\u82F1${targetTier}`;
+    return {
+      mode: "raid",
+      zoneId: targetZoneId,
+      tier: targetTier,
+      targetLabel: `${monName(T, foeId)} \xB7 ${tierTxt}`,
+      teamKey: `zone:${targetZoneId}`,
+      beforeVal: beforeFinal.winRate,
+      afterVal: finalEv.winRate,
+      beforeLabel: `${Math.round(beforeFinal.winRate * 100)}%`,
+      afterLabel: `${Math.round(finalEv.winRate * 100)}%`,
+      gainLabel: gainPct > 0 ? `+${gainPct}% \u80DC\u7387` : finalEv.avgHpLeft > beforeFinal.avgHpLeft + 0.03 ? "\u6B8B\u8840\u66F4\u7A33" : "\u5DF2\u8FBE\u6700\u4F18",
+      improved: gainPct > 0 || banPlan.some((x) => x.changed) || work.some((m, i) => m.uid !== origTeam[i]?.uid),
+      teamChanged: work.some((m, i) => m.uid !== origTeam[i]?.uid),
+      team: banPlan,
+      banPlan,
       ms: Math.round(performance.now() - t0)
     };
   }
@@ -14695,13 +17351,22 @@
   }
   function getMonGemTier(T, m) {
     const G = T.Game;
-    if (G.isSupreme && G.isSupreme(m.id)) return 4;
-    if (G.isLegend && G.isLegend(m.id)) return 3;
+    try {
+      const rkInfo = T.Underground?.rankOf?.(m);
+      if (rkInfo?.key) {
+        const parsed = Number(String(rkInfo.key).split(":")[1]);
+        if (Number.isFinite(parsed) && parsed >= 0 && parsed <= 4) return parsed;
+      }
+    } catch {
+    }
+    if (G.isSupreme && G.isSupreme(m.id) || G.isArceus && G.isArceus(m.id)) return 4;
     try {
       const ti = G.tierIndex ? Number(G.tierIndex(m.id)) : -1;
+      if (ti === 5) return 4;
       if (ti >= 0 && ti <= 4) return ti;
     } catch {
     }
+    if (G.isLegend && G.isLegend(m.id)) return 3;
     const tk = G.tierOf ? G.tierOf(m.id)?.key : "";
     if (tk === "rare") return 2;
     if (tk === "uncommon") return 1;
@@ -14720,6 +17385,17 @@
   function classifyCoreProfile(T, m) {
     const id = Number(m.id);
     if (LEGEND_CORE[id]) return { track: "legend", trackLabel: "\u4F20\u8BF4\u6838\u5FC3\u8F68", ...LEGEND_CORE[id] };
+    const isArceusForm = typeof T?.Game?.isArceus === "function" && T.Game.isArceus(id) || id >= 49301 && id <= 49317;
+    if (isArceusForm && LEGEND_CORE[493]) {
+      const tp = T?.Game?.DEX?.[id]?.types?.[0];
+      const tpZh = tp ? typeName(tp) : "";
+      return {
+        track: "legend",
+        trackLabel: "\u4F20\u8BF4\u6838\u5FC3\u8F68",
+        ...LEGEND_CORE[493],
+        role: tpZh ? `T0.5 \u81F3\u5C0A\u77F3\u677F\xB7${tpZh}\u7CFB\u963F\u5C14\u5B99\u65AF` : LEGEND_CORE[493].role
+      };
+    }
     if (MEGA_CORE[id]) return { track: "mega", trackLabel: "Mega \u6838\u5FC3\u8F68", ...MEGA_CORE[id] };
     if (m.shiny && SHINY_CORE[id]) return { track: "shiny", trackLabel: "\u95EA\u5149\u6218\u795E\u8F68", ...SHINY_CORE[id] };
     if (m.shiny && !(T.Game.isLegend && T.Game.isLegend(id)) && id < 1e4) {
@@ -15809,12 +18485,6 @@
         else if (hereInfo) conditionMet = true;
       } catch {
       }
-      if (!conditionMet && r.when && WX && typeof WX.current === "function" && node) {
-        try {
-          conditionMet = WX.current(node) === r.when;
-        } catch {
-        }
-      }
       const condLabel = r.when ? `\u8D85Boss\xB7${weatherName(r.when)}` : "\u7AE0\u8282\u8D85\u7EA7Boss";
       const isRareWeather = !!(r.when && RARE_WEATHER_SET.has(r.when));
       const regPrefix = r.reg ? `${regionName(r.reg)}\xB7` : "";
@@ -15822,27 +18492,6 @@
         const zh = placeName(T, p, ch);
         return { raw: p, label: zh.startsWith(regPrefix) ? zh : regPrefix + zh, ch };
       });
-      if (!fullyDone && !conditionMet && r.when && WX && typeof WX.hours === "function" && node) {
-        try {
-          const hrs = WX.hours(node, 4) || [];
-          for (const h of hrs) {
-            if (h && h.key === r.when && h.at > now && h.at - now <= 2 * 36e5 + 6e4) {
-              upcoming2h.push({
-                gemKey: key,
-                name: r.mega ? monName(T, r.mega) : itemName(T, key),
-                weather: r.when,
-                weatherLabel: weatherName(r.when),
-                at: h.at,
-                place: placeObjs[0]?.label || "",
-                missingN: !hasN,
-                missingS: !hasS
-              });
-              break;
-            }
-          }
-        } catch {
-        }
-      }
       const mcPred = fullyDone ? { nextNormal: null, nextShiny: null, forecastTxt: "" } : predictMegaChapterBoss(key, r, hasN, hasS);
       const row = {
         keys: [key],
@@ -15867,7 +18516,6 @@
         priority: isRareWeather ? 32 : 24
       };
       bossRows.push(row);
-      if (!fullyDone && conditionMet) readyNow.push(row);
     }
     function checkCondition(entry, catType, origKeys = null) {
       const keys = Array.isArray(entry.gem) ? entry.gem : [entry.gem];
@@ -16002,7 +18650,7 @@
           return { raw: p, label: placeName(T, p, pCh), ch: pCh };
         }),
         endsAt,
-        priority: catType === "spot" && !spotWaiting && Number(spotCooldown) > 0 ? Math.max(1, priority - 8) : priority
+        priority: catType === "spot" && spotWaiting ? priority + 10 : priority
       };
       if (!fullyDone && (when && conditionMet || catType === "spot" && (conditionMet || spotWaiting))) {
         readyNow.push(item);
@@ -16174,14 +18822,15 @@
     }
     readyNow.sort((a, b) => b.priority - a.priority || (a.missingN === b.missingN ? 0 : a.missingN ? -1 : 1));
     upcoming2h.sort((a, b) => a.at - b.at);
-    const mkCat = (id, title, rows) => ({
+    const mkCat = (id, title, rows, extra = {}) => ({
       id,
       title,
       fullCount: rows.filter((r) => r.fullyDone).length,
       gemCount: rows.filter((r) => !r.missingN).length,
       shinyCount: rows.filter((r) => !r.missingS).length,
       total: rows.length,
-      rows
+      rows,
+      ...extra
     });
     return {
       totalGems: gemsList.length || 42,
@@ -16190,10 +18839,10 @@
       readyNow,
       upcoming2h,
       categories: [
-        mkCat("boss", "\u8D85\u7EA7 Boss\uFF08\u7AE0\u8282\u5929\u6C14\uFF09", bossRows),
         mkCat("drop", "\u91CE\u751F\u6389\u843D", dropRows),
         mkCat("spot", "\u5B9A\u70B9\u4EEA\u5F0F", spotRows),
-        mkCat("special", "\u7279\u6B8A\u9014\u5F84", specialRows)
+        mkCat("special", "\u7279\u6B8A\u9014\u5F84", specialRows),
+        mkCat("boss", "\u8D85\u7EA7 Boss\uFF08\u7AE0\u8282\u5929\u6C14\uFF09", bossRows, { defaultCollapsed: true })
       ]
     };
   }
@@ -16629,6 +19278,7 @@
         statusTag = "\u65E0\u5F85\u5F00\u95EA\u540E\u4EE3\xB7\u53EF\u4EA4";
         statusTone = "good";
       }
+      const isWishEgg = !!(m.egg && m.where === "Pension" && m.ek == null);
       todayShinies.push({
         uid: u,
         id,
@@ -16641,7 +19291,8 @@
         statusTag,
         statusTone,
         locLabel,
-        isHatched: !!(m.egg || m.where === "Pension" || m.how === "egg"),
+        isWishEgg,
+        isHatched: !isWishEgg && !!(m.egg || m.where === "Pension" || m.how === "egg"),
         ts
       });
     }
@@ -17064,281 +19715,6 @@
         maxed: lv0 >= 100
       };
     }).filter(Boolean);
-  }
-
-  // src/engine/shiny-predict.js
-  var _wildShinyCache = /* @__PURE__ */ new WeakMap();
-  function predictWildShiny(T) {
-    const G = T?.Game, C = T?.CONFIG || {}, ST = T?.STORY;
-    if (!G || !G.S || typeof G.fixedRoll !== "function") return null;
-    const S = G.S;
-    const now = getClockNow(T);
-    const start = Math.max(0, Number(S.wildN) || 0);
-    const ch = Number(S.adv?.chapter) || 0;
-    const regObj = ST && typeof ST.regionOf === "function" ? ST.regionOf(ch) : null;
-    const regKey = regObj?.key || "kanto";
-    let baseRate = Number(C.SHINY_RATE) || 1 / 512;
-    try {
-      if (typeof G.wildShinyRate === "function") {
-        const r = Number(G.wildShinyRate(regKey));
-        if (Number.isFinite(r) && r > 0) baseRate = r;
-      } else if (typeof G.shinyRate === "function") {
-        const r = Number(G.shinyRate(regKey));
-        if (Number.isFinite(r) && r > 0) baseRate = r;
-      }
-    } catch {
-    }
-    const buffUntil = Number(S.buffs?.shiny?.until) || 0;
-    const buffOn = buffUntil > now;
-    const buffLeftMs = buffOn ? Math.max(0, buffUntil - now) : 0;
-    const starfMult = Number(C.BUFF_BERRIES?.["starf-berry"]?.mult) || Number(C.SHINY_BERRY_MULT) || 2;
-    const buffRate = Math.min(1, baseRate * starfMult);
-    const starfCnt = Number(G.itemCount?.("starf-berry")) || Number(S.items?.["starf-berry"]) || 0;
-    const cacheKey = `${start}|${regKey}|${baseRate}|${buffRate}`;
-    const prev = _wildShinyCache.get(T);
-    let hitsOff, hitsOn;
-    if (prev && prev.key === cacheKey) {
-      hitsOff = prev.hitsOff;
-      hitsOn = prev.hitsOn;
-    } else {
-      hitsOff = [];
-      hitsOn = [];
-      const maxNeed = 5;
-      const limitOff = Math.min(2e5, Math.ceil(14 / Math.max(1e-6, baseRate)));
-      const limitOn = Math.min(2e5, Math.ceil(14 / Math.max(1e-6, buffRate)));
-      const maxLim = Math.max(limitOff, limitOn);
-      for (let i = 0; i < maxLim && (hitsOff.length < maxNeed || hitsOn.length < maxNeed); i++) {
-        const r = G.fixedRoll("wild", start + i, 0);
-        if (hitsOff.length < maxNeed && i < limitOff && r < baseRate) hitsOff.push(i + 1);
-        if (hitsOn.length < maxNeed && i < limitOn && r < buffRate) hitsOn.push(i + 1);
-      }
-      _wildShinyCache.set(T, { key: cacheKey, hitsOff, hitsOn });
-    }
-    const nextOff = hitsOff[0] ?? null;
-    const nextOn = hitsOn[0] ?? null;
-    const curNext = buffOn ? nextOn : nextOff;
-    let advice = "\u5F53\u524D\u8DDD\u4E0B\u6B21\u51FA\u95EA\u8F83\u8FDC\uFF0C\u6682\u53EF\u7701\u679C";
-    let adviceTone = "muted";
-    if (buffOn) {
-      advice = curNext != null ? `\u661F\u6843\u679C\u751F\u6548\u4E2D\uFF01\u518D\u9047 ${curNext} \u53EA\u91CE\u751F\u5FC5\u51FA\u95EA` : "\u661F\u6843\u679C\u751F\u6548\u4E2D";
-      adviceTone = "good";
-    } else if (nextOn != null && nextOff != null) {
-      const saved = nextOff - nextOn;
-      if (nextOn <= 40 && saved >= 60) {
-        advice = `\u5F3A\u70C8\u5EFA\u8BAE\u73B0\u5728\u5403\u661F\u6843\u679C\uFF01\u53EF\u628A\u9047\u95EA\u4ECE ${nextOff} \u53EA\u63D0\u524D\u5230 ${nextOn} \u53EA\uFF08\u7ACB\u7701 ${saved} \u6B21\u9047\u654C\uFF09`;
-        adviceTone = "warn";
-      } else if (nextOff <= 30) {
-        advice = `\u4E0D\u5F00\u679C\u4E5F\u4EC5\u5269 ${nextOff} \u53EA\u5FC5\u51FA\u95EA\uFF01\u76F4\u63A5\u6293\u5373\u53EF\uFF0C\u65E0\u9700\u6D6A\u8D39\u661F\u6843\u679C`;
-        adviceTone = "good";
-      } else if (saved >= 120 && nextOn <= 100) {
-        advice = `\u5403\u661F\u6843\u679C\u53EF\u63D0\u524D ${saved} \u53EA\u51FA\u95EA\uFF08${nextOff} \u2192 ${nextOn} \u53EA\uFF09\uFF0C\u624B\u5934\u5BBD\u88D5\u53EF\u5403`;
-        adviceTone = "accent";
-      }
-    }
-    return {
-      start,
-      baseRate,
-      buffRate,
-      buffOn,
-      buffLeftMs,
-      hitsOff,
-      hitsOn,
-      nextOff,
-      nextOn,
-      curNext,
-      starfCnt,
-      advice,
-      adviceTone
-    };
-  }
-  function predictNurseryEggs(T) {
-    const G = T?.Game, C = T?.CONFIG || {};
-    if (!G || !G.S) return null;
-    const S = G.S;
-    const P = C.PENSION || {};
-    const serverEgg = !!(T.Cloud && T.Cloud.eggServer);
-    const pen = S.pension || {};
-    const rawSlots = Array.isArray(pen.mons) ? pen.mons : [];
-    const layerSlots = typeof G.pensionLayers === "function" ? (() => {
-      try {
-        return G.pensionLayers() || [];
-      } catch {
-        return [];
-      }
-    })() : rawSlots.filter((x) => x && !x.sup && x.mon);
-    const layers = layerSlots.map((x) => x?.mon || x).filter((m) => m && m.id);
-    const eggs = Array.isArray(pen.eggs) ? pen.eggs : [];
-    const now = getClockNow(T);
-    const curK = Number.isFinite(Number(pen.laid)) ? Math.max(0, Math.floor(Number(pen.laid))) : Math.max(0, (Number(S.stats?.hatched) || 0) + eggs.length);
-    const belueCnt = Number(G.itemCount?.("belue-berry")) || Number(S.items?.["belue-berry"]) || 0;
-    const belueCountActive = Math.max(0, Number(pen.bx) || 0);
-    const belueOn = !!(belueCountActive > 0 || pen.belue || pen.belueNext || (Number(pen.belueUntil) || 0) > now);
-    let baseRate = Number(P.SHINY_RATE) || 1 / 512;
-    try {
-      if (typeof G.pensionShinyRate === "function") {
-        const r = Number(G.pensionShinyRate());
-        if (Number.isFinite(r) && r > 0) baseRate = r;
-      }
-    } catch {
-    }
-    const shinyParentRate = Number(P.SHINY_PARENT_RATE) || 1 / 16;
-    const berryMult = Number(P.SHINY_BERRY_MULT) || (Number(C.SHINY_BERRY_MULT) || 2);
-    let dittoShinyBoost = 1;
-    try {
-      const dittoMon = typeof G.pensionDitto === "function" ? G.pensionDitto() : null;
-      if (dittoMon?.shiny && typeof G.support === "function") {
-        const sd = Number(G.support("eggs"));
-        if (Number.isFinite(sd) && sd > 1) dittoShinyBoost = sd;
-      }
-    } catch {
-    }
-    let twinPct = 0;
-    let spareActive = false;
-    try {
-      if (typeof G.penSupports === "function" && typeof G.supportKey === "function") {
-        const sups = G.penSupports() || [];
-        const hatchSup = sups.find((x) => x?.mon && G.supportKey(x.mon.id) === "hatch");
-        if (hatchSup && typeof G.twinRate === "function" && typeof G.supportRank === "function") {
-          twinPct = Math.max(0, Number(G.twinRate(G.supportRank(hatchSup.mon))) || 0);
-        }
-      }
-      if (typeof G.support === "function") spareActive = !!G.support("spare");
-    } catch {
-    }
-    const eggSlotsMax = typeof G.penOpen === "function" ? Number(G.penOpen("eggs")) || Number(P.INCUBATOR) || 4 : Number(P.INCUBATOR) || 4;
-    const hasShinyParent = layers.some((m) => !!m.shiny);
-    const shinyLocks = new Set((P.SHINY_LOCK || [490]).map(Number));
-    const oneOnly = new Set((P.ONE_ONLY || [17201]).map(Number));
-    const spikyCfg = P.SPIKY_PICHU || { egg: 172, parents: [25, 26], form: 17201, rate: 0.01 };
-    const eggSpeciesOf = (parent, k) => {
-      let te = P.LAYS?.[parent.id] ?? T.FORMS?.eggOf?.(parent.id) ?? (typeof G.famHead === "function" ? G.famHead(parent.id) : parent.id);
-      te = Number(te) || Number(parent.id);
-      if (spikyCfg && te === Number(spikyCfg.egg || 172) && (spikyCfg.parents || [25, 26]).includes(Number(parent.id))) {
-        if (typeof G.fixedRoll === "function" && G.fixedRoll("egg", k, 2) < (Number(spikyCfg.rate) || 0.01)) {
-          te = Number(spikyCfg.form || 17201);
-        }
-      }
-      return te;
-    };
-    const allLocked = layers.length > 0 && layers.every((m) => {
-      const eid = Number(P.LAYS?.[m.id] ?? T.FORMS?.eggOf?.(m.id) ?? (typeof G.famHead === "function" ? G.famHead(m.id) : m.id));
-      return shinyLocks.has(eid);
-    });
-    const hasPikachuParent = layers.some((m) => (spikyCfg.parents || [25, 26]).includes(Number(m.id)));
-    const hasSpikyAlready = getAllOwnedMons(T).some((m) => Number(m.id) === Number(spikyCfg.form || 17201));
-    const effectiveBase = (hasShinyParent ? Math.max(shinyParentRate, baseRate) : baseRate) * dittoShinyBoost;
-    const rateOff = Math.min(1, effectiveBase);
-    const rateOn = Math.min(1, effectiveBase * berryMult);
-    const hitsOff = [];
-    const hitsOn = [];
-    const hitDetails = [];
-    if (!serverEgg && typeof G.fixedRoll === "function" && layers.length > 0 && !allLocked) {
-      const scanMax = hasShinyParent || dittoShinyBoost > 1 ? 80 : 400;
-      let kCursor = curK;
-      for (let step = 1; step <= scanMax && (hitsOff.length < 4 || hitsOn.length < 4); step++) {
-        const k1 = kCursor;
-        const pIdx = Math.floor(G.fixedRoll("egg", k1, 1) * layers.length);
-        const parent = layers[Math.min(layers.length - 1, Math.max(0, pIdx))];
-        const eggId = eggSpeciesOf(parent, k1);
-        const isTwin = twinPct > 0 && !oneOnly.has(eggId) && G.fixedRoll("two", k1, 0) * 100 < twinPct;
-        kCursor += isTwin ? 2 : 1;
-        if (shinyLocks.has(eggId)) continue;
-        const pBase = (parent.shiny ? Math.max(shinyParentRate, baseRate) : baseRate) * dittoShinyBoost;
-        const pOff = Math.min(1, pBase);
-        const pOn = Math.min(1, pBase * berryMult);
-        const r1 = G.fixedRoll("egg", k1, 0);
-        const r2 = isTwin ? G.fixedRoll("egg", k1 + 1, 0) : 1;
-        const offHit = r1 < pOff || isTwin && r2 < pOff;
-        const onHit = r1 < pOn || isTwin && r2 < pOn;
-        if (hitsOff.length < 4 && offHit) hitsOff.push(step);
-        if (hitsOn.length < 4 && onHit) {
-          hitsOn.push(step);
-          hitDetails.push({ step, eggId, name: monName(T, eggId), twin: isTwin, offHit, k: k1 });
-        }
-      }
-    }
-    const incubating = eggs.map((e, idx) => {
-      const id = Number(e.id || e.species || 0);
-      const hatchAt = Number(e.at || e.hatchAt || e.end || 0);
-      const remMs = hatchAt > now ? hatchAt - now : 0;
-      const evalEggShiny = (eggObj) => {
-        if (!eggObj) return false;
-        if (eggObj.shiny || eggObj.s || Number(eggObj.so) === 1) return true;
-        if (!serverEgg && eggObj.k != null && typeof G.fixedRoll === "function" && !shinyLocks.has(id)) {
-          let er = rateOff;
-          try {
-            if (typeof G.eggRate === "function") er = Number(G.eggRate(eggObj)) || er;
-          } catch {
-          }
-          return G.fixedRoll("egg", Number(eggObj.k), 0) < er;
-        }
-        return false;
-      };
-      const isShiny = evalEggShiny(e);
-      const hasTwin = !!e.two;
-      let twinShiny = false;
-      if (hasTwin) {
-        const { two: _t, so: _so, sg: _sg, sig: _sig, bx: _bx, shiny: _sh, s: _s, ...baseEgg } = e;
-        twinShiny = evalEggShiny(Object.assign({}, baseEgg, e.two));
-      }
-      return {
-        idx: idx + 1,
-        id,
-        name: id ? monName(T, id) : "\u672A\u77E5\u86CB",
-        isShiny: isShiny || twinShiny,
-        hasTwin,
-        twinShiny,
-        remMs,
-        ready: remMs <= 0
-      };
-    });
-    let advice = "\u5F53\u524D\u5728\u56ED\u4EB2\u672C\u5DF2\u5F00\u59CB\u63A8\u6F14\u4E0B\u4E00\u9897\u95EA\u5149\u86CB";
-    let adviceTone = "muted";
-    if (serverEgg) {
-      advice = "\u5F53\u524D\u670D\u52A1\u5668\u542F\u7528\u4E86\u4E91\u7AEF\u751F\u86CB\u5224\u5B9A\uFF0C\u4EC5\u5C55\u793A\u5728\u5B75\u86CB\u4E0E\u4EB2\u672C\u72B6\u6001";
-    } else if (!layers.length) {
-      advice = "\u5F53\u524D\u57F9\u80B2\u5C4B\u65E0\u4EA7\u86CB\u4EB2\u672C\uFF08\u652F\u63F4\u4F4D\u4E0D\u4EA7\u86CB\uFF09\uFF0C\u653E\u5165\u4EB2\u672C\u4E0E\u767E\u53D8\u602A\u540E\u81EA\u52A8\u63A8\u6F14";
-    } else if (allLocked) {
-      advice = "\u5F53\u524D\u4EB2\u672C\u6240\u4EA7\u86CB\u7269\u79CD\u5747\u4E3A\u9501\u95EA\u7269\u79CD\uFF08\u5982\u739B\u7EB3\u970F\uFF09\uFF0C\u4EA7\u86CB\u4E0D\u4F1A\u51FA\u95EA";
-      adviceTone = "warn";
-    } else if (hitsOn[0] != null && hitsOff[0] != null) {
-      const spareNote = spareActive ? "\uFF08\u8C22\u7C73\u81EA\u52A8\u5582\u679C\u652F\u63F4\u751F\u6548\u4E2D\uFF09" : "";
-      if (hitsOff[0] <= 2) {
-        advice = `\u4E0D\u5F00\u975B\u8393\u679C\uFF0C\u63A5\u4E0B\u6765\u7B2C ${hitsOff[0]} \u9897\u86CB\u5C31\u5FC5\u51FA\u95EA\u5149\uFF01\u65E0\u9700\u5403\u679C${spareNote}`;
-        adviceTone = "good";
-      } else if (hitsOn[0] <= 5 && hitsOn[0] < hitsOff[0]) {
-        advice = `\u5EFA\u8BAE\u5403\u975B\u8393\u679C\uFF01\u7B2C ${hitsOn[0]} \u9897\u86CB\u5373\u53EF\u63D0\u524D\u51FA\u95EA\uFF08\u539F\u7B2C ${hitsOff[0]} \u9897\uFF09${spareNote}`;
-        adviceTone = "warn";
-      } else {
-        advice = `\u65E0\u679C\u7B2C ${hitsOff[0]} \u9897\u5FC5\u95EA \xB7 \u5F00\u975B\u8393\u679C\u7B2C ${hitsOn[0]} \u9897\u5FC5\u95EA${spareNote}`;
-        adviceTone = "accent";
-      }
-    } else if (hitsOn[0] != null) {
-      advice = `\u5F00\u975B\u8393\u679C\u540E\u7B2C ${hitsOn[0]} \u9897\u86CB\u5FC5\u51FA\u95EA\u5149${spareActive ? "\uFF08\u8C22\u7C73\u81EA\u52A8\u5582\u679C\u652F\u63F4\u751F\u6548\u4E2D\uFF09" : ""}`;
-      adviceTone = "warn";
-    }
-    return {
-      serverEgg,
-      curK,
-      belueCnt,
-      belueOn,
-      belueCountActive,
-      hasShinyParent,
-      hasLockedSpecies: allLocked,
-      dittoShinyBoost,
-      twinPct,
-      spareActive,
-      eggSlotsMax,
-      spikyStatus: hasPikachuParent ? hasSpikyAlready ? "\u5DF2\u62E5\u6709\u523A\u523A\u8033\u76AE\u4E18\uFF08\u96501\u53EA\uFF09" : "\u5728\u56ED\u76AE\u5361\u4E18/\u96F7\u4E18\u53EF\u4EA7\u523A\u523A\u8033\u76AE\u4E18 (1%)" : "",
-      rateOff,
-      rateOn,
-      hitsOff,
-      hitsOn,
-      hitDetails,
-      incubating,
-      advice,
-      adviceTone
-    };
   }
 
   // src/features/monitor/views.js
@@ -17925,16 +20301,70 @@
     </div>
     <div class="pd-bar"><i style="width:${Math.min(100, unshinyPct)}%"></i></div>
   </div>`;
-    return heroCard + compareCard + berryCard + trackCard;
+    const sp = predictSpecialShinies(T);
+    let specialShinyCard = "";
+    if (sp) {
+      const fos = sp.fossil;
+      const npc = sp.npc;
+      const gft = sp.gift;
+      const fosHitsTxt = fos.hits.length ? fos.hits.map((x) => `\u7B2C ${x} \u9897`).join(" / ") : "4000 \u9897\u5185\u65E0\u95EA";
+      const heldTxt = fos.heldFossils.length ? fos.heldFossils.slice(0, 5).map((x) => `${x.name}\xD7${x.count}`).join(" \xB7 ") : "\u80CC\u5305\u6682\u65E0\u5316\u77F3";
+      const npcShinyHtml = npc.shinyPending.length ? `<div class="pd-row-wrap">${npc.shinyPending.map((x) => `<span class="pd-badge pd-badge-good">\u2726 ${escHtml(x.townZh)}\uFF1A${escHtml(x.giveName)}\u2192${escHtml(x.getName)}</span>`).join("")}</div>` : `<div class="pd-muted">\u672A\u5B8C\u6210\u57CE\u9547\u4EA4\u6362\u5171 ${npc.pendingCount} \u7B14\uFF0C\u5F53\u524D\u6682\u65E0\u5FC5\u95EA\u9879</div>`;
+      const giftShinyHtml = gft.shinyPending.length ? `<div class="pd-row-wrap">${gft.shinyPending.map((x) => `<span class="pd-badge pd-badge-warn">\u2726 ${escHtml(x.placeZh)}\uFF1A${escHtml(x.choiceNames.join("/") || x.key)}</span>`).join("")}</div>` : `<div class="pd-muted">\u672A\u9886\u53D6\u5267\u60C5\u8D60\u5BA0\u5171 ${gft.pendingCount} \u5904\uFF0C\u5F53\u524D\u6682\u65E0\u5FC5\u95EA\u9879</div>`;
+      specialShinyCard = `<div class="pd-card">
+      <div class="pd-row">
+        <span class="pd-card-title">\u5316\u77F3 \xB7 NPC \u4EA4\u6362 \xB7 \u5267\u60C5\u8D60\u5BA0\u95EA\u5149\u9884\u62A5</span>
+        <span class="pd-badge pd-num">\u5316\u77F3\u5E8F\u53F7 #${fos.curN}</span>
+      </div>
+      <div class="pd-kpi-grid">
+        <div class="pd-kpi">
+          <span class="pd-kpi-label">\u5316\u77F3\u590D\u6D3B \xB7 \u4E0B\u6B21\u5FC5\u95EA</span>
+          <span class="pd-kpi-val ${fos.canHitNow ? "pd-t-good" : "pd-t-accent"}">${fos.nextHit != null ? `\u7B2C ${fos.nextHit} \u9897` : "\u8F83\u8FDC"}</span>
+          <span class="pd-kpi-sub">\u540E\u7EED\uFF1A${escHtml(fosHitsTxt)}</span>
+        </div>
+        <div class="pd-kpi">
+          <span class="pd-kpi-label">\u80CC\u5305\u5316\u77F3\u5B58\u91CF</span>
+          <span class="pd-kpi-val ${fos.canHitNow ? "pd-t-good" : ""}">${fos.totalFossilItems} \u9897</span>
+          <span class="pd-kpi-sub">${fos.canHitNow ? "\u2713 \u5B58\u91CF\u8DB3\u591F\u76F4\u63A5\u51FA\u95EA\uFF01" : escHtml(heldTxt)}</span>
+        </div>
+      </div>
+      <div class="pd-sp-subblock">
+        <div class="pd-row"><b style="font-size:12px">NPC \u57CE\u9547\u4EA4\u6362\u5FC5\u95EA (${npc.shinyPending.length}/${npc.pendingCount})</b></div>
+        ${npcShinyHtml}
+      </div>
+      <div class="pd-sp-subblock">
+        <div class="pd-row"><b style="font-size:12px">\u5267\u60C5\u8D60\u5BA0\u5FC5\u95EA (${gft.shinyPending.length}/${gft.pendingCount})</b></div>
+        ${giftShinyHtml}
+      </div>
+    </div>`;
+    }
+    return heroCard + compareCard + berryCard + trackCard + specialShinyCard;
   }
-  function renderNurseryView(T) {
+  function renderNurseryView(T, state = {}) {
     const G = T.Game;
     const eggPred = predictNurseryEggs(T);
     if (!eggPred) return '<div class="pd-empty">\u57F9\u80B2\u5C4B\u6A21\u5757\u5C1A\u672A\u5C31\u7EEA</div>';
+    const belueSnap = belueAutoRunner.getSnapshot();
+    const nxt = eggPred.nextEggPreview;
+    const needNowCnt = nxt && !nxt.locked ? nxt.belueForDouble > 0 ? nxt.belueForDouble : nxt.belueNeed : 0;
+    const activeBx = Math.max(0, Number(eggPred.belueCountActive) || 0);
+    const deltaFeedNow = Math.max(0, needNowCnt - activeBx);
+    const fmtBelueTag = (d) => {
+      if (!d) return "";
+      if (d.belueForDouble === 2 && d.offHit) return '<span class="pd-badge pd-badge-good">\u65E0\u679C1\u95EA \xB7 \u55822\u9897\u53CC\u95EA</span>';
+      if (d.belueForDouble === 2) return '<span class="pd-badge pd-badge-warn">\u53CC\u80DE\u80CE \xB7 \u55821\u98971\u95EA/\u55822\u9897\u53CC\u95EA</span>';
+      if (d.twinSecondOnly) return '<span class="pd-badge pd-badge-danger">\u53CC\u80DE\u80CE\u6B21\u86CB\u95EA \xB7 \u987B\u55822\u9897</span>';
+      if (d.belueNeed === 1) return '<span class="pd-badge pd-badge-warn">\u7CBE\u51C6\u55821\u9897</span>';
+      return '<span class="pd-badge pd-badge-good">\u514D\u679C\u5FC5\u95EA</span>';
+    };
+    const hitListHtml = (eggPred.hitDetails || []).length ? `<div class="pd-belue-list">${eggPred.hitDetails.slice(0, 4).map((d) => `<div class="pd-muted-row">
+        <span class="pd-num"><b>\u7B2C ${d.step} \u9897</b> \xB7 ${escHtml(d.name)}${d.twin ? ' <span class="pd-badge">\u53CC\u80DE\u80CE</span>' : ""}</span>
+        ${fmtBelueTag(d)}
+      </div>`).join("")}</div>` : "";
     const toneCls = eggPred.adviceTone === "good" ? "pd-alert-good" : eggPred.adviceTone === "warn" ? "pd-alert-warn" : "";
     const head = `<div class="pd-card pd-card-accent">
     <div class="pd-row">
-      <span class="pd-card-title">\u95EA\u5149\u86CB\u7CBE\u51C6\u5E8F\u5217\u9884\u6D4B</span>
+      <span class="pd-card-title">\u95EA\u5149\u86CB\u7CBE\u51C6\u5E8F\u5217\u9884\u6D4B \xB7 \u975B\u8393\u679C\u9897\u6570\u6807\u6CE8</span>
       <button class="pd-btn-link" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="train">\u67E5\u770B\u6EE1\u7EA7\u8FDB\u5EA6 \u2197</button>
     </div>
     <div class="pd-alert ${toneCls}"><b>${escHtml(eggPred.advice)}</b></div>
@@ -17947,12 +20377,55 @@
       <div class="pd-kpi">
         <span class="pd-kpi-label">\u5F00\u975B\u8393\u679C\xD72 \xB7 \u4E0B\u9897\u95EA\u5149\u86CB</span>
         <span class="pd-kpi-val pd-t-warn">${eggPred.hitsOn[0] != null ? `\u7B2C ${eggPred.hitsOn[0]} \u9897` : eggPred.serverEgg ? "\u4E91\u7AEF\u5224\u5B9A" : "\u8F83\u8FDC"}</span>
-        <span class="pd-kpi-sub">\u5E93\u5B58 ${eggPred.belueCnt} \u9897 \xB7 ${eggPred.hasShinyParent ? "\u542B\u95EA\u4EB2\u672C(1/16)" : "\u5E38\u89C4\u4EB2\u672C(1/512)"}${eggPred.dittoShinyBoost > 1 ? ` \xB7 \u95EA\u767E\u53D8\u602A\xD7${eggPred.dittoShinyBoost}` : ""}${eggPred.twinPct > 0 ? ` \xB7 \u53CC\u80DE\u80CE${eggPred.twinPct}%` : ""}</span>
+        <span class="pd-kpi-sub">\u5E93\u5B58 ${eggPred.belueCnt} \u9897 \xB7 \u5F85\u751F\u6548 ${activeBx} \u9897${eggPred.dittoShinyBoost > 1 ? ` \xB7 \u767E\u53D8\u602A\xD7${eggPred.dittoShinyBoost}` : ""}${eggPred.twinPct > 0 ? ` \xB7 \u53CC\u80DE\u80CE${eggPred.twinPct}%` : ""}</span>
       </div>
+    </div>
+    ${hitListHtml}
+    <div class="pd-belue-bar">
+      <div class="pd-row">
+        <label class="pd-check-lbl"><input type="checkbox" data-pd-act="belue-auto-toggle" ${belueSnap.running ? "checked" : ""} ${eggPred.serverEgg ? "disabled" : ""}> <b>\u81EA\u52A8\u5582\u975B\u8393\u679C</b><span class="pd-muted">\uFF08\u4EC5\u4E0B\u9897\u5FC5\u95EA\u65F6\u7CBE\u51C6\u5582 1/2 \u9897\uFF09</span></label>
+        <div class="pd-row-wrap" style="flex-shrink:0">
+          <span class="pd-muted" style="font-size:11px">\u4FDD\u7559\u7EBF</span>
+          <select class="pd-select pd-select-sm" data-pd-act="belue-auto-reserve">
+            ${[0, 3, 5, 10, 20].map((v) => `<option value="${v}" ${belueSnap.reserve === v ? "selected" : ""}>\u7559 ${v} \u9897</option>`).join("")}
+          </select>
+        </div>
+      </div>
+      <div class="pd-row">
+        <span class="pd-muted" style="font-size:11px">${escHtml(belueSnap.running ? belueSnap.statusText : isIsolatedMode() ? "\u9ED8\u8BA4\u5173\u95ED \xB7 \u624B\u673A\u7AEF\u5728\u57F9\u80B2\u5C4B\u9875\u81EA\u52A8\u70B9\u51FB" : "\u9ED8\u8BA4\u5173\u95ED \xB7 \u5F00\u542F\u540E\u6309\u9897\u6570\u7CBE\u51C6\u6295\u5582\u5E76\u5B88\u4F4F\u4FDD\u7559\u7EBF")}</span>
+        ${deltaFeedNow > 0 && !eggPred.serverEgg ? `<button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="belue-feed-now" data-pd-val="${deltaFeedNow}">\u7ACB\u5373\u5582 ${deltaFeedNow} \u9897</button>` : ""}
+      </div>
+      ${state.belueToast ? `<div class="pd-alert pd-alert-good" style="padding:4px 8px">${escHtml(state.belueToast)}</div>` : ""}
     </div>
     ${eggPred.spareActive ? '<div class="pd-muted">\u{1F33F} \u8C22\u7C73\u81EA\u52A8\u5582\u679C\u652F\u63F4\u751F\u6548\u4E2D\uFF08\u5B9A\u65F6\u5582\u679C\u52A0\u901F\u4EA7\u86CB/\u63D0\u95EA\uFF09</div>' : ""}
     ${eggPred.spikyStatus ? `<div class="pd-muted">\u26A1 ${escHtml(eggPred.spikyStatus)}</div>` : ""}
   </div>`;
+    const wish = predictJirachiWishes(T, 7);
+    let wishHtml = "";
+    if (wish && wish.owned && wish.rows.length) {
+      const wishBadge = wish.readyToday ? '<span class="pd-badge pd-badge-good">\u2605 \u4ECA\u65E5\u53EF\u8BB8\u613F</span>' : `<span class="pd-badge pd-num">${wish.leftMs > 0 ? "\u5269 " + fmtEta(wish.leftMs) : "\u660E\u65E5\u5237\u65B0"}</span>`;
+      const alertsHtml = (wish.alerts || []).map((a) => {
+        const cls = a.tone === "danger" ? "pd-alert-danger" : a.tone === "good" ? "pd-alert-good" : a.tone === "warn" ? "pd-alert-warn" : "";
+        return `<div class="pd-alert ${cls}" style="padding:5px 8px"><b>${escHtml(a.text)}</b></div>`;
+      }).join("");
+      wishHtml = `<div class="pd-card ${wish.readyToday ? "pd-card-warn" : ""}">
+      <div class="pd-row">
+        <span class="pd-inline-mon">${monSpriteImg(T, wish.monId, wish.monShiny, "pd-mon-ic", "\u57FA\u62C9\u7948")}<span class="pd-card-title">\u57FA\u62C9\u7948\u6BCF\u65E5\u5FC3\u613F \xB7 \u672A\u6765 7 \u6B21\u786E\u5B9A\u6027\u9884\u62A5</span></span>
+        ${wishBadge}
+      </div>
+      ${alertsHtml}
+      <div class="pd-wish-grid">
+        ${wish.rows.map((r) => `<div class="pd-wish-tile ${r.step === 1 ? "is-next" : ""} ${r.key === "egg" ? "is-egg" : r.isRare ? "is-rare" : ""}">
+          <div class="pd-row">
+            <span class="pd-muted pd-num">#${r.step}</span>
+            ${r.blockedByFullBox ? '<span class="pd-badge pd-badge-danger">\u76D2\u6EE1\u8DF3\u8FC7</span>' : r.key === "egg" ? `<span class="pd-badge ${r.eggShinyOwned ? "" : "pd-badge-good"}">${r.eggShinyOwned ? "\u5DF2\u95EA" : "\u65B0\u95EA!"}</span>` : ""}
+          </div>
+          ${r.eggId ? `<div class="pd-wish-sp-wrap">${monSpriteImg(T, r.eggId, true, "pd-wish-sp", r.eggName)}</div>` : ""}
+          <div class="pd-wish-lbl">${escHtml(r.label)}</div>
+        </div>`).join("")}
+      </div>
+    </div>`;
+    }
     const cntOf = (k) => Number(G.itemCount?.(k)) || Number(G.S?.items?.[k]) || 0;
     const nurseryBerries = [
       { key: "belue-berry", label: "\u975B\u8393\xB7\u5B75\u95EA", cnt: eggPred.belueCnt ?? cntOf("belue-berry") },
@@ -18002,7 +20475,7 @@
     }).join("")}
     </div>
   </div>`;
-    return head + berryStrip + incHtml;
+    return head + wishHtml + berryStrip + incHtml;
   }
 
   // src/features/explore/views.js
@@ -18119,7 +20592,7 @@
     const progPct = Math.max(4, Math.min(100, Math.round((Number(state.ugPct) || 0) * 100)));
     const allLends = getFriendLends(T, { mode: "underground", region: "sinnoh" });
     const highLends = allLends.filter((m) => (Number(m.level) || 1) >= 80 && (Number(m.rank) || 0) >= 3).length;
-    const claimBanner = claimable.length ? `<div class="pd-alert pd-alert-warn"><b>\u{1F4E6} \u6709 ${claimable.length} \u4E2A\u77FF\u69FD\u5DF2\u5B8C\u6210\u5F85\u9886\u53D6</b><span>\u8BF7\u5148\u5728\u6E38\u620F\u5185\u70B9\u51FB\u300C\u9886\u53D6\u300D\u8BA9\u7CBE\u7075\u8FD4\u76D2\u817E\u51FA\u69FD\u4F4D\uFF0C\u518D\u70B9\u4E0B\u65B9\u8BA1\u7B97\u5373\u53EF\u6392\u6EE1\u6700\u4F18\u9635\u5BB9\u3002</span></div>` : "";
+    const claimBanner = claimable.length ? `<div class="pd-alert pd-alert-warn"><div class="pd-row"><div><b>\u{1F4E6} \u6709 ${claimable.length} \u4E2A\u77FF\u69FD\u5DF2\u5B8C\u6210\u5F85\u9886\u53D6</b><div class="pd-muted" style="font-size:11px">\u9886\u53D6\u540E\u7CBE\u7075\u8FD4\u76D2\u817E\u51FA\u69FD\u4F4D\uFF0C\u5373\u53EF\u91CD\u6392\u6EE1\u7F16\u6700\u4F18\u9635\u5BB9\u3002</div></div><button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="ug-collect-all">\u4E00\u952E\u5168\u90E8\u9886\u53D6</button></div></div>` : "";
     const ctrlHtml = `<div class="pd-card">
     <div class="pd-row">
       <span class="pd-card-title">\u5728\u9014\u6316\u77FF\u76D1\u63A7 (${running.length}/${slotsMax}${claimable.length ? ` \xB7 ${claimable.length}\u53EF\u9886` : ""})</span>
@@ -18128,7 +20601,7 @@
     ${activeHtml}
     ${claimBanner}
     <div class="pd-row pd-muted pd-num" style="padding-top:4px;border-top:1px solid var(--pd-border-soft)">
-      <span>v0.6.401 12\u4E3B\u9898 \xB7 \u597D\u53CB\u53EF\u501F <b class="pd-t-accent">${allLends.length}</b> \u53EA${highLends ? ` (\u9AD8\u6218 ${highLends})` : ""}</span>
+      <span>v0.6.421 12\u4E3B\u9898 \xB7 \u597D\u53CB\u53EF\u501F <b class="pd-t-accent">${allLends.length}</b> \u53EA${highLends ? ` (\u9AD8\u6218 ${highLends})` : ""}</span>
       <span>\u7A7A\u95F2 ${freeCount}/${slotsMax}</span>
     </div>
     <div class="pd-row">
@@ -18202,11 +20675,14 @@
         const floorStr = `${st.start}F \u2192 ${st.floors}F`;
         const fillBtnLabel = st.isFilled ? "\u2713 \u5DF2\u586B\u5165 \xB7 \u53BB\u51FA\u53D1" : st.startMismatch ? `\u26A0 \u8D77\u5C42\u672A\u540C\u6B65 \xB7 \u8BBE\u56DE ${st.start}F` : "\u586B\u5165\u786E\u8BA4 \u2197";
         const fillBtnCls = st.isFilled ? "pd-btn pd-btn-sm" : "pd-btn pd-btn-sm pd-btn-pri";
+        const isLockRec = !isPreview && plan.rerollAdvice?.action === "lock_then_reroll" && (plan.rerollAdvice.lockBays || []).includes(Number(st.bay));
+        const isRerollRec = !isPreview && (plan.rerollAdvice?.action === "lock_then_reroll" || plan.rerollAdvice?.action === "reroll_all") && (plan.rerollAdvice.rerollBays || []).includes(Number(st.bay));
         return `<div class="pd-card ${cardToneClass(tier)}">
         <div class="pd-row">
           <div class="pd-row-wrap">
             <b>${isOnline ? "" : `\u987A\u53D1 #${idx + 1} \xB7 `}\u69FD${st.bay + 1} ${THEME_ICON[st.theme] || ""}${escHtml(themeName(st.theme))}</b>
             <span class="pd-badge ${tierBadgeClass(tier)}">${escHtml(tier.badge)}</span>
+            ${isLockRec ? '<span class="pd-badge pd-badge-good">\u2605 \u63A8\u8350\u5148\u6D3E\u9501\u5B9A</span>' : isRerollRec ? '<span class="pd-badge pd-badge-warn">\u21BB \u5EFA\u8BAE\u6362\u4E3B\u9898</span>' : ""}
             ${st.willReroll ? '<span class="pd-badge pd-badge-danger">\u26A0 \u649E\u4E3B\u9898\u91CD\u62BD</span>' : ""}
           </div>
           <span class="pd-t-accent pd-num"><b>${floorStr}</b></span>
@@ -18232,6 +20708,32 @@
       </div>`;
       }).join("");
       const fillAllBtn = !isPreview && (plan.steps || []).length >= 2 ? `<button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="ug-fill-all" title="\u4E00\u6B21\u6027\u628A\u5168\u90E8\u5F85\u6D3E\u5751\u4F4D\u7684\u961F\u4F0D\u4E0E\u8D77\u5C42\u586B\u5165\u6E38\u620F\u5361\u7247\uFF0C\u6309\u69FD1\u2192\u69FD4\u987A\u5E8F\u51FA\u53D1\u5373\u53EF">\u4E00\u952E\u5168\u90E8\u586B\u5165 \u2197</button>` : "";
+      let rerollCardHtml = "";
+      const ra = plan.rerollAdvice;
+      if (ra && !isPreview) {
+        const raCardCls = ra.action === "hold" ? ra.slotRedline ? "pd-card-warn" : "pd-card-good" : "pd-card-warn";
+        const raActionTag = ra.action === "lock_then_reroll" ? "\u9501\u597D\u6362\u5DEE" : ra.action === "reroll_all" ? "\u6574\u6279\u6362\u4E3B\u9898" : ra.dryGuard ? "\u8D2B\u77FF\u9632\u5446" : ra.slotRedline ? "\u672A\u6EE14\u69FD\u7EA2\u7EBF" : "\u5EFA\u8BAE\u4E0D\u6362";
+        const canRerollNow = ra.canAfford && freeCount > 0 && !busy;
+        const gainStrip = ra.expGain > 0 ? `<div class="pd-row pd-muted pd-num"><span>\u5F53\u524D\u5E76\u53D1\u4F30 <b>${ra.curWorth}</b> \u2192 \u6362\u540E\u9884\u8BA1 <b class="pd-t-good">${ra.expWorth}</b></span><span class="pd-badge pd-badge-good">+${ra.expGain}${ra.pctGain > 0 ? ` (+${ra.pctGain}%)` : ""}</span></div>` : "";
+        const claimTipHtml = ra.claimOrderTip ? `<div class="pd-alert pd-alert-warn" style="padding:4px 8px"><span>\u{1F4CC} ${escHtml(ra.claimOrderTip)}</span></div>` : "";
+        rerollCardHtml = `<div class="pd-card ${raCardCls}">
+        <div class="pd-row">
+          <div class="pd-row-wrap">
+            <span class="pd-card-title">\u6362\u77FF\u5751\u4E3B\u9898\u7B56\u7565\u987E\u95EE</span>
+            <span class="pd-badge ${ra.action === "hold" ? "pd-badge-good" : "pd-badge-warn"}">${escHtml(raActionTag)}</span>
+          </div>
+          <span class="pd-badge pd-num">\u8D39\u7528 ${ra.cost} / \u6301\u6709 ${ra.shards} \u788E\u7247</span>
+        </div>
+        <div style="font-size:12.5px;font-weight:700">${escHtml(ra.headline)}</div>
+        <div class="pd-muted" style="font-size:11.5px">${escHtml(ra.detail)}</div>
+        ${gainStrip}
+        ${claimTipHtml}
+        <div class="pd-row">
+          <span class="pd-muted pd-num" style="font-size:11px">\u4ECA\u65E5\u5DF2\u6362 ${ra.rerollCount} \u6B21 \xB7 \u4EC5\u7A7A\u95F2\u69FD\u4F1A\u88AB\u91CD\u62BD</span>
+          <button class="pd-btn pd-btn-sm ${ra.action === "reroll_all" ? "pd-btn-pri" : ""}" type="button" data-pd-act="ug-reroll-themes" ${canRerollNow ? "" : "disabled"} title="\u8C03\u7528\u5B98\u670D rerollThemes \u91CD\u62BD\u5F53\u524D\u5168\u90E8\u7A7A\u95F2\u69FD\u5E76\u81EA\u52A8\u91CD\u65B0\u89C4\u5212">\u4E00\u952E\u6362\u4E3B\u9898 (${ra.cost}\u788E\u7247)</button>
+        </div>
+      </div>`;
+      }
       const summaryCard = (plan.steps || []).length ? `<div class="pd-card pd-card-good">
           <div class="pd-row">
             <b>${plan.isTomorrowPreview ? "\u660E\u65E5\u9884\u6F14\u6700\u4F18\u65B9\u6848" : plan.isNextWavePreview ? "\u4E0B\u8F6E\u56DE\u57CE\u9884\u6F14\u65B9\u6848" : isOnline ? "\u8054\u673A\u7A33\u5065\u6700\u4F18\u65B9\u6848" : "\u5168\u5C40\u6700\u4F18\u65B9\u6848"}\uFF08${isPreview ? "\u9884\u6F14" : "\u5F85\u6D3E"} ${plan.steps.length} \u5751${plan.dispatchedCount ? ` \xB7 \u5DF2\u53D1 ${plan.dispatchedCount} \u5751` : ""}\uFF09</b>
@@ -18241,7 +20743,7 @@
           <div class="pd-muted pd-num">${isOnline ? "\u4E2D\u4F4D\u603B\u63A8" : "\u603B\u63A8\u8FDB"} ${t.floors}F \xB7 \u9884\u8BA1 ${fmtMoney(t.money)} \xB7 \u788E\u7247 ${t.shards} \xB7 \u603B\u4F30\u503C ${t.geodeWorth}</div>
           ${fillAllBtn}
         </div>` : plan.dispatchedCount ? `<div class="pd-card pd-card-good"><b>\u2713 \u672C\u8F6E\u89C4\u5212\u7684 ${plan.dispatchedCount} \u4E2A\u5751\u4F4D\u5DF2\u5168\u90E8\u6838\u9500\u51FA\u53D1\uFF01</b><div class="pd-muted">\u7B49\u5F85\u69FD\u4F4D\u56DE\u57CE\u6216\u6709\u65B0\u7A7A\u95F2\u69FD\u540E\u518D\u70B9\u8BA1\u7B97\u5373\u53EF\u3002</div></div>` : plan.claimableCount ? `<div class="pd-alert pd-alert-warn"><b>\u{1F4E6} \u8BF7\u5148\u9886\u53D6 ${plan.claimableCount} \u4E2A\u5DF2\u5B8C\u6210\u77FF\u69FD</b><span>\u9886\u53D6\u817E\u51FA\u7A7A\u69FD\u540E\u518D\u70B9\u8BA1\u7B97\u5168\u5C40\u6700\u4F18\u65B9\u6848\u3002</span></div>` : `<div class="pd-card"><b>\u5F53\u524D 4 \u69FD\u5747\u5728\u63A2\u9669\u4E2D</b><div class="pd-muted">\u4ECA\u65E5\u5269\u4F59 ${leftToday}/${maxDay} \u8D9F\uFF0C\u56DE\u57CE\u540E\u5373\u53EF\u6D3E\u53D1\u4E0B\u4E00\u8F6E\u3002</div></div>`;
-      planHtml = staleHtml + nextWaveBanner + waitHtml + summaryCard + overviewHtml + skippedHtml + stepCards;
+      planHtml = staleHtml + nextWaveBanner + waitHtml + summaryCard + rerollCardHtml + overviewHtml + skippedHtml + stepCards;
     }
     return ctrlHtml + planHtml;
   }
@@ -18253,9 +20755,14 @@
     const btnLabel = running ? '<i class="pd-af-btn-dot" aria-hidden="true"></i><span>\u523B\u753B\u8981\u7684\u4E00\u952E\u5237 \xB7 \u81EA\u52A8\u5237\u4E2D\uFF08\u70B9\u6B64\u505C\u6B62\uFF09</span>' : "<span>\u523B\u753B\u8981\u7684\u4E00\u952E\u5237</span>";
     const stonesHtml = info.stones.length ? `<div class="pd-af-stones">${info.stones.map((st) => {
       const ic = st.key ? itemSpriteImg(T, st.key, "pd-af-stone-ic", st.gemName) : "";
-      const tagCls = st.tag === "\u5F85\u62FE\u53D6" ? "pd-badge-good" : st.missingN ? "pd-badge-warn" : "pd-badge-accent";
+      const tagCls = st.tag === "\u5F85\u62FE\u53D6" ? "pd-badge-good" : st.needManualIso ? "pd-badge-danger" : st.missingN ? "pd-badge-warn" : "pd-badge-accent";
       return `<span class="pd-af-stone">${ic}<b class="pd-af-stone-name">${escHtml(st.gemName)}</b><span class="pd-badge ${tagCls}">${escHtml(st.tag)}</span></span>`;
     }).join("")}</div>` : `<div class="pd-muted pd-af-empty">${escHtml(info.statusHint || "\u5F53\u524D\u6682\u65E0\u53EF\u5237\u53D6\u7684 Mega \u77F3")}</div>`;
+    const blockedList = Array.isArray(info.blockedSpots) ? info.blockedSpots : [];
+    const blockedHtml = blockedList.length ? `<div class="pd-af-blocked">
+        <span class="pd-muted" style="font-size:11px">\u26A0 \u672A\u7EB3\u5165\u5B9A\u70B9 (${blockedList.length})\uFF1A</span>
+        <div class="pd-row-wrap">${blockedList.map((b) => `<span class="pd-badge" title="${escHtml(b.reason || "")}">${escHtml(b.gemName || b.monName)}\xB7${escHtml(b.reason || "\u53D7\u963B")}</span>`).join("")}</div>
+      </div>` : "";
     const stateTitle = running ? info.state === "paused" ? "\u5DF2\u6682\u505C" : info.state === "pickup" ? "\u5B9A\u70B9\u5F85\u62FE\u53D6" : "\u6B63\u5728\u5237" : info.state === "done" || info.state === "locked" ? info.modeLabel : "\u5F53\u524D\u76EE\u6807";
     const metaParts = [];
     if (info.chapterLabel) metaParts.push(info.chapterLabel);
@@ -18271,6 +20778,7 @@
       </div>
       ${stonesHtml}
       ${teamHtml}
+      ${blockedHtml}
     </div>
     ${backupHtml}
   </div>`;
@@ -18288,7 +20796,7 @@
     </div>
     <div class="pd-bar"><i style="width:${pct}%"></i></div>
     <div class="pd-row pd-muted">
-      <label><input type="checkbox" data-pd-act="mega-only-missing" ${onlyMissing ? "checked" : ""}> \u4EC5\u663E\u793A\u672A\u53CC\u5168\uFF08\u7D27\u51D1\u6D4F\u89C8\uFF09</label>
+      <label class="pd-check-lbl"><input type="checkbox" data-pd-act="mega-only-missing" ${onlyMissing ? "checked" : ""}> \u9690\u85CF\u5DF2\u53CC\u9F50\uFF08\u666E\u901A+\u5F02\u8272\uFF09</label>
       <span>\u5DF2\u8FBE\u6210 <b class="pd-t-warn pd-num">${data.readyNow.length}</b> \u9879</span>
     </div>
   </div>`;
@@ -18325,7 +20833,7 @@
       readyCard = `<div class="pd-card pd-card-warn">
       <div class="pd-card-title">
         <span>\u6B64\u523B\u6761\u4EF6\u5DF2\u8FBE\u6210 \xB7 \u7ACB\u5373\u53BB\u5237 (${data.readyNow.length})</span>
-        <span class="pd-muted">\u7A00\u6709\u5929\u6C14/\u8D85Boss \u4F18\u5148</span>
+        <span class="pd-muted">\u91CE\u751F\u7A00\u6709\u5929\u6C14 &amp; \u5B9A\u70B9\u4F18\u5148</span>
       </div>
       ${cardsHtml ? `<div class="pd-mega-hot-grid">${cardsHtml}</div>` : '<div class="pd-muted">\u6B64\u523B\u6682\u65E0\u9650\u65F6\u6761\u4EF6\u8FBE\u6210\u9879</div>'}
       ${up2h}
@@ -18386,7 +20894,8 @@
             ${metaLine ? `<div class="pd-mega-desc">${escHtml(metaLine)}</div>` : ""}
           </div>`;
       }).join("") : '<div class="pd-muted" style="padding:4px 0">\u672C\u5206\u7C7B\u5DF2\u5168\u90E8\u53CC\u5168\uFF01</div>';
-      return `<details class="pd-details" ${cat.id === "boss" || cat.id === "spot" && cat.fullCount < cat.total || cat.id === "drop" && data.readyNow.length ? "open" : ""}>
+      const shouldOpen = !cat.defaultCollapsed && (cat.id === "spot" && cat.fullCount < cat.total || cat.id === "drop" && data.readyNow.length);
+      return `<details class="pd-details" ${shouldOpen ? "open" : ""}>
       <summary>
         <span>${escHtml(cat.title)} <span class="pd-muted pd-num">(\u77F3 ${cat.gemCount} \xB7 \u95EA ${cat.shinyCount})</span></span>
         <span class="pd-badge pd-num">\u5168\u6EE1 ${cat.fullCount}/${cat.total}</span>
@@ -18454,6 +20963,56 @@
     </div>
   </div>`;
   }
+  function renderArceusInsightCard(T, state) {
+    const wb = analyzeArceusWorldBoss(T);
+    if (!wb) return "";
+    const busy = !!state.arceusRunning;
+    const sim = state.arceusEliteRes;
+    const phaseMap = { shield: wb.isSecondShield ? "\u4E8C\u76FE\u7834\u76FE\u671F" : "\u4E00\u76FE\u7834\u76FE\u671F", capture: "\u6355\u83B7\u5F00\u653E\u671F", idle: "\u4F11\u6574\u671F" };
+    const phaseLabel = phaseMap[wb.phase] || (wb.isSecondShield ? "\u4E8C\u76FE\u9636\u6BB5" : "\u4E16\u754C\u9996\u9886");
+    const autoStrip = wb.autoTeam.length ? `<div class="pd-mini-roster is-6">${wb.autoTeam.map((m) => `<div class="pd-mini-mon" title="${escHtml(m.name)}${m.shiny ? "\u2726" : ""} R${m.rank}">
+        ${monSpriteImg(T, m.id, !!m.shiny, "pd-mini-sp", m.name)}
+        <span class="pd-mini-rk pd-num">R${m.rank}</span>
+      </div>`).join("")}</div>` : '<div class="pd-muted">\u5F53\u524D\u65E0\u81EA\u52A8\u51FA\u6218\u961F\u4F0D\u9884\u89C8</div>';
+    const simHtml = sim && !sim.error ? `<div class="pd-arceus-sim">
+        <div class="pd-row">
+          <div class="pd-row-wrap">
+            <b>\u963F\u5C14\u5B99\u65AF \xB7 ${escHtml(tierLabel(sim.tier))}</b>
+            ${sim.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
+            <span class="${sim.winRate >= 0.85 ? "pd-t-good" : sim.winRate >= 0.55 ? "pd-t-warn" : "pd-t-danger"} pd-num"><b>${fmtPct(sim.winRate)}</b> (${sim.wins}/${sim.attempts})</span>
+          </div>
+          <button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="arceus-elite-go" data-pd-tier="${sim.tier}">\u5207\u53BB\u6253 \u2197</button>
+        </div>
+        <div class="pd-mini-roster is-6">${sim.team.map((m) => `<div class="pd-mini-mon" title="${escHtml(m.name)} R${m.rank}">
+          ${monSpriteImg(T, m.id, !!m.shiny, "pd-mini-sp", m.name)}
+          <span class="pd-mini-rk pd-num">R${m.rank}</span>
+        </div>`).join("")}</div>
+      </div>` : sim?.error ? `<div class="pd-alert pd-alert-danger">${escHtml(sim.error)}</div>` : "";
+    return `<div class="pd-card ${wb.isSecondShield ? "pd-card-warn" : "pd-card-accent"}">
+    <div class="pd-row">
+      <div class="pd-row-wrap">
+        ${monSpriteImg(T, 493, false, "pd-mon-ic", "\u963F\u5C14\u5B99\u65AF")}
+        <span class="pd-card-title">\u963F\u5C14\u5B99\u65AF \xB7 ${escHtml(phaseLabel)}\u900F\u89C6</span>
+        ${wb.shieldTypeZh ? `<span class="pd-badge pd-badge-warn">${escHtml(wb.shieldTypeZh)}\u76FE</span>` : ""}
+      </div>
+      <span class="pd-badge pd-badge-warn pd-num">\u77F3\u677F ${wb.platesCount}/17</span>
+    </div>
+    <div class="pd-row pd-muted pd-num">
+      <span>${wb.bars > 0 ? `\u5269\u4F59 ${wb.barsLeft}/${wb.bars} \u7BA1\uFF08${wb.pctLeft}%\uFF09` : wb.caught ? "\u2713 \u672C\u671F\u5DF2\u6355\u83B7" : "\u5F85\u7834\u76FE"}</span>
+      <span>\u4ECA\u65E5\u4F59\u653B <b>${wb.leftAttacks}</b> \u6B21 \xB7 \u5B98\u670D\u5747\u4F24 <b class="pd-t-accent">${fmtNum(wb.meanDmg)}</b></span>
+    </div>
+    ${wb.strongTypesZh.length ? `<div class="pd-row-wrap"><span class="pd-muted" style="font-size:11px">\u514B\u5236\u5C5E\u6027\uFF1A</span>${wb.strongTypesZh.map((tp) => `<span class="pd-badge pd-badge-good">${escHtml(tp)}</span>`).join("")}</div>` : ""}
+    <div>
+      <div class="pd-muted" style="font-size:11px;margin-bottom:3px">\u6E38\u620F\u81EA\u52A8\u6D3E\u51FA\u961F\u4F0D\uFF08WorldBoss.autoTeam\uFF09\uFF1A</div>
+      ${autoStrip}
+    </div>
+    <div class="pd-row">
+      <span class="pd-muted pd-num" style="font-size:11px">\u7CBE\u82F1\u6218\u8FDB\u5EA6\uFF1A\u5DF2\u901A ${wb.eliteBest}/5${wb.eliteOpen ? "\uFF08\u5DF2\u89E3\u9501\uFF09" : "\uFF08\u5F85\u89E3\u9501\uFF09"}</span>
+      <button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="arceus-elite-sim" ${busy ? "disabled" : ""}>${busy ? "\u6F14\u7B97\u4E2D\u2026" : "\u6F14\u7B97\u7CBE\u82F1\u6218 493"}</button>
+    </div>
+    ${simHtml}
+  </div>`;
+  }
   function renderCombatHubView(T, state) {
     const G = T.Game, CR = T.CandyRun, BB = T.BlocBoss, TW = T.Tower;
     const dec = evaluateDailyShinyRaidDecision(T);
@@ -18461,17 +21020,17 @@
     const blocLeft = Math.max(0, (Number(BB?.perDay?.()) || 2) - (Number(BB?.runsToday?.()) || 0));
     const rawTwBest = typeof TW?.best === "function" ? TW.best() : G.S?.tower?.best;
     const twBest = Number(rawTwBest && typeof rawTwBest === "object" ? rawTwBest.floor : rawTwBest) || 0;
-    const nextMega = resolveDefaultMegaPrepTarget(T);
-    const platesCnt = Object.keys(G.S?.plates || G.S?.under?.plates || {}).length;
+    const wbInfo = analyzeArceusWorldBoss(T);
+    const platesCnt = wbInfo ? wbInfo.platesCount : Object.keys(G.S?.plates || G.S?.under?.plates || {}).length;
     const directRaidCnt = (state.raidScan?.rows || []).filter((r) => r.filterBucket === "direct" || r.filterBucket === "core_shiny").length;
     const directLeagueCnt = (state.leagueScan?.rows || []).filter((r) => r.filterBucket === "direct").length;
     const tiles = [
       { group: "combat", tab: "raid", mode: "elite", title: "\u7CBE\u82F1 & \u8D85\u56E2\u626B\u63CF", sub: "\u5168\u5173\u5361\u7D27\u51D1\u5B9E\u6218\u5217\u8868", badge: state.raidScan ? `\u76F4\u6253 ${directRaidCnt} \u5173` : "\u70B9\u51FB\u626B\u63CF", tone: "good", id: 384 },
       { group: "combat", tab: "raid", mode: "league", title: "\u5730\u533A\u8054\u76DF\u6218", sub: "6 \u5927\u5730\u533A\u56DB\u5929\u738B\u8FDE\u6218", badge: state.leagueScan ? `\u53EF\u63A8 ${directLeagueCnt} \u533A` : "6 \u5730\u533A", tone: "warn", id: 149 },
+      { group: "combat", tab: "raid", mode: "burn", title: "\u8DE8 Boss \u81EA\u52A8\u57AB\u7403", sub: "\u5171\u4EAB\u7403\u5E8F \xB7 \u6781\u901F\u5237\u7A7A\u7403", badge: burnAutoRunner.isRunning() ? "\u57AB\u7403\u4E2D" : "\u7403\u5E8F\u9884\u62A5", tone: "accent", id: 383 },
       { group: "combat", tab: "candy", title: "\u7CD6\u679C\u5DE5\u5382", sub: "\u4ECA\u65E5\u5C5E\u6027 \xB7 6\u5BA0\u51B2\u5C42", badge: candyLeft > 0 ? `\u4F59 ${candyLeft}/1` : "\u5DF2\u5B8C\u6210", tone: candyLeft > 0 ? "warn" : "good", id: 445 },
       { group: "combat", tab: "bloc", title: "\u5B9D\u53EF\u65B9\u5757\u9996\u9886", sub: "10 \u5BA0\u5355\u5217\u9632\u622A\u65AD\u6392\u9635", badge: blocLeft > 0 ? `\u4F59 ${blocLeft}/2` : "\u5DF2\u5B8C\u6210", tone: blocLeft > 0 ? "warn" : "good", id: 493 },
-      { group: "combat", tab: "tower", title: "\u5BF9\u6218\u5854\u9884\u6D4B", sub: "\u5206\u7247 3 \u5C40\u8BD5\u8DD1 \xB7 0 \u5361\u987F", badge: `${twBest}F`, tone: "accent", id: 487 },
-      { group: "growth", tab: "mega_prep", title: "\u8D85\u7EA7\u5F02\u8272\u5907\u6218", sub: `${monName(T, nextMega.zoneId)} \xB7 \u56DB\u6863\u6D4B\u7B97`, badge: nextMega.openNow ? "\u5F00\u653E\u4E2D" : "\u5907\u6218\u4E2D", tone: "danger", id: nextMega.zoneId || 71501 }
+      { group: "combat", tab: "tower", title: "\u5BF9\u6218\u5854\u9884\u6D4B", sub: "\u5206\u7247 3 \u5C40\u8BD5\u8DD1 \xB7 0 \u5361\u987F", badge: `${twBest}F`, tone: "accent", id: 487 }
     ];
     return `<div class="pd-card pd-card-accent">
     <div class="pd-row">
@@ -18492,22 +21051,82 @@
       </button>`).join("")}
     </div>
     <div class="pd-muted-row" style="margin-top:4px">
-      <span>\u963F\u5C14\u5B99\u65AF \xB7 \u4E16\u754C\u9996\u9886\u8FDB\u5EA6</span>
+      <span>\u963F\u5C14\u5B99\u65AF \xB7 \u4E16\u754C\u9996\u9886\u8FDB\u5EA6\uFF08\u80CC\u5305\u672A\u7528 + \u5DF2\u8F6C\u5316\u975E\u95EA\u5F62\u6001\uFF09</span>
       <span class="pd-badge pd-badge-warn pd-num">\u77F3\u677F ${platesCnt}/17</span>
     </div>
-  </div>`;
+  </div>${renderArceusInsightCard(T, state)}`;
   }
   function renderRaidView(T, state) {
-    const mode = settings.raidMode === "league" ? "league" : "elite";
+    const mode = settings.raidMode === "league" ? "league" : settings.raidMode === "burn" ? "burn" : "elite";
     const modeBar = `<div class="pd-card" style="padding:8px 10px">
     <div class="pd-row">
       <div class="pd-seg" style="width:100%">
         <button class="${mode === "elite" ? "is-active" : ""}" style="flex:1" data-pd-act="raid-mode" data-pd-val="elite">\u7CBE\u82F1 &amp; \u8D85\u56E2</button>
         <button class="${mode === "league" ? "is-active" : ""}" style="flex:1" data-pd-act="raid-mode" data-pd-val="league">\u5730\u533A\u8054\u76DF\u6218</button>
+        <button class="${mode === "burn" ? "is-active" : ""}" style="flex:1" data-pd-act="raid-mode" data-pd-val="burn">\u8DE8Boss\u57AB\u7403${burnAutoRunner.isRunning() ? " \u25CF" : ""}</button>
       </div>
     </div>
   </div>`;
-    return mode === "league" ? modeBar + renderLeagueSubView(T, state) : modeBar + renderEliteSubView(T, state);
+    if (mode === "league") return modeBar + renderLeagueSubView(T, state);
+    if (mode === "burn") return modeBar + renderCrossBossBurnSubView(T, state);
+    return modeBar + renderEliteSubView(T, state);
+  }
+  function renderCrossBossBurnSubView(T, state) {
+    const snap = burnAutoRunner.getSnapshot();
+    const useBerry = settings.burnUseBerry !== false;
+    const data = analyzeCrossBossBurn(T, {
+      targetZoneId: Number(settings.burnTargetZoneId) || 0,
+      targetMode: settings.burnTargetMode || "zone",
+      useBerry
+    });
+    if (!data) return '<div class="pd-empty">\u4F20\u8BF4\u533A\u57DF\u6A21\u5757\u5C1A\u672A\u5C31\u7EEA</div>';
+    const sel = data.selectedTarget;
+    const running = snap.running;
+    const targetOpts = data.targets.length ? data.targets.map((t) => {
+      const val = `${t.zoneId}:${t.mode}`;
+      const curVal = sel ? `${sel.zoneId}:${sel.mode}` : "";
+      return `<option value="${escHtml(val)}" ${val === curVal ? "selected" : ""}>${escHtml(t.label)}\uFF08${t.useBall != null ? `\u7B2C ${t.useBall} \u7403` : "\u8FDC"}\uFF09</option>`;
+    }).join("") : '<option value="">\u6682\u65E0\u672A\u6355\u83B7\u4F20\u8BF4\u76EE\u6807</option>';
+    const ctrlHtml = `<div class="pd-card ${running ? "pd-card-good" : "pd-card-accent"}">
+    <div class="pd-row">
+      <div>
+        <div class="pd-card-title">\u8DE8 Boss \u7403\u5E8F\u653B\u7565 &amp; \u81EA\u52A8\u57AB\u7403</div>
+        <div class="pd-muted">\u5168\u5C40\u5171\u4EAB\u7403\u5E8F S.bossN \xB7 \u4E34\u95E8 1 \u7403\u81EA\u52A8\u5207\u56DE\u76EE\u6807 Boss</div>
+      </div>
+      <span class="pd-badge pd-badge-accent pd-num">\u5DF2\u6254 #${data.bossN}</span>
+    </div>
+    <div class="pd-row">
+      <select class="pd-select" data-pd-act="burn-select-target" ${running ? "disabled" : ""}>${targetOpts}</select>
+    </div>
+    <div class="pd-row">
+      <label class="pd-check-lbl"><input type="checkbox" data-pd-act="burn-toggle-berry" ${useBerry ? "checked" : ""}> \u8054\u52A8\u6355\u7403\u679C\uFF08\u91D1\u8513\u8393/\u8513\u8393\u63D0\u524D\u51FA\u8D27\uFF09</label>
+      <span class="pd-badge ${running ? "pd-badge-good" : ""}">${running ? "\u8FD0\u884C\u4E2D" : "\u9ED8\u8BA4\u5173\u95ED"}</span>
+    </div>
+    ${sel ? `<div class="pd-kpi-grid pd-kpi-grid-3">
+      <div class="pd-kpi"><span class="pd-kpi-label">\u65E0\u679C\u5FC5\u6293</span><span class="pd-kpi-val pd-t-accent">${sel.plainBall != null ? `\u7B2C ${sel.plainBall} \u7403` : "-"}</span></div>
+      <div class="pd-kpi"><span class="pd-kpi-label">\u5403\u679C\u5FC5\u6293</span><span class="pd-kpi-val pd-t-good">${sel.berryBall != null ? `\u7B2C ${sel.berryBall} \u7403` : "-"}</span><span class="pd-kpi-sub">${sel.savedByBerry > 0 ? `${escHtml(sel.berryName)}\u7701${sel.savedByBerry}\u7403` : "\u5F53\u524D\u65E0\u63D0\u901F"}</span></div>
+      <div class="pd-kpi"><span class="pd-kpi-label">\u8FD8\u9700\u57AB\u7403</span><span class="pd-kpi-val pd-t-warn">${sel.burnNeeded} \u7403</span></div>
+    </div>` : ""}
+    <div class="pd-alert ${data.recommendBurn ? "pd-alert-warn" : "pd-alert-good"}"><b>${escHtml(running ? snap.statusText : data.advice)}</b></div>
+    <div class="pd-row">
+      <button class="pd-btn ${running ? "pd-btn-danger" : "pd-btn-pri"} pd-btn-block" type="button" data-pd-act="burn-auto-toggle" ${!running && !sel ? "disabled" : ""}>
+        ${running ? "\u505C\u6B62\u8DE8 Boss \u81EA\u52A8\u57AB\u7403" : "\u5F00\u542F\u5168\u81EA\u52A8\u8DE8 Boss \u57AB\u7403\uFF08\u4E0E Mega \u5237\u4E92\u65A5\uFF09"}
+      </button>
+    </div>
+    <div class="pd-muted" style="font-size:11px">\u{1F6E1} \u5B89\u5168\u62A4\u680F\uFF1A\u9ED8\u8BA4\u5173\u95ED \xB7 \u4E0E Mega \u81EA\u52A8\u5237\u4E25\u683C\u4E92\u65A5 \xB7 \u5207\u540E\u53F0/\u5173\u9875\u524D\u81EA\u52A8\u5207\u56DE\u76EE\u6807 Boss \u9632\u79BB\u7EBF\u7A7A\u8017 \xB7 \u8FDE\u8D25 3 \u573A\u81EA\u52A8\u7194\u65AD</div>
+    ${state.burnToast ? `<div class="pd-alert pd-alert-good">${escHtml(state.burnToast)}</div>` : ""}
+  </div>`;
+    const spotsHtml = data.burnSpots.length ? `<div class="pd-card">
+        <div class="pd-row">
+          <span class="pd-card-title">\u63A8\u8350\u9AD8\u901F\u57AB\u7403\u70B9\uFF08\u6309\u5355\u7403\u901F\u5EA6\u6392\u5E8F\uFF09</span>
+          <span class="pd-badge pd-num">${data.burnSpots.length} \u5904\u53EF\u7528</span>
+        </div>
+        ${data.burnSpots.map((s, idx) => `<div class="pd-muted-row">
+          <span><b>#${idx + 1} ${escHtml(s.name)}</b> <span class="pd-muted">${escHtml(s.regionZh)}</span></span>
+          <span class="pd-badge ${idx === 0 ? "pd-badge-good" : ""} pd-num">${escHtml(s.note)}</span>
+        </div>`).join("")}
+      </div>` : '<div class="pd-empty">\u6682\u65E0\u53EF\u7528\u9AD8\u901F\u57AB\u7403\u70B9</div>';
+    return ctrlHtml + spotsHtml;
   }
   function renderEliteSubView(T, state) {
     const scan = state.raidScan;
@@ -18541,8 +21160,9 @@
     ${busy ? `<div class="pd-bar"><i data-pd-role="raid-prog-bar" style="width:${Math.round((state.raidPct || 0) * 100)}%"></i></div>` : ""}
     ${state.raidToast ? `<div class="pd-alert ${toastAlertCls(state.raidToast)}">${escHtml(state.raidToast)}</div>` : ""}
   </div>`;
+    const arceusCard = renderArceusInsightCard(T, state);
     if (!scan || !scan.rows.length) {
-      return decHtml + ctrlHtml + '<div class="pd-empty">\u70B9\u51FB\u4E0A\u65B9\u6309\u94AE\uFF0C\u81EA\u52A8\u4E3A\u5168\u90E8\u672A\u901A\u5173\u7CBE\u82F1\u4E0E\u8D85\u56E2\u5339\u914D\u6700\u4F73 6 \u5BA0\u9635\u5BB9\uFF08\u542B\u597D\u53CB\u501F\u7528\uFF09</div>';
+      return decHtml + arceusCard + ctrlHtml + '<div class="pd-empty">\u70B9\u51FB\u4E0A\u65B9\u6309\u94AE\uFF0C\u81EA\u52A8\u4E3A\u5168\u90E8\u672A\u901A\u5173\u7CBE\u82F1\u4E0E\u8D85\u56E2\u5339\u914D\u6700\u4F73 6 \u5BA0\u9635\u5BB9\uFF08\u542B\u597D\u53CB\u501F\u7528\uFF09</div>';
     }
     const pillsHtml = `<div class="pd-scroll-row" role="tablist" data-pd-role="raid-pills">
     ${RAID_FILTERS.map((f) => {
@@ -18552,7 +21172,7 @@
       return `<button class="pd-chip ${isOn ? "is-active" : ""} ${muted}" data-pd-act="raid-filter" data-pd-val="${f.key}">${escHtml(f.label)} <span class="pd-num">(${cnt})</span></button>`;
     }).join("")}
   </div>`;
-    return decHtml + ctrlHtml + pillsHtml + `<div data-pd-role="raid-list">${renderEliteRowsHtml(scan.rows, activeFilter, state, T)}</div>`;
+    return decHtml + arceusCard + ctrlHtml + pillsHtml + `<div data-pd-role="raid-list">${renderEliteRowsHtml(scan.rows, activeFilter, state, T)}</div>`;
   }
   function renderEliteRowsHtml(rows, activeFilter, state, T = null) {
     const visible = rows.filter((r) => matchesStrictBucket(r, activeFilter));
@@ -18579,6 +21199,7 @@
               <b>${escHtml(r.name)}</b>
               <span class="pd-badge ${priCls}">${escHtml(tierLabel(r.tier))}</span>
               <span class="pd-badge">${escHtml(r.priTag)}</span>
+              ${r.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
             </div>
             <div class="pd-muted pd-num">${r.wins}/${r.attempts} \u80DC \xB7 \u5747 ${r.avgSteps} \u6B65</div>
           </div>
@@ -18645,6 +21266,7 @@
         <div class="pd-row-wrap">
           <span class="pd-badge ${priCls}">${escHtml(r.priTag)}</span>
           <b>${escHtml(r.name)} \xB7 <span class="pd-t-accent">\u7CBE\u82F1 ${r.tier}</span></b>
+          ${r.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
         </div>
         <div class="pd-row" style="flex-shrink:0">
           <span class="${rateCls} pd-num pd-raid-rate">${fmtPct(r.winRate)}</span>
@@ -18756,7 +21378,8 @@
     </div>
     ${rows}
     <div class="pd-row">
-      <span class="pd-muted pd-num">\u8017\u65F6 ${res.ms}ms\uFF08\u6BCF 5 \u5C42\u8425\u5730\u56DE\u8840\uFF09</span>
+      <span class="pd-muted pd-num">\u8017\u65F6 ${res.ms}ms\uFF08\u6BCF 5 \u5C42\u8425\u5730\u56DE\u8840 \xB7 8\u5C40\u5747\u6D4B\uFF09</span>
+      ${res.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
     </div>
   </div>`;
   }
@@ -18804,6 +21427,7 @@
     ${rows}
     <div class="pd-row">
       <span class="pd-muted pd-num">\u5DF2\u5BF9\u6BD4 ${res.tested} \u5957 10 \u5BA0\u6392\u9635</span>
+      ${res.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
     </div>
   </div>`;
   }
@@ -19127,7 +21751,7 @@
     ${todayList.length ? todayList.map((it) => `<div class="pd-muted-row">
           <div class="pd-row-wrap">
             <b>${escHtml(it.name)}\u2726</b>
-            ${it.isHatched ? '<span class="pd-badge pd-badge-accent">\u5B75\u5316</span>' : ""}
+            ${it.isWishEgg ? '<span class="pd-badge pd-badge-warn">\u57FA\u62C9\u7948\u5FC3\u613F</span>' : it.isHatched ? '<span class="pd-badge pd-badge-accent">\u5B75\u5316</span>' : ""}
             ${it.locLabel ? `<span class="pd-badge">${escHtml(it.locLabel)}</span>` : ""}
             <span class="pd-muted pd-num">Lv.${it.lv} \xB7 ${escHtml(it.tierCn)}</span>
           </div>
@@ -19319,11 +21943,69 @@
   </div>`;
   }
   function renderBanView(T, state) {
-    const G = T.Game, MV = T.MOVES;
+    const G = T.Game, MV = T.MOVES, LZ = T.LegendZones;
     const team = typeof G?.teamMons === "function" ? G.teamMons() : [];
+    const jointMode = state.banJointMode === "candy" ? "candy" : "raid";
+    const busy = !!state.banJointRunning;
+    const res = state.banJointRes;
+    const hasBackup = !!(state.banJointBackup && Object.keys(state.banJointBackup).length);
+    const autoTarget = resolveDefaultMegaPrepTarget(T);
+    const allZones = [
+      ...LZ?.MEGA_ZONES || [],
+      ...typeof LZ?.get === "function" && LZ.get(493) ? [LZ.get(493)] : [],
+      ...(LZ?.ZONES || []).slice(0, 18)
+    ].filter((z, idx, arr) => z && !z.noElite && arr.findIndex((x) => x && x.id === z.id) === idx);
+    const selZoneId = Number(state.banJointZoneId) || autoTarget.zoneId || (allZones[0]?.id || 493);
+    const selTier = Number(state.banJointTier) || 6;
+    const zoneOpts = allZones.map((z) => `<option value="${z.id}" ${z.id === selZoneId ? "selected" : ""}>${escHtml(monName(T, z.id))}${z.wb ? "\uFF08\u4E16\u754C\u9996\u9886\uFF09" : z.mega ? "\uFF08\u8D85\u56E2\uFF09" : ""}</option>`).join("");
+    const jointCard = `<div class="pd-card pd-card-accent">
+    <div class="pd-row">
+      <div>
+        <div class="pd-card-title">\u7981\u62DB\u4E0E\u961F\u4F0D\u8054\u5408\u5BFB\u4F18\uFF08\u6218\u529B\u8D28\u53D8\uFF09</div>
+        <div class="pd-muted">\u540C\u6B65\u641C\u7D22\u9488\u5BF9\u76EE\u6807\u7684\u6700\u4F18\u62DB\u5F0F\u7981\u7528 + \u66FF\u8865\u6362\u5BA0\uFF0C\u652F\u6301\u4E00\u952E\u5E94\u7528\u4E0E\u4E00\u952E\u8FD8\u539F</div>
+      </div>
+      <div class="pd-seg">
+        <button class="${jointMode === "raid" ? "is-active" : ""}" type="button" data-pd-act="ban-joint-mode" data-pd-val="raid">\u56E2\u6218/\u7CBE\u82F1</button>
+        <button class="${jointMode === "candy" ? "is-active" : ""}" type="button" data-pd-act="ban-joint-mode" data-pd-val="candy">\u7CD6\u679C\u5DE5\u5382</button>
+      </div>
+    </div>
+    ${jointMode === "raid" ? `<div class="pd-row">
+      <select class="pd-select" data-pd-act="ban-joint-zone" ${busy ? "disabled" : ""}>${zoneOpts}</select>
+      <div class="pd-seg" style="flex-shrink:0">
+        <button class="${selTier === 6 ? "is-active" : ""}" type="button" data-pd-act="ban-joint-tier" data-pd-val="6">\u2726\u5F02\u8272</button>
+        <button class="${selTier === 5 ? "is-active" : ""}" type="button" data-pd-act="ban-joint-tier" data-pd-val="5">\u7CBE5</button>
+        <button class="${selTier === 7 ? "is-active" : ""}" type="button" data-pd-act="ban-joint-tier" data-pd-val="7">\u6355\u83B7</button>
+      </div>
+    </div>` : ""}
+    <div class="pd-row">
+      <button class="pd-btn pd-btn-pri" style="flex:1" type="button" data-pd-act="ban-joint-run" ${busy ? "disabled" : ""}>
+        <span data-pd-role="ban-prog-txt">${escHtml(busy ? state.banJointProgress || "\u6B63\u5728\u8054\u5408\u5BFB\u4F18\u7981\u62DB\u4E0E\u9635\u5BB9\u2026" : "\u5F00\u59CB\u7981\u62DB\u4E0E\u961F\u4F0D\u8054\u5408\u5BFB\u4F18")}</span>
+      </button>
+      ${busy ? '<button class="pd-btn pd-btn-danger" type="button" data-pd-act="ban-joint-stop">\u505C\u6B62</button>' : ""}
+    </div>
+    ${res && !res.error ? `<div class="pd-ban-res">
+      <div class="pd-row">
+        <b>${escHtml(res.targetLabel)}</b>
+        <span class="pd-badge pd-badge-good pd-num">${escHtml(res.beforeLabel)} \u2192 ${escHtml(res.afterLabel)}\uFF08${escHtml(res.gainLabel)} \xB7 ${res.ms}ms\uFF09</span>
+      </div>
+      <div class="pd-ban-diff-list">
+        ${(res.banPlan || []).map((m) => `<div class="pd-muted-row">
+          <span class="pd-inline-mon">${monSpriteImg(T, m.id, !!m.shiny, "pd-mon-ic", m.name)}<b>${escHtml(m.name)}</b>${m.shiny ? "\u2726" : ""}</span>
+          <span class="pd-row-wrap" style="justify-content:flex-end">
+            ${m.nextBan.length ? m.nextBan.slice(0, 4).map((mk) => `<span class="pd-badge ${m.changed ? "pd-badge-danger" : ""}">\u7981 ${escHtml(moveName(T, mk))}</span>`).join("") : '<span class="pd-badge pd-badge-good">\u4FDD\u7559\u5168\u62DB</span>'}
+            ${m.nextBan.length > 4 ? `<span class="pd-muted pd-num">+${m.nextBan.length - 4}</span>` : ""}
+          </span>
+        </div>`).join("")}
+      </div>
+      <div class="pd-row">
+        <button class="pd-btn pd-btn-pri" style="flex:1" type="button" data-pd-act="ban-joint-apply" ${isIsolatedMode() ? "disabled" : ""}>\u4E00\u952E\u5E94\u7528\u7981\u62DB\u4E0E\u9635\u5BB9</button>
+        <button class="pd-btn" type="button" data-pd-act="ban-joint-restore" ${isIsolatedMode() || !hasBackup ? "disabled" : ""}>\u4E00\u952E\u8FD8\u539F\u7981\u62DB</button>
+      </div>
+    </div>` : res?.error ? `<div class="pd-alert pd-alert-danger">${escHtml(res.error)}</div>` : hasBackup ? `<div class="pd-row"><span class="pd-muted">\u5DF2\u5907\u4EFD\u4E0A\u6B21\u5E94\u7528\u524D\u7684\u7981\u62DB\u914D\u7F6E</span><button class="pd-btn pd-btn-sm" type="button" data-pd-act="ban-joint-restore" ${isIsolatedMode() ? "disabled" : ""}>\u4E00\u952E\u8FD8\u539F\u7981\u62DB</button></div>` : ""}
+  </div>`;
     const head = `<div class="pd-card">
-    <div class="pd-card-title">\u7981\u62DB\u603B\u7BA1\uFF08\u8054\u52A8\u56E2\u6218 / \u7CD6\u679C\u5DE5\u5382\uFF09</div>
-    <div class="pd-muted">\u4E00\u952E\u7981\u7528\u5F53\u524D\u51FA\u6218\u961F\u4F0D\u7684\u65E0\u4F24\u5BB3\u53D8\u5316\u6280\uFF08\u5982\u53EB\u58F0/\u6447\u5C3E\u5DF4/\u53D8\u5706\u7B49\uFF09\uFF0C\u907F\u514D\u6D6A\u8D39\u56DE\u5408\u62C9\u4F4E\u80DC\u7387\u4E0E\u5237\u5C42\u6548\u7387\u3002</div>
+    <div class="pd-card-title">\u5F53\u524D\u961F\u4F0D\u624B\u5DE5\u5FAE\u8C03\uFF08\u5FEB\u6377\u64CD\u4F5C\uFF09</div>
+    <div class="pd-muted">\u4E00\u952E\u7981\u7528\u5F53\u524D\u51FA\u6218\u961F\u4F0D\u7684\u65E0\u4F24\u5BB3\u53D8\u5316\u6280\uFF08\u5982\u53EB\u58F0/\u6447\u5C3E\u5DF4/\u53D8\u5706\u7B49\uFF09\uFF0C\u6216\u70B9\u9009\u4E0B\u65B9\u5355\u62DB\u5F00\u5173\u3002</div>
     <div class="pd-row">
       <button class="pd-btn pd-btn-pri" data-pd-act="ban-auto" ${isIsolatedMode() ? "disabled" : ""}>\u4E00\u952E\u7981\u65E0\u4F24\u53D8\u5316\u6280</button>
       <button class="pd-btn" data-pd-act="ban-clear" ${isIsolatedMode() ? "disabled" : ""}>\u4E00\u952E\u6062\u590D\u5168\u90E8</button>
@@ -19349,7 +22031,7 @@
       </div>
     </div>`;
     }).join("");
-    return head + (cards || '<div class="pd-empty">\u5F53\u524D\u961F\u4F0D\u4E3A\u7A7A</div>');
+    return jointCard + head + (cards || '<div class="pd-empty">\u5F53\u524D\u961F\u4F0D\u4E3A\u7A7A</div>');
   }
 
   // src/ui/settings.js
@@ -21196,6 +23878,17 @@
     sellMsg: "",
     banMsg: "",
     copyToast: "",
+    banJointMode: "raid",
+    banJointZoneId: null,
+    banJointTier: 6,
+    banJointRunning: false,
+    banJointProgress: "",
+    banJointRes: null,
+    banJointBackup: null,
+    arceusRunning: false,
+    arceusEliteRes: null,
+    belueToast: "",
+    burnToast: "",
     syncBusy: false,
     syncErr: "",
     offlineCodeBox: "",
@@ -21283,7 +23976,7 @@
       case "shiny":
         return renderShinyView(T);
       case "nursery":
-        return renderNurseryView(T);
+        return renderNurseryView(T, uiState);
       case "underground":
         return renderUndergroundView(T, uiState);
       case "mega":
@@ -21686,10 +24379,13 @@
         return;
       }
       if (uiState.onHome) return;
-      const isMonitorLive = settings.group === "monitor" && (settings.tab === "daily" || settings.tab === "train");
+      const isMonitorLive = settings.group === "monitor" && (settings.tab === "daily" || settings.tab === "train" || settings.tab === "nursery");
       const isUgLive = settings.group === "explore" && settings.tab === "underground" && !uiState.ugRunning;
       const isMegaLive = settings.group === "explore" && settings.tab === "mega";
-      if (isMonitorLive || isUgLive || isMegaLive) {
+      const isBurnLive = settings.group === "combat" && settings.tab === "raid" && settings.raidMode === "burn" && burnAutoRunner.isRunning();
+      if (isMonitorLive || isUgLive || isMegaLive || isBurnLive) {
+        const ae = typeof document !== "undefined" ? document.activeElement : null;
+        if (ae && _root && _root.contains(ae) && ["INPUT", "SELECT", "TEXTAREA"].includes(ae.tagName)) return;
         refreshIsolatedSaveIfNeeded();
         if (body) {
           const st = body.scrollTop;
@@ -21776,7 +24472,9 @@
       uiState.menuOpen = false;
       uiState.lastScrollTop = 0;
       const patch = { group: el.dataset.pdGroup, tab: el.dataset.pdTab, onHome: false };
-      if (el.dataset.pdRaidMode) patch.raidMode = el.dataset.pdRaidMode === "league" ? "league" : "elite";
+      if (el.dataset.pdRaidMode) {
+        patch.raidMode = el.dataset.pdRaidMode === "league" ? "league" : el.dataset.pdRaidMode === "burn" ? "burn" : "elite";
+      }
       updateSettings(patch);
       if (T && (patch.tab === "candy" || patch.tab === "bloc" || patch.tab === "mega_prep" || patch.tab === "hub" || patch.tab === "daily")) {
         hydrateDailyCloudMeta(T).catch(() => {
@@ -21922,8 +24620,129 @@
       }
       return;
     }
+    if (act === "ug-collect-all" && T) {
+      const res = await collectAllUgSlots(T);
+      uiState.ugToast = res.msg;
+      renderShell(true);
+      return;
+    }
+    if (act === "ug-reroll-themes" && T) {
+      const prevLive = uiState.ugPlan ? deriveLiveUgPlan(T, uiState.ugPlan) : null;
+      const prevWorth = Number(prevLive?.totals?.geodeWorth) || 0;
+      const prevFloors = Number(prevLive?.totals?.floors) || 0;
+      const r = await executeUgThemeReroll(T);
+      uiState.ugToast = r.msg;
+      renderShell(true);
+      if (r.ok) {
+        uiState.ugRunning = true;
+        uiState.ugProgress = "\u5DF2\u6362\u65B0\u4E3B\u9898\uFF0C\u6B63\u5728\u91CD\u7B97\u6700\u4F18\u6392\u73ED\u2026";
+        uiState.ugPct = 0.08;
+        renderShell(true);
+        try {
+          uiState.ugPlan = await taskRunner.run("ug", (budget) => solveUndergroundGlobal(T, {
+            budget,
+            onProgress: (msg, pct) => {
+              uiState.ugProgress = msg;
+              if (pct != null) uiState.ugPct = pct;
+              patchProgressUi("ug", msg, pct);
+            }
+          }));
+          if (uiState.ugPlan && !uiState.ugPlan.error) {
+            writeCache("ug_plan", uiState.ugPlan);
+            emitEvent("ug-plan-updated", uiState.ugPlan);
+            const nextWorth = Number(uiState.ugPlan.totals?.geodeWorth) || 0;
+            const nextFloors = Number(uiState.ugPlan.totals?.floors) || 0;
+            if (prevWorth > 0 && nextWorth > 0) {
+              const dw = nextWorth - prevWorth;
+              const df = nextFloors - prevFloors;
+              const pct = Math.round(dw / prevWorth * 1e3) / 10;
+              const sign = dw >= 0 ? "+" : "";
+              const fSign = df >= 0 ? "+" : "";
+              uiState.ugToast = `\u2713 \u6362\u4E3B\u9898\u6210\u529F\uFF08-${r.cost}\u788E\u7247\uFF09\xB7 \u4F30\u503C ${prevWorth} \u2192 ${nextWorth}\uFF08${sign}${dw} / ${sign}${pct}%\uFF0C\u5C42\u6570 ${fSign}${df}F\uFF09`;
+            } else {
+              uiState.ugToast = `\u2713 \u6362\u4E3B\u9898\u6210\u529F\uFF08-${r.cost}\u788E\u7247\uFF09\uFF0C\u5DF2\u5237\u65B0\u6700\u65B0\u6700\u4F18\u65B9\u6848\uFF01`;
+            }
+          }
+        } catch (e) {
+          if (e?.name !== "AbortError") uiState.ugToast = e?.message || "\u91CD\u7B97\u5931\u8D25";
+        } finally {
+          uiState.ugRunning = false;
+          uiState.ugProgress = "";
+          uiState.ugPct = 0;
+          renderShell(true);
+        }
+      }
+      return;
+    }
+    if (act === "belue-auto-toggle") {
+      belueAutoRunner.setEnabled(!!el.checked);
+      uiState.belueToast = el.checked ? "\u2713 \u5DF2\u5F00\u542F\u57F9\u80B2\u5C4B\u81EA\u52A8\u5582\u975B\u8393\u679C\uFF08\u5E26\u5E93\u5B58\u4FDD\u7559\u7EBF\u4FDD\u62A4\uFF09" : "\u5DF2\u5173\u95ED\u81EA\u52A8\u5582\u975B\u8393\u679C";
+      renderShell(true);
+      return;
+    }
+    if (act === "belue-auto-reserve") {
+      updateSettings({ belueAutoReserve: Math.max(0, Number(el.value) || 0) });
+      renderShell(true);
+      return;
+    }
+    if (act === "belue-feed-now" && T) {
+      const cnt = Math.max(1, Math.min(4, Number(el.dataset.pdVal) || 1));
+      const r = await feedBelueBerrySafely(T, cnt, { silent: false });
+      uiState.belueToast = r.msg;
+      renderShell(true);
+      return;
+    }
+    if (act === "arceus-elite-sim" && T) {
+      uiState.arceusRunning = true;
+      renderShell(true);
+      try {
+        uiState.arceusEliteRes = await taskRunner.run("arceus_elite", (budget) => scanArceusElite(T, { budget }));
+      } catch (e) {
+        if (e?.name !== "AbortError") uiState.arceusEliteRes = { error: e?.message || "\u6F14\u7B97\u5931\u8D25" };
+      } finally {
+        uiState.arceusRunning = false;
+        renderShell(true);
+      }
+      return;
+    }
+    if (act === "arceus-elite-go" && T) {
+      const tier = Number(el.dataset.pdTier) || uiState.arceusEliteRes?.tier || 1;
+      const teamUids = uiState.arceusEliteRes?.team?.map((m) => m.uid) || [];
+      if (isIsolatedMode()) collapseOnMobileJump();
+      const res = await launchRaidZone(T, { zoneId: 493, tier, teamUids, refreshFriends: false });
+      uiState.raidToast = res.msg;
+      renderShell(true);
+      return;
+    }
+    if (act === "burn-select-target") {
+      const [zStr, md] = String(el.value || "").split(":");
+      updateSettings({ burnTargetZoneId: Number(zStr) || 0, burnTargetMode: md || "zone" });
+      renderShell(true);
+      return;
+    }
+    if (act === "burn-toggle-berry") {
+      updateSettings({ burnUseBerry: !!el.checked });
+      renderShell(true);
+      return;
+    }
+    if (act === "burn-auto-toggle") {
+      if (burnAutoRunner.isRunning()) {
+        burnAutoRunner.stop();
+        uiState.burnToast = "\u5DF2\u505C\u6B62\u8DE8 Boss \u81EA\u52A8\u57AB\u7403";
+      } else {
+        const r = burnAutoRunner.start({
+          zoneId: Number(settings.burnTargetZoneId) || 0,
+          mode: settings.burnTargetMode || "zone"
+        });
+        uiState.burnToast = r.msg || "";
+      }
+      updateFabAlert();
+      renderShell(true);
+      return;
+    }
     if (act === "raid-mode") {
-      updateSettings({ raidMode: el.dataset.pdVal === "league" ? "league" : "elite" });
+      const v = el.dataset.pdVal;
+      updateSettings({ raidMode: v === "league" ? "league" : v === "burn" ? "burn" : "elite" });
       renderShell(false);
       return;
     }
@@ -22268,6 +25087,102 @@
       }
       const moneyShown = earned > 0 ? earned : Math.round(plan.totalMoney);
       uiState.sellMsg = `\u2713 \u5DF2\u51FA\u552E ${sold} \u4EF6\u591A\u4F59\u7269\u54C1\uFF0C\u5B9E\u9645\u5165\u8D26 +${Math.round(moneyShown).toLocaleString("zh-CN")} \u20BD`;
+      renderShell(true);
+      return;
+    }
+    if (act === "ban-joint-mode") {
+      uiState.banJointMode = el.dataset.pdVal === "candy" ? "candy" : "raid";
+      uiState.banJointRes = null;
+      renderShell(true);
+      return;
+    }
+    if (act === "ban-joint-zone") {
+      uiState.banJointZoneId = Number(el.value) || null;
+      return;
+    }
+    if (act === "ban-joint-tier") {
+      uiState.banJointTier = Number(el.dataset.pdVal) || 6;
+      renderShell(true);
+      return;
+    }
+    if (act === "ban-joint-stop") {
+      taskRunner.cancel("ban_joint");
+      return;
+    }
+    if (act === "ban-joint-run" && T) {
+      uiState.banJointRunning = true;
+      uiState.banJointProgress = "\u6B63\u5728\u8054\u5408\u5BFB\u4F18\u7981\u62DB\u4E0E\u9635\u5BB9\u2026";
+      uiState.banMsg = "";
+      renderShell(true);
+      try {
+        uiState.banJointRes = await taskRunner.run("ban_joint", (budget) => optimizeTeamWithBans(T, {
+          mode: uiState.banJointMode,
+          zoneId: uiState.banJointZoneId,
+          tier: uiState.banJointTier,
+          budget,
+          onProgress: (msg) => {
+            uiState.banJointProgress = msg;
+            patchProgressUi("ban", msg, null);
+          }
+        }));
+      } catch (e) {
+        if (e?.name !== "AbortError") uiState.banJointRes = { error: e?.message || "\u8054\u5408\u5BFB\u4F18\u5931\u8D25" };
+      } finally {
+        uiState.banJointRunning = false;
+        uiState.banJointProgress = "";
+        renderShell(true);
+      }
+      return;
+    }
+    if (act === "ban-joint-apply" && T && !isIsolatedMode() && uiState.banJointRes?.banPlan?.length) {
+      const res = uiState.banJointRes;
+      const backup = uiState.banJointBackup ? Object.assign({}, uiState.banJointBackup) : {};
+      let changedMons = 0;
+      for (const item of res.banPlan) {
+        if (item.lent) continue;
+        const m = T.Game?.getMon?.(item.uid);
+        if (!m) continue;
+        if (!(item.uid in backup)) backup[item.uid] = Array.isArray(m.ban) ? m.ban.slice() : [];
+        const nextBan = Array.isArray(item.nextBan) ? item.nextBan.slice() : [];
+        if (nextBan.length) m.ban = nextBan;
+        else delete m.ban;
+        changedMons++;
+      }
+      if (res.teamKey && T.Game?.S) {
+        T.Game.S.eventTeams = T.Game.S.eventTeams || {};
+        if (!uiState.banJointTeamBackup) {
+          const curTeam = T.Game.S.eventTeams[res.teamKey];
+          uiState.banJointTeamBackup = {
+            teamKey: res.teamKey,
+            prev: Array.isArray(curTeam) ? curTeam.slice() : null
+          };
+        }
+        T.Game.S.eventTeams[res.teamKey] = res.banPlan.map((x) => x.uid);
+      }
+      if (T.Game?.save) T.Game.save();
+      uiState.banJointBackup = backup;
+      uiState.banMsg = `\u2713 \u5DF2\u4E3A ${changedMons} \u53EA\u5B9D\u53EF\u68A6\u4E00\u952E\u5E94\u7528\u6700\u4F18\u7981\u62DB\u5E76\u5199\u5165 ${res.targetLabel} \u9635\u5BB9\uFF08\u968F\u65F6\u53EF\u4E00\u952E\u8FD8\u539F\uFF09`;
+      renderShell(true);
+      return;
+    }
+    if (act === "ban-joint-restore" && T && !isIsolatedMode() && uiState.banJointBackup) {
+      let restored = 0;
+      for (const [uid, prevBan] of Object.entries(uiState.banJointBackup)) {
+        const m = T.Game?.getMon?.(uid);
+        if (!m) continue;
+        if (Array.isArray(prevBan) && prevBan.length) m.ban = prevBan.slice();
+        else delete m.ban;
+        restored++;
+      }
+      if (uiState.banJointTeamBackup && T.Game?.S?.eventTeams) {
+        const { teamKey, prev } = uiState.banJointTeamBackup;
+        if (prev) T.Game.S.eventTeams[teamKey] = prev.slice();
+        else delete T.Game.S.eventTeams[teamKey];
+      }
+      if (T.Game?.save) T.Game.save();
+      uiState.banJointBackup = null;
+      uiState.banJointTeamBackup = null;
+      uiState.banMsg = `\u2713 \u5DF2\u4E00\u952E\u8FD8\u539F ${restored} \u53EA\u5B9D\u53EF\u68A6\u7684\u539F\u7981\u62DB\u4E0E\u539F\u9635\u5BB9\u914D\u7F6E`;
       renderShell(true);
       return;
     }
@@ -22648,22 +25563,38 @@
     onEvent("daily-meta-ready", () => {
       if (settings.open) renderShell(true);
     });
+    const refreshBodyPreservingUi = () => {
+      const ae = typeof document !== "undefined" ? document.activeElement : null;
+      if (ae && _root && _root.contains(ae) && ["INPUT", "SELECT", "TEXTAREA"].includes(ae.tagName)) return;
+      const body = _root?.querySelector(".pd-body");
+      if (!body) return;
+      const st = body.scrollTop;
+      const openDetails = Array.from(body.querySelectorAll("details")).map((d) => d.open);
+      body.innerHTML = renderActiveContent();
+      Array.from(body.querySelectorAll("details")).forEach((d, idx) => {
+        if (idx < openDetails.length) d.open = openDetails[idx];
+      });
+      body.scrollTop = st;
+    };
     onEvent("mega-autofarm-update", () => {
       updateFabAlert();
       if (settings.open && !uiState.onHome && settings.group === "explore" && settings.tab === "mega") {
-        const body = _root?.querySelector(".pd-body");
-        if (body) {
-          const st = body.scrollTop;
-          const openDetails = Array.from(body.querySelectorAll("details")).map((d) => d.open);
-          body.innerHTML = renderActiveContent();
-          Array.from(body.querySelectorAll("details")).forEach((d, idx) => {
-            if (idx < openDetails.length) d.open = openDetails[idx];
-          });
-          body.scrollTop = st;
-        }
+        refreshBodyPreservingUi();
       }
     });
     megaAutoRunner.initOnBoot();
+    belueAutoRunner.initOnBoot();
+    burnAutoRunner.initOnBoot();
+    onEvent("belue-auto-update", () => {
+      if (settings.open && !uiState.onHome && settings.group === "monitor" && settings.tab === "nursery") {
+        refreshBodyPreservingUi();
+      }
+    });
+    onEvent("burn-auto-update", () => {
+      if (settings.open && !uiState.onHome && settings.group === "combat" && settings.tab === "raid" && settings.raidMode === "burn") {
+        refreshBodyPreservingUi();
+      }
+    });
     onEvent("open-tab", (d) => {
       if (!d) return;
       uiState.onHome = false;
@@ -22746,7 +25677,7 @@
     } else {
       st.dataset.ver = PLUGIN_VERSION;
     }
-    st.textContent = true ? '#pd-app,#pd-fab,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],#pd-fab[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,#pd-fab,#pd-fab *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:none;background:transparent;color:var(--pd-text);cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;user-select:none;touch-action:none;transition:transform .16s ease,opacity .2s ease}#pd-fab .pd-fab-orb{position:relative;width:56px;height:56px;flex:0 0 56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;pointer-events:none}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1}#pd-fab:hover .pd-fab-orb{transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active .pd-fab-orb{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-fab .pd-fab-af-tip{display:none}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;border:1.5px solid var(--pd-border-soft);border-radius:6px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}#pd-fab.is-autofarm{width:auto;border-radius:0;justify-content:flex-start}#pd-fab:focus-visible{outline:none}#pd-fab:focus-visible .pd-fab-orb{box-shadow:0 0 0 3px var(--pd-cyan),2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-peek{opacity:.9;transform:none}#pd-fab.is-autofarm .pd-fab-orb{border-color:#22c55e;box-shadow:0 0 0 2.5px #22c55e61,2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-orb{border-color:#f59e0b;box-shadow:0 0 0 2.5px #f59e0b5c,2.5px 2.5px #07080d}#pd-fab.is-autofarm .pd-fab-dot{display:block;background:#22c55e;box-shadow:0 0 0 2px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-dot{background:#f59e0b}#pd-fab.is-autofarm.has-alert .pd-fab-dot{background:#ef4444}#pd-fab.is-autofarm .pd-fab-af-tip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:84px;max-width:158px;padding:5px 10px 5px 9px;border-radius:10px;border:2px solid var(--pd-rotom);border-left:4px solid #22c55e;background:var(--pd-surface);color:var(--pd-text);box-shadow:2.5px 2.5px 0 var(--pd-ink),0 4px 14px #00000057;text-align:left;pointer-events:none;transition:transform .16s ease}#pd-fab[data-pd-theme=dark].is-autofarm .pd-fab-af-tip{background:var(--pd-bezel-bg);color:#f8fafc}#pd-fab.is-autofarm.is-af-paused .pd-fab-af-tip{border-left-color:#f59e0b}#pd-fab.is-autofarm.is-af-pickup .pd-fab-af-tip{border-color:#22c55e;border-left-color:#22c55e}#pd-fab.is-autofarm:hover .pd-fab-af-tip{transform:translateY(-1px)}#pd-fab .pd-fab-af-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:900;line-height:1.1;letter-spacing:.3px;color:var(--pd-good)}#pd-fab.is-af-paused .pd-fab-af-badge{color:var(--pd-warn-strong)}#pd-fab .pd-fab-af-pulse{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 6px #22c55ed9;flex-shrink:0}#pd-fab.is-af-paused .pd-fab-af-pulse{background:#f59e0b;box-shadow:0 0 6px #f59e0bd9}#pd-fab .pd-fab-af-stone{width:100%;font-size:11.5px;font-weight:800;line-height:1.25;color:var(--pd-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-fab[data-pd-theme=dark] .pd-fab-af-stone{color:#f8fafc}@media(max-width:680px){#pd-fab.is-autofarm .pd-fab-af-tip{max-width:136px;padding:4px 8px}}.pd-af-card{gap:8px}#pd-app .pd-af-main-btn{min-height:38px;font-size:13.5px;font-weight:900;letter-spacing:.4px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:2px 2px 0 var(--pd-ink)}#pd-app .pd-af-main-btn.is-running{background:#15803d;border-color:#166534;color:#fff}#pd-app .pd-af-main-btn.is-running:hover{background:#dc2626;border-color:#991b1b}.pd-af-btn-dot{width:8px;height:8px;border-radius:50%;background:#86efac;box-shadow:0 0 6px #86eface6;flex-shrink:0}.pd-af-now{display:flex;flex-direction:column;gap:6px;padding:7px 9px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}.pd-af-now-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-af-now-label{font-size:11px;font-weight:900;color:var(--pd-text-sub)}.pd-af-now-label.is-run{color:var(--pd-good)}.pd-af-now-label.is-warn{color:var(--pd-warn-strong)}.pd-af-now-meta{font-size:11px;font-weight:700;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-stones{display:flex;flex-wrap:wrap;gap:6px}.pd-af-stone{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:7px;background:var(--pd-surface);border:1.5px solid var(--pd-border);box-shadow:1.5px 1.5px 0 var(--pd-ink);font-size:12px;color:var(--pd-text);max-width:100%}.pd-af-stone-ic{width:20px;height:20px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-af-stone-name{font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-empty{font-size:11.5px}.pd-af-team{font-size:11px;font-weight:700;color:var(--pd-text-sub);line-height:1.4;overflow-wrap:anywhere}' : "";
+    st.textContent = true ? '#pd-app,#pd-fab,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],#pd-fab[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,#pd-fab,#pd-fab *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:none;background:transparent;color:var(--pd-text);cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;user-select:none;touch-action:none;transition:transform .16s ease,opacity .2s ease}#pd-fab .pd-fab-orb{position:relative;width:56px;height:56px;flex:0 0 56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;pointer-events:none}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1}#pd-fab:hover .pd-fab-orb{transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active .pd-fab-orb{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-fab .pd-fab-af-tip{display:none}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;border:1.5px solid var(--pd-border-soft);border-radius:6px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}#pd-fab.is-autofarm{width:auto;border-radius:0;justify-content:flex-start}#pd-fab:focus-visible{outline:none}#pd-fab:focus-visible .pd-fab-orb{box-shadow:0 0 0 3px var(--pd-cyan),2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-peek{opacity:.9;transform:none}#pd-fab.is-autofarm .pd-fab-orb{border-color:#22c55e;box-shadow:0 0 0 2.5px #22c55e61,2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-orb{border-color:#f59e0b;box-shadow:0 0 0 2.5px #f59e0b5c,2.5px 2.5px #07080d}#pd-fab.is-autofarm .pd-fab-dot{display:block;background:#22c55e;box-shadow:0 0 0 2px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-dot{background:#f59e0b}#pd-fab.is-autofarm.has-alert .pd-fab-dot{background:#ef4444}#pd-fab.is-autofarm .pd-fab-af-tip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:84px;max-width:158px;padding:5px 10px 5px 9px;border-radius:10px;border:2px solid var(--pd-rotom);border-left:4px solid #22c55e;background:var(--pd-surface);color:var(--pd-text);box-shadow:2.5px 2.5px 0 var(--pd-ink),0 4px 14px #00000057;text-align:left;pointer-events:none;transition:transform .16s ease}#pd-fab[data-pd-theme=dark].is-autofarm .pd-fab-af-tip{background:var(--pd-bezel-bg);color:#f8fafc}#pd-fab.is-autofarm.is-af-paused .pd-fab-af-tip{border-left-color:#f59e0b}#pd-fab.is-autofarm.is-af-pickup .pd-fab-af-tip{border-color:#22c55e;border-left-color:#22c55e}#pd-fab.is-autofarm:hover .pd-fab-af-tip{transform:translateY(-1px)}#pd-fab .pd-fab-af-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:900;line-height:1.1;letter-spacing:.3px;color:var(--pd-good)}#pd-fab.is-af-paused .pd-fab-af-badge{color:var(--pd-warn-strong)}#pd-fab .pd-fab-af-pulse{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 6px #22c55ed9;flex-shrink:0}#pd-fab.is-af-paused .pd-fab-af-pulse{background:#f59e0b;box-shadow:0 0 6px #f59e0bd9}#pd-fab .pd-fab-af-stone{width:100%;font-size:11.5px;font-weight:800;line-height:1.25;color:var(--pd-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-fab[data-pd-theme=dark] .pd-fab-af-stone{color:#f8fafc}@media(max-width:680px){#pd-fab.is-autofarm .pd-fab-af-tip{max-width:136px;padding:4px 8px}}.pd-af-card{gap:8px}#pd-app .pd-af-main-btn{min-height:38px;font-size:13.5px;font-weight:900;letter-spacing:.4px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:2px 2px 0 var(--pd-ink)}#pd-app .pd-af-main-btn.is-running{background:#15803d;border-color:#166534;color:#fff}#pd-app .pd-af-main-btn.is-running:hover{background:#dc2626;border-color:#991b1b}.pd-af-btn-dot{width:8px;height:8px;border-radius:50%;background:#86efac;box-shadow:0 0 6px #86eface6;flex-shrink:0}.pd-af-now{display:flex;flex-direction:column;gap:6px;padding:7px 9px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}.pd-af-now-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-af-now-label{font-size:11px;font-weight:900;color:var(--pd-text-sub)}.pd-af-now-label.is-run{color:var(--pd-good)}.pd-af-now-label.is-warn{color:var(--pd-warn-strong)}.pd-af-now-meta{font-size:11px;font-weight:700;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-stones{display:flex;flex-wrap:wrap;gap:6px}.pd-af-stone{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:7px;background:var(--pd-surface);border:1.5px solid var(--pd-border);box-shadow:1.5px 1.5px 0 var(--pd-ink);font-size:12px;color:var(--pd-text);max-width:100%}.pd-af-stone-ic{width:20px;height:20px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-af-stone-name{font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-empty{font-size:11.5px}.pd-af-team{font-size:11px;font-weight:700;color:var(--pd-text-sub);line-height:1.4;overflow-wrap:anywhere}.pd-check-lbl{display:inline-flex;align-items:center;gap:5px;cursor:pointer;font-size:12px;color:var(--pd-text);line-height:1.35}.pd-select-sm{padding:3px 6px;font-size:11.5px;min-width:72px}.pd-belue-list{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-belue-bar{display:flex;flex-direction:column;gap:6px;padding:8px 9px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-wish-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px}.pd-wish-tile{display:flex;flex-direction:column;gap:3px;padding:6px 7px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);min-width:0}.pd-wish-tile.is-next{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-wish-tile.is-egg{background:var(--pd-warn-bg);border-color:var(--pd-warn-strong)}.pd-wish-tile.is-rare{border-color:var(--pd-accent)}.pd-wish-sp-wrap{display:flex;justify-content:center;padding:2px 0}.pd-wish-sp{width:36px;height:36px;object-fit:contain;image-rendering:pixelated}.pd-wish-lbl{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.3;overflow-wrap:anywhere}.pd-sp-subblock{display:flex;flex-direction:column;gap:4px;padding-top:6px;border-top:1px dashed var(--pd-border-soft)}.pd-af-blocked{display:flex;flex-direction:column;gap:4px;padding-top:5px;border-top:1px dashed var(--pd-border-soft)}.pd-arceus-sim{display:flex;flex-direction:column;gap:6px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-ban-res{display:flex;flex-direction:column;gap:6px;padding:8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-ban-diff-list{display:flex;flex-direction:column;gap:4px}' : "";
     (document.head || document.documentElement).appendChild(st);
   }
   function bootUI() {
