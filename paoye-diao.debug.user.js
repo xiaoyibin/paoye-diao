@@ -4,10 +4,10 @@
 // @name:zh      跑爷的水箭龟
 // @namespace    local.pokecatch.paoye
 // @author       跑爷
-// @version      3.5.0
+// @version      3.5.1
 // @updateURL    https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
 // @downloadURL  https://fastly.jsdelivr.net/gh/xiaoyibin/paoye-diao@main/paoye-diao.user.js
-// @description  跑爷的水箭龟 V3.5.0 · PokeCatch 洛托姆漫画引擎全能辅助（v0.6.421 全量零误差适配 · 地下换主题策略 · 禁招联合寻优 · 跨Boss自动垫球 · 基拉祈7次预报 · 培育屋靛莓果精准标注）
+// @description  跑爷的水箭龟 V3.5.1 · PokeCatch 洛托姆漫画引擎全能辅助（官服搜索器桥接+禁招反超 · 矿洞追至尊多刷主题策略 · 培育屋一键用果塞满蛋槽 · 跨Boss自动垫球修复 · PC喂神奇糖修复 · 糖果零卡顿提速）
 // @icon         data:image/jpeg;base64,/9j/4AAQSkZJRgABAQEAYABgAAD/2wBDAAQDAwQDAwQEAwQFBAQFBgoHBgYGBg0JCggKDw0QEA8NDw4RExgUERIXEg4PFRwVFxkZGxsbEBQdHx0aHxgaGxr/2wBDAQQFBQYFBgwHBwwaEQ8RGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhoaGhr/wAARCACAAIADASIAAhEBAxEB/8QAHwAAAQUBAQEBAQEAAAAAAAAAAAECAwQFBgcICQoL/8QAtRAAAgEDAwIEAwUFBAQAAAF9AQIDAAQRBRIhMUEGE1FhByJxFDKBkaEII0KxwRVS0fAkM2JyggkKFhcYGRolJicoKSo0NTY3ODk6Q0RFRkdISUpTVFVWV1hZWmNkZWZnaGlqc3R1dnd4eXqDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uHi4+Tl5ufo6erx8vP09fb3+Pn6/8QAHwEAAwEBAQEBAQEBAQAAAAAAAAECAwQFBgcICQoL/8QAtREAAgECBAQDBAcFBAQAAQJ3AAECAxEEBSExBhJBUQdhcRMiMoEIFEKRobHBCSMzUvAVYnLRChYkNOEl8RcYGRomJygpKjU2Nzg5OkNERUZHSElKU1RVVldYWVpjZGVmZ2hpanN0dXZ3eHl6goOEhYaHiImKkpOUlZaXmJmaoqOkpaanqKmqsrO0tba3uLm6wsPExcbHyMnK0tPU1dbX2Nna4uPk5ebn6Onq8vP09fb3+Pn6/9oADAMBAAIRAxEAPwD0F7RuBnsKjNo3v+ddI9mMjjsKjNn6Cvf5z5h0jm3s296gazf1JrpmtPamNZ57VamQ6RyzWjd9w/GomtGHrXUtZA9qiax9qrnM3SOWNoT3NQtZt2JrqjYA9VqNtP64FWpkOkcm1m3vULWbHua61rD1GKifT/QVSqGbpHHyWT+9Vns2HrXYPYH0qrJYeq1oqhk6RyT2jAHk1A9q31rq5LDjpVSSyx2/KrUzJ0l2OXe2PqRULW7dMkjBrpJLM+lVjZ8nKkcGrUzF0j6EeyGeB2H8qhaywOldG9ouenYfyqF7UjpyK+e5z7FwOce09qha29q6N7b1GDUDWntWikZumYBth6Uw2vtmtx7M9qhNqR2q+YzcDI+yj0pptAe1bItweoxQYQByKfMQ4GGbHPbNRtYZ7VuhVJ44pxgBFVzEciOZfTj6VXk031FdUbf2pDag9RTUyHTRxcumg9qpyabjOBXcvYBugqnLp3WtFMzdI4aTTv8AZqq1hyRjHBrt5dOPPy1UfTuT8vY1opmEqR7O9tyOOw/lUbW3tWw0IOCOhUHI+lRtDjtXh3PqOVGK9t7VC1t7VuGEelQvBiqUjNxMNrb0GageEDrxW1JCBzXKeNvEEXhLw5qWtXMD3MNjEJXhRwrONwGATxnnvWsXcykrFH/hJdFOrPpR1G3XUEnW38hmwzSmPzNij+IhPmOOgIzjNYvxQ8QXnhHwdfalpNqbq/GI4F2FlVjn52A7AAmvCvgNrk2sfFzVru703fc6sLm4Nz5Zma3GQdm/PyKehOOSFXgYr6d8VaLDq/hy/s7+5a1tJbeRZWC53AowxgfXtz6VopW1Zk43dj490aL4r36XPiWPX79Wtykpt2mLF0YnDeUPlCZUrg856gcV9HfDvx7D408OG+uIfst9aDZfQp821x1YAc4PUDrj6V8j+I/ipfXNvpcHh67uIJNNkkVL1GKGWM4GCnfO0ZDDHJGKg+HfxM1LwJr+oa3C6ajLe2zw3FpPKY4XPVXYgYBXnAx3PrW0qlO3ItXffyMVRq83M3pbbz/rufesYSVQ8bB0boynINVLa8W41m608eWTBCsnBO7kkH24NeE/C/8AaX02+SWz8d20Hh5LWJBbzxM8yS84I2quV7HPIPtW/Z/Eew1nXrKe2n/tHazRW80Y4Ybs8gjPAz156VGhXK/uPaDa/wCzTTZbuq0alrkGnKsqn7VHNAs0IAK7xuAfBxycEHFad1cQ22nPfqRJAsfmA5xlfWpuyuRGNJp/+zVZtOGenY/yrP8AB/j3/hJdeu9Lmtoo1SBriCVGJLIDzketdlaPa6jC81nIs0abgxUjggU+ZoTppnnumfE6/wBNm0wahu2pN5E8RzllMakcHvnJz2HavS/AGur4g8M21xLOJLhQRLk8jnIz+Bxn2r5KvdcndI42u5pIY2EqoWICPhQT78AD8uK9E+CfxC07w/c39tqM6rHeKoUkEskinAGOmDuJrnmk9EdUG1q2fSrKm3cWXbjOc8YrNn1axhhu5WmBS1VWlwDkBuhHrk5HHcGvEvF3xRbQUmsba5L/AGUmzmEeCkgV2G7rweMH169DXLeIfibcw+Exqwu7fztXb+z5bfaC7RpgCTHXhlb0zv471CiurNHJu1kfTcsJOeP0r59/aA1xpvButWmnPHc28hg3BXIdFDqXbHcDC8HHUntXWeA/jFpWt6M9ld3Ev22NGjEsy4yBGAD1PO7t2zXgmu6/Hq02raLbm4mNyJIkEfUFVI5AzwSEz2xyTVx90mS5rl79l28Sy8R6rh1MtwLeAxNgbkYvzn2YJ+de567qWoweHLm1uIRNdW2oCDzM4G5jlDz/AN8gZ5yPXFfGfh7XdS8Fa7HqNkq+bb5yu4EH8R3Hr2NN8b/FTxJ4yiWG71C4jsInV0txMWzIpO2Qt1LDI68cDGK2kmYwa3Ol+LPw98Ot4hMvh/U9F8MST2zTXlhdzkrHIueYmRWHz7eE/vZHBrxe3gt4Y8y759pwBtxgepFaK3U13ZIPOmdVZuGJIVict+Zyfqa0Y/DN7d6KdWkjjtdOEvlLPK+wTSYyURerkdyOBxk1FKnyqy19SpzvvoZH2JLpgbRk2sMAeh7fnWl4Z1B7G6glS6WKZj5RilH7uV8gbWOflyOjdjjPBJFNNO8tRJbOVkTnGeo+lQXGlXYSfWoFU2aTKLhM/Mrkc8eh65reV4rUyi03oe8WXjmfXNOuElvTNDBAwjWY4IHGY2I5PIXOCAQvejQ/jHrVvpVzok98kttOjWJnlfhIQTjbk8YBwCe2PSvD9L1F4LvahXyLkFOTgDcOD7V2fh7wRfeK79re1vY7Kcwh43mjPluwOGG7sQRjp1rCfO3aJvBwSvIWLxXPpGr2dzJdzyRxuGYQylSEBOUyhBB6Zx616V4O+Lo8MeIbZ7mWeLTppy1xGGLCWNhjB6k4z168V53418EappWpwW05W8luEVkNnbYWSQA71XgAsU5wueUrqfCPgC78T6TYX2o2d48MKyW6wFQoSRTtfJ6hcqeOxJ6cmlGNS/KOVSnbm6Ci0vNVdbaztzLO/wAiqRgsQobqeOldnoPwi8SX0LTT2klsrcfKVY7cjcTtJ7V9djQNEnIh0y0aMRKDGYoQsaYHABK89eBz14rCuNPsrKCeC4a9luotzMDCyxxq33WAUbm64HXBGT0qIzi3sEoSS3Pn2f4K6vql1fNJbtb2dxMrxrbo+IgG5wCpySB64ySavw/s/wBvc2FrZar/AGs5gZiZIkxuBJI4YHaQD269a9win06O3U6faajEQgXcqSp82Pfjn1xSRapqUk4+yWGqRR5ALy3DFR9OMVpv0I2t733Hn3hb4WWXhCN5ms44GSEm4ubsAqAF+Z/m4TjOa+Y/iH4m0qfU7+w8CRNaaG0pMtxvbzL988uxPIj/ALidB1PJ49Y+MX7Qs88Go+FvDDl4C0kF7eykMG7MsQA575c/gO9fNylZvlRgcfpWkfMiXkME+9HBPK9RVW2ksLS9im1S0a8s1fMsUcvll19jggH8DXqXgv4L6n438LanrmmXUIvbS6WJNOchTcJsViQ5OMjPTvk15z4h0C80W6ubbULaW2uLZiJo5YyhUZ7g+lU3cSSWxq+KPEPgHUYba3+HGjaxo02WN3aXoWdJumHWXcSjDnjGGyBxW/8AF7W4ppNC0CxIeLQ9NhhuHBU/6QyAugK8YjAVPchieTXGxWFz4KubK8vbN4tVljivbOOZcCOMndFI69TnG4KcZGCeDg5U11Lc3M090xklnkaSVj1Z2OS34kmnBWQpu7HRTlI1kADmJt2D3A5wfwr1L4IjTNS8YtoPiGzE+ma3A0DjCndJ83lrzzg+3ciuSfT7Ky0C1Gbe5u5gbqedM5jVhtWDnuAGZuOpHOBWFaeIJPCmoaXqVo5SSzuIZckdFWZGOT24GPxq5aLUiKu9C/8AFj4bap8NvE91p11bGPTZpHk065JyrQnlR/vAEAg19e/BZNO8afD3QNZ/sqKa8t4XtZpsKv71Xw7A9fmKqx9Sa88/aq0OLVmsNSOn392YrJ1tpYXRbeIb9zmRz8xOCCFGBUP7L3jOOTwfqeiyQLH/AGddrNH5n8SSj+77FD+dZK70RcrWuz6Lm0WAFWNnbB1OQ0mwMp6ZySecHtjqauW/hqMkhJIIUCnn7x/JVrIiuLjU0f7JaSuq5PyQttK+ucf1q9b6P4glGItOkVcEhnAUDj35pNNbuxKae0bnXR+GJF8u4h1m6uNo4VztVuPfp+Vcp8Sfi5b/AA30iKWS2+23UrhIY/OZsjOCzHAAAJ9eamtZdXkmktbe9eO7tcebFnLFCPvqDwRWD46+GafEhrL/AISG8ug1tGQklm4VWVjzvRgQ3PGeOlcTWvvHu/VrQUoNa+ev4/5mb4K+Nml+NPtGnajqkvhvVJ5Qxt5ZkVZWbgrCxwduR93g/N3rM+KXjvR/DPgbXBputJr+vzbraNWmRmgz8rNhSSNo5wa4bxZ+ypq0089zpfiS0uQ5+WK+tmiKjsNylh+grkJ/gj8QNNij83S476KKNVP2CdJd20nnGQxPPcZrSM4N2TscM6FWK5pRf9fgeGtIHHynIx1rpvBPhpdc1K3k1G9g0nR0kH2zULk4iiX0PqT6Dnmmad8OPFera7/Zg0K+024kMkpN9bvBHDEuWZ2dgAFUZJ/SvcvFOreFrHw1beGNCvYDpmmWSKWiUJ9uu2YCQsMZI5JGfQ49aTk1qKMFLQ948KWGiJ4b0628G6rp9xo5DmCWJQxnYcuxbqW7n0HsK5/x7pPhaC4i1TxLBaX2paXEt25YhY2iBwomLDBUkcL944Pavkjwf4xu/Cs1utvey2p0u+Mhh3ny3bBxuTODkFlz6HrTviH40uviBC8MkkVpCt20qRWpKxCZlX922eSoCqF7DFaXb2Y/ZRVL2j72t8jjPGPiO58W+KdV1jWbpL67vbgyvKv3cHoq+gAwAPassQMsbNa5LqN6qeQw9MVizTm2meOcGKSNirBxjmuq8F3IfX9DBtxeiS/t4zCBnzN0ijbjvnNdEXFnJJM09T1qxggtrKFyzRKDKDjPmY5H4dKzfBPg3UPil4qstCjV9P0+a5VtT1G4Xy4bW3B3OSzYGSBtA7nFfdmpfBPwxcaek2gWlodQjl2XFxPMGRWHX7o5Pt2xWbafBueyu5bm3tIPEq5KwAqiRwL1+4xwPqKnnjUWsrCanTekbmL8dJ7K+8JWvh3wSdN1e1uka2vJIpmnktdoGyYBSd2ACu3jrXmP7PWmeIPhF431u58TWyR2F1Z/ZfNt2S48xgwcOEYqduMjPXn0ya+g7j4Z6xcOrXl9o9lhdzQwEloxjgbsYz06V51qfgXWmvJoDAdSlAPEb5BGfVsFuvQVrTp0p6ORzVa1enqoHq1v+0DoHzpf2t8qKQEZYlJf1+UN8v5mpI/jx4buwGmtb+FnOFOArLnIJPoAPrXg194Y1rT1Y3mlXNgqjmR4H/mRiti1vdH/ALE8qe2L3ysdhU42jHr3HsTW7wlDdJv5nKsdidpNL1R9BrZXUpspNO06S2ubWLy1uZblZmkXqVfHU5zz2qzdatLYKXFk+1RvkcMPkbuCO6n1FbEdlY+FbFnRdo+UuqOTk46jJrnPFBTVNNmt45FVp1K7u/PQD2Arxk+Zn1VOXIlBk9t4nhvRHJMqNYzfIGYZaJ+hRvp6+mKuWsVsbmSAI0Lg5AByK8Rsvh7qv9tj+wvErwWbRF5oZRuSYKMsMdnHb2zUI+LepaZPBbajpU6/ZyBHcA7iydg2O4rlq058t3G9vmfS0cPRxMuTC1NX3dvTfTyZ7ff6RLcF5LC7ZSR8yBiAT9K4nWvhxpGtKx1zw7pd+7jBZ7UK3/faYP61u+H/AIg6JrtrFdwTos2cSIGwwPrjuK6yK7jLrJGwe3l4z6GuBQi5Xpza9H+hhVdfD/u8TSvb+Zdul/yPnPUv2cfBV7cXE1nBqGj3UkPklra9MgC+ySA8/jXFXX7LEltbX0eh+KLa4E+1okvrVoSjL0+ZNw7DsK+u7xbJ3ZLyDZ6SL/Osu58NqUMtjP5iHkZP9aHXxdH4WpJff92hkqOX4jWcXC/3fqfDXiX9mjxfq2sWMDpZWyXUginvo7pZYLdOSZGAIY8DgYyTgV6p8BP2aND8GeL5dSuvEDeKtXsl3WNoLZ7SCF+hmJJcsQDgDjGSeuMez6ppVx5h86JgQDnC5B/Gq+n28EMb7/k3jDEscj8fSnTzP2krSj+P6f8ABOyeQ05U1KlU+Vr/AI3/AEOmW78F+D5Vt9RvbK2vmy74lZVZgeRgseRnq1SH4gaZqFzcWum6nYW9gLckTSblUMTjrjB79K87vfhr4euzI401Y55AS0sbFCw9MqcH8qwpfhlY2LvJbS3WEYH95iUDHbsQK9BY3BRV60pL1V1+Fzw62T5lF2oqMl5Oz/Gx6Rp+t6D4Z1NpI/Ej3UF0M3Eawh0LL0IwSV/ImtW3+KHh8SXEge7jhA3s32cELgdFHXJ9SK8Q1PQ9VMjy6fFaXIbkrHIYm/JuP1rjtRvtVsHjivbK4tppDgo6kD8+h/CvVw6wmNV6VRS9GvyPnMU8dlztWouK807ffsfUdr488Oav5LX99d5jYMEuItinjjIXII+tWmfwPrUX2uaCxLMWyFQCQ9eoHr718evrt7NdGBVeN4z868g+4+leneDbywmtv9DkBuDCxIY7iCe1dFTBqmrps5KWYSqu0oo7/WtauNUka6tPtskOVV3ELMgcjgf4DnpW5Z+HdQvdHW4e+hRzCHMJ4YMeise2R+VUYfFGp+K54baF9r7x5PkZjYZGCMg/dx1qzrtxPpay6Bp8LLk5mnkyzTt257CuN8ytFaM9eNpe9e5yOo6Jd2l8gkcWgHK+TN5hPbK7fxqKPQdpElujyE/fJU7h+PauuttNaaLffu/m7du4HDKAMDB7Vr2tylha+Tb25kjQZZj/ADPrW31iSWhtGTicH/wgVrfxSTy2ZSfdkTQjym/Fh1/Kqsl34l8EJMYJv7U0rGXhnX94gHcHv+H5V3N/rN9YtlYdiMu4BVDYz3xWFf6pfaqiIlkZJGXdgDble5/OuKrhYYp3krPutH/Xqe1hc2r0Pcl78P5Zar5dvlYn8N/EzTPEsa2t65tbpfuMxyD7Guv025ks5cZWW1l/iRtwHvXnNl4A0cX0V5q1tFDKreaUiZgWbr857/SqPiOWfw9PFeeFLkxDLebbSsTFNzn/AICR2I/GvLeCq0pc1+e21tH6dn+Hqb1sbg6yapJwvunrFPye6+49bmkaObapDIx4zUE1nZXGfOiEUndk4z9a8u8PeNNe8TK32LTJomgUNKt1GY9gPTkjnPUYzkc12V+Nefwuuq2EB/tBIy8lm4yr4JBUN1BIHBrwnQqSnOdGDa3109UvQujWUFFSmk9tP1Nb+xY4zm1m2g849aDp5RDhULd8cA1zel63qb6NbajqWk3djDOnmFHGXi/3lHI/Wnw+KYrgf6NcLKCOCrZrKpiJUoL2kHG/c9ulGrWvyTUrGnF4ejG/MeQ38JxiqF/4XE6sqquw9Y3+ZT+BqeLW5WwRnPtT5NWmIIKk++Oa8apXo8vuqzXVf5nT/tSbUrNM838WfDdLGFtX02CINEMXcIJIeI/eIHYgc8V5G2vrpGrvLpJDRI37th0I9/WvpDUdVuY7Sd4I/OkEbFI24DHHAz79K+dL+3s7TVXmaBVsryIXMKn+AMMlPwOR+FffcM5vLFqWHrttrZvdrs/6/I/OOJMo+r2xVFKKb1S0Sfdfqf/Z
 // @match        https://pokecatch-online.app/*
 // @match        https://*.pokecatch-online.app/*
@@ -575,6 +575,14 @@
     raidTypeFilter: "all",
     megaForecast2h: true,
     megaOnlyMissing: true,
+    megaHideUnmet: true,
+    // V3.5.1：Mega 石页默认隐藏未到条件（天气/昼夜未满足）条目，可随时切换
+    ugIgnoreShardCost: true,
+    // V3.5.1：矿洞换主题追至尊/追高时不计碎片成本，列出具体可达主题
+    ugSupGapMax: 80,
+    // V3.5.1：矿洞追至尊最大跨度阈值（40 / 80 / 120F）
+    ugOnlineTargetFloor: 0,
+    // V3.5.1：联机模式换主题目标层阈值（0=自动，300/320/340=锁定具体可达主题）
     megaAutoEnabled: false,
     megaAutoTargetMode: "both",
     // 'both'(普通+闪光全刷，缺普通优先) | 'normal-only' | 'shiny-only'
@@ -656,6 +664,9 @@
       }
       merged._v350MigratedMaxSpots = true;
       writeLS(STORE_PREFIX + "settings", merged);
+    }
+    if (merged.tab === "hub") {
+      merged.tab = "raid";
     }
     try {
       if (!saved.gistToken) {
@@ -4070,9 +4081,128 @@
       return { ok: false, fed: 0, msg: e?.message || "\u5582\u975B\u8393\u679C\u5931\u8D25" };
     }
   }
+  async function fillNurseryEggSlotsWithBerries(T, { targetSlots = null } = {}) {
+    const G = T?.Game;
+    if (!G?.S) return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+    const pen = G.S.pension;
+    if (!pen) return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u57F9\u80B2\u5C4B\u5C1A\u672A\u89E3\u9501" };
+    const getOpenCap = () => Math.max(1, Number(G.penOpen?.("eggs")) || Number(T.CONFIG?.PENSION?.INCUBATOR) || 4);
+    let openCap = getOpenCap();
+    const goalOf = () => targetSlots != null ? Math.min(getOpenCap(), Math.max(1, Number(targetSlots))) : getOpenCap();
+    const startEggs = Array.isArray(pen.eggs) ? pen.eggs.length : 0;
+    if (startEggs >= goalOf()) {
+      return { ok: true, usedTotal: 0, eggsAdded: 0, full: true, msg: `\u86CB\u69FD\u5DF2\u6EE1\uFF08${startEggs}/${goalOf()}\uFF09\uFF0C\u65E0\u9700\u5582\u679C` };
+    }
+    const BERRY_SPECS = [
+      { key: "berry-sitrus", label: "\u6587\u67DA", min: 30 },
+      { key: "berry-pecha", label: "\u6843\u6843", min: 15 },
+      { key: "berry-oran", label: "\u6A59\u6A59", min: 5 }
+    ];
+    const stockOf = (k) => Math.max(0, Number(G.itemCount?.(k)) || Number(G.S?.items?.[k]) || 0);
+    const totalStock = BERRY_SPECS.reduce((s, b) => s + stockOf(b.key), 0);
+    if (totalStock <= 0) {
+      return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u80CC\u5305\u6682\u65E0\u53EF\u7528\u57F9\u80B2\u5C4B\u52A0\u901F\u679C\uFF08\u6587\u67DA/\u6843\u6843/\u6A59\u6A59\u679C\uFF09" };
+    }
+    if (_isolated) {
+      try {
+        let row = document.querySelector("#pen-berries");
+        if (!row) {
+          domClickScreen("pension");
+          await domSleep(260);
+          row = await domWaitFor(() => document.querySelector("#pen-berries"), 900);
+        }
+        if (!row) return { ok: false, isolated: true, usedTotal: 0, eggsAdded: 0, msg: "\u624B\u673A\u7AEF\u8BF7\u5148\u8FDB\u5165\u57F9\u80B2\u5C4B\u9875\u540E\u518D\u70B9\u51FB\u4E00\u952E\u7528\u679C" };
+        const used = { "berry-sitrus": 0, "berry-pecha": 0, "berry-oran": 0 };
+        let totalUsed = 0;
+        for (let step = 0; step < 240; step++) {
+          let clicked = false;
+          for (const b of BERRY_SPECS) {
+            const btn = document.querySelector(`#pen-berries [data-berry="${b.key}"]:not(:disabled)`);
+            if (btn) {
+              btn.click();
+              used[b.key]++;
+              totalUsed++;
+              clicked = true;
+              await domSleep(45);
+              break;
+            }
+          }
+          if (!clicked) break;
+        }
+        refreshIsolatedSaveIfNeeded(true);
+        const afterEggs = Array.isArray(T.Game?.S?.pension?.eggs) ? T.Game.S.pension.eggs.length : startEggs;
+        const goalNow = goalOf();
+        const added = Math.max(0, afterEggs - startEggs);
+        const parts = BERRY_SPECS.filter((b) => used[b.key] > 0).map((b) => `${b.label}\xD7${used[b.key]}`);
+        return {
+          ok: totalUsed > 0,
+          isolated: true,
+          usedTotal: totalUsed,
+          eggsAdded: added,
+          full: afterEggs >= goalNow,
+          msg: totalUsed > 0 ? `\u2713 \u624B\u673A\u7AEF\u5DF2\u81EA\u52A8\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u86CB\u69FD ${afterEggs}/${goalNow}` : "\u672A\u80FD\u89E6\u53D1\u52A0\u901F\u6811\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u6709\u767E\u53D8\u602A\u4E0E\u5B9D\u53EF\u68A6\uFF0C\u4E14\u86CB\u69FD\u672A\u6EE1\uFF09"
+        };
+      } catch (e) {
+        return { ok: false, isolated: true, usedTotal: 0, eggsAdded: 0, msg: e?.message || "\u624B\u673A\u7AEF\u4E00\u952E\u7528\u679C\u5931\u8D25" };
+      }
+    }
+    try {
+      if (typeof G.usePensionBerry !== "function") {
+        return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u5F53\u524D\u7248\u672C\u4E0D\u652F\u6301 usePensionBerry" };
+      }
+      const used = { "berry-sitrus": 0, "berry-pecha": 0, "berry-oran": 0 };
+      let totalUsed = 0;
+      let eggsAdded = 0;
+      const baseEggMs = Number(T.CONFIG?.PENSION?.EGG_MS) || 60 * 60 * 1e3;
+      const pickBestBerry = () => {
+        const curProg = Number(G.S?.pension?.egg) || 0;
+        const remMin = curProg > 0 && curProg < baseEggMs ? Math.max(1, (baseEggMs - curProg) / 6e4) : 60;
+        if (remMin >= 26 && stockOf("berry-sitrus") > 0) return "berry-sitrus";
+        if (remMin >= 12 && stockOf("berry-pecha") > 0) return "berry-pecha";
+        if (remMin < 12 && stockOf("berry-oran") > 0) return "berry-oran";
+        for (const b of BERRY_SPECS) {
+          if (stockOf(b.key) > 0) return b.key;
+        }
+        return null;
+      };
+      for (let guard = 0; guard < 400; guard++) {
+        const curEggs = Array.isArray(G.S?.pension?.eggs) ? G.S.pension.eggs.length : 0;
+        if (curEggs >= goalOf()) break;
+        const bk = pickBestBerry();
+        if (!bk) break;
+        const res = G.usePensionBerry(bk);
+        if (!res) break;
+        used[bk] = (used[bk] || 0) + 1;
+        totalUsed++;
+        if (Array.isArray(res.eggs)) eggsAdded += res.eggs.length;
+        if (res.full && (Array.isArray(G.S?.pension?.eggs) ? G.S.pension.eggs.length : 0) >= goalOf()) break;
+      }
+      const endEggs = Array.isArray(G.S?.pension?.eggs) ? G.S.pension.eggs.length : startEggs;
+      const goalFinal = goalOf();
+      if (totalUsed > 0) {
+        try {
+          if (typeof G.save === "function") G.save();
+          if (typeof T.App?.refresh === "function") T.App.refresh();
+          if (typeof T.App?.refreshHeader === "function") T.App.refreshHeader();
+        } catch {
+        }
+      }
+      const parts = BERRY_SPECS.filter((b) => used[b.key] > 0).map((b) => `${b.label}\xD7${used[b.key]}`);
+      const full = endEggs >= goalFinal;
+      return {
+        ok: totalUsed > 0,
+        usedTotal: totalUsed,
+        eggsAdded: Math.max(eggsAdded, endEggs - startEggs),
+        full,
+        msg: totalUsed > 0 ? `\u2713 \u5DF2\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u65B0\u4EA7 ${Math.max(eggsAdded, endEggs - startEggs)} \u9897\u86CB\uFF0C\u86CB\u69FD ${endEggs}/${goalFinal}${full ? "\uFF08\u5DF2\u585E\u6EE1\uFF01\uFF09" : "\uFF08\u6811\u679C\u4E0D\u8DB3\uFF09"}` : "\u672A\u80FD\u4F7F\u7528\u52A0\u901F\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u653E\u5165\u767E\u53D8\u602A\u4E0E\u53EF\u751F\u86CB\u5B9D\u53EF\u68A6\uFF09"
+      };
+    } catch (e) {
+      return { ok: false, usedTotal: 0, eggsAdded: 0, msg: e?.message || "\u4E00\u952E\u7528\u679C\u5931\u8D25" };
+    }
+  }
 
   // src/core/net.js
-  var PLUGIN_VERSION = "3.5.0" ? "3.5.0" : "3.5.0";
+  var PLUGIN_VERSION = "3.5.1" ? "3.5.1" : "3.5.1";
   var GH_COMMIT_API = "https://api.github.com/repos/xiaoyibin/paoye-diao/commits/main";
   var GH_PROXY_RAW = "https://gh-proxy.com/https://raw.githubusercontent.com/xiaoyibin/paoye-diao/main/paoye-diao.user.js";
   var UPDATE_MIRRORS = [
@@ -7612,20 +7742,22 @@
       }
     }
     try {
-      const offers = typeof R?.offers === "function" ? R.offers() || [] : [];
-      const caughtToday = typeof R?.caughtToday === "function" ? !!R.caughtToday() : false;
       const dateKey = typeof R?.dateKey === "function" ? R.dateKey() : "";
-      if (!caughtToday && offers.length) {
-        for (const ofr of offers) {
-          if (!ofr?.reg) continue;
-          const pityOn = typeof R?.pityReady === "function" && dateKey ? !!R.pityReady(ofr.reg, dateKey) : false;
+      const drawnReg = typeof R?.drawn === "function" ? R.drawn(dateKey) : null;
+      const regsToCheck = drawnReg ? [drawnReg] : [];
+      const caughtToday = drawnReg && typeof R?.done === "function" ? !!R.done(drawnReg, dateKey) : false;
+      if (!caughtToday && regsToCheck.length) {
+        for (const reg of regsToCheck) {
+          if (!reg) continue;
+          if (typeof R?.block === "function" && R.block(reg)) continue;
+          const pityOn = typeof R?.pityReady === "function" && dateKey ? !!R.pityReady(reg, dateKey) : false;
           if (pityOn) continue;
           burnSpots.unshift({
             kind: "raid",
-            key: `raid:${ofr.reg}`,
-            reg: ofr.reg,
-            name: `\u4ECA\u65E5\u56E2\u4F53\u6218\uFF08${regionName(ofr.reg)}\uFF09`,
-            regionZh: regionName(ofr.reg),
+            key: `raid:${reg}`,
+            reg,
+            name: `\u4ECA\u65E5\u56E2\u4F53\u6218\uFF08${regionName(reg)}\uFF09`,
+            regionZh: regionName(reg),
             level: 50,
             secPerBall: 5,
             catchRate: 0.03,
@@ -7826,6 +7958,7 @@
       this._lossStreak = 0;
       this._lastBattles = -1;
       this._lastBossN = -1;
+      this._activeSpot = null;
       this._state = {
         statusText: "\u672A\u5F00\u542F",
         phase: "idle",
@@ -7886,10 +8019,11 @@
       }
       this._running = true;
       this._lossStreak = 0;
+      this._activeSpot = null;
       this._lastBattles = Number(T.Game.S.stats?.battles) || 0;
       this._lastBossN = Number(T.Game.S.bossN) || 0;
       this._state = {
-        statusText: `\u6B63\u5728\u521D\u59CB\u5316\u57AB\u7403\u76EE\u6807\uFF1A${plan.selectedTarget.label}`,
+        statusText: `\u6B63\u5728\u5207\u6362\u524D\u5F80\u57AB\u7403\u70B9\uFF08\u76EE\u6807\uFF1A${plan.selectedTarget.label}\uFF09\u2026`,
         phase: "burning",
         targetZoneId: plan.selectedTarget.zoneId,
         targetMode: plan.selectedTarget.mode,
@@ -7921,6 +8055,7 @@
         this._timer = null;
       }
       this._running = false;
+      this._activeSpot = null;
       this._state.phase = "idle";
       this._state.statusText = reason;
       this._state.lastLog = reason;
@@ -7928,27 +8063,213 @@
       emitEvent("burn-auto-update", this.getSnapshot());
       return this.getSnapshot();
     }
-    async _switchToTargetBoss(T, silent = false) {
-      const zid = this._state.targetZoneId;
-      const mode = this._state.targetMode;
-      if (!zid) return false;
-      if (!isIsolatedMode()) {
+    // 自动解析可用于精英/异色/超团垫球点的合法 6 宠阵容（彻底解决未预先保存 eventTeams 导致 assertLaunchableTeam 失败的问题！）
+    _resolveBurnTeamUids(T, zoneId) {
+      const G = T?.Game;
+      if (!G?.S) return [];
+      const zid = Number(zoneId);
+      const saved = Array.isArray(G.S.eventTeams?.[`zone:${zid}`]) ? G.S.eventTeams[`zone:${zid}`] : [];
+      if (saved.length) {
+        const gSaved = assertLaunchableTeam(T, saved, { mode: "battle", maxLen: 6, zoneId: zid, checkElite: true });
+        if (gSaved.ok && gSaved.valid.length >= 1) return gSaved.valid;
+      }
+      try {
+        const nativeEv = typeof G.eventTeam === "function" ? G.eventTeam(`zone:${zid}`) : [];
+        if (Array.isArray(nativeEv) && nativeEv.length) {
+          const gEv = assertLaunchableTeam(T, nativeEv.map((m) => m?.uid || m), { mode: "battle", maxLen: 6, zoneId: zid, checkElite: true });
+          if (gEv.ok && gEv.valid.length >= 1) return gEv.valid;
+        }
+      } catch {
+      }
+      const avail = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => {
+        if (!m || !m.uid || !m.id || m.lent) return false;
         try {
-          if (mode === "cx") {
-            await launchRaidZone(T, { zoneId: zid, tier: 6, teamUids: T.Game.S.eventTeams?.[`zone:${zid}`] || [] });
-            return true;
-          }
-          if (mode === "mcap") {
-            await launchRaidZone(T, { zoneId: zid, tier: 7, teamUids: T.Game.S.eventTeams?.[`zone:${zid}`] || [] });
-            return true;
-          }
-          if (typeof T.Adventure?.startZone === "function") {
-            const ok = !!T.Adventure.startZone(zid);
-            if (ok && !silent && typeof T.App?.refresh === "function") T.App.refresh();
-            return ok;
-          }
+          if (typeof G.can === "function" && G.can(m, "zone", zid)) return false;
         } catch {
         }
+        return true;
+      }).sort((a, b) => {
+        const ra = typeof G.rankOf === "function" ? G.rankOf(a) : Number(a.rank) || 0;
+        const rb = typeof G.rankOf === "function" ? G.rankOf(b) : Number(b.rank) || 0;
+        const la = Number(a.level) || 1, lb = Number(b.level) || 1;
+        const sa = la * 100 + ra * 320 + (a.shiny ? 90 : 0);
+        const sb = lb * 100 + rb * 320 + (b.shiny ? 90 : 0);
+        return sb - sa;
+      });
+      const picked = [];
+      const seenSp = /* @__PURE__ */ new Set();
+      let legCnt = 0, megaCnt = 0;
+      for (const m of avail) {
+        if (picked.length >= 6) break;
+        const baseId = typeof T.FORMS?.baseOf === "function" ? Number(T.FORMS.baseOf(m.id)) : Number(m.id);
+        if (seenSp.has(baseId) || seenSp.has(Number(m.id))) continue;
+        const isLeg = !!(G.isLegend?.(m.id) || G.DEX?.[m.id]?.legendary || G.DEX?.[m.id]?.mythical);
+        const isMg = !!(G.holdsOne?.(m.id) || T.FORMS?.isMega?.(m.id) || Number(m.id) >= 7e4);
+        if (isLeg && legCnt >= 1) continue;
+        if (isMg && megaCnt >= 1) continue;
+        const trial = [...picked, String(m.uid)];
+        const chk = assertLaunchableTeam(T, trial, { mode: "battle", maxLen: 6, zoneId: zid, checkElite: true });
+        if (!chk.ok || chk.valid.length !== trial.length) continue;
+        picked.push(String(m.uid));
+        seenSp.add(baseId);
+        seenSp.add(Number(m.id));
+        if (isLeg) legCnt++;
+        if (isMg) megaCnt++;
+      }
+      return picked;
+    }
+    _isAtTargetNow(T) {
+      const az = T?.Game?.S?.adv?.zone;
+      if (!az || Number(az.id) !== Number(this._state.targetZoneId)) return false;
+      if (this._state.targetMode === "cx") return !!az.chroma;
+      if (this._state.targetMode === "mcap") return !!az.mcap;
+      return !az.chroma && !az.mcap && !az.elite;
+    }
+    _isAtSpotNow(T, spot) {
+      if (!spot || !T?.Game?.S?.adv) return false;
+      const adv = T.Game.S.adv;
+      if (spot.kind === "raid") return !!(adv.event?.raid && adv.event?.reg === spot.reg);
+      const az = adv.zone;
+      if (!az || Number(az.id) !== Number(spot.zoneId)) return false;
+      if (spot.kind === "mcap") return !!az.mcap;
+      if (spot.kind === "cx") return !!az.chroma;
+      return !az.elite && !az.chroma && !az.mcap;
+    }
+    async _enterSpot(T, spot, silent = false) {
+      if (!spot || !T?.Game?.S) return { ok: false, msg: "\u57AB\u7403\u70B9\u65E0\u6548" };
+      if (this._isAtSpotNow(T, spot)) return { ok: true, msg: "\u5DF2\u5728\u57AB\u7403\u70B9" };
+      if (isIsolatedMode()) {
+        if (spot.kind === "mcap" || spot.kind === "cx") {
+          const wantTier = spot.kind === "mcap" ? 7 : 6;
+          const teamUids = this._resolveBurnTeamUids(T, spot.zoneId);
+          if (!teamUids.length) return { ok: false, msg: "\u65E0\u53EF\u7528\u7CBE\u82F1\u57AB\u7403\u961F\u4F0D" };
+          const lr = await launchRaidZone(T, { zoneId: spot.zoneId, tier: wantTier, teamUids, refreshFriends: false });
+          return { ok: !!(lr?.ok && lr?.started), msg: lr?.msg || "" };
+        }
+        return { ok: false, msg: "\u624B\u673A\u7AEF\u8BF7\u624B\u52A8\u5207\u81F3\u63A8\u8350\u57AB\u7403\u70B9\uFF08\u6216\u6539\u9009\u7CBE\u82F1/\u8D85\u56E2\u70B9\uFF09" };
+      }
+      try {
+        if (spot.kind === "raid") {
+          try {
+            if (typeof T.Screens?.adventure?.goRaid === "function") T.Screens.adventure.goRaid(spot.reg);
+          } catch {
+          }
+          if (!this._isAtSpotNow(T, spot) && typeof T.Adventure?.startRaid === "function") {
+            if (T.Adventure.startRaid(spot.reg) && !silent) {
+              try {
+                T.App?.show?.("adventure");
+              } catch {
+              }
+            }
+          }
+          const ok = this._isAtSpotNow(T, spot);
+          return { ok, msg: ok ? "\u5DF2\u5207\u81F3\u4ECA\u65E5\u56E2\u6218\u57AB\u7403" : "\u65E0\u6CD5\u8FDB\u5165\u4ECA\u65E5\u56E2\u6218" };
+        }
+        if (spot.kind === "zone") {
+          try {
+            if (typeof T.Screens?.adventure?.goZone === "function") T.Screens.adventure.goZone(Number(spot.zoneId), 0);
+          } catch {
+          }
+          if (!this._isAtSpotNow(T, spot) && typeof T.Adventure?.startZone === "function") {
+            if (T.Adventure.startZone(Number(spot.zoneId)) && !silent) {
+              try {
+                T.App?.show?.("adventure");
+              } catch {
+              }
+            }
+          }
+          try {
+            if (typeof T.Game.save === "function") T.Game.save();
+          } catch {
+          }
+          if (!silent) {
+            try {
+              T.App?.refresh?.();
+            } catch {
+            }
+          }
+          const ok = this._isAtSpotNow(T, spot);
+          return { ok, msg: ok ? "\u5DF2\u5207\u81F3\u672A\u6355\u4F20\u8BF4\u533A\u57AB\u7403" : "\u65E0\u6CD5\u8FDB\u5165\u8BE5\u4F20\u8BF4\u533A" };
+        }
+        if (spot.kind === "mcap" || spot.kind === "cx") {
+          const wantTier = spot.kind === "mcap" ? 7 : 6;
+          const teamUids = this._resolveBurnTeamUids(T, spot.zoneId);
+          if (!teamUids.length) return { ok: false, msg: "\u65E0\u53EF\u7528\u5408\u6CD5 6 \u5BA0\u961F\u4F0D" };
+          let lr = null;
+          try {
+            lr = await launchRaidZone(T, { zoneId: spot.zoneId, tier: wantTier, teamUids, refreshFriends: false });
+          } catch {
+          }
+          if (!this._isAtSpotNow(T, spot) && typeof T.Adventure?.startZone === "function") {
+            try {
+              if (!T.Game.S.eventTeams) T.Game.S.eventTeams = {};
+              T.Game.S.eventTeams[`zone:${spot.zoneId}`] = teamUids;
+              T.Adventure.startZone(Number(spot.zoneId), wantTier);
+            } catch {
+            }
+          }
+          const ok = this._isAtSpotNow(T, spot);
+          return { ok, msg: ok ? "\u5DF2\u5207\u81F3\u7CBE\u82F1\u5F02\u8272\u70B9\u57AB\u7403" : lr?.msg || "\u8FDB\u5165\u7CBE\u82F1\u57AB\u7403\u70B9\u5931\u8D25" };
+        }
+      } catch (e) {
+        if (this._isAtSpotNow(T, spot)) return { ok: true, msg: "\u5DF2\u5207\u5165\u57AB\u7403\u70B9" };
+        return { ok: false, msg: e?.message || "\u5207\u6362\u57AB\u7403\u70B9\u5F02\u5E38" };
+      }
+      return { ok: false, msg: "\u672A\u77E5\u57AB\u7403\u70B9\u7C7B\u578B" };
+    }
+    async _switchToTargetBoss(T, silent = false) {
+      const zid = Number(this._state.targetZoneId);
+      const mode = this._state.targetMode;
+      if (!zid) return false;
+      if (this._isAtTargetNow(T)) return true;
+      try {
+        if (mode === "cx" || mode === "mcap") {
+          const wantTier = mode === "mcap" ? 7 : 6;
+          const teamUids = this._resolveBurnTeamUids(T, zid);
+          if (!teamUids.length) return false;
+          let lr = null;
+          try {
+            lr = await launchRaidZone(T, { zoneId: zid, tier: wantTier, teamUids, refreshFriends: false });
+          } catch {
+          }
+          if (!isIsolatedMode() && !this._isAtTargetNow(T) && typeof T.Adventure?.startZone === "function") {
+            try {
+              if (!T.Game.S.eventTeams) T.Game.S.eventTeams = {};
+              T.Game.S.eventTeams[`zone:${zid}`] = teamUids;
+              T.Adventure.startZone(zid, wantTier);
+            } catch {
+            }
+          }
+          return isIsolatedMode() ? !!(lr?.ok && lr?.started) : this._isAtTargetNow(T);
+        }
+        if (!isIsolatedMode()) {
+          try {
+            if (typeof T.Screens?.adventure?.goZone === "function") T.Screens.adventure.goZone(zid, 0);
+          } catch {
+          }
+          if (!this._isAtTargetNow(T) && typeof T.Adventure?.startZone === "function") {
+            const started = !!T.Adventure.startZone(zid);
+            if (started && !silent) {
+              try {
+                T.App?.show?.("adventure");
+              } catch {
+              }
+            }
+          }
+          try {
+            if (typeof T.Game?.save === "function") T.Game.save();
+          } catch {
+          }
+          if (!silent) {
+            try {
+              T.App?.refresh?.();
+            } catch {
+            }
+          }
+          return this._isAtTargetNow(T);
+        }
+      } catch {
+        return this._isAtTargetNow(T);
       }
       return false;
     }
@@ -7968,27 +8289,23 @@
       }
       const adv = T.Game.S.adv || {};
       if (adv.paused || adv.pending) return null;
-      const isAtTargetNow = () => {
-        const az = T.Game.S.adv?.zone;
-        if (!az || Number(az.id) !== Number(this._state.targetZoneId)) return false;
-        if (this._state.targetMode === "cx") return !!az.chroma;
-        if (this._state.targetMode === "mcap") return !!az.mcap;
-        return !az.chroma && !az.mcap && !az.elite;
-      };
       const quickPred = predictBossCatchBall(T, {
         zoneId: this._state.targetZoneId,
         mode: this._state.targetMode,
         useBerry: settings.burnUseBerry !== false
       });
-      const urgentLastBall = !!(quickPred && quickPred.burnNeeded <= 0 && !isAtTargetNow());
-      if (adv.battle && !urgentLastBall) return null;
+      const atTarget = this._isAtTargetNow(T);
+      const atActiveSpot = !!(this._activeSpot && this._isAtSpotNow(T, this._activeSpot));
+      const urgentLastBall = !!(quickPred && quickPred.burnNeeded <= 0 && !atTarget);
+      const onDesiredGround = quickPred && quickPred.burnNeeded <= 0 ? atTarget : atActiveSpot || this._activeSpot === null && atTarget && !this._state.burnSpotName;
+      if (adv.battle && onDesiredGround && !urgentLastBall) return null;
       this._busy = true;
       try {
         if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
         const G = T.Game;
         const curBattles = Number(G.S.stats?.battles) || 0;
         const curBossN = Number(G.S.bossN) || 0;
-        if (this._lastBattles >= 0 && curBattles > this._lastBattles) {
+        if (this._lastBattles >= 0 && curBattles > this._lastBattles && atActiveSpot) {
           if (curBossN === this._lastBossN && this._state.phase === "burning") {
             this._lossStreak++;
             if (this._lossStreak >= 3) {
@@ -8019,16 +8336,15 @@
         this._state.berryKey = pred?.berryKey || null;
         if (burnLeft <= 0) {
           this._state.phase = "catching";
+          this._activeSpot = null;
           if (pred?.berryKey && settings.burnUseBerry !== false) {
             const curCapBuff = typeof G.buff === "function" ? G.buff("capture") : null;
             if (!curCapBuff || curCapBuff.key !== pred.berryKey) {
               await eatBuffBerrySafely(T, pred.berryKey, { allowReplace: false });
             }
           }
-          if (!isAtTargetNow()) {
-            await this._switchToTargetBoss(T, false);
-          }
-          this._state.statusText = `\u2728 \u7403\u5DF2\u57AB\u591F\uFF01\u4E0B\u4E00\u7403\u5FC5\u6293\u300C${this._state.targetName}\u300D${pred?.berryName ? `\uFF08\u542B${pred.berryName}\uFF09` : ""}\uFF0C\u6B63\u5728\u6536\u5272\uFF01`;
+          const okBack = await this._switchToTargetBoss(T, false);
+          this._state.statusText = okBack ? `\u2728 \u7403\u5DF2\u57AB\u591F\uFF01\u5DF2\u5207\u56DE\u300C${this._state.targetName}\u300D${pred?.berryName ? `\uFF08\u542B${pred.berryName}\uFF09` : ""}\uFF0C\u4E0B\u4E00\u7403\u5FC5\u6293\uFF01` : `\u26A0 \u7403\u5DF2\u57AB\u591F\uFF0C\u8BF7\u624B\u52A8\u5207\u56DE\u300C${this._state.targetName}\u300D\u5B8C\u6210\u6700\u540E\u4E00\u7403\u6355\u83B7\uFF01`;
           emitEvent("burn-auto-update", this.getSnapshot());
           return null;
         }
@@ -8037,46 +8353,36 @@
           targetMode: this._state.targetMode,
           useBerry: settings.burnUseBerry !== false
         });
-        const spot = plan?.bestBurnSpot;
+        const spots = Array.isArray(plan?.burnSpots) ? plan.burnSpots : [];
         this._state.phase = "burning";
-        this._state.burnSpotName = spot?.name || "";
-        if (spot && !isIsolatedMode()) {
-          let entered = true;
-          if (spot.kind === "raid") {
-            if (adv.event?.reg !== spot.reg) {
-              try {
-                entered = !!T.Adventure?.startRaid?.(spot.reg);
-              } catch {
-                entered = false;
-              }
+        let enteredSpot = null;
+        let lastErr = "";
+        if (this._activeSpot && this._isAtSpotNow(T, this._activeSpot) && spots.some((s) => s.key === this._activeSpot.key)) {
+          enteredSpot = this._activeSpot;
+        } else {
+          for (const sp of spots) {
+            const er = await this._enterSpot(T, sp, false);
+            if (er.ok) {
+              enteredSpot = sp;
+              break;
             }
-          } else if (spot.kind === "zone") {
-            if (Number(adv.zone?.id) !== Number(spot.zoneId) || adv.zone?.elite || adv.zone?.chroma || adv.zone?.mcap) {
-              try {
-                entered = !!T.Adventure?.startZone?.(spot.zoneId);
-              } catch {
-                entered = false;
-              }
-            }
-          } else if (spot.kind === "mcap" || spot.kind === "cx") {
-            const wantTier = spot.kind === "mcap" ? 7 : 6;
-            const alreadyHere = Number(adv.zone?.id) === Number(spot.zoneId) && (spot.kind === "mcap" ? !!adv.zone?.mcap : !!adv.zone?.chroma);
-            if (!alreadyHere) {
-              try {
-                const lr = await launchRaidZone(T, { zoneId: spot.zoneId, tier: wantTier, teamUids: G.S.eventTeams?.[`zone:${spot.zoneId}`] || [] });
-                entered = !!lr?.ok;
-              } catch {
-                entered = false;
-              }
-            }
+            lastErr = er.msg || lastErr;
           }
-          if (!entered && !isAtTargetNow()) {
-            await this._switchToTargetBoss(T, true);
-          }
-        } else if (!spot && !isIsolatedMode() && !isAtTargetNow()) {
-          await this._switchToTargetBoss(T, true);
         }
-        this._state.statusText = spot ? `\u5728\u300C${spot.name}\u300D\u9AD8\u901F\u57AB\u7403\u4E2D \xB7 \u8FD8\u5DEE ${burnLeft} \u7403\u5207\u56DE\u6293\u300C${this._state.targetName}\u300D` : `\u6682\u65E0\u66F4\u5FEB\u5916\u533A\u57AB\u7403\u70B9\uFF0C\u76F4\u63A5\u5728\u76EE\u6807\u533A\u63A8\u8FDB\u7403\u5E8F\uFF08\u8FD8\u5DEE ${burnLeft} \u7403\uFF09`;
+        if (enteredSpot) {
+          this._activeSpot = enteredSpot;
+          this._state.burnSpotName = enteredSpot.name;
+          this._state.statusText = `\u5728\u300C${enteredSpot.name}\u300D\u9AD8\u901F\u57AB\u7403\u4E2D \xB7 \u8FD8\u5DEE ${burnLeft} \u7403\u5207\u56DE\u6293\u300C${this._state.targetName}\u300D`;
+        } else {
+          this._activeSpot = null;
+          this._state.burnSpotName = "";
+          const enteredTarget = await this._switchToTargetBoss(T, false);
+          if (enteredTarget) {
+            this._state.statusText = `\u6682\u65E0\u53EF\u5207\u5165\u7684\u5916\u533A\u57AB\u7403\u70B9\uFF0C\u5DF2\u5207\u81F3\u76EE\u6807\u300C${this._state.targetName}\u300D\u63A8\u8FDB\u7403\u5E8F\uFF08\u8FD8\u5DEE ${burnLeft} \u7403\uFF09`;
+          } else {
+            this._state.statusText = `\u26A0 \u672A\u80FD\u81EA\u52A8\u5207\u5165\u57AB\u7403\u70B9\uFF08${lastErr || "\u8BF7\u68C0\u67E5\u533A\u57DF\u5F00\u653E\u4E0E\u53EF\u7528\u961F\u4F0D"}\uFF09\uFF0C\u5C06\u6301\u7EED\u91CD\u8BD5\u6216\u8BF7\u624B\u52A8\u5207\u81F3\u5192\u9669\u9875`;
+          }
+        }
         emitEvent("burn-auto-update", this.getSnapshot());
         return null;
       } finally {
@@ -11055,11 +11361,17 @@
       legPrice,
       deepest,
       isPreviewMode,
-      runsData = null
+      runsData = null,
       // SOLO 模式下各 run 的 prefixes / mineralMap
+      port = null,
+      // SOLO 模式下用于实测各候选主题能否达到预见至尊层
+      ignoreShardCost = settings.ugIgnoreShardCost !== false,
+      supGapMax = Math.max(30, Math.min(180, Number(settings.ugSupGapMax) || 80)),
+      onlineTargetFloor = Math.max(0, Number(settings.ugOnlineTargetFloor) || 0)
     } = ctx;
     const U = T?.Underground, G = T?.Game, UC = T?.CONFIG?.UNDERGROUND || {};
     const allThemeKeys = (themes || []).map((t) => t.key).filter(Boolean);
+    const themeObjByKey = Object.fromEntries((themes || []).filter((t) => t && t.key).map((t) => [t.key, t]));
     if (!allThemeKeys.length || isPreviewMode || leftToday <= 0) return null;
     const todayUnder = (typeof U?.today === "function" ? (() => {
       try {
@@ -11073,7 +11385,8 @@
     const rerollCount = Math.max(0, Number(todayUnder?.rr) || 0);
     const canAfford = shards >= cost;
     const shardWorthUnit = Math.max(12, Math.round((legPrice || 1e3) * 0.015));
-    const costWorth = cost * shardWorthUnit;
+    const rawCostWorth = cost * shardWorthUnit;
+    const costWorth = ignoreShardCost ? 0 : rawCostWorth;
     const freeBays = (openBays || []).map((b) => b.bay);
     if (!freeBays.length) return null;
     const bayThemeNow = /* @__PURE__ */ Object.create(null);
@@ -11232,28 +11545,78 @@
       }
       candidates.sort((a, b) => b.netGain - a.netGain || b.gain - a.gain);
       const topCand = candidates[0];
-      if (topCand && !slotRedline && topCand.netGain >= Math.max(250, costWorth * 0.6)) {
+      const minGainThreshold = ignoreShardCost ? 300 : Math.max(250, costWorth * 0.6);
+      if (topCand && !slotRedline && topCand.netGain >= minGainThreshold) {
         bestOpt = topCand;
+      }
+      const floorPairs = [];
+      for (const b of openBays) {
+        const st = stepByBay.get(b.bay);
+        const sk = skipByBay.get(b.bay);
+        const fl = st ? Number(st.floors) : Number(sk?.estFloors || 0);
+        const p = atlas?.byTheme?.[b.theme.key]?.mainPower || 0;
+        if (fl > 0 && p > 0) floorPairs.push({ fl, p });
+      }
+      const flRatio = floorPairs.length ? floorPairs.reduce((s, x) => s + x.fl / Math.pow(x.p, 0.52), 0) / floorPairs.length : (deepest || 260) / Math.pow(Math.max(1, atlas?.avgScore || 100), 0.52);
+      const estThemeFloor = (thKey) => {
+        const p = Math.max(1, atlas?.byTheme?.[thKey]?.mainPower || atlas?.avgScore || 100);
+        return Math.min(Number(UC.FLOORS) || 1e3, Math.round(flRatio * Math.pow(p, 0.52)));
+      };
+      const rankedThemes = allThemeKeys.map((k) => ({ key: k, name: themeName(k), estFloors: estThemeFloor(k), estWorth: Math.round(estThemeWorth(k)) })).sort((a, b) => b.estFloors - a.estFloors || b.estWorth - a.estWorth);
+      let targetThemes = [];
+      let targetFloor = 0;
+      let expRerolls = 0;
+      if (onlineTargetFloor > 0 && !slotRedline) {
+        const qualifying = rankedThemes.filter((t) => t.estFloors >= onlineTargetFloor);
+        const goodBays = freeBays.filter((b) => {
+          const st = stepByBay.get(b);
+          const fl = st ? Number(st.floors) : estThemeFloor(bayThemeNow[b]);
+          return fl >= onlineTargetFloor;
+        });
+        const weakBays = freeBays.filter((b) => !goodBays.includes(b));
+        if (weakBays.length > 0 && qualifying.length > 0) {
+          targetFloor = onlineTargetFloor;
+          targetThemes = qualifying.slice(0, 6);
+          const pHit = Math.min(0.95, Math.max(0.08, qualifying.length / Math.max(1, allThemeKeys.length - 1)));
+          expRerolls = Math.max(1, Math.round(1 / pHit * 10) / 10);
+          bestOpt = {
+            action: goodBays.length ? "lock_then_reroll" : "reroll_all",
+            lockBays: goodBays,
+            rerollBays: weakBays,
+            expTotal: Math.max(Math.round(curActualTotal), bestOpt.expTotal),
+            gain: Math.max(0, bestOpt.gain),
+            netGain: Math.max(0, bestOpt.gain),
+            poolSample: bestOpt.poolSample || []
+          };
+        }
+      } else if (bestOpt.action !== "hold") {
+        targetThemes = rankedThemes.slice(0, 5);
       }
       const collidedBays = bayPerf.filter((x) => x.aceCollided).map((x) => x.bay);
       const pctGain = curActualTotal > 0 ? Math.round(bestOpt.gain / curActualTotal * 1e3) / 10 : 0;
       let headline2 = "\u4E0D\u5EFA\u8BAE\u6362\u4E3B\u9898\uFF08\u5F53\u524D\u7EC4\u5408\u5DF2\u7A33\uFF09";
       let tone2 = "good";
-      let detail2 = `\u5F53\u524D ${actualK} \u5751\u9884\u8BA1\u4F30\u503C ${Math.round(curActualTotal)}\uFF0C\u6362\u4E3B\u9898\u9700 ${cost} \u788E\u7247\uFF08\u6298\u7B97 ${costWorth} \u4F30\u503C\uFF09\uFF0C\u671F\u671B\u51C0\u63D0\u5347\u4E0D\u8DB3\u3002`;
+      let detail2 = `\u5F53\u524D ${actualK} \u5751\u9884\u8BA1\u4F30\u503C ${Math.round(curActualTotal)}${ignoreShardCost ? "\uFF08\u5DF2\u542F\u7528\u4E0D\u8BA1\u788E\u7247\u6210\u672C\u6A21\u5F0F\uFF0C\u5F53\u524D\u7EC4\u5408\u5DF2\u63A5\u8FD1\u4E0A\u9650\uFF09" : `\uFF0C\u6362\u4E3B\u9898\u9700 ${cost} \u788E\u7247\uFF08\u6298\u7B97 ${rawCostWorth} \u4F30\u503C\uFF09\uFF0C\u671F\u671B\u51C0\u63D0\u5347\u4E0D\u8DB3`}\u3002`;
       if (slotRedline) {
         headline2 = `\u6682\u4E0D\u6362\u4E3B\u9898\uFF08\u672A\u5F00\u9F50 4 \u69FD\u7EA2\u7EBF\uFF1A\u5F53\u524D ${slotsMax}/4 \u69FD\uFF09`;
         tone2 = "warn";
         detail2 = "\u4F18\u5148\u6512\u6D3B\u52A8\u788E\u7247\u5F00\u9F50 4 \u4E2A\u77FF\u69FD\u6536\u76CA\u8FDC\u9AD8\u4E8E\u6362\u4E3B\u9898\uFF0C\u8BF7\u76F4\u63A5\u6309\u65B9\u6848\u53D1\u8F66\u3002";
-      } else if (bestOpt.action === "reroll_all") {
-        headline2 = `\u63A8\u8350\u300C\u6574\u6279\u6362\u4E3B\u9898\u300D\uFF08${cost} \u788E\u7247 \xB7 \u9884\u8BA1 +${bestOpt.gain} / +${pctGain}%\uFF09`;
+      } else if (targetFloor > 0 && targetThemes.length) {
+        const lockTxt = bestOpt.lockBays.length ? `\u5148\u6D3E\u69FD${bestOpt.lockBays.map((b) => b + 1).join("/")}\u9501\u5B9A\uFF0C` : "";
+        const rollTxt = bestOpt.rerollBays.map((b) => `\u69FD${b + 1}`).join("\u3001");
+        headline2 = `\u8FFD ${targetFloor}F \u9608\u503C\uFF1A${lockTxt}\u591A\u5237 ${rollTxt} \u76F4\u5230\u51FA\u63A8\u8350\u4E3B\u9898\uFF08\u5747\u7EA6 ${expRerolls} \u6B21\uFF09`;
         tone2 = "warn";
-        detail2 = `\u5148\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u91CD\u62BD\u5168\u90E8 ${bestOpt.rerollBays.length} \u4E2A\u7A7A\u95F2\u69FD${collidedBays.length ? `\uFF08\u5DF2\u68C0\u6D4B\u5230\u69FD${collidedBays.map((b) => b + 1).join("/")}\u738B\u724C\u649E\u8F66\uFF09` : ""}\uFF0C\u518D\u91CD\u65B0\u89C4\u5212\u53D1\u8F66\u3002`;
+        detail2 = `\u4E0D\u8BA1\u788E\u7247\u6210\u672C\uFF1A\u5237\u51FA ${targetThemes.slice(0, 4).map((t) => `${t.name}(${t.estFloors}F)`).join(" / ")} \u7B49\u53EF\u8FBE \u2265${targetFloor}F \u7684\u4E3B\u9898\u5373\u53EF\u505C\u624B\u53D1\u8F66\uFF01`;
+      } else if (bestOpt.action === "reroll_all") {
+        headline2 = `\u63A8\u8350\u300C\u6574\u6279\u6362\u4E3B\u9898\u300D\uFF08${ignoreShardCost ? "\u4E0D\u8BA1\u788E\u7247\u6210\u672C" : `${cost} \u788E\u7247`} \xB7 \u9884\u8BA1 +${bestOpt.gain} / +${pctGain}%\uFF09`;
+        tone2 = "warn";
+        detail2 = `\u5148\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u91CD\u62BD\u5168\u90E8 ${bestOpt.rerollBays.length} \u4E2A\u7A7A\u95F2\u69FD${collidedBays.length ? `\uFF08\u5DF2\u68C0\u6D4B\u5230\u69FD${collidedBays.map((b) => b + 1).join("/")}\u738B\u724C\u649E\u8F66\uFF09` : ""}\uFF0C\u5237\u5230\u4E0B\u65B9\u9AD8\u914D\u4E3B\u9898\u5373\u505C\u624B\u3002`;
       } else if (bestOpt.action === "lock_then_reroll") {
         const lockTxt = bestOpt.lockBays.map((b) => `\u69FD${b + 1}`).join("\u3001");
         const rollTxt = bestOpt.rerollBays.map((b) => `\u69FD${b + 1}`).join("\u3001");
-        headline2 = `\u63A8\u8350\u300C\u9501\u597D\u6362\u5DEE\u300D\uFF1A\u5148\u6D3E ${lockTxt}\uFF0C\u518D\u6362 ${rollTxt}\uFF08${cost} \u788E\u7247 \xB7 +${bestOpt.gain} / +${pctGain}%\uFF09`;
+        headline2 = `\u63A8\u8350\u300C\u9501\u597D\u6362\u5DEE\u300D\uFF1A\u5148\u6D3E ${lockTxt}\uFF0C\u518D\u6362 ${rollTxt}\uFF08${ignoreShardCost ? "\u4E0D\u8BA1\u788E\u7247" : `${cost} \u788E\u7247`} \xB7 +${bestOpt.gain} / +${pctGain}%\uFF09`;
         tone2 = "warn";
-        detail2 = `\u5148\u5C06\u4F18\u8D28 ${lockTxt} \u586B\u5165\u5E76\u51FA\u53D1\u9501\u5B9A\uFF0C\u518D\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u4EC5\u91CD\u62BD\u5DEE\u69FD ${rollTxt}\uFF0C\u5B9E\u73B0\u96F6\u8BEF\u4F24\u767D\u5AD6\u63D0\u5347\uFF01`;
+        detail2 = `\u5148\u5C06\u4F18\u8D28 ${lockTxt} \u586B\u5165\u5E76\u51FA\u53D1\u9501\u5B9A\uFF0C\u518D\u70B9\u300C\u4E00\u952E\u6362\u4E3B\u9898\u300D\u53CD\u590D\u5237\u5DEE\u69FD ${rollTxt} \u81F3\u51FA\u73B0\u63A8\u8350\u4E3B\u9898\u3002`;
       }
       return {
         mode: "online",
@@ -11267,6 +11630,12 @@
         rerollCount,
         slotRedline,
         claimOrderTip,
+        ignoreShardCost,
+        supGapMax,
+        onlineTargetFloor,
+        targetFloor,
+        targetThemes,
+        expRerolls,
         lockBays: bestOpt.lockBays,
         rerollBays: bestOpt.rerollBays,
         curWorth: Math.round(curActualTotal),
@@ -11300,44 +11669,76 @@
       if (under?.next?.[b]) occNextKeys.push(under.next[b]);
     }
     const allCurFree = freeBays.map((b) => bayThemeNow[b]).filter(Boolean);
-    const maxReachCap = Math.min(Number(UC.FLOORS) || 1e3, Math.max(280, (deepest || 260) + 30));
+    const maxReachCap = Math.min(Number(UC.FLOORS) || 1e3, Math.max(320, (deepest || 280) + supGapMax));
     let bestSoloTrigger = null;
     let allDry = (finalSteps || []).length > 0;
-    const triggerScore = (t) => t ? t.netGain + (t.kind === "cliff_save" ? 2e3 : t.kind === "plate_snipe" ? 400 : 0) : -1e9;
+    const triggerScore = (t) => t ? t.netGain + (t.kind === "cliff_save" ? 5e3 : t.kind === "plate_snipe" ? 400 : 0) : -1e9;
     for (const st of finalSteps || []) {
       const mm = st.mineralMap || { sup: [], leg: [], plates: [] };
       const rObj = runByBay.get(Number(st.bay));
       const pfx = rObj?.prefixes?.[st.start];
       const curPow = Math.max(1, atlas?.byTheme?.[st.theme]?.mainPower || 100);
       const pool = exact5LayerPoolForBay(allThemeKeys, st.theme, occKeys, allCurFree, [], seenMap[st.bay], occNextKeys);
+      const poolSet = new Set(pool);
       const hasReachableSup = (mm.sup || []).some((f) => f <= maxReachCap);
       const reachableLegs = (mm.leg || []).filter((f) => f <= maxReachCap).length;
       if (hasReachableSup || reachableLegs >= 2) allDry = false;
-      const cliffSups = (mm.sup || []).filter((f) => f > st.floors && f <= st.floors + 45);
-      const cliffLegs = (mm.leg || []).filter((f) => f > st.floors && f <= st.floors + 35);
-      if ((cliffSups.length > 0 || cliffLegs.length >= 2) && pfx && pool.length) {
-        let gainSum = 0;
-        let hitCount = 0;
-        for (const thK of pool) {
+      const cliffSups = (mm.sup || []).filter((f) => f > st.floors && f <= st.floors + supGapMax);
+      const cliffLegs = (mm.leg || []).filter((f) => f > st.floors && f <= st.floors + Math.min(50, supGapMax));
+      if ((cliffSups.length > 0 || cliffLegs.length >= 2) && pfx && allThemeKeys.length > 1) {
+        const targetFloor = cliffSups.length ? cliffSups[0] : cliffLegs[1];
+        const themeResults = [];
+        let gainSumPool = 0;
+        let hitCountPool = 0;
+        for (const thK of allThemeKeys) {
+          if (thK === st.theme) continue;
           const thPow = Math.max(1, atlas?.byTheme?.[thK]?.mainPower || curPow);
-          const estFl = Math.min(maxReachCap, Math.round(st.floors * Math.pow(thPow / curPow, 0.52)));
-          if (estFl > st.floors) {
-            const dw = Math.max(0, (pfx.worth[estFl] || 0) - (pfx.worth[st.floors] || st.worth));
-            gainSum += dw;
-            if (cliffSups.some((f) => f <= estFl) || cliffLegs.filter((f) => f <= estFl).length >= 2) hitCount++;
+          let estFl = Math.min(maxReachCap, Math.round(st.floors * Math.pow(thPow / curPow, 0.56)));
+          const thObj = themeObjByKey[thK];
+          const thMains = atlas?.byTheme?.[thK]?.main || [];
+          if (port?.ugSim && thObj && thMains.length >= 3 && st.seed != null) {
+            try {
+              const sim = port.ugSim(thMains.slice(0, 3), thObj, st.start || 1, st.seed, {}, true, true);
+              if (sim && Number.isFinite(sim.floors) && sim.floors > 0) {
+                estFl = Math.max(st.start || 1, Math.round(sim.floors));
+              }
+            } catch {
+            }
+          }
+          const inCurPool = poolSet.has(thK);
+          const reachesTarget = cliffSups.length ? cliffSups.some((f) => f <= estFl) : cliffLegs.filter((f) => f <= estFl).length >= 2;
+          if (reachesTarget) {
+            themeResults.push({ key: thK, name: themeName(thK), estFloors: estFl, inCurPool });
+          }
+          if (inCurPool && estFl > st.floors) {
+            const dw = Math.max(0, (pfx.worth[Math.min(estFl, pfx.worth.length - 1)] || 0) - (pfx.worth[Math.min(st.floors, pfx.worth.length - 1)] || st.worth));
+            gainSumPool += dw;
+            if (reachesTarget) hitCountPool++;
           }
         }
-        const expGain2 = Math.round(gainSum / pool.length);
-        const netGain2 = expGain2 - costWorth;
-        const hitPct = Math.round(hitCount / pool.length * 100);
-        if (expGain2 > costWorth && hitCount > 0) {
+        themeResults.sort((a, b) => b.estFloors - a.estFloors);
+        const expGain2 = pool.length ? Math.round(gainSumPool / pool.length) : 0;
+        const targetWorthGain = Math.max(
+          expGain2,
+          Math.round(Math.max(0, (pfx.worth[Math.min(targetFloor, pfx.worth.length - 1)] || 0) - (pfx.worth[Math.min(st.floors, pfx.worth.length - 1)] || st.worth)))
+        );
+        const netGain2 = (ignoreShardCost ? targetWorthGain : expGain2) - costWorth;
+        const hitPct = pool.length ? Math.round(hitCountPool / pool.length * 100) : 0;
+        const expRerolls = hitCountPool > 0 ? Math.max(1, Math.round(pool.length / hitCountPool * 10) / 10) : themeResults.length > 0 ? Math.max(2, Math.round((allThemeKeys.length - 1) / themeResults.length * 10) / 10) : 0;
+        const shouldRecommend = themeResults.length > 0 && (ignoreShardCost ? cliffSups.length > 0 || targetWorthGain >= 1e3 : expGain2 > costWorth && hitCountPool > 0);
+        if (shouldRecommend) {
           const cand = {
             kind: "cliff_save",
             bay: st.bay,
-            expGain: expGain2,
+            curFloors: st.floors,
+            targetFloor,
+            isSupreme: cliffSups.length > 0,
+            expGain: ignoreShardCost ? targetWorthGain : expGain2,
             netGain: netGain2,
             hitPct,
-            targetTxt: cliffSups.length ? `${cliffSups[0]}F \u81F3\u5C0A\u6676\u6D1E` : `${cliffLegs.slice(0, 2).join("/")}F \u5BC6\u96C6\u4F20\u8BF4`,
+            expRerolls,
+            targetThemes: themeResults,
+            targetTxt: cliffSups.length ? `${cliffSups[0]}F \u81F3\u5C0A\u6676\u6D1E\uFF08\u5F53\u524D ${st.floors}F \u2192 \u9700\u591A\u5237\u51FA\u53EF\u8FBE \u2265${cliffSups[0]}F \u7684\u4E3B\u9898\uFF09` : `${cliffLegs.slice(0, 2).join("/")}F \u5BC6\u96C6\u4F20\u8BF4`,
             lockBays: freeBays.filter((b) => b !== st.bay),
             rerollBays: [st.bay]
           };
@@ -11403,7 +11804,7 @@
     if (slotRedline && (!bestSoloTrigger || bestSoloTrigger.kind !== "cliff_save")) {
       headline = `\u6682\u4E0D\u6362\u4E3B\u9898\uFF08\u672A\u5F00\u9F50 4 \u69FD\u7EA2\u7EBF\uFF1A\u5F53\u524D ${slotsMax}/4 \u69FD\uFF09`;
       tone = "warn";
-      detail = "\u4F18\u5148\u6512\u788E\u7247\u5F00\u9F50 4 \u69FD\u6536\u76CA\u66F4\u9AD8\uFF0C\u9664\u975E\u89E6\u53D1\u60AC\u5D16\u6551\u81F3\u5C0A\u6676\u6D1E\u3002";
+      detail = "\u4F18\u5148\u6512\u788E\u7247\u5F00\u9F50 4 \u69FD\u6536\u76CA\u66F4\u9AD8\uFF0C\u9664\u975E\u89E6\u53D1\u8FFD\u81F3\u5C0A\u6676\u6D1E\u3002";
     } else if (bestSoloTrigger) {
       action = bestSoloTrigger.lockBays.length ? "lock_then_reroll" : "reroll_all";
       tone = "warn";
@@ -11411,14 +11812,21 @@
       rerollBays = bestSoloTrigger.rerollBays;
       expGain = bestSoloTrigger.expGain;
       netGain = bestSoloTrigger.netGain;
-      const tagMap = { cliff_save: "\u60AC\u5D16\u6551\u77FF", ace_save: "\u7701\u738B\u724C\u907F\u649E\u8F66", plate_snipe: "\u77F3\u677F 4\xD7 \u72D9\u51FB" };
+      const tagMap = { cliff_save: bestSoloTrigger.isSupreme ? "\u8FFD\u81F3\u5C0A\u6362\u4E3B\u9898" : "\u60AC\u5D16\u6551\u77FF", ace_save: "\u7701\u738B\u724C\u907F\u649E\u8F66", plate_snipe: "\u77F3\u677F 4\xD7 \u72D9\u51FB" };
       const lockStr = lockBays.length ? `\u5148\u6D3E\u69FD${lockBays.map((b) => b + 1).join("/")}\u9501\u5B9A\uFF0C\u518D` : "";
-      headline = `\u63A8\u8350\u300C${tagMap[bestSoloTrigger.kind]}\u300D\uFF1A${lockStr}\u6362\u69FD${bestSoloTrigger.bay + 1}\uFF08${cost} \u788E\u7247 \xB7 \u547D\u4E2D ${bestSoloTrigger.hitPct}%\uFF09`;
-      detail = `\u76EE\u6807\uFF1A${bestSoloTrigger.targetTxt}\uFF0C\u9884\u8BA1\u51C0\u589E\u4F30\u503C +${bestSoloTrigger.expGain}\u3002`;
+      const tList = Array.isArray(bestSoloTrigger.targetThemes) ? bestSoloTrigger.targetThemes : [];
+      if (bestSoloTrigger.kind === "cliff_save" && tList.length) {
+        const topNames = tList.slice(0, 3).map((x) => `${x.name}(${x.estFloors}F)`).join("/");
+        headline = `\u63A8\u8350\u300C${tagMap[bestSoloTrigger.kind]}\u300D\uFF1A\u69FD${bestSoloTrigger.bay + 1}(${bestSoloTrigger.curFloors}F) \u51B2 ${bestSoloTrigger.targetFloor}F\uFF01\u76EE\u6807\u4E3B\u9898\uFF1A${topNames}`;
+        detail = `${ignoreShardCost ? "\u4E0D\u8BA1\u788E\u7247\u6210\u672C\u591A\u5237\u7B56\u7565\uFF1A" : ""}${lockStr}\u53CD\u590D\u5237\u65B0\u69FD${bestSoloTrigger.bay + 1}\uFF08\u5355\u6B21\u547D\u4E2D ${bestSoloTrigger.hitPct}% \xB7 \u7EA6\u5237 ${bestSoloTrigger.expRerolls} \u6B21\uFF09\uFF0C\u5237\u51FA\u4E0B\u65B9\u4EFB\u4E00\u53EF\u8FBE ${bestSoloTrigger.targetFloor}F \u7684\u4E3B\u9898\u5373\u53EF\u505C\u624B\u53D1\u8F66\uFF01`;
+      } else {
+        headline = `\u63A8\u8350\u300C${tagMap[bestSoloTrigger.kind]}\u300D\uFF1A${lockStr}\u6362\u69FD${bestSoloTrigger.bay + 1}\uFF08${cost} \u788E\u7247 \xB7 \u547D\u4E2D ${bestSoloTrigger.hitPct}%\uFF09`;
+        detail = `\u76EE\u6807\uFF1A${bestSoloTrigger.targetTxt}\uFF0C\u9884\u8BA1\u51C0\u589E\u4F30\u503C +${bestSoloTrigger.expGain}\u3002`;
+      }
     } else if (allDry) {
       headline = "\u4E0D\u6362\u4E3B\u9898\uFF08\u8D2B\u77FF\u9632\u5446\u5DF2\u89E6\u53D1\uFF09";
       tone = "good";
-      detail = "\u672C\u6279\u7CBE\u51C6\u79CD\u5B50 1~320F \u65E0\u81F3\u5C0A\u4E14\u5C11\u4F20\u8BF4\uFF0C\u6362\u4E3B\u9898\u4E0D\u6539\u5E95\u5C42\u77FF\u7269\u8868\uFF0C\u5207\u52FF\u6D6A\u8D39\u788E\u7247\uFF01";
+      detail = `\u672C\u6279\u7CBE\u51C6\u79CD\u5B50 1~${maxReachCap}F \u65E0\u81F3\u5C0A\u4E14\u5C11\u4F20\u8BF4\uFF0C\u6362\u4E3B\u9898\u4E0D\u6539\u5E95\u5C42\u77FF\u7269\u8868\uFF0C\u5207\u52FF\u6D6A\u8D39\u788E\u7247\uFF01`;
     }
     return {
       mode: "offline",
@@ -11432,6 +11840,12 @@
       rerollCount,
       slotRedline,
       claimOrderTip,
+      ignoreShardCost,
+      supGapMax,
+      onlineTargetFloor,
+      targetFloor: bestSoloTrigger?.targetFloor || 0,
+      targetThemes: bestSoloTrigger?.targetThemes || [],
+      expRerolls: bestSoloTrigger?.expRerolls || 0,
       dryGuard: allDry && !bestSoloTrigger,
       lockBays,
       rerollBays,
@@ -12826,7 +13240,8 @@
       legPrice,
       deepest,
       isPreviewMode,
-      runsData: runs
+      runsData: runs,
+      port
     });
     if (onProgress) onProgress("\u7CBE\u51C6\u79CD\u5B50\u5168\u5C40\u65B9\u6848\u8BA1\u7B97\u5B8C\u6210", 1);
     return {
@@ -15059,6 +15474,210 @@
     }
     return out;
   }
+  async function runOfficialFightSearch(T, {
+    zoneId,
+    foeId,
+    tier = 5,
+    owned = [],
+    lends = [],
+    ms = 1200,
+    effort = 0.65,
+    budget = null
+  } = {}) {
+    if (!T?.FightSim?.arena || !T?.FightSearch?.start || !owned.length) return null;
+    let task = null;
+    let timer = null;
+    const onAbort = () => {
+      try {
+        task?.stop?.();
+      } catch {
+      }
+    };
+    try {
+      const eliteNum = tier === 7 ? 1 : tier === 6 ? 5 : Number(tier) || 0;
+      const spec = {
+        zone: Number(zoneId),
+        foe: Number(foeId || zoneId),
+        ...eliteNum ? { elite: eliteNum } : {},
+        ...tier === 6 ? { chroma: true } : {}
+      };
+      const fsArena = T.FightSim.arena(spec);
+      if (!fsArena) return null;
+      if (budget?.signal) {
+        if (budget.signal.aborted) return null;
+        budget.signal.addEventListener("abort", onAbort, { once: true });
+      }
+      task = T.FightSearch.start({
+        arena: fsArena,
+        mons: owned,
+        size: 6,
+        guests: lends,
+        free: !eliteNum,
+        cap: 1,
+        tier: eliteNum,
+        effort,
+        ms
+      });
+      if (!task || typeof task.then !== "function") return null;
+      try {
+        task.hurry?.();
+      } catch {
+      }
+      const res = await Promise.race([
+        new Promise((resolve) => {
+          try {
+            task.then(resolve);
+          } catch {
+            resolve(null);
+          }
+        }),
+        new Promise((resolve) => {
+          timer = setTimeout(() => {
+            try {
+              task?.stop?.();
+            } catch {
+            }
+            resolve(null);
+          }, ms + 800);
+        })
+      ]);
+      return Array.isArray(res?.team) && res.team.length ? res.team : null;
+    } catch {
+      return null;
+    } finally {
+      if (timer) clearTimeout(timer);
+      if (budget?.signal) {
+        try {
+          budget.signal.removeEventListener("abort", onAbort);
+        } catch {
+        }
+      }
+    }
+  }
+  async function runOfficialRoadSearch(T, {
+    kind = "league",
+    // 'league' | 'candy'
+    reg = null,
+    tier = 0,
+    dayType = "normal",
+    owned = [],
+    lends = [],
+    ms = 1200,
+    budget = null
+  } = {}) {
+    if (!T?.RoadSearch?.start || !owned.length) return null;
+    let task = null;
+    let timer = null;
+    const onAbort = () => {
+      try {
+        task?.stop?.();
+      } catch {
+      }
+    };
+    try {
+      const ground = kind === "candy" ? typeof T.RoadSearch.candy === "function" ? T.RoadSearch.candy(dayType) : null : typeof T.RoadSearch.league === "function" ? T.RoadSearch.league(reg, Number(tier) || 1) : null;
+      if (!ground) return null;
+      if (budget?.signal) {
+        if (budget.signal.aborted) return null;
+        budget.signal.addEventListener("abort", onAbort, { once: true });
+      }
+      task = T.RoadSearch.start({
+        ground,
+        mons: owned,
+        guests: kind === "league" ? lends : [],
+        free: kind === "candy",
+        cap: kind === "candy" ? Infinity : 1,
+        tier: kind === "league" ? Number(tier) || 0 : 0,
+        ms
+      });
+      if (!task || typeof task.then !== "function") return null;
+      try {
+        task.hurry?.();
+      } catch {
+      }
+      const res = await Promise.race([
+        new Promise((resolve) => {
+          try {
+            task.then(resolve);
+          } catch {
+            resolve(null);
+          }
+        }),
+        new Promise((resolve) => {
+          timer = setTimeout(() => {
+            try {
+              task?.stop?.();
+            } catch {
+            }
+            resolve(null);
+          }, ms + 800);
+        })
+      ]);
+      return Array.isArray(res?.team) && res.team.length ? res.team : null;
+    } catch {
+      return null;
+    } finally {
+      if (timer) clearTimeout(timer);
+      if (budget?.signal) {
+        try {
+          budget.signal.removeEventListener("abort", onAbort);
+        } catch {
+        }
+      }
+    }
+  }
+  function quickBanBoostForBoss(T, arena, team, baseEv) {
+    if (!arena || !Array.isArray(team) || !team.length || !baseEv) return null;
+    if (baseEv.winRate >= 0.96) return null;
+    try {
+      const types = Object.keys(T.TYPE_CHART || {});
+      const foeTypesList = (arena.foeF.trio && arena.foeF.trio.length > 1 ? arena.foeF.trio : [arena.foeF]).map((f) => (f.t || []).map((ti) => types[ti]).filter(Boolean));
+      const work = team.map((m) => Object.assign({}, m, { ban: Array.isArray(m.ban) ? m.ban.slice() : [] }));
+      let bestEv = arena.evaluate(work, 32, "qban_base");
+      const initWr = bestEv.winRate;
+      const initFar = bestEv.avgFar;
+      let changedAny = false;
+      for (let i = 0; i < work.length; i++) {
+        if (work[i].lent) continue;
+        const cands = buildSmartBanCandidates(T, work[i], foeTypesList, arena.sky).slice(0, 5);
+        for (const banSet of cands) {
+          const prev = work[i].ban;
+          if (prev.slice().sort().join(",") === banSet.join(",")) continue;
+          work[i].ban = banSet;
+          const q = arena.evaluate(work, 16, "qban_q");
+          if (q.winRate > bestEv.winRate + 0.02 || bestEv.winRate === 0 && q.avgFar > bestEv.avgFar + 0.04) {
+            const conf = arena.evaluate(work, 32, "qban_base");
+            if (conf.winRate > bestEv.winRate + 0.025 || bestEv.winRate === 0 && conf.avgFar > bestEv.avgFar + 0.04) {
+              bestEv = conf;
+              changedAny = true;
+            } else {
+              work[i].ban = prev;
+            }
+          } else {
+            work[i].ban = prev;
+          }
+        }
+      }
+      if (!changedAny) return null;
+      const deltaWr = bestEv.winRate - initWr;
+      const deltaFar = bestEv.avgFar - initFar;
+      if (deltaWr < 0.025 && !(initWr === 0 && deltaFar >= 0.04)) return null;
+      const banSuggestions = work.map((m, idx) => {
+        const orig = Array.isArray(team[idx].ban) ? team[idx].ban.slice().sort() : [];
+        const next = Array.isArray(m.ban) ? m.ban.slice().sort() : [];
+        if (m.lent || orig.join(",") === next.join(",")) return null;
+        return { uid: m.uid, id: m.id, name: monName(T, m.id), prevBan: orig, nextBan: next };
+      }).filter(Boolean);
+      if (!banSuggestions.length) return null;
+      return {
+        boostedWinRate: bestEv.winRate,
+        deltaWinRate: deltaWr,
+        banSuggestions
+      };
+    } catch {
+      return null;
+    }
+  }
   async function huntRaidTeam(ctx, zoneId, foeId, tier, {
     includeLend = true,
     poolOverride = null,
@@ -15067,7 +15686,8 @@
     quick = false,
     wantTally = false,
     finalRuns = 48,
-    budget = null
+    budget = null,
+    useOfficialBridge = true
   } = {}) {
     const { T, G } = ctx;
     const arena = buildZoneArena(ctx, zoneId, foeId, tier);
@@ -15082,6 +15702,8 @@
       return true;
     };
     let pool;
+    let ownedForBridge = [];
+    let lendsForBridge = [];
     if (poolOverride) {
       pool = poolOverride.filter(canInZone);
     } else {
@@ -15091,6 +15713,8 @@
       const ownedBase = highOwned.length >= 6 ? highOwned : zoneOwned;
       const owned = ownedBase.length > 160 ? pruneBattlePool(T, ownedBase) : ownedBase;
       const lends = includeLend ? (Array.isArray(lendPool) ? lendPool : getFriendLends(T, { region: reg, zoneId, mode: "raid" })).filter((m) => m && m.id && (Number(m.level) || 1) >= 80 && canInZone(m)) : [];
+      ownedForBridge = owned;
+      lendsForBridge = lends;
       pool = lends.length ? [...owned, ...lends] : owned;
     }
     if (!pool.length) return null;
@@ -15179,6 +15803,51 @@
         if (!changed) break;
       }
     }
+    let usedOfficialSearch = false;
+    const shouldBridgeOfficial = !!useOfficialBridge && !poolOverride && (Number(tier) >= 5 || Number(zoneId) === 493) && (!quick || bestRes.winRate < 0.9) && typeof T?.FightSearch?.start === "function" && typeof T?.FightSim?.arena === "function";
+    if (shouldBridgeOfficial) {
+      const fsTeam = await runOfficialFightSearch(T, {
+        zoneId,
+        foeId,
+        tier,
+        owned: ownedForBridge,
+        lends: lendsForBridge,
+        ms: quick ? 750 : 1600,
+        effort: quick ? 0.55 : 0.75,
+        budget
+      });
+      if (fsTeam && fsTeam.length && isValidEventTeam(T, fsTeam, teamRules)) {
+        usedOfficialSearch = true;
+        const fsSig = teamSig(fsTeam);
+        if (!testedSigs.has(fsSig)) {
+          testedSigs.add(fsSig);
+          const fsRes = arena.evaluateAdaptive(fsTeam, Object.assign({}, evalOpts, { beatWinRate: bestRes.winRate, beatFar: bestRes.avgFar }));
+          if (cmpRes(fsRes, bestRes) > 0) {
+            bestTeam = fsTeam;
+            bestRes = fsRes;
+            for (let slot = 0; slot < bestTeam.length; slot++) {
+              if (budget) await budget.maybeYield();
+              const slotCands = candidatesForSlot(T, bestTeam, slot, buckets);
+              for (let ci = 0; ci < Math.min(slotCands.length, quick ? 12 : 24); ci++) {
+                const cand = slotCands[ci];
+                if (bestTeam.some((x) => x.uid === cand.uid)) continue;
+                const trial = bestTeam.slice();
+                trial[slot] = cand;
+                if (!isValidEventTeam(T, trial, teamRules)) continue;
+                const sig = teamSig(trial);
+                if (testedSigs.has(sig)) continue;
+                testedSigs.add(sig);
+                const r2 = arena.evaluateAdaptive(trial, Object.assign({}, evalOpts, { beatWinRate: bestRes.winRate, beatFar: bestRes.avgFar }));
+                if (cmpRes(r2, bestRes) > 0) {
+                  bestTeam = trial;
+                  bestRes = r2;
+                }
+              }
+            }
+          }
+        }
+      }
+    }
     let confirmed;
     let keptExisting = false;
     let incumbentDelta = 0;
@@ -15216,11 +15885,14 @@
       }
       dmgShares = raw.map((d) => totDmg > 0 ? d / totDmg : 0);
     }
+    const banBoost = (Number(tier) >= 5 || Number(zoneId) === 493) && (!quick || confirmed.winRate < 0.9) ? quickBanBoostForBoss(T, arena, bestTeam, confirmed) : null;
     return {
       arena,
       team: bestTeam,
       keptExisting,
       incumbentDelta,
+      usedOfficialSearch,
+      banBoost,
       wins: confirmed.wins,
       attempts: confirmed.attempts,
       winRate: confirmed.winRate,
@@ -15543,6 +16215,8 @@
         isWorldBoss: !!tg.z?.wb,
         keptExisting: !!res.keptExisting,
         incumbentDelta: Number(res.incumbentDelta) || 0,
+        usedOfficialSearch: !!res.usedOfficialSearch,
+        banBoost: res.banBoost || null,
         winRate: res.winRate,
         wins: res.wins,
         attempts: res.attempts,
@@ -15686,6 +16360,49 @@
           }
         }
       }
+      let usedOfficialSearch = false;
+      if (tg.tier >= 3 && bestRes.winRate < 0.92 && typeof T?.RoadSearch?.league === "function" && typeof T?.RoadSearch?.start === "function") {
+        const rsTeam = await runOfficialRoadSearch(T, {
+          kind: "league",
+          reg: tg.reg,
+          tier: tg.tier,
+          owned: regOwn,
+          lends: regLends,
+          ms: 1200,
+          budget
+        });
+        if (rsTeam && rsTeam.length && isValidEventTeam(T, rsTeam, rules)) {
+          usedOfficialSearch = true;
+          const rsSig = lgSig(rsTeam);
+          if (!lgTested.has(rsSig)) {
+            lgTested.add(rsSig);
+            const rsRes = arena.evaluateAdaptive(rsTeam, { minRuns: 12, maxRuns: 24, beatWinRate: bestRes.winRate, beatFar: bestRes.avgFar });
+            if (cmpRes(rsRes, bestRes) > 0) {
+              bestTeam = rsTeam;
+              bestRes = rsRes;
+              for (let slot = 0; slot < bestTeam.length; slot++) {
+                if (budget) await budget.maybeYield();
+                const slotCands = candidatesForSlot(T, bestTeam, slot, buckets);
+                for (let ci = 0; ci < Math.min(slotCands.length, 12); ci++) {
+                  const cand = slotCands[ci];
+                  if (bestTeam.some((x) => x.uid === cand.uid)) continue;
+                  const trial = bestTeam.slice();
+                  trial[slot] = cand;
+                  if (!isValidEventTeam(T, trial, rules)) continue;
+                  const sig = lgSig(trial);
+                  if (lgTested.has(sig)) continue;
+                  lgTested.add(sig);
+                  const res = arena.evaluateAdaptive(trial, { minRuns: 12, maxRuns: 24, beatWinRate: bestRes.winRate, beatFar: bestRes.avgFar });
+                  if (cmpRes(res, bestRes) > 0) {
+                    bestTeam = trial;
+                    bestRes = res;
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
       const lgFinalRuns = bestRes.winRate >= 0.35 && bestRes.winRate <= 0.85 ? 64 : 36;
       let conf = arena.evaluate(bestTeam, lgFinalRuns, "lg_final");
       let keptExisting = false;
@@ -15734,6 +16451,7 @@
         tier: tg.tier,
         best: tg.best,
         keptExisting,
+        usedOfficialSearch,
         winRate: conf.winRate,
         wins: conf.wins,
         attempts: conf.attempts,
@@ -16523,8 +17241,8 @@
       return out;
     };
     const candyCands = [
-      ...pickDistinct(scored.filter((x) => isMegaMon(T, x.mon)), 8),
-      ...pickDistinct(scored.filter((x) => !isMegaMon(T, x.mon)), 28)
+      ...pickDistinct(scored.filter((x) => isMegaMon(T, x.mon)), 5),
+      ...pickDistinct(scored.filter((x) => !isMegaMon(T, x.mon)), 16)
     ];
     const fighterCache = /* @__PURE__ */ new Map();
     const compileAlly = (m) => {
@@ -16539,60 +17257,101 @@
     };
     const stepMod = Number(cfg.STEP) || 5;
     const campMod = Number(cfg.CAMP) || 5;
+    const seedMemo = /* @__PURE__ */ new Map();
+    const candySigOf = (team) => team.map((m) => m.uid).sort().join("|");
     const evalTeam = (team, seeds = 4) => {
       const allies = team.map(compileAlly).filter(Boolean);
       if (!allies.length) return { floors: 0, exactFloors: 0, steps: 0 };
+      const sig = candySigOf(team);
+      let rec = seedMemo.get(sig);
+      if (!rec) {
+        rec = { fl: [], st: [] };
+        seedMemo.set(sig, rec);
+      }
+      for (let s = rec.fl.length; s < seeds; s++) {
+        const r = ctx.core.candyRun(allies, getFloorFighters, 1337 + s * 9973, stepMod, campMod, sky, 320);
+        rec.fl.push(r.floors);
+        rec.st.push(r.steps);
+      }
       let fSum = 0, sSum = 0;
       for (let s = 0; s < seeds; s++) {
-        const r = ctx.core.candyRun(allies, getFloorFighters, 1337 + s * 9973, stepMod, campMod, sky, 320);
-        fSum += r.floors;
-        sSum += r.steps;
+        fSum += rec.fl[s];
+        sSum += rec.st[s];
       }
       return { floors: Math.round(fSum / seeds), exactFloors: fSum / seeds, steps: Math.round(sSum / seeds) };
     };
     const incumbentCandy = resolveIncumbentTeam(T, CR.TEAM_KEY || "candy", owned, rules);
     let bestTeam = buildSeedTeam(T, scored, rules);
-    let bestRes = evalTeam(bestTeam, 6);
+    let bestRes = evalTeam(bestTeam, 4);
+    if (budget) await budget.maybeYield();
     if (incumbentCandy) {
-      const incEv = evalTeam(incumbentCandy, 6);
+      const incEv = evalTeam(incumbentCandy, 4);
       if (incEv.exactFloors > bestRes.exactFloors || incEv.exactFloors === bestRes.exactFloors && incEv.steps < bestRes.steps) {
         bestTeam = incumbentCandy;
         bestRes = incEv;
       }
     }
-    const testedCandy = /* @__PURE__ */ new Set([bestTeam.map((m) => m.uid).sort().join("|")]);
-    for (let slot = 0; slot < bestTeam.length; slot++) {
-      if (budget) await budget.maybeYield();
-      if (onProgress) onProgress(`\u7CD6\u679C\u5DE5\u5382\u5BFB\u4F18 ${slot + 1}/${bestTeam.length}\u2026`);
-      for (let ci = 0; ci < candyCands.length; ci++) {
+    let usedOfficialSearch = false;
+    if (typeof T?.RoadSearch?.candy === "function" && typeof T?.RoadSearch?.start === "function") {
+      if (onProgress) onProgress("\u6865\u63A5\u5B98\u670D\u641C\u7D22\u5668\u7B5B\u9009\u7CD6\u679C\u51B2\u5C42\u961F\u2026");
+      const rsTeam = await runOfficialRoadSearch(T, {
+        kind: "candy",
+        dayType,
+        owned,
+        ms: 1e3,
+        budget
+      });
+      if (rsTeam && rsTeam.length && isValidEventTeam(T, rsTeam, rules)) {
+        usedOfficialSearch = true;
+        const rsEv = evalTeam(rsTeam, 4);
+        if (rsEv.exactFloors > bestRes.exactFloors || rsEv.exactFloors === bestRes.exactFloors && rsEv.steps < bestRes.steps) {
+          bestTeam = rsTeam;
+          bestRes = rsEv;
+        }
+      }
+    }
+    const polishStart = performance.now();
+    const maxPolishMs = usedOfficialSearch ? 1100 : 1800;
+    const maxCandsPerSlot = usedOfficialSearch ? 12 : candyCands.length;
+    const testedCandy = /* @__PURE__ */ new Set([candySigOf(bestTeam)]);
+    let stopPolish = false;
+    for (let slot = 0; slot < bestTeam.length && !stopPolish; slot++) {
+      if (onProgress) onProgress(`\u7CD6\u679C\u5DE5\u5382\u5BFB\u4F18 ${slot + 1}/${bestTeam.length}\uFF08\u9884\u8BA1 ${bestRes.floors}F\uFF09\u2026`);
+      for (let ci = 0; ci < Math.min(candyCands.length, maxCandsPerSlot); ci++) {
+        if (budget) await budget.maybeYield();
+        if (performance.now() - polishStart > maxPolishMs) {
+          stopPolish = true;
+          break;
+        }
         const cand = candyCands[ci].mon;
         if (bestTeam.some((x) => x.uid === cand.uid)) continue;
         const trial = bestTeam.slice();
         trial[slot] = cand;
         if (!isValidEventTeam(T, trial, rules)) continue;
-        const sig = trial.map((m) => m.uid).sort().join("|");
+        const sig = candySigOf(trial);
         if (testedCandy.has(sig)) continue;
         testedCandy.add(sig);
-        const q3 = evalTeam(trial, 3);
-        if (q3.exactFloors < bestRes.exactFloors - 2.5) continue;
-        const res = evalTeam(trial, 6);
+        const q2 = evalTeam(trial, 2);
+        if (q2.exactFloors < bestRes.exactFloors - 2.5) continue;
+        const res = evalTeam(trial, 4);
         if (res.exactFloors > bestRes.exactFloors + 0.05 || Math.abs(res.exactFloors - bestRes.exactFloors) <= 0.05 && res.steps < bestRes.steps) {
           bestTeam = trial;
           bestRes = res;
         }
       }
     }
-    let finalEv = evalTeam(bestTeam, 8);
+    if (budget) await budget.maybeYield();
+    let finalEv = evalTeam(bestTeam, 6);
     let keptExisting = false;
     if (incumbentCandy) {
-      const incSig = incumbentCandy.map((m) => m.uid).sort().join("|");
-      if (incSig === bestTeam.map((m) => m.uid).sort().join("|")) {
+      const incSig = candySigOf(incumbentCandy);
+      if (incSig === candySigOf(bestTeam)) {
         keptExisting = true;
       } else {
-        const inc8 = evalTeam(incumbentCandy, 8);
-        if (finalEv.exactFloors <= inc8.exactFloors * 1.02 && finalEv.exactFloors - inc8.exactFloors < 2) {
+        const inc6 = evalTeam(incumbentCandy, 6);
+        if (finalEv.exactFloors <= inc6.exactFloors * 1.02 && finalEv.exactFloors - inc6.exactFloors < 2) {
           bestTeam = incumbentCandy;
-          finalEv = inc8;
+          finalEv = inc6;
           keptExisting = true;
         }
       }
@@ -16618,6 +17377,7 @@
       bestEver: typeof CR.best === "function" ? Number(CR.best()) || 0 : 0,
       teamKey: CR.TEAM_KEY || "candy",
       keptExisting,
+      usedOfficialSearch,
       team: bestTeam.map((m, idx) => ({
         slot: idx + 1,
         uid: m.uid,
@@ -16924,6 +17684,8 @@
       tier: targetTier,
       keptExisting: !!res.keptExisting,
       incumbentDelta: Number(res.incumbentDelta) || 0,
+      usedOfficialSearch: !!res.usedOfficialSearch,
+      banBoost: res.banBoost || null,
       winRate: res.winRate,
       wins: res.wins,
       attempts: res.attempts,
@@ -17048,16 +17810,26 @@
       };
       const stepMod = Number(cfg.STEP) || 5;
       const campMod = Number(cfg.CAMP) || 5;
+      const banSeedMemo = /* @__PURE__ */ new Map();
       const evalMons = (mons, seeds = 4) => {
-        const allies = mons.map((m) => {
-          const cp = Object.assign({}, m);
-          delete cp.hp;
-          delete cp.status;
-          return compileFighter(T, cp, [], null, null);
-        }).filter(Boolean);
-        if (!allies.length) return { floors: 0, exactFloors: 0 };
+        const sig = mons.map((m) => `${m.uid}:${(m.ban || []).slice().sort().join(",")}`).join("|");
+        let rec = banSeedMemo.get(sig);
+        if (!rec) {
+          const allies = mons.map((m) => {
+            const cp = Object.assign({}, m);
+            delete cp.hp;
+            delete cp.status;
+            return compileFighter(T, cp, [], null, null);
+          }).filter(Boolean);
+          if (!allies.length) return { floors: 0, exactFloors: 0 };
+          rec = { allies, fl: [] };
+          banSeedMemo.set(sig, rec);
+        }
+        for (let s = rec.fl.length; s < seeds; s++) {
+          rec.fl.push(ctx2.core.candyRun(rec.allies, getFloorFighters, 1337 + s * 9973, stepMod, campMod, sky, 320).floors);
+        }
         let sum = 0;
-        for (let s = 0; s < seeds; s++) sum += ctx2.core.candyRun(allies, getFloorFighters, 1337 + s * 9973, stepMod, campMod, sky, 320).floors;
+        for (let s = 0; s < seeds; s++) sum += rec.fl[s];
         return { floors: Math.round(sum / seeds), exactFloors: sum / seeds };
       };
       const teamMons = base.team.map((x) => G.getMon?.(x.uid)).filter(Boolean);
@@ -17066,13 +17838,13 @@
       const work2 = teamMons.map((m) => Object.assign({}, m, { ban: Array.isArray(m.ban) ? m.ban.slice() : [] }));
       let bestEv2 = beforeEv2;
       for (let i = 0; i < work2.length; i++) {
-        if (budget) await budget.maybeYield();
         if (onProgress) onProgress(`\u7CD6\u679C\u7981\u62DB\u5BFB\u4F18 ${i + 1}/${work2.length} \xB7 ${monName(T, work2[i].id)}\u2026`);
-        const cands = buildSmartBanCandidates(T, work2[i], [[dayType]], sky);
+        const cands = buildSmartBanCandidates(T, work2[i], [[dayType]], sky).slice(0, 6);
         for (const banSet of cands) {
+          if (budget) await budget.maybeYield();
           const prev = work2[i].ban;
           work2[i].ban = banSet;
-          const ev = evalMons(work2, 4);
+          const ev = evalMons(work2, 3);
           if (ev.exactFloors > bestEv2.exactFloors + 0.15) {
             const conf = evalMons(work2, 6);
             if (conf.exactFloors > bestEv2.exactFloors + 0.15) bestEv2 = conf;
@@ -17082,7 +17854,7 @@
           }
         }
       }
-      const finalEv2 = evalMons(work2, 8);
+      const finalEv2 = evalMons(work2, 6);
       const banPlan2 = work2.map((m, idx) => {
         const orig = Array.isArray(teamMons[idx].ban) ? teamMons[idx].ban.slice().sort() : [];
         const next = Array.isArray(m.ban) ? m.ban.slice().sort() : [];
@@ -17121,12 +17893,13 @@
     const targetTier = Number(tier) || 6;
     const ctx = createArenaContext(T);
     const allowLend = !!includeLend && !z.wb;
-    if (onProgress) onProgress(`\u6B63\u5728\u6C42\u89E3 ${monName(T, foeId)} \u57FA\u51C6\u961F\u4F0D\u2026`);
+    if (onProgress) onProgress(`\u6B63\u5728\u6865\u63A5\u5B98\u670D\u641C\u7D22\u5668\u5E76\u6C42\u89E3 ${monName(T, foeId)} \u57FA\u51C6\u961F\u4F0D\u2026`);
     const baseRes = await huntRaidTeam(ctx, targetZoneId, foeId, targetTier, {
       includeLend: allowLend,
-      quick: true,
-      finalRuns: 32,
-      budget
+      quick: false,
+      finalRuns: 40,
+      budget,
+      useOfficialBridge: true
     });
     if (!baseRes || !baseRes.team?.length) return { error: "\u65E0\u6CD5\u751F\u6210\u57FA\u51C6\u961F\u4F0D" };
     const arena = baseRes.arena;
@@ -17411,9 +18184,10 @@
             return {
               track: "shiny",
               trackLabel: "\u95EA\u5149\u80DA\u5B50\u6295\u5F71",
-              tier: SHINY_CORE[to].tier,
-              base: SHINY_CORE[to].base - 4,
-              role: `\u8FDB\u5316\u540E\u4E3A${SHINY_CORE[to].role}`
+              tier: "T1",
+              base: Math.min(72, SHINY_CORE[to].base - 18),
+              isEmbryo: true,
+              role: `\u672A\u8FDB\u5316\u80DA\u5B50\uFF08\u8FDB\u5316\u540E\u4E3A${SHINY_CORE[to].role}\uFF09`
             };
           }
           queue.push(to);
@@ -17531,7 +18305,8 @@
           profile = { track: "reserve_team", trackLabel: resRole || "\u50A8\u5907\u4E3B\u529B", tier: "T0.5", base: 84, role: `${resRole || "\u50A8\u5907\u4E3B\u529B"}\u9AD8\u9636\u57F9\u517B\u4E2D\uFF08R${rk}\u2192R${rk + 1}\uFF09` };
         }
       }
-      const spKey = String(m.id);
+      const isArceusSp = typeof G.isArceus === "function" && G.isArceus(m.id) || Number(m.id) === 493 || Number(m.id) >= 49301 && Number(m.id) <= 49317;
+      const spKey = isArceusSp ? "493" : String(m.id);
       const rankScore = rk * 1e3 + (m.shiny ? 200 : 0) + (Number(m.level) || 1);
       const prev = bestBySpecies.get(spKey);
       if (!prev || rankScore > prev.rankScore) {
@@ -17623,15 +18398,24 @@
           }
         }
       }
+      const isEmbryo = !!profile.isEmbryo;
+      const lv = Number(m.level) || 1;
       const multiThemeBonus = Math.min(18, mainThemeList.length * 4.5 + subThemeList.length * 1.5);
       const weakGapBonus = weakCover.length ? Math.min(10, weakCover.length * 5) : 0;
-      const focusR5Mult = cost.rk === 4 ? 1.38 : cost.rk === 3 ? 1.26 : cost.rk === 2 ? 1.15 : cost.rk === 1 ? 1.07 : 1;
-      const tierOrderWeight = profile.tier === "T0" ? 1.15 : profile.tier === "T0.5" ? 1 : 0.62;
+      const trackBonus = profile.track === "mega_need" ? 16 : profile.track === "legend" ? 14 : profile.track === "mega" ? 12 : profile.track === "r4_finish" ? 11 : isEmbryo ? -20 : 4;
+      const richHighGems = inv.byTier[4] >= 3 || inv.byTier[3] >= 10;
+      const gemTierBonus = richHighGems ? cost.tier === 4 ? 12 : cost.tier === 3 ? 10 : cost.tier === 2 ? 3 : cost.tier === 1 ? -5 : -9 : cost.tier >= 3 ? 6 : 0;
+      const focusR5Mult = cost.rk === 4 ? 1.42 : cost.rk === 3 ? 1.28 : cost.rk === 2 ? 1.15 : cost.rk === 1 ? 1.06 : 0.94;
+      const tierOrderWeight = profile.tier === "T0" ? 1.16 : profile.tier === "T0.5" ? 1.06 : 0.72;
+      const readyMult = isEmbryo ? 0.7 : lv >= 100 ? 1.06 : lv >= 80 ? 0.98 : 0.8;
       const minSat = Math.min(...cost.types.map((tp) => r5ByType[tp] || 0));
-      const satMult = minSat >= 4 ? 0.8 : minSat >= 2 ? 0.92 : 1;
-      const focus9Bonus = isFocus9 && isCoreHigh ? 8 : 0;
+      const satMult = minSat >= 4 ? 0.82 : minSat >= 2 ? 0.93 : 1;
+      const focus9Bonus = isFocus9 && isCoreHigh && !isEmbryo ? 8 : 0;
       const shinyBonus = m.shiny ? 6 : 0;
-      const totalScore = (profile.base + raidDelta * 360 + ugFloorDelta * 2.2 + multiThemeBonus + weakGapBonus + focus9Bonus + shinyBonus) * tierOrderWeight * focusR5Mult * satMult;
+      const totalScore = Math.max(
+        1,
+        (profile.base + trackBonus + gemTierBonus + raidDelta * 360 + ugFloorDelta * 2.2 + multiThemeBonus + weakGapBonus + focus9Bonus + shinyBonus) * tierOrderWeight * focusR5Mult * readyMult * satMult
+      );
       const reasons = [];
       if (raidNote) reasons.push(raidNote);
       if (ugNote) reasons.push(ugNote);
@@ -17650,12 +18434,13 @@
         uid: m.uid,
         id: m.id,
         name: monName(T, m.id),
-        lv: Number(m.level) || 1,
+        lv,
         shiny: !!m.shiny,
+        isEmbryo,
         tierRank: profile.tier,
         // 'T0' | 'T0.5' | 'T1'
-        canLockReserve: isCoreHigh,
-        // 严格仅 T0/T0.5 触发留石锁！边缘 T1 绝不锁留石！
+        canLockReserve: isCoreHigh && !isEmbryo,
+        // 严格仅非胚子 T0/T0.5 触发留石锁！
         track: profile.track,
         role: profile.role,
         tags,
@@ -17666,13 +18451,12 @@
         score: Math.round(totalScore * 10) / 10
       });
     }
-    const tierPri = { T0: 3, "T0.5": 2, T1: 1 };
-    scored.sort((a, b) => tierPri[b.tierRank] - tierPri[a.tierRank] || b.score - a.score);
+    scored.sort((a, b) => Number(!!a.isEmbryo) - Number(!!b.isEmbryo) || b.score - a.score);
     const simGems = Object.assign({}, inv.gems);
     const picks = [];
     const reserves = [];
     for (const item of scored) {
-      if (picks.length >= 12 && reserves.length >= 5) break;
+      if (picks.length >= 12 && reserves.length >= 3) break;
       const avail = checkGemAvailability(simGems, item.cost.types, item.cost.tier, item.cost.need, allowFuse);
       if (avail.canAfford && picks.length < 12) {
         deductGemsSmart(simGems, avail.perType, item.cost.tier, item.cost.need);
@@ -17684,14 +18468,18 @@
           reasons,
           costLabel: `${TIER_NAMES[item.cost.tier]}\xB7${item.cost.types.map(typeName).join("/")} \xD7${item.cost.need}`
         });
-      } else if (!avail.canAfford && item.canLockReserve && reserves.length < 5) {
-        const lockAmount = Math.min(avail.total, item.cost.need);
-        if (lockAmount > 0) deductGemsSmart(simGems, avail.perType, item.cost.tier, lockAmount);
-        reserves.push({
-          ...item,
-          avail,
-          needLabel: `${TIER_NAMES[item.cost.tier]}\xB7${item.cost.types.map(typeName).join("/")} \xD7${avail.shortBy}`
-        });
+      } else if (!avail.canAfford && item.canLockReserve && reserves.length < 3) {
+        const hasStonesToProtect = avail.total > 0;
+        const isDeepT0Core = item.tierRank === "T0" && item.cost.rk >= 2;
+        if (hasStonesToProtect || isDeepT0Core) {
+          const lockAmount = Math.min(avail.total, item.cost.need);
+          if (lockAmount > 0) deductGemsSmart(simGems, avail.perType, item.cost.tier, lockAmount);
+          reserves.push({
+            ...item,
+            avail,
+            needLabel: `${TIER_NAMES[item.cost.tier]}\xB7${item.cost.types.map(typeName).join("/")} \xD7${avail.shortBy}`
+          });
+        }
       }
     }
     return {
@@ -17845,6 +18633,32 @@
     ban: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><line x1="5.6" y1="5.6" x2="18.4" y2="18.4"/></svg>',
     settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.01a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.01a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.01a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>'
   };
+  var ROTOM_ICONS = {
+    bolt: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 11 14 10 22 21 10 13 10 13 2" fill="rgba(255,59,48,0.18)"/></svg>',
+    ball: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h6.5m6 0h6.5"/><circle cx="12" cy="12" r="3" fill="rgba(255,59,48,0.28)"/></svg>',
+    radar: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5" stroke-dasharray="3 2"/><path d="M12 12l5.5-5.5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>',
+    crystal: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 20 8.5 16.5 21 7.5 21 4 8.5 12 2" fill="rgba(56,189,248,0.18)"/><path d="M4 8.5h16M12 2l-2.5 6.5L12 21l2.5-12.5L12 2z"/></svg>',
+    berry: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6c-4 0-7 3.2-7 7.5S8 21 12 21s7-3.2 7-7.5S16 6 12 6z" fill="rgba(52,211,153,0.18)"/><path d="M12 6V2.5M12 5c1.5-2 4-2.5 5-1.5M12 5c-1.5-2-4-2.5-5-1.5"/></svg>',
+    egg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5C8.5 2.5 5.5 8.5 5.5 14a6.5 6.5 0 0 0 13 0c0-5.5-3-11.5-6.5-11.5z" fill="rgba(250,204,21,0.18)"/><circle cx="10" cy="12" r="1.4"/><circle cx="14.5" cy="15.5" r="1.2"/></svg>',
+    mine: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19l9.5-9.5"/><path d="M9.5 5.5c3.2-2.2 7-2 9.5.5s2.7 6.3.5 9.5l-3.5-3.5-6.5-6.5z" fill="rgba(245,158,11,0.2)"/></svg>',
+    mega: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(168,85,247,0.18)"/><path d="M7.5 15.5c0-4.2 2-7 4.5-7s4.5 2.8 4.5 7"/><path d="M7.5 10.5c2.8-2 6.2-2 9 0"/></svg>',
+    sword: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 17.5L3 6V3h3l11.5 11.5"/><path d="M9.5 17.5L21 6V3h-3L6.5 14.5"/><path d="M5 19l3-3M19 19l-3-3"/></svg>',
+    shield: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5L4.5 5.8v5.7c0 5 3.2 8.7 7.5 10 4.3-1.3 7.5-5 7.5-10V5.8L12 2.5z" fill="rgba(56,189,248,0.18)"/><path d="M9.2 12l2 2 3.8-4"/></svg>',
+    sparkle: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l2.3 6.7 6.7 2.3-6.7 2.3-2.3 6.7-2.3-6.7-6.7-2.3 6.7-2.3L12 2.5z" fill="rgba(250,204,21,0.22)"/></svg>',
+    trade: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l4 4-4 4"/><path d="M4 7h16"/><path d="M8 21l-4-4 4-4"/><path d="M20 17H4"/></svg>',
+    crown: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18h18l-1.5-10-4.5 4-3-6-3 6-4.5-4L3 18z" fill="rgba(245,158,11,0.22)"/></svg>',
+    candy: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5" fill="rgba(244,114,182,0.22)"/><path d="M7.5 7.5L3.5 5l1.5 4.5M16.5 16.5L20.5 19 19 14.5M16.5 7.5L20.5 5 19 9.5M7.5 16.5L3.5 19 5 14.5"/></svg>',
+    tower: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21h12M8 21V9l4-6 4 6v12"/><path d="M10.5 13h3M10.5 17h3"/></svg>',
+    cube: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l8.5 4.8v9.4L12 21.5l-8.5-4.8V7.3L12 2.5z" fill="rgba(45,212,191,0.18)"/><path d="M3.5 7.3L12 12l8.5-4.7M12 12v9.5"/></svg>',
+    ban: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(239,68,68,0.14)"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
+    rotomEye: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z" fill="rgba(56,189,248,0.18)"/><circle cx="12" cy="12" r="3" fill="rgba(255,59,48,0.35)"/></svg>',
+    coin: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(245,158,11,0.2)"/><path d="M9.5 9.5c0-1.3 1.1-2.2 2.5-2.2s2.5.9 2.5 2.2c0 1.8-2.5 1.8-2.5 3.6M12 16.5h.01"/></svg>'
+  };
+  function rotomIcon(key, tone = "") {
+    const svg = ROTOM_ICONS[key];
+    if (!svg) return "";
+    return `<span class="pd-ric${tone ? " is-" + tone : ""}" aria-hidden="true">${svg}</span>`;
+  }
 
   // src/engine/world-trade-predict.js
   function pickVal(v, idx, def) {
@@ -19971,8 +20785,8 @@
     const nextMegaDate = nextMega.dateStr || (nextMega.nextAt ? new Date(nextMega.nextAt).toISOString().slice(0, 10) : nextMega.statusLabel);
     const summaryHtml = `<div class="pd-card pd-summary-card">
     <div class="pd-row">
-      <span class="pd-card-title pd-t-accent" style="border-left:3px solid var(--pd-accent);padding-left:7px">\u6BCF\u65E5\u72B6\u6001\u6458\u8981</span>
-      <span class="pd-badge pd-num">\u6E38\u620F\u65E5\u671F\uFF1A${escHtml(dayKey)}\uFF08\u5DF4\u9ECE\uFF09</span>
+      <span class="pd-card-title pd-t-accent">${rotomIcon("rotomEye", "accent")}<span>\u6BCF\u65E5\u72B6\u6001\u6458\u8981</span></span>
+      <span class="pd-badge pd-num">${escHtml(dayKey)}\uFF08\u5DF4\u9ECE\uFF09</span>
     </div>
     <div class="pd-sum-grid-3">
       <div class="pd-sum-box" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="underground">
@@ -20303,17 +21117,13 @@
   </div>`;
     const sp = predictSpecialShinies(T);
     let specialShinyCard = "";
-    if (sp) {
+    if (sp && sp.fossil) {
       const fos = sp.fossil;
-      const npc = sp.npc;
-      const gft = sp.gift;
       const fosHitsTxt = fos.hits.length ? fos.hits.map((x) => `\u7B2C ${x} \u9897`).join(" / ") : "4000 \u9897\u5185\u65E0\u95EA";
       const heldTxt = fos.heldFossils.length ? fos.heldFossils.slice(0, 5).map((x) => `${x.name}\xD7${x.count}`).join(" \xB7 ") : "\u80CC\u5305\u6682\u65E0\u5316\u77F3";
-      const npcShinyHtml = npc.shinyPending.length ? `<div class="pd-row-wrap">${npc.shinyPending.map((x) => `<span class="pd-badge pd-badge-good">\u2726 ${escHtml(x.townZh)}\uFF1A${escHtml(x.giveName)}\u2192${escHtml(x.getName)}</span>`).join("")}</div>` : `<div class="pd-muted">\u672A\u5B8C\u6210\u57CE\u9547\u4EA4\u6362\u5171 ${npc.pendingCount} \u7B14\uFF0C\u5F53\u524D\u6682\u65E0\u5FC5\u95EA\u9879</div>`;
-      const giftShinyHtml = gft.shinyPending.length ? `<div class="pd-row-wrap">${gft.shinyPending.map((x) => `<span class="pd-badge pd-badge-warn">\u2726 ${escHtml(x.placeZh)}\uFF1A${escHtml(x.choiceNames.join("/") || x.key)}</span>`).join("")}</div>` : `<div class="pd-muted">\u672A\u9886\u53D6\u5267\u60C5\u8D60\u5BA0\u5171 ${gft.pendingCount} \u5904\uFF0C\u5F53\u524D\u6682\u65E0\u5FC5\u95EA\u9879</div>`;
       specialShinyCard = `<div class="pd-card">
       <div class="pd-row">
-        <span class="pd-card-title">\u5316\u77F3 \xB7 NPC \u4EA4\u6362 \xB7 \u5267\u60C5\u8D60\u5BA0\u95EA\u5149\u9884\u62A5</span>
+        <span class="pd-card-title">${rotomIcon("sparkle", "warn")}<span>\u5316\u77F3\u590D\u6D3B\u95EA\u5149\u9884\u62A5</span></span>
         <span class="pd-badge pd-num">\u5316\u77F3\u5E8F\u53F7 #${fos.curN}</span>
       </div>
       <div class="pd-kpi-grid">
@@ -20327,14 +21137,6 @@
           <span class="pd-kpi-val ${fos.canHitNow ? "pd-t-good" : ""}">${fos.totalFossilItems} \u9897</span>
           <span class="pd-kpi-sub">${fos.canHitNow ? "\u2713 \u5B58\u91CF\u8DB3\u591F\u76F4\u63A5\u51FA\u95EA\uFF01" : escHtml(heldTxt)}</span>
         </div>
-      </div>
-      <div class="pd-sp-subblock">
-        <div class="pd-row"><b style="font-size:12px">NPC \u57CE\u9547\u4EA4\u6362\u5FC5\u95EA (${npc.shinyPending.length}/${npc.pendingCount})</b></div>
-        ${npcShinyHtml}
-      </div>
-      <div class="pd-sp-subblock">
-        <div class="pd-row"><b style="font-size:12px">\u5267\u60C5\u8D60\u5BA0\u5FC5\u95EA (${gft.shinyPending.length}/${gft.pendingCount})</b></div>
-        ${giftShinyHtml}
       </div>
     </div>`;
     }
@@ -20364,8 +21166,8 @@
     const toneCls = eggPred.adviceTone === "good" ? "pd-alert-good" : eggPred.adviceTone === "warn" ? "pd-alert-warn" : "";
     const head = `<div class="pd-card pd-card-accent">
     <div class="pd-row">
-      <span class="pd-card-title">\u95EA\u5149\u86CB\u7CBE\u51C6\u5E8F\u5217\u9884\u6D4B \xB7 \u975B\u8393\u679C\u9897\u6570\u6807\u6CE8</span>
-      <button class="pd-btn-link" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="train">\u67E5\u770B\u6EE1\u7EA7\u8FDB\u5EA6 \u2197</button>
+      <span class="pd-card-title">${rotomIcon("egg", "warn")}<span>\u95EA\u5149\u86CB\u7CBE\u51C6\u5E8F\u5217\u9884\u6D4B</span></span>
+      <button class="pd-btn-link" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="train">\u6EE1\u7EA7\u8FDB\u5EA6 \u2197</button>
     </div>
     <div class="pd-alert ${toneCls}"><b>${escHtml(eggPred.advice)}</b></div>
     <div class="pd-kpi-grid">
@@ -20426,6 +21228,8 @@
       </div>
     </div>`;
     }
+    const rawEggs = Array.isArray(eggPred.incubating) ? eggPred.incubating : [];
+    const openSlots = Math.max(1, Number(G.penOpen?.("eggs")) || Number(eggPred.eggSlotsMax) || 4, rawEggs.length);
     const cntOf = (k) => Number(G.itemCount?.(k)) || Number(G.S?.items?.[k]) || 0;
     const nurseryBerries = [
       { key: "belue-berry", label: "\u975B\u8393\xB7\u5B75\u95EA", cnt: eggPred.belueCnt ?? cntOf("belue-berry") },
@@ -20433,10 +21237,15 @@
       { key: "berry-pecha", label: "\u6843\u6843\xB715\u5206", cnt: cntOf("berry-pecha") },
       { key: "berry-sitrus", label: "\u6587\u67DA\xB730\u5206", cnt: cntOf("berry-sitrus") }
     ];
+    const speedBerryTotal = cntOf("berry-oran") + cntOf("berry-pecha") + cntOf("berry-sitrus");
+    const eggsFull = rawEggs.length >= openSlots;
+    const fillBusy = !!state.eggFillBusy;
     const berryStrip = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u57F9\u80B2\u5C4B\u6838\u5FC3\u6811\u679C\u5E93\u5B58</span>
-      <span class="pd-badge pd-badge-good">\u5B9E\u65F6\u8054\u52A8</span>
+      <span class="pd-card-title">${rotomIcon("berry", "good")}<span>\u57F9\u80B2\u5C4B\u6838\u5FC3\u6811\u679C\u5E93\u5B58</span></span>
+      <button class="pd-btn pd-btn-sm ${eggsFull ? "" : "pd-btn-pri"}" type="button" data-pd-act="nursery-fill-eggs" ${eggsFull || speedBerryTotal <= 0 || fillBusy ? "disabled" : ""} title="\u81EA\u52A8\u62E9\u4F18\u4F7F\u7528\u6587\u67DA/\u6843\u6843/\u6A59\u6A59\u679C\uFF0C\u4E00\u952E\u585E\u6EE1\u5168\u90E8\u7A7A\u86CB\u69FD\uFF08\u4E0D\u52A8\u975B\u8393\u679C\uFF09">
+        ${fillBusy ? "\u7528\u679C\u4E2D\u2026" : eggsFull ? `\u86CB\u69FD\u5DF2\u6EE1 (${rawEggs.length}/${openSlots})` : `\u4E00\u952E\u7528\u679C\u585E\u6EE1 (${rawEggs.length}/${openSlots})`}
+      </button>
     </div>
     <div class="pd-berry-4col">
       ${nurseryBerries.map((b) => `<div class="pd-berry-mini">
@@ -20445,14 +21254,13 @@
         <b class="pd-num">\xD7${b.cnt}</b>
       </div>`).join("")}
     </div>
+    ${state.eggFillToast ? `<div class="pd-alert ${/^✓/.test(state.eggFillToast) ? "pd-alert-good" : "pd-alert-warn"}" style="padding:5px 8px">${escHtml(state.eggFillToast)}</div>` : ""}
   </div>`;
-    const rawEggs = Array.isArray(eggPred.incubating) ? eggPred.incubating : [];
-    const openSlots = Math.max(4, Number(eggPred.eggSlotsMax) || Number(G.penOpen?.("eggs")) || 4, rawEggs.length);
     const shinySlotIdx = rawEggs.find((e) => e.isShiny)?.idx;
     const slotsArr = Array.from({ length: openSlots }, (_, i) => rawEggs[i] || null);
     const incHtml = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u5B75\u5316\u69FD\u5B9E\u65F6\u72B6\u6001\uFF08${rawEggs.length}/${openSlots} \u86CB\uFF09</span>
+      <span class="pd-card-title">${rotomIcon("egg", "accent")}<span>\u5B75\u5316\u69FD\u5B9E\u65F6\u72B6\u6001\uFF08${rawEggs.length}/${openSlots} \u86CB\uFF09</span></span>
       ${shinySlotIdx ? `<span class="pd-badge pd-badge-warn">\u2605 \u69FD${shinySlotIdx} \u9501\u5B9A\u95EA\u5149\u86CB</span>` : `<span class="pd-badge">\u5F53\u524D ${openSlots} \u69FD\u4E0A\u9650</span>`}
     </div>
     <div class="pd-egg-grid">
@@ -20595,8 +21403,8 @@
     const claimBanner = claimable.length ? `<div class="pd-alert pd-alert-warn"><div class="pd-row"><div><b>\u{1F4E6} \u6709 ${claimable.length} \u4E2A\u77FF\u69FD\u5DF2\u5B8C\u6210\u5F85\u9886\u53D6</b><div class="pd-muted" style="font-size:11px">\u9886\u53D6\u540E\u7CBE\u7075\u8FD4\u76D2\u817E\u51FA\u69FD\u4F4D\uFF0C\u5373\u53EF\u91CD\u6392\u6EE1\u7F16\u6700\u4F18\u9635\u5BB9\u3002</div></div><button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="ug-collect-all">\u4E00\u952E\u5168\u90E8\u9886\u53D6</button></div></div>` : "";
     const ctrlHtml = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u5728\u9014\u6316\u77FF\u76D1\u63A7 (${running.length}/${slotsMax}${claimable.length ? ` \xB7 ${claimable.length}\u53EF\u9886` : ""})</span>
-      <span class="pd-badge pd-num">\u4ECA\u65E5\u5269\u4F59 ${leftToday}/${maxDay}</span>
+      <span class="pd-card-title">${rotomIcon("mine", "warn")}<span>\u5728\u9014\u6316\u77FF\u76D1\u63A7 (${running.length}/${slotsMax}${claimable.length ? ` \xB7 ${claimable.length}\u53EF\u9886` : ""})</span></span>
+      <span class="pd-badge pd-num">\u4ECA\u65E5\u4F59 ${leftToday}/${maxDay}</span>
     </div>
     ${activeHtml}
     ${claimBanner}
@@ -20712,25 +21520,52 @@
       const ra = plan.rerollAdvice;
       if (ra && !isPreview) {
         const raCardCls = ra.action === "hold" ? ra.slotRedline ? "pd-card-warn" : "pd-card-good" : "pd-card-warn";
-        const raActionTag = ra.action === "lock_then_reroll" ? "\u9501\u597D\u6362\u5DEE" : ra.action === "reroll_all" ? "\u6574\u6279\u6362\u4E3B\u9898" : ra.dryGuard ? "\u8D2B\u77FF\u9632\u5446" : ra.slotRedline ? "\u672A\u6EE14\u69FD\u7EA2\u7EBF" : "\u5EFA\u8BAE\u4E0D\u6362";
+        const raActionTag = ra.targetFloor > 0 && ra.targetThemes?.length ? `\u8FFD ${ra.targetFloor}F \u63A8\u8350\u6362` : ra.action === "lock_then_reroll" ? "\u9501\u597D\u6362\u5DEE" : ra.action === "reroll_all" ? "\u6574\u6279\u6362\u4E3B\u9898" : ra.dryGuard ? "\u8D2B\u77FF\u9632\u5446" : ra.slotRedline ? "\u672A\u6EE14\u69FD\u7EA2\u7EBF" : "\u5EFA\u8BAE\u4E0D\u6362";
         const canRerollNow = ra.canAfford && freeCount > 0 && !busy;
-        const gainStrip = ra.expGain > 0 ? `<div class="pd-row pd-muted pd-num"><span>\u5F53\u524D\u5E76\u53D1\u4F30 <b>${ra.curWorth}</b> \u2192 \u6362\u540E\u9884\u8BA1 <b class="pd-t-good">${ra.expWorth}</b></span><span class="pd-badge pd-badge-good">+${ra.expGain}${ra.pctGain > 0 ? ` (+${ra.pctGain}%)` : ""}</span></div>` : "";
+        const ignoreCost = settings.ugIgnoreShardCost !== false;
+        const supGapMax = Number(settings.ugSupGapMax) || 80;
+        const onlineTarget = Number(settings.ugOnlineTargetFloor) || 0;
+        const targetThemes = Array.isArray(ra.targetThemes) ? ra.targetThemes : [];
+        const targetThemesHtml = targetThemes.length ? `<div class="pd-ug-target-box">
+            <div class="pd-row" style="margin-bottom:3px">
+              <span class="pd-muted" style="font-size:11px;font-weight:700">${ra.targetFloor > 0 ? `\u{1F3AF} \u5237\u51FA\u4EE5\u4E0B\u4EFB\u4E00\u53EF\u8FBE \u2265${ra.targetFloor}F \u4E3B\u9898\u7ACB\u5373\u505C\u624B\uFF1A` : "\u{1F3AF} \u63A8\u8350\u5237\u51FA\u4EE5\u4E0B\u9AD8\u914D\u4E3B\u9898\u505C\u624B\uFF1A"}</span>
+              ${ra.expRerolls > 0 ? `<span class="pd-badge pd-badge-accent pd-num">\u7EA6\u5237 ${ra.expRerolls} \u6B21</span>` : ""}
+            </div>
+            <div class="pd-row-wrap">${targetThemes.map((t2) => `<span class="pd-badge ${t2.inCurPool === false ? "" : "pd-badge-good"} pd-num">${THEME_ICON[t2.key] || ""}${escHtml(t2.name || themeName(t2.key))} <b>${t2.estFloors}F</b>${t2.inCurPool === false ? "\xB7\u591A\u5237\u53EF\u8FBE" : ""}</span>`).join("")}</div>
+          </div>` : "";
+        const gainStrip = ra.expGain > 0 ? `<div class="pd-row pd-muted pd-num"><span>\u5F53\u524D\u5E76\u53D1\u4F30 <b>${ra.curWorth}</b> \u2192 \u9884\u8BA1 <b class="pd-t-good">${ra.expWorth}</b></span><span class="pd-badge pd-badge-good">+${ra.expGain}${ra.pctGain > 0 ? ` (+${ra.pctGain}%)` : ""}</span></div>` : "";
         const claimTipHtml = ra.claimOrderTip ? `<div class="pd-alert pd-alert-warn" style="padding:4px 8px"><span>\u{1F4CC} ${escHtml(ra.claimOrderTip)}</span></div>` : "";
+        const thresholdCtrl = isOnline ? `<div class="pd-row-wrap" style="font-size:11px">
+            <span class="pd-muted">\u76EE\u6807\u5C42\u9608\u503C</span>
+            <select class="pd-select pd-select-sm" data-pd-act="ug-online-target">
+              ${[0, 300, 320, 340, 360].map((v) => `<option value="${v}" ${onlineTarget === v ? "selected" : ""}>${v === 0 ? "\u81EA\u52A8\u5BFB\u4F18" : `\u2265${v}F`}</option>`).join("")}
+            </select>
+          </div>` : `<div class="pd-row-wrap" style="font-size:11px">
+            <span class="pd-muted">\u8FFD\u81F3\u5C0A\u8DE8\u5EA6</span>
+            <select class="pd-select pd-select-sm" data-pd-act="ug-sup-gap">
+              ${[45, 80, 120, 150].map((v) => `<option value="${v}" ${supGapMax === v ? "selected" : ""}>+${v}F</option>`).join("")}
+            </select>
+          </div>`;
         rerollCardHtml = `<div class="pd-card ${raCardCls}">
         <div class="pd-row">
           <div class="pd-row-wrap">
-            <span class="pd-card-title">\u6362\u77FF\u5751\u4E3B\u9898\u7B56\u7565\u987E\u95EE</span>
+            <span class="pd-card-title">${rotomIcon("radar", "warn")}<span>\u6362\u77FF\u5751\u4E3B\u9898\u7B56\u7565\u987E\u95EE</span></span>
             <span class="pd-badge ${ra.action === "hold" ? "pd-badge-good" : "pd-badge-warn"}">${escHtml(raActionTag)}</span>
           </div>
-          <span class="pd-badge pd-num">\u8D39\u7528 ${ra.cost} / \u6301\u6709 ${ra.shards} \u788E\u7247</span>
+          <span class="pd-badge pd-num">${ra.cost} / ${ra.shards} \u788E\u7247</span>
         </div>
         <div style="font-size:12.5px;font-weight:700">${escHtml(ra.headline)}</div>
         <div class="pd-muted" style="font-size:11.5px">${escHtml(ra.detail)}</div>
+        ${targetThemesHtml}
         ${gainStrip}
         ${claimTipHtml}
+        <div class="pd-row" style="padding-top:4px;border-top:1px dashed var(--pd-border-soft)">
+          <label class="pd-check-lbl" style="font-size:11px"><input type="checkbox" data-pd-act="ug-ignore-cost" ${ignoreCost ? "checked" : ""}> \u5FFD\u7565\u788E\u7247\u6210\u672C\u591A\u5237</label>
+          ${thresholdCtrl}
+        </div>
         <div class="pd-row">
-          <span class="pd-muted pd-num" style="font-size:11px">\u4ECA\u65E5\u5DF2\u6362 ${ra.rerollCount} \u6B21 \xB7 \u4EC5\u7A7A\u95F2\u69FD\u4F1A\u88AB\u91CD\u62BD</span>
-          <button class="pd-btn pd-btn-sm ${ra.action === "reroll_all" ? "pd-btn-pri" : ""}" type="button" data-pd-act="ug-reroll-themes" ${canRerollNow ? "" : "disabled"} title="\u8C03\u7528\u5B98\u670D rerollThemes \u91CD\u62BD\u5F53\u524D\u5168\u90E8\u7A7A\u95F2\u69FD\u5E76\u81EA\u52A8\u91CD\u65B0\u89C4\u5212">\u4E00\u952E\u6362\u4E3B\u9898 (${ra.cost}\u788E\u7247)</button>
+          <span class="pd-muted pd-num" style="font-size:11px">\u4ECA\u65E5\u5DF2\u6362 ${ra.rerollCount} \u6B21 \xB7 \u4EC5\u7A7A\u95F2\u69FD\u91CD\u62BD</span>
+          <button class="pd-btn pd-btn-sm ${ra.action !== "hold" ? "pd-btn-pri" : ""}" type="button" data-pd-act="ug-reroll-themes" ${canRerollNow ? "" : "disabled"} title="\u8C03\u7528\u5B98\u670D rerollThemes \u91CD\u62BD\u5F53\u524D\u5168\u90E8\u7A7A\u95F2\u69FD\u5E76\u81EA\u52A8\u91CD\u65B0\u89C4\u5212">\u4E00\u952E\u6362\u4E3B\u9898 (${ra.cost}\u788E\u7247)</button>
         </div>
       </div>`;
       }
@@ -20787,17 +21622,26 @@
     const data = analyzeMegaStones(T);
     const now = getClockNow(T);
     const onlyMissing = settings.megaOnlyMissing !== false;
+    const hideUnmet = settings.megaHideUnmet !== false;
     const pct = data.totalGems ? Math.round(data.gotGems / data.totalGems * 100) : 0;
+    let unmetHiddenCount = 0;
+    for (const cat of data.categories) {
+      for (const r of cat.rows) {
+        if (onlyMissing && r.fullyDone) continue;
+        if (r.when && !r.conditionMet && !r.spotWaiting) unmetHiddenCount++;
+      }
+    }
     const autoCard = renderMegaAutoFarmCard(T);
     const topCard = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">Mega \u77F3\u6536\u96C6\u8FDB\u5EA6</span>
-      <span class="pd-num"><b>\u8FDB\u5316\u77F3 ${data.gotGems}/${data.totalGems}</b> \xB7 <span class="pd-t-accent">\u5F02\u8272 ${data.gotShiny}/${data.totalGems}</span></span>
+      <span class="pd-card-title">${rotomIcon("mega", "accent")}<span>Mega \u77F3\u6536\u96C6\u8FDB\u5EA6</span></span>
+      <span class="pd-num"><b>\u77F3 ${data.gotGems}/${data.totalGems}</b> \xB7 <span class="pd-t-accent">\u95EA ${data.gotShiny}/${data.totalGems}</span></span>
     </div>
     <div class="pd-bar"><i style="width:${pct}%"></i></div>
-    <div class="pd-row pd-muted">
-      <label class="pd-check-lbl"><input type="checkbox" data-pd-act="mega-only-missing" ${onlyMissing ? "checked" : ""}> \u9690\u85CF\u5DF2\u53CC\u9F50\uFF08\u666E\u901A+\u5F02\u8272\uFF09</label>
-      <span>\u5DF2\u8FBE\u6210 <b class="pd-t-warn pd-num">${data.readyNow.length}</b> \u9879</span>
+    <div class="pd-row-wrap pd-muted" style="justify-content:space-between;row-gap:4px">
+      <label class="pd-check-lbl"><input type="checkbox" data-pd-act="mega-only-missing" ${onlyMissing ? "checked" : ""}> \u9690\u85CF\u5DF2\u53CC\u9F50</label>
+      <label class="pd-check-lbl"><input type="checkbox" data-pd-act="mega-hide-unmet" ${hideUnmet ? "checked" : ""}> \u9690\u85CF\u672A\u5230\u6761\u4EF6${hideUnmet && unmetHiddenCount > 0 ? ` (${unmetHiddenCount})` : ""}</label>
+      <span>\u5DF2\u8FBE\u6210 <b class="pd-t-warn pd-num">${data.readyNow.length}</b></span>
     </div>
   </div>`;
     let readyCard = "";
@@ -20841,7 +21685,9 @@
     }
     const catsHtml = data.categories.map((cat) => {
       const cPct = cat.total ? Math.round(cat.fullCount / cat.total * 100) : 0;
-      const filtered = onlyMissing ? cat.rows.filter((r) => !r.fullyDone) : cat.rows;
+      const baseFiltered = onlyMissing ? cat.rows.filter((r) => !r.fullyDone) : cat.rows;
+      const catHiddenUnmet = hideUnmet ? baseFiltered.filter((r) => r.when && !r.conditionMet && !r.spotWaiting).length : 0;
+      const filtered = hideUnmet ? baseFiltered.filter((r) => !(r.when && !r.conditionMet && !r.spotWaiting)) : baseFiltered;
       const itemsHtml = filtered.length ? filtered.map((r) => {
         const statusTxt = r.fullyDone ? "\u2713\u53CC\u5168" : r.missingN ? "\u7F3A\u77F3" : "\u7F3A\u95EA";
         const statusCls = r.fullyDone ? "pd-t-good" : r.missingN ? "pd-t-warn" : "pd-t-accent";
@@ -20893,11 +21739,11 @@
             </div>
             ${metaLine ? `<div class="pd-mega-desc">${escHtml(metaLine)}</div>` : ""}
           </div>`;
-      }).join("") : '<div class="pd-muted" style="padding:4px 0">\u672C\u5206\u7C7B\u5DF2\u5168\u90E8\u53CC\u5168\uFF01</div>';
+      }).join("") : catHiddenUnmet > 0 ? `<div class="pd-muted" style="padding:4px 0">\u5F53\u524D\u5206\u7C7B\u5176\u4F59 ${catHiddenUnmet} \u9879\u672A\u5230\u5929\u6C14/\u663C\u591C\u6761\u4EF6\uFF08\u5DF2\u9690\u85CF\uFF0C\u53D6\u6D88\u52FE\u9009\u4E0A\u65B9\u300C\u9690\u85CF\u672A\u5230\u6761\u4EF6\u300D\u53EF\u67E5\u770B\uFF09</div>` : '<div class="pd-muted" style="padding:4px 0">\u672C\u5206\u7C7B\u5DF2\u5168\u90E8\u53CC\u5168\uFF01</div>';
       const shouldOpen = !cat.defaultCollapsed && (cat.id === "spot" && cat.fullCount < cat.total || cat.id === "drop" && data.readyNow.length);
       return `<details class="pd-details" ${shouldOpen ? "open" : ""}>
       <summary>
-        <span>${escHtml(cat.title)} <span class="pd-muted pd-num">(\u77F3 ${cat.gemCount} \xB7 \u95EA ${cat.shinyCount})</span></span>
+        <span>${escHtml(cat.title)} <span class="pd-muted pd-num">(\u77F3 ${cat.gemCount} \xB7 \u95EA ${cat.shinyCount}${catHiddenUnmet > 0 ? ` \xB7 \u85CF${catHiddenUnmet}` : ""})</span></span>
         <span class="pd-badge pd-num">\u5168\u6EE1 ${cat.fullCount}/${cat.total}</span>
       </summary>
       <div class="pd-details-body" style="gap:4px">
@@ -20936,19 +21782,38 @@
     if (t === 7) return "\u6355\u83B7\u6218";
     return `\u7CBE\u82F1 ${t}`;
   }
+  function isDailyRaidCaughtToday(T) {
+    try {
+      const R = T?.Raids;
+      const dk = typeof R?.dateKey === "function" ? R.dateKey() : "";
+      if (typeof R?.caughtToday === "function" && R.caughtToday()) return true;
+      const drawnReg = typeof R?.drawn === "function" ? R.drawn(dk) : null;
+      if (drawnReg && typeof R?.done === "function" && R.done(drawnReg, dk)) return true;
+      const doneMap = T?.Game?.S?.raids?.done || T?.Raids?.state?.done;
+      if (dk && doneMap && typeof doneMap === "object") {
+        for (const [k, v] of Object.entries(doneMap)) {
+          if (v && k.endsWith(`|${dk}`)) return true;
+        }
+      }
+      if (dk && T?.Game?.S?.raids?.caught === dk) return true;
+    } catch {
+    }
+    return false;
+  }
   function renderDailyRaidDrawCard(T) {
+    if (isDailyRaidCaughtToday(T)) return "";
     const prev = predictDailyRaidReroll(T);
     if (!prev || !prev.lane?.length) return "";
     const hasAnyBoss = prev.lane.some((x) => x.formId > 0);
     if (!hasAnyBoss) return "";
-    const subParts = [`\u5171 ${prev.lane.length} \u533A\u5019\u9009`];
+    const subParts = [`\u5171 ${prev.lane.length} \u533A`];
     if (prev.rerolled) subParts.push("\u4ECA\u65E5\u5DF2\u91CD\u62BD");
     else if (prev.nextItem?.formId) subParts.push(`\u91CD\u62BD\u5FC5\u51FA\uFF1A${prev.nextItem.name}\u2726\uFF08${prev.nextItem.shinyOwned ? "\u5DF2\u95EA" : "\u672A\u5F00\u95EA\uFF01"}\uFF09`);
-    else if (prev.canReroll) subParts.push("\u4ECA\u65E5\u5269\u4F59 1 \u6B21\u91CD\u62BD");
+    else if (prev.canReroll) subParts.push("\u4F59 1 \u6B21\u91CD\u62BD");
     return `<div class="pd-card">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u4ECA\u65E5\u56E2\u4F53\u6218\u62BD\u7B7E \xB7 \u91CD\u62BD\u7ED3\u679C\u9884\u89C8</div>
+        <div class="pd-card-title">${rotomIcon("radar", "accent")}<span>\u4ECA\u65E5\u56E2\u4F53\u6218\u62BD\u7B7E\u9884\u89C8</span></div>
         <div class="pd-muted">${escHtml(subParts.join(" \xB7 "))}</div>
       </div>
       ${prev.nextItem?.formId ? `<span class="pd-badge ${prev.nextItem.shinyOwned ? "" : "pd-badge-good"}">\u91CD\u62BD\u2192${escHtml(prev.nextItem.name)}</span>` : ""}
@@ -20965,7 +21830,7 @@
   }
   function renderArceusInsightCard(T, state) {
     const wb = analyzeArceusWorldBoss(T);
-    if (!wb) return "";
+    if (!wb || wb.caught) return "";
     const busy = !!state.arceusRunning;
     const sim = state.arceusEliteRes;
     const phaseMap = { shield: wb.isSecondShield ? "\u4E8C\u76FE\u7834\u76FE\u671F" : "\u4E00\u76FE\u7834\u76FE\u671F", capture: "\u6355\u83B7\u5F00\u653E\u671F", idle: "\u4F11\u6574\u671F" };
@@ -20978,10 +21843,14 @@
         <div class="pd-row">
           <div class="pd-row-wrap">
             <b>\u963F\u5C14\u5B99\u65AF \xB7 ${escHtml(tierLabel(sim.tier))}</b>
+            ${sim.usedOfficialSearch ? '<span class="pd-badge pd-badge-accent">\u5B98\u670D\u6865\u63A5</span>' : ""}
             ${sim.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
             <span class="${sim.winRate >= 0.85 ? "pd-t-good" : sim.winRate >= 0.55 ? "pd-t-warn" : "pd-t-danger"} pd-num"><b>${fmtPct(sim.winRate)}</b> (${sim.wins}/${sim.attempts})</span>
           </div>
-          <button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="arceus-elite-go" data-pd-tier="${sim.tier}">\u5207\u53BB\u6253 \u2197</button>
+          <div class="pd-row-wrap" style="flex-shrink:0">
+            ${sim.banBoost ? `<button class="pd-btn pd-btn-sm" type="button" data-pd-act="raid-ban-jump" data-pd-zone="493" data-pd-tier="${sim.tier}" title="\u5E94\u7528\u9488\u5BF9\u6027\u7981\u62DB\u9884\u8BA1\u63D0\u81F3 ${fmtPct(sim.banBoost.boostedWinRate)}">\u7981\u62DB\u2192${fmtPct(sim.banBoost.boostedWinRate)}</button>` : ""}
+            <button class="pd-btn pd-btn-sm pd-btn-pri" type="button" data-pd-act="arceus-elite-go" data-pd-tier="${sim.tier}">\u5207\u53BB\u6253 \u2197</button>
+          </div>
         </div>
         <div class="pd-mini-roster is-6">${sim.team.map((m) => `<div class="pd-mini-mon" title="${escHtml(m.name)} R${m.rank}">
           ${monSpriteImg(T, m.id, !!m.shiny, "pd-mini-sp", m.name)}
@@ -20992,18 +21861,18 @@
     <div class="pd-row">
       <div class="pd-row-wrap">
         ${monSpriteImg(T, 493, false, "pd-mon-ic", "\u963F\u5C14\u5B99\u65AF")}
-        <span class="pd-card-title">\u963F\u5C14\u5B99\u65AF \xB7 ${escHtml(phaseLabel)}\u900F\u89C6</span>
+        <span class="pd-card-title">\u963F\u5C14\u5B99\u65AF \xB7 ${escHtml(phaseLabel)}</span>
         ${wb.shieldTypeZh ? `<span class="pd-badge pd-badge-warn">${escHtml(wb.shieldTypeZh)}\u76FE</span>` : ""}
       </div>
       <span class="pd-badge pd-badge-warn pd-num">\u77F3\u677F ${wb.platesCount}/17</span>
     </div>
     <div class="pd-row pd-muted pd-num">
-      <span>${wb.bars > 0 ? `\u5269\u4F59 ${wb.barsLeft}/${wb.bars} \u7BA1\uFF08${wb.pctLeft}%\uFF09` : wb.caught ? "\u2713 \u672C\u671F\u5DF2\u6355\u83B7" : "\u5F85\u7834\u76FE"}</span>
+      <span>${wb.bars > 0 ? `\u5269\u4F59 ${wb.barsLeft}/${wb.bars} \u7BA1\uFF08${wb.pctLeft}%\uFF09` : "\u5F85\u7834\u76FE"}</span>
       <span>\u4ECA\u65E5\u4F59\u653B <b>${wb.leftAttacks}</b> \u6B21 \xB7 \u5B98\u670D\u5747\u4F24 <b class="pd-t-accent">${fmtNum(wb.meanDmg)}</b></span>
     </div>
     ${wb.strongTypesZh.length ? `<div class="pd-row-wrap"><span class="pd-muted" style="font-size:11px">\u514B\u5236\u5C5E\u6027\uFF1A</span>${wb.strongTypesZh.map((tp) => `<span class="pd-badge pd-badge-good">${escHtml(tp)}</span>`).join("")}</div>` : ""}
     <div>
-      <div class="pd-muted" style="font-size:11px;margin-bottom:3px">\u6E38\u620F\u81EA\u52A8\u6D3E\u51FA\u961F\u4F0D\uFF08WorldBoss.autoTeam\uFF09\uFF1A</div>
+      <div class="pd-muted" style="font-size:11px;margin-bottom:3px">\u6E38\u620F\u81EA\u52A8\u6D3E\u51FA\u961F\u4F0D\uFF1A</div>
       ${autoStrip}
     </div>
     <div class="pd-row">
@@ -21012,49 +21881,6 @@
     </div>
     ${simHtml}
   </div>`;
-  }
-  function renderCombatHubView(T, state) {
-    const G = T.Game, CR = T.CandyRun, BB = T.BlocBoss, TW = T.Tower;
-    const dec = evaluateDailyShinyRaidDecision(T);
-    const candyLeft = Math.max(0, (Number(CR?.perDay?.()) || 1) - (Number(CR?.runsToday?.()) || 0));
-    const blocLeft = Math.max(0, (Number(BB?.perDay?.()) || 2) - (Number(BB?.runsToday?.()) || 0));
-    const rawTwBest = typeof TW?.best === "function" ? TW.best() : G.S?.tower?.best;
-    const twBest = Number(rawTwBest && typeof rawTwBest === "object" ? rawTwBest.floor : rawTwBest) || 0;
-    const wbInfo = analyzeArceusWorldBoss(T);
-    const platesCnt = wbInfo ? wbInfo.platesCount : Object.keys(G.S?.plates || G.S?.under?.plates || {}).length;
-    const directRaidCnt = (state.raidScan?.rows || []).filter((r) => r.filterBucket === "direct" || r.filterBucket === "core_shiny").length;
-    const directLeagueCnt = (state.leagueScan?.rows || []).filter((r) => r.filterBucket === "direct").length;
-    const tiles = [
-      { group: "combat", tab: "raid", mode: "elite", title: "\u7CBE\u82F1 & \u8D85\u56E2\u626B\u63CF", sub: "\u5168\u5173\u5361\u7D27\u51D1\u5B9E\u6218\u5217\u8868", badge: state.raidScan ? `\u76F4\u6253 ${directRaidCnt} \u5173` : "\u70B9\u51FB\u626B\u63CF", tone: "good", id: 384 },
-      { group: "combat", tab: "raid", mode: "league", title: "\u5730\u533A\u8054\u76DF\u6218", sub: "6 \u5927\u5730\u533A\u56DB\u5929\u738B\u8FDE\u6218", badge: state.leagueScan ? `\u53EF\u63A8 ${directLeagueCnt} \u533A` : "6 \u5730\u533A", tone: "warn", id: 149 },
-      { group: "combat", tab: "raid", mode: "burn", title: "\u8DE8 Boss \u81EA\u52A8\u57AB\u7403", sub: "\u5171\u4EAB\u7403\u5E8F \xB7 \u6781\u901F\u5237\u7A7A\u7403", badge: burnAutoRunner.isRunning() ? "\u57AB\u7403\u4E2D" : "\u7403\u5E8F\u9884\u62A5", tone: "accent", id: 383 },
-      { group: "combat", tab: "candy", title: "\u7CD6\u679C\u5DE5\u5382", sub: "\u4ECA\u65E5\u5C5E\u6027 \xB7 6\u5BA0\u51B2\u5C42", badge: candyLeft > 0 ? `\u4F59 ${candyLeft}/1` : "\u5DF2\u5B8C\u6210", tone: candyLeft > 0 ? "warn" : "good", id: 445 },
-      { group: "combat", tab: "bloc", title: "\u5B9D\u53EF\u65B9\u5757\u9996\u9886", sub: "10 \u5BA0\u5355\u5217\u9632\u622A\u65AD\u6392\u9635", badge: blocLeft > 0 ? `\u4F59 ${blocLeft}/2` : "\u5DF2\u5B8C\u6210", tone: blocLeft > 0 ? "warn" : "good", id: 493 },
-      { group: "combat", tab: "tower", title: "\u5BF9\u6218\u5854\u9884\u6D4B", sub: "\u5206\u7247 3 \u5C40\u8BD5\u8DD1 \xB7 0 \u5361\u987F", badge: `${twBest}F`, tone: "accent", id: 487 }
-    ];
-    return `<div class="pd-card pd-card-accent">
-    <div class="pd-row">
-      <div>
-        <div class="pd-card-title">\u6BCF\u65E5\u4F5C\u6218\u4E2D\u67A2</div>
-        <div class="pd-muted">\u7CBE\u82F1\u8D85\u56E2 \xB7 \u5730\u533A\u8054\u76DF \xB7 \u5854\u5C42 \xB7 \u7CD6\u679C \xB7 \u65B9\u5757\u4E00\u952E\u76F4\u8FBE</div>
-      </div>
-      ${dec ? `<span class="pd-badge pd-badge-warn">${escHtml(dec.action)}</span>` : ""}
-    </div>
-    <div class="pd-hub-grid">
-      ${tiles.map((x) => `<button class="pd-hub-tile" type="button" data-pd-act="go-tab" data-pd-group="${x.group}" data-pd-tab="${x.tab}"${x.mode ? ` data-pd-raid-mode="${x.mode}"` : ""}>
-        <div class="pd-hub-top">
-          ${monSpriteImg(T, x.id, false, "pd-hub-sp", x.title)}
-          <span class="pd-badge pd-badge-${x.tone} pd-num">${escHtml(x.badge)}</span>
-        </div>
-        <div class="pd-hub-title">${escHtml(x.title)}</div>
-        <div class="pd-hub-sub">${escHtml(x.sub)}</div>
-      </button>`).join("")}
-    </div>
-    <div class="pd-muted-row" style="margin-top:4px">
-      <span>\u963F\u5C14\u5B99\u65AF \xB7 \u4E16\u754C\u9996\u9886\u8FDB\u5EA6\uFF08\u80CC\u5305\u672A\u7528 + \u5DF2\u8F6C\u5316\u975E\u95EA\u5F62\u6001\uFF09</span>
-      <span class="pd-badge pd-badge-warn pd-num">\u77F3\u677F ${platesCnt}/17</span>
-    </div>
-  </div>${renderArceusInsightCard(T, state)}`;
   }
   function renderRaidView(T, state) {
     const mode = settings.raidMode === "league" ? "league" : settings.raidMode === "burn" ? "burn" : "elite";
@@ -21090,8 +21916,8 @@
     const ctrlHtml = `<div class="pd-card ${running ? "pd-card-good" : "pd-card-accent"}">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u8DE8 Boss \u7403\u5E8F\u653B\u7565 &amp; \u81EA\u52A8\u57AB\u7403</div>
-        <div class="pd-muted">\u5168\u5C40\u5171\u4EAB\u7403\u5E8F S.bossN \xB7 \u4E34\u95E8 1 \u7403\u81EA\u52A8\u5207\u56DE\u76EE\u6807 Boss</div>
+        <div class="pd-card-title">${rotomIcon("ball", "danger")}<span>\u8DE8 Boss \u7403\u5E8F\u653B\u7565 &amp; \u81EA\u52A8\u57AB\u7403</span></div>
+        <div class="pd-muted">\u5168\u5C40\u5171\u4EAB S.bossN \xB7 \u4E34\u95E8 1 \u7403\u81EA\u52A8\u5207\u56DE\u76EE\u6807</div>
       </div>
       <span class="pd-badge pd-badge-accent pd-num">\u5DF2\u6254 #${data.bossN}</span>
     </div>
@@ -21133,7 +21959,8 @@
     const busy = !!state.raidRunning;
     const activeFilter = settings.raidFilter || "all";
     let decHtml = renderDailyRaidDrawCard(T);
-    const dec = scan?.decision || evaluateDailyShinyRaidDecision(T);
+    const raidCaught = isDailyRaidCaughtToday(T);
+    const dec = raidCaught ? null : scan?.decision || evaluateDailyShinyRaidDecision(T);
     if (dec) {
       const cls = dec.tone === "good" ? "pd-alert-good" : dec.tone === "warn" ? "pd-alert-warn" : "";
       decHtml += `<div class="pd-alert ${cls}">
@@ -21147,8 +21974,8 @@
     const ctrlHtml = `<div class="pd-card">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u672A\u901A\u5173\u7CBE\u82F1 &amp; \u8D85\u56E2\u4E00\u952E\u626B\u63CF</div>
-        <div class="pd-muted">${scan ? `\u5DF2\u626B\u63CF ${scan.rows.length} \u5173 \xB7 \u8017\u65F6 ${scan.ms}ms` : "\u81EA\u52A8\u7EB3\u5165\u5408\u6CD5\u597D\u53CB\u501F\u5BA0 \xB7 \u96F6\u8BEF\u5DEE\u5BF9\u62CD\u5185\u6838"}</div>
+        <div class="pd-card-title">${rotomIcon("sword", "danger")}<span>\u672A\u901A\u5173\u7CBE\u82F1 &amp; \u8D85\u56E2\u4E00\u952E\u626B\u63CF</span></div>
+        <div class="pd-muted">${scan ? `\u5DF2\u626B\u63CF ${scan.rows.length} \u5173 \xB7 \u8017\u65F6 ${scan.ms}ms` : "\u81EA\u52A8\u6865\u63A5\u5B98\u670D\u641C\u7D22\u5668 + \u8DD1\u7237\u7981\u62DB\u4F18\u5316 \xB7 \u542B\u5408\u6CD5\u597D\u53CB\u501F\u5BA0"}</div>
       </div>
     </div>
     <div class="pd-row">
@@ -21199,13 +22026,15 @@
               <b>${escHtml(r.name)}</b>
               <span class="pd-badge ${priCls}">${escHtml(tierLabel(r.tier))}</span>
               <span class="pd-badge">${escHtml(r.priTag)}</span>
+              ${r.usedOfficialSearch ? '<span class="pd-badge pd-badge-accent">\u5B98\u670D\u6865\u63A5</span>' : ""}
               ${r.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
             </div>
-            <div class="pd-muted pd-num">${r.wins}/${r.attempts} \u80DC \xB7 \u5747 ${r.avgSteps} \u6B65</div>
+            <div class="pd-muted pd-num">${r.wins}/${r.attempts} \u80DC \xB7 \u5747 ${r.avgSteps} \u6B65${r.banBoost ? ` \xB7 <b class="pd-t-good">\u7981\u62DB\u53EF\u63D0\u81F3 ${fmtPct(r.banBoost.boostedWinRate)}</b>` : ""}</div>
           </div>
         </div>
         <div class="pd-row" style="flex-shrink:0">
           <span class="${rateCls} pd-num pd-raid-rate">${fmtPct(r.winRate)}</span>
+          ${r.banBoost ? `<button class="pd-btn pd-btn-sm" data-pd-act="raid-ban-jump" data-pd-zone="${r.zoneId}" data-pd-tier="${r.tier}" title="\u8DF3\u8F6C\u7981\u62DB\u8054\u5408\u5BFB\u4F18\u5E94\u7528\u6700\u4F73\u7981\u62DB">\u7981\u62DB</button>` : ""}
           <button class="pd-btn pd-btn-sm pd-btn-pri" data-pd-act="raid-go" data-pd-zone="${r.zoneId}" data-pd-tier="${r.tier}">\u5207\u53BB\u6253 \u2197</button>
         </div>
       </div>
@@ -21220,8 +22049,8 @@
     const busy = !!state.leagueRunning;
     const activeFilter = settings.leagueFilter || "all";
     const ctrlHtml = `<div class="pd-card">
-    <div class="pd-card-title">\u5730\u533A\u8054\u76DF\u6218\u72EC\u7ACB\u626B\u63CF\uFF086 \u5927\u5730\u533A 5 \u573A\u8FDE\u6218\uFF09</div>
-    <div class="pd-muted">${scan ? `\u5DF2\u626B\u63CF ${scan.rows.length} \u4E2A\u672A\u6EE1\u901A\u5730\u533A \xB7 \u8017\u65F6 ${scan.ms}ms` : "\u81EA\u52A8\u6309\u672C\u5730\u533A\u56FE\u9274\u9650\u5236 + \u5408\u6CD5\u597D\u53CB\u501F\u5BA0\u63A8\u6F14\u56DB\u5929\u738B\u4E0E\u51A0\u519B\u8FDE\u6218"}</div>
+    <div class="pd-card-title">${rotomIcon("crown", "warn")}<span>\u5730\u533A\u8054\u76DF\u6218\u72EC\u7ACB\u626B\u63CF\uFF086 \u5927\u5730\u533A\u8FDE\u6218\uFF09</span></div>
+    <div class="pd-muted">${scan ? `\u5DF2\u626B\u63CF ${scan.rows.length} \u4E2A\u672A\u6EE1\u901A\u5730\u533A \xB7 \u8017\u65F6 ${scan.ms}ms` : "\u6865\u63A5\u5B98\u670D RoadSearch + \u672C\u5730\u533A\u56FE\u9274\u4E0E\u597D\u53CB\u501F\u5BA0\u8FDE\u6218\u63A8\u6F14"}</div>
     <button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="league-scan" ${busy ? "disabled" : ""}>
       <span data-pd-role="league-prog-txt">${escHtml(busy ? state.leagueProgress || "\u6B63\u5728\u626B\u63CF\u5404\u5730\u533A\u8054\u76DF\u6218\u2026" : "\u626B\u63CF\u53EF\u6253\u901A\u7684\u5730\u533A\u8054\u76DF\u6218")}</span>
     </button>
@@ -21266,6 +22095,7 @@
         <div class="pd-row-wrap">
           <span class="pd-badge ${priCls}">${escHtml(r.priTag)}</span>
           <b>${escHtml(r.name)} \xB7 <span class="pd-t-accent">\u7CBE\u82F1 ${r.tier}</span></b>
+          ${r.usedOfficialSearch ? '<span class="pd-badge pd-badge-accent">\u5B98\u670D\u6865\u63A5</span>' : ""}
           ${r.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
         </div>
         <div class="pd-row" style="flex-shrink:0">
@@ -21299,8 +22129,8 @@
     const ctrlHtml = `<div class="pd-card">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u5BF9\u6218\u5854\u7CBE\u786E\u8BD5\u8DD1</div>
-        <div class="pd-muted">\u672C\u5468/\u5386\u53F2\u6700\u9AD8 <b class="pd-num pd-t-accent">${best} \u5C42</b> \xB7 \u5206\u7247\u6D41\u7545\u6A21\u62DF\u4E0D\u5361\u754C\u9762</div>
+        <div class="pd-card-title">${rotomIcon("tower", "accent")}<span>\u5BF9\u6218\u5854\u7CBE\u786E\u8BD5\u8DD1</span></div>
+        <div class="pd-muted">\u6700\u9AD8 <b class="pd-num pd-t-accent">${best} \u5C42</b> \xB7 \u5206\u7247\u6D41\u7545\u6A21\u62DF\u4E0D\u5361\u754C\u9762</div>
       </div>
       <div class="pd-seg">
         <button class="${runs === 1 ? "is-active" : ""}" data-pd-act="tower-runs" data-pd-val="1">1 \u5C40</button>
@@ -21343,10 +22173,10 @@
     const ctrl = `<div class="pd-card">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u7CD6\u679C\u5DE5\u5382\u6700\u4F18\u914D\u961F\u4E0E\u51B2\u5C42\u9884\u6D4B</div>
-        <div class="pd-muted">\u4ECA\u65E5\u5C5E\u6027\uFF1A${todayType ? `<b class="pd-t-accent">${escHtml(typeName(todayType))}</b>` : '<b class="pd-t-warn">\u6B63\u5728\u540C\u6B65\u4ECA\u65E5\u5C5E\u6027\u2026</b>'} \xB7 \u5386\u53F2\u6700\u9AD8 <b class="pd-num">${best}F</b>\uFF086 \u5BA0\u4E0D\u9650\u4F20\u8BF4 \xB7 \u7981\u501F\u5BA0\uFF09</div>
+        <div class="pd-card-title">${rotomIcon("candy", "danger")}<span>\u7CD6\u679C\u5DE5\u5382\u6700\u4F18\u914D\u961F\u4E0E\u51B2\u5C42\u9884\u6D4B</span></div>
+        <div class="pd-muted">\u4ECA\u65E5\uFF1A${todayType ? `<b class="pd-t-accent">${escHtml(typeName(todayType))}</b>` : '<b class="pd-t-warn">\u540C\u6B65\u4E2D\u2026</b>'} \xB7 \u6700\u9AD8 <b class="pd-num">${best}F</b>\uFF086 \u5BA0 \xB7 \u7981\u501F\u5BA0\uFF09</div>
       </div>
-      <span class="pd-badge ${leftRuns > 0 ? "pd-badge-warn" : "pd-badge-good"} pd-num">${leftRuns > 0 ? `\u4ECA\u65E5\u4F59 ${leftRuns}/${perDay}` : "\u4ECA\u65E5\u5DF2\u5B8C\u6210"}</span>
+      <span class="pd-badge ${leftRuns > 0 ? "pd-badge-warn" : "pd-badge-good"} pd-num">${leftRuns > 0 ? `\u4F59 ${leftRuns}/${perDay}` : "\u5DF2\u5B8C\u6210"}</span>
     </div>
     <div class="pd-row">
       <button class="pd-btn pd-btn-pri" style="flex:1" data-pd-act="candy-run" ${busy ? "disabled" : ""}>
@@ -21378,8 +22208,11 @@
     </div>
     ${rows}
     <div class="pd-row">
-      <span class="pd-muted pd-num">\u8017\u65F6 ${res.ms}ms\uFF08\u6BCF 5 \u5C42\u8425\u5730\u56DE\u8840 \xB7 8\u5C40\u5747\u6D4B\uFF09</span>
-      ${res.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
+      <span class="pd-muted pd-num">\u8017\u65F6 ${res.ms}ms\uFF08\u6BCF 5 \u5C42\u56DE\u8840 \xB7 6 \u5C40\u5747\u6D4B\uFF09</span>
+      <div class="pd-row-wrap">
+        ${res.usedOfficialSearch ? '<span class="pd-badge pd-badge-accent">\u5B98\u670D\u6865\u63A5</span>' : ""}
+        ${res.keptExisting ? '<span class="pd-badge pd-badge-good">\u539F\u961F\u4FDD\u7A33</span>' : ""}
+      </div>
     </div>
   </div>`;
   }
@@ -21395,10 +22228,10 @@
     const ctrl = `<div class="pd-card">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u65B9\u5757\u9996\u9886 10 \u5BA0\u6700\u4F18\u6392\u9635\u4E0E\u9636\u4F4D\u9884\u6D4B</div>
-        <div class="pd-muted">${blocTodayName ? `\u4ECA\u65E5\u9996\u9886\uFF1A<b class="pd-t-accent">${escHtml(blocTodayName)}</b> \xB7 ` : ""}\u76F4\u8C03\u5B98\u670D\u96F6\u8BEF\u5DEE\u6A21\u62DF\u5F15\u64CE \xB7 \u4E0D\u9650\u4F20\u8BF4 \xB7 \u7981\u501F\u5BA0 \xB7 10 \u69FD\u5148\u624B\u9012\u8FDB\u6392\u9635</div>
+        <div class="pd-card-title">${rotomIcon("cube", "good")}<span>\u65B9\u5757\u9996\u9886 10 \u5BA0\u6700\u4F18\u6392\u9635</span></div>
+        <div class="pd-muted">${blocTodayName ? `\u4ECA\u65E5\uFF1A<b class="pd-t-accent">${escHtml(blocTodayName)}</b> \xB7 ` : ""}10 \u69FD\u5148\u624B\u9012\u8FDB\u6392\u9635 \xB7 \u4E0D\u9650\u4F20\u8BF4 \xB7 \u7981\u501F\u5BA0</div>
       </div>
-      <span class="pd-badge ${leftRuns > 0 ? "pd-badge-warn" : "pd-badge-good"} pd-num">${leftRuns > 0 ? `\u4ECA\u65E5\u4F59 ${leftRuns}/${perDay}` : `\u4ECA\u65E5\u5DF2\u5B8C\u6210 (${runsToday}/${perDay})`}</span>
+      <span class="pd-badge ${leftRuns > 0 ? "pd-badge-warn" : "pd-badge-good"} pd-num">${leftRuns > 0 ? `\u4F59 ${leftRuns}/${perDay}` : `\u5DF2\u5B8C\u6210 (${runsToday}/${perDay})`}</span>
     </div>
     <button class="pd-btn pd-btn-pri pd-btn-block" data-pd-act="bloc-run" ${busy ? "disabled" : ""}>
       <span data-pd-role="bloc-prog-txt">${escHtml(busy ? state.blocProgress || "\u6B63\u5728 10 \u5BA0\u5BFB\u4F18\u6392\u9635\u2026" : "\u8BA1\u7B97\u6700\u4F18 10 \u5BA0\u6392\u9635\u4E0E\u5B9E\u6218\u9884\u6D4B")}</span>
@@ -21443,8 +22276,8 @@
     const topHtml = `<div class="pd-card">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u6676\u77F3\u57F9\u517B \xB7 \u4E09\u8F68\u9053\u6838\u5FC3\u96C6\u4E2D\u51B2 R5</div>
-        <div class="pd-muted">${plan?.targetBossName ? `\u8054\u52A8\u5907\u6218\uFF1A${escHtml(plan.targetBossName)}\uFF08${escHtml(plan.targetBossStatus || "")}\uFF09` : "T0/T0.5 \u786C\u6838\u4E3B\u529B\u4F18\u5148 \xB7 \u8FB9\u7F18 T1 \u9760\u540E\u4E0D\u9501\u77F3 \xB7 \u5254\u9664\u51D1\u6570\u5BA0"}</div>
+        <div class="pd-card-title">${rotomIcon("crystal", "accent")}<span>\u6676\u77F3\u57F9\u517B \xB7 \u4E09\u8F68\u9053\u96C6\u4E2D\u51B2 R5</span></div>
+        <div class="pd-muted">${plan?.targetBossName ? `\u8054\u52A8\u5907\u6218\uFF1A${escHtml(plan.targetBossName)}\uFF08${escHtml(plan.targetBossStatus || "")}\uFF09` : "\u6210\u4F53\u9AD8\u9636\u6838\u5FC3\u4F18\u5148 \xB7 \u675C\u7EDD\u80DA\u5B50\u4E0E R0 \u5360\u4F4D"}</div>
       </div>
       <span class="pd-muted pd-num">\u788E\u7247 ${inv.shards || 0}</span>
     </div>
@@ -21531,7 +22364,7 @@
     }).join("");
     const ctrlHtml = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u8D85\u56E2\u5907\u6218\u63A8\u6F14\uFF08\u81EA\u52A8\u9501\u5B9A\u5F53\u671F/\u4E0B\u5468\uFF09</span>
+      <span class="pd-card-title">${rotomIcon("shield", "danger")}<span>\u8D85\u56E2\u5907\u6218\u63A8\u6F14</span></span>
       <span class="pd-badge pd-badge-accent">${escHtml(autoTarget.statusLabel)}</span>
     </div>
     <div class="pd-row">
@@ -21705,7 +22538,7 @@
     const [remC, remU, remR] = data.rem || [0, 0, 0];
     const quotaHtml = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u4ECA\u65E5\u4EA4\u6613\u884C\u60C5\u4E0E\u5269\u4F59\u989D\u5EA6</span>
+      <span class="pd-card-title">${rotomIcon("trade", "warn")}<span>\u4ECA\u65E5\u4EA4\u6613\u884C\u60C5\u4E0E\u5269\u4F59\u989D\u5EA6</span></span>
       <span class="pd-badge ${data.mood?.hot ? "pd-badge-warn" : ""}">${escHtml(data.mood?.label || "\u5E73\u7A33")}</span>
     </div>
     <div class="pd-kpi-grid pd-kpi-grid-3">
@@ -21811,53 +22644,110 @@
     ${activeTiers.length ? activeTiers.map((t) => renderWantBlock(t, false)).join("") : '<div class="pd-muted">\u4ECA\u65E5\u6709\u4F59\u989D\u7A00\u6709\u5EA6\u7684\u672A\u5F00\u95EA\u76EE\u6807\u5DF2\u5168\u9F50\uFF08\u6216\u4ECA\u65E5\u4EA4\u6613\u6B21\u6570\u5DF2\u7528\u5C3D\uFF09</div>'}
     ${doneTiers.map((t) => renderWantBlock(t, true)).join("")}
   </div>`;
+    const totalRemTrades = remR + remU + remC;
     const ob = data.offerableByTier || { rare: [], uncommon: [], common: [] };
-    const offerGroups = [
-      { title: "\u7A00\u6709\u91CD\u590D\u95EA", cls: "pd-tier-4", list: ob.rare || [] },
-      { title: "\u5C11\u89C1\u91CD\u590D\u95EA", cls: "pd-tier-2", list: ob.uncommon || [] },
-      { title: "\u5E38\u89C1\u91CD\u590D\u95EA", cls: "pd-tier-0", list: ob.common || [] }
-    ].filter((g) => g.list.length > 0);
+    const tierOfferSpecs = [
+      { key: "rare", short: "\u7A00\u6709", title: "\u7A00\u6709\u91CD\u590D\u95EA", cls: "pd-tier-4", rem: remR, list: ob.rare || [] },
+      { key: "uncommon", short: "\u5C11\u89C1", title: "\u5C11\u89C1\u91CD\u590D\u95EA", cls: "pd-tier-2", rem: remU, list: ob.uncommon || [] },
+      { key: "common", short: "\u5E38\u89C1", title: "\u5E38\u89C1\u91CD\u590D\u95EA", cls: "pd-tier-0", rem: remC, list: ob.common || [] }
+    ];
+    const activeOfferSpecs = tierOfferSpecs.filter((g) => g.rem > 0 && g.list.length > 0);
     const valBadgeCls = { good: "pd-badge-good", accent: "pd-badge-accent", warn: "pd-badge-warn", muted: "" };
-    const renderOfferCard = (o, groupCls) => {
-      const scoreTxt = Number.isFinite(Number(o.shinyScore)) ? Number(o.shinyScore).toFixed(2) : "1.00";
-      const valCls = valBadgeCls[o.valueTone] || "";
-      const sugList = Array.isArray(o.suggestions) ? o.suggestions : [];
-      const sugHtml = sugList.length ? `<div class="pd-offer-sugs">
-          <span class="pd-muted">\u5EFA\u8BAE\u6362\uFF1A</span>
-          ${sugList.map((s) => {
-        const oddsTag = s.sure ? `\u5FC5\u6210${s.p50 ? `\xB7\u7EA6${s.p50}m` : ""}` : `\u6210\u7387${s.probPct}%${s.p50 ? `\xB7${s.p50}m` : ""}`;
-        const nm = s.isPreEvo ? `${s.askName}\u2726\u2192${s.finalName}` : `${s.askName}\u2726`;
-        const bCls = s.sure || s.dem >= 3 ? "pd-badge-good" : s.dem >= 2 ? "pd-badge-accent" : "";
-        return `<span class="pd-badge ${bCls} pd-num">${escHtml(nm)} (${escHtml(oddsTag)})</span>`;
-      }).join("")}
-        </div>` : `<div class="pd-offer-low pd-t-warn">\u26A0 \u5F53\u524D\u4EA4\u6613\u4EF7\u503C\u504F\u4F4E\uFF08${scoreTxt}\uFF09\uFF0C\u540C\u6863\u5B9A\u5411\u6C42\u6362\u96BE\u6210\u4EA4\uFF0C\u5EFA\u8BAE\u6539\u8D70\u795E\u79D8\u4EA4\u6362\u6216\u7559\u4F5C\u5347\u9636</div>`;
-      return `<div class="pd-offer-row">
+    const isHighProbOffer = (o) => {
+      const sugs = Array.isArray(o.suggestions) ? o.suggestions : [];
+      return sugs.length > 0 && (Number(o.bestDem) >= 3 || sugs.some((s) => s.sure || Number(s.probPct) >= 75));
+    };
+    const groupSimilarOffers = (items) => {
+      const buckets = /* @__PURE__ */ new Map();
+      for (const o of items) {
+        const sugs = Array.isArray(o.suggestions) ? o.suggestions : [];
+        const sig = sugs.length ? sugs.slice(0, 2).map((s) => `${s.askId || s.askName}:${s.sure ? "1" : s.probPct}`).join("|") : "__low__";
+        let g = buckets.get(sig);
+        if (!g) {
+          g = { sig, items: [], rep: o, sugs };
+          buckets.set(sig, g);
+        }
+        g.items.push(o);
+      }
+      return [...buckets.values()];
+    };
+    const renderSugPills = (sugList, repScore) => sugList.length ? `<div class="pd-offer-sugs">
+        <span class="pd-muted">\u5EFA\u8BAE\u6362\uFF1A</span>
+        ${sugList.slice(0, 3).map((s) => {
+      const oddsTag = s.sure ? `\u5FC5\u6210${s.p50 ? `\xB7\u7EA6${s.p50}m` : ""}` : `\u6210\u7387${s.probPct}%${s.p50 ? `\xB7${s.p50}m` : ""}`;
+      const nm = s.isPreEvo ? `${s.askName}\u2726\u2192${s.finalName}` : `${s.askName}\u2726`;
+      const bCls = s.sure || s.dem >= 3 ? "pd-badge-good" : s.dem >= 2 ? "pd-badge-accent" : "";
+      return `<span class="pd-badge ${bCls} pd-num">${escHtml(nm)} (${escHtml(oddsTag)})</span>`;
+    }).join("")}
+      </div>` : `<div class="pd-offer-low pd-t-warn">\u26A0 \u4EF7\u503C\u504F\u4F4E\uFF08${repScore}\uFF09\uFF0C\u5EFA\u8BAE\u795E\u79D8\u4EA4\u6362\u6216\u7559\u4F5C\u5347\u9636</div>`;
+    const renderOfferGroupCard = (grp, spec, hiMode = false) => {
+      const rep = grp.rep;
+      const scoreTxt = Number.isFinite(Number(rep.shinyScore)) ? Number(rep.shinyScore).toFixed(2) : "1.00";
+      const valCls = valBadgeCls[rep.valueTone] || "";
+      const extraCnt = grp.items.length - 1;
+      const leadNames = grp.items.slice(0, 3).map((x) => `${x.name}\u2726`).join(" \xB7 ");
+      const headTitle = extraCnt > 0 ? `<span class="pd-badge ${spec.cls}"><b>${escHtml(spec.short)}</b></span> <b>${escHtml(leadNames)}${grp.items.length > 3 ? ` \u7B49 ${grp.items.length} \u53EA` : ""}</b>` : `<span class="pd-badge ${spec.cls}"><b>${escHtml(spec.short)} \xB7 ${escHtml(rep.name)}\u2726</b> Lv.${rep.lv}</span>`;
+      const extraDetails = extraCnt > 0 ? `<details class="pd-details" style="margin-top:3px"><summary><span class="pd-muted">\u5C55\u5F00\u540C\u7EC4 ${grp.items.length} \u53EA\u53EF\u51FA\u91CD\u590D\u95EA</span><span class="pd-badge pd-num">${grp.items.length} \u53EA</span></summary><div class="pd-details-body pd-row-wrap">${grp.items.map((x) => `<span class="pd-badge pd-num">${escHtml(x.name)}\u2726 Lv.${x.lv} (\u503C${Number(x.shinyScore || 1).toFixed(2)})</span>`).join("")}</div></details>` : "";
+      return `<div class="pd-offer-row ${hiMode ? "is-hi" : ""}">
       <div class="pd-row">
         <div class="pd-row-wrap">
-          <span class="pd-badge ${groupCls}"><b>${escHtml(o.name)}\u2726</b> Lv.${o.lv}</span>
-          <span class="pd-badge ${valCls} pd-num">\u4EF7\u503C ${scoreTxt}\xB7${escHtml(o.valueLabel || "\u4E2D\u7B49")}</span>
+          ${headTitle}
+          <span class="pd-badge ${valCls} pd-num">\u4EF7\u503C ${scoreTxt}</span>
         </div>
-        <span class="${sugList.length ? "pd-t-good" : "pd-t-warn"} pd-num" style="font-size:11px;font-weight:700;flex-shrink:0">${sugList.length ? o.bestDem >= 3 ? "\u9AD8\u6982\u7387\u53EF\u6362" : o.bestDem >= 2 ? "\u8F83\u6613\u6362\u51FA" : "\u53EF\u5C1D\u8BD5\u6362" : "\u96BE\u76F4\u6362"}</span>
+        <span class="${hiMode ? "pd-t-good" : grp.sugs.length ? "pd-t-accent" : "pd-t-warn"} pd-num" style="font-size:11px;font-weight:700;flex-shrink:0">${hiMode ? `\u9AD8\u6982\u7387 \xB7 \u4F59${spec.rem}\u6B21` : grp.sugs.length ? "\u8F83\u6613\u6362\u51FA" : "\u96BE\u76F4\u6362"}</span>
       </div>
-      ${sugHtml}
+      ${renderSugPills(grp.sugs, scoreTxt)}
+      ${extraDetails}
     </div>`;
     };
-    const totalOfferable = offerGroups.reduce((s, g) => s + g.list.length, 0);
-    const offerHtml = `<div class="pd-card">
-    <div class="pd-row">
-      <span class="pd-card-title">\u5B89\u5168\u53EF\u51FA\u91CD\u590D\u95EA\uFF08\u542B\u5B98\u670D\u4EF7\u503C\u5206 \xB7 \u9AD8\u6210\u7387\u6C42\u6362\u5EFA\u8BAE\uFF09</span>
-      <span class="pd-badge pd-badge-accent pd-num">\u5171 ${totalOfferable} \u53EA</span>
-    </div>
-    ${offerGroups.length ? offerGroups.map((g) => {
-      const head = g.list.slice(0, 12);
-      const rest = g.list.slice(12);
-      return `<div style="display:flex;flex-direction:column;gap:5px">
-            <div class="pd-muted"><b>${escHtml(g.title)}</b>\uFF08${g.list.length} \u53EA\uFF09</div>
-            ${head.map((o) => renderOfferCard(o, g.cls)).join("")}
-            ${rest.length ? `<details class="pd-details"><summary>\u5C55\u5F00\u5176\u4F59 ${rest.length} \u53EA${escHtml(g.title)}</summary><div class="pd-details-body" style="gap:5px">${rest.map((o) => renderOfferCard(o, g.cls)).join("")}</div></details>` : ""}
-          </div>`;
-    }).join("") : '<div class="pd-muted">\u6682\u65E0\u591A\u4F59\u53EF\u5B89\u5168\u51FA\u624B\u7684\u91CD\u590D\u95EA\u5149\uFF08\u5F85\u5411\u4E0B\u8FDB\u5316\u5F00\u95EA\u56FE\u9274\u6216\u5DF2\u5347\u9636/\u6536\u85CF\u6838\u5FC3\u5DF2\u81EA\u52A8\u4FDD\u62A4\uFF09</div>'}
-  </div>`;
+    let offerHtml = "";
+    if (totalRemTrades > 0) {
+      const highBlocks = [];
+      const restBlocks = [];
+      let highCount = 0;
+      let restCount = 0;
+      for (const spec of activeOfferSpecs) {
+        const hiItems = spec.list.filter(isHighProbOffer);
+        const loItems = spec.list.filter((o) => !isHighProbOffer(o));
+        if (hiItems.length) {
+          highCount += hiItems.length;
+          const groupedHi = groupSimilarOffers(hiItems);
+          highBlocks.push({ spec, groups: groupedHi, count: hiItems.length });
+        }
+        if (loItems.length) {
+          restCount += loItems.length;
+          const groupedLo = groupSimilarOffers(loItems);
+          restBlocks.push({ spec, groups: groupedLo, count: loItems.length });
+        }
+      }
+      const highSectionHtml = highBlocks.length ? `<div class="pd-offer-hi-box">
+          <div class="pd-row">
+            <b class="pd-t-good" style="font-size:12px">\u2605 \u9AD8\u6982\u7387\u53EF\u6362\u7CBE\u9009\uFF08\u6309 \u7A00\u6709 \u2192 \u5C11\u89C1 \u2192 \u5E38\u89C1 \u4F18\u5148\uFF09</b>
+            <span class="pd-badge pd-badge-good pd-num">${highCount} \u53EA</span>
+          </div>
+          ${highBlocks.map((b) => b.groups.map((grp) => renderOfferGroupCard(grp, b.spec, true)).join("")).join("")}
+        </div>` : '<div class="pd-muted" style="font-size:12px">\u5F53\u524D\u6709\u4F59\u989D\u6863\u4F4D\u6682\u65E0\u5FC5\u6210/\u9AD8\u6982\u7387\u91CD\u590D\u95EA\uFF0C\u53EF\u5C55\u5F00\u4E0B\u65B9\u5E38\u89C4\u53EF\u6362\u5217\u8868\u53C2\u8003\u3002</div>';
+      const restSectionHtml = restBlocks.length ? `<details class="pd-details">
+          <summary>
+            <span>\u5C55\u5F00\u5176\u4F59\u8F83\u6613/\u4E00\u822C\u53EF\u6362\u91CD\u590D\u95EA\uFF08\u5DF2\u6309\u76F8\u4F3C\u6C42\u6362\u76EE\u6807\u5408\u5E76\u6298\u53E0\uFF09</span>
+            <span class="pd-badge pd-num">${restCount} \u53EA</span>
+          </summary>
+          <div class="pd-details-body" style="gap:6px">
+            ${restBlocks.map((b) => `<div style="display:flex;flex-direction:column;gap:4px">
+              <div class="pd-muted"><b>${escHtml(b.spec.title)}</b>\uFF08\u4ECA\u65E5\u4F59 ${b.spec.rem} \u6B21 \xB7 ${b.count} \u53EA\uFF09</div>
+              ${b.groups.map((grp) => renderOfferGroupCard(grp, b.spec, false)).join("")}
+            </div>`).join("")}
+          </div>
+        </details>` : "";
+      const activeTotal = highCount + restCount;
+      offerHtml = `<div class="pd-card">
+      <div class="pd-row">
+        <span class="pd-card-title">${rotomIcon("sparkle", "good")}<span>\u5B89\u5168\u53EF\u51FA\u91CD\u590D\u95EA \xB7 \u9AD8\u6982\u7387\u4F18\u5148</span></span>
+        <span class="pd-badge pd-badge-accent pd-num">\u53EF\u6362 ${activeTotal} \u53EA</span>
+      </div>
+      ${activeTotal > 0 ? highSectionHtml + restSectionHtml : '<div class="pd-muted">\u4ECA\u65E5\u6709\u4F59\u989D\u7684\u7A00\u6709\u5EA6\u6682\u65E0\u591A\u4F59\u53EF\u5B89\u5168\u51FA\u624B\u7684\u91CD\u590D\u95EA\u5149</div>'}
+    </div>`;
+    }
     return quotaHtml + activeHtml + todayShinyHtml + wantHtml + offerHtml;
   }
   function renderSellView(T, state) {
@@ -21878,7 +22768,7 @@
     ].join("");
     return `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u4E00\u952E\u5B89\u5168\u51FA\u552E</span>
+      <span class="pd-card-title">${rotomIcon("coin", "warn")}<span>\u4E00\u952E\u5B89\u5168\u51FA\u552E</span></span>
       <div class="pd-seg">
         <button class="${mode === "evo" ? "is-active" : ""}" data-pd-act="sell-mode" data-pd-val="evo">\u8FDB\u5316\u9053\u5177</button>
         <button class="${mode === "berry" ? "is-active" : ""}" data-pd-act="sell-mode" data-pd-val="berry">\u591A\u4F59\u6811\u679C</button>
@@ -21961,8 +22851,8 @@
     const jointCard = `<div class="pd-card pd-card-accent">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u7981\u62DB\u4E0E\u961F\u4F0D\u8054\u5408\u5BFB\u4F18\uFF08\u6218\u529B\u8D28\u53D8\uFF09</div>
-        <div class="pd-muted">\u540C\u6B65\u641C\u7D22\u9488\u5BF9\u76EE\u6807\u7684\u6700\u4F18\u62DB\u5F0F\u7981\u7528 + \u66FF\u8865\u6362\u5BA0\uFF0C\u652F\u6301\u4E00\u952E\u5E94\u7528\u4E0E\u4E00\u952E\u8FD8\u539F</div>
+        <div class="pd-card-title">${rotomIcon("ban", "danger")}<span>\u7981\u62DB\u4E0E\u961F\u4F0D\u8054\u5408\u5BFB\u4F18</span></div>
+        <div class="pd-muted">\u6865\u63A5\u5B98\u670D\u641C\u7D22\u5668 + \u6700\u4F18\u7981\u62DB\u4E0E\u66FF\u8865\u8054\u641C \xB7 \u652F\u6301\u4E00\u952E\u5E94\u7528\u4E0E\u8FD8\u539F</div>
       </div>
       <div class="pd-seg">
         <button class="${jointMode === "raid" ? "is-active" : ""}" type="button" data-pd-act="ban-joint-mode" data-pd-val="raid">\u56E2\u6218/\u7CBE\u82F1</button>
@@ -22507,12 +23397,13 @@
     refreshIsolatedSaveIfNeeded();
     const G = T?.Game;
     if (!G) return null;
+    const toLive = (m) => m && m.uid != null && typeof G.getMon === "function" ? G.getMon(m.uid) || m : m;
     const all = getAllOwnedMons(T);
     if (!all.length) return null;
     const directUid = w.dataset?.uid || w.querySelector("[data-uid]")?.dataset?.uid;
     if (directUid) {
       const dm = all.find((x) => String(x.uid) === String(directUid));
-      if (dm) return dm;
+      if (dm) return toLive(dm);
     }
     const wid = dexIdOf(w);
     const wShiny = shinyOfEl(w);
@@ -22520,28 +23411,28 @@
     if (_lastClickedUid) {
       const m1 = all.find((x) => String(x.uid) === _lastClickedUid);
       if (m1 && (!wid || Number(m1.id) === wid) && (!wid || !!m1.shiny === wShiny) && (!wLv || Math.abs((Number(m1.level) || 1) - wLv) <= 2)) {
-        return m1;
+        return toLive(m1);
       }
     }
     if (_cardMon && _cardMon.uid && (!wid || Number(_cardMon.id) === wid)) {
       const m2 = all.find((x) => String(x.uid) === String(_cardMon.uid));
       if (m2 && (!wid || !!m2.shiny === wShiny) && (!wLv || Math.abs((Number(m2.level) || 1) - wLv) <= 2)) {
-        return m2;
+        return toLive(m2);
       }
     }
     if (wid) {
       const exact = all.filter((x) => Number(x.id) === wid && !!x.shiny === wShiny && (!wLv || Number(x.level) === wLv));
-      if (exact.length === 1) return exact[0];
+      if (exact.length === 1) return toLive(exact[0]);
       if (wLv) {
         const near = all.filter((x) => Number(x.id) === wid && !!x.shiny === wShiny && Math.abs((Number(x.level) || 1) - wLv) <= 2 && (Number(x.level) || 1) < 100);
-        if (near.length === 1) return near[0];
+        if (near.length === 1) return toLive(near[0]);
         if (near.length > 1) {
           near.sort((a, b) => Math.abs((Number(a.level) || 1) - wLv) - Math.abs((Number(b.level) || 1) - wLv));
-          return near[0];
+          return toLive(near[0]);
         }
       }
       const unc = all.filter((x) => Number(x.id) === wid && !!x.shiny === wShiny && (Number(x.level) || 1) < 100);
-      if (unc.length >= 1) return unc[0];
+      if (unc.length >= 1) return toLive(unc[0]);
     }
     const titleTxt = (w.querySelector("h2, h3, .cmax-title, .cmax-name, b")?.textContent || "").trim();
     if (titleTxt) {
@@ -22550,12 +23441,12 @@
         const raw = G.DEX?.[x.id]?.name || "";
         return cn && titleTxt.includes(cn) || raw && titleTxt.includes(raw);
       });
-      if (byName.length === 1) return byName[0];
+      if (byName.length === 1) return toLive(byName[0]);
       if (wLv && byName.length > 1) {
         const hit = byName.find((x) => Number(x.level) === wLv);
-        if (hit) return hit;
+        if (hit) return toLive(hit);
       }
-      if (byName.length > 0) return byName.find((x) => (Number(x.level) || 1) < 100) || byName[0];
+      if (byName.length > 0) return toLive(byName.find((x) => (Number(x.level) || 1) < 100) || byName[0]);
     }
     return null;
   }
@@ -22575,17 +23466,29 @@
   }
   function feedCandies(T, p) {
     const G = T.Game;
-    const m = p.m;
+    const m = (typeof G.getMon === "function" ? G.getMon(p.m.uid) : null) || (Array.isArray(G.S?.mons) ? G.S.mons.find((x) => x && String(x.uid) === String(p.m.uid)) : null) || p.m;
     const was = Number(m.level) || 1;
+    const targetLv = Math.min(Number(p.top) || 100, Number(p.to) || Number(p.top) || 100);
     let evolve = null;
     if (typeof G.holdSave === "function") G.holdSave(true);
     try {
-      const list = candySizes(T).concat([RARE_CANDY]);
-      for (const id of list) {
-        if (id === RARE_CANDY && Number(m.level) !== p.start) break;
+      const expList = candySizes(T);
+      for (const id of expList) {
         const cnt = Number(p.use[id]) || 0;
         for (let k = 0; k < cnt; k++) {
+          if ((Number(m.level) || 1) >= targetLv) break;
           const got = G.useItem?.(m.uid, id);
+          if (!got) break;
+          if (got.evolve) evolve = got.evolve;
+        }
+      }
+      const rarePlanCnt = Number(p.use[RARE_CANDY]) || 0;
+      if (rarePlanCnt > 0) {
+        const curLv = Number(m.level) || 1;
+        const rareNeed = Math.min(rarePlanCnt, Math.max(0, targetLv - curLv));
+        for (let k = 0; k < rareNeed; k++) {
+          if ((Number(m.level) || 1) >= targetLv) break;
+          const got = G.useItem?.(m.uid, RARE_CANDY);
           if (!got) break;
           if (got.evolve) evolve = got.evolve;
         }
@@ -23676,7 +24579,7 @@
       shinyTxt ? `<button type="button" class="pd-nw-hud-pill is-warn" data-jump-group="monitor" data-jump-tab="shiny">${escHtml(shinyTxt)}</button>` : "",
       `<button type="button" class="pd-nw-hud-pill ${megaCnt > 0 ? "is-hot" : ""}" data-jump-group="explore" data-jump-tab="mega">Mega\u53EF\u5237 ${megaCnt}</button>`,
       `<button type="button" class="pd-nw-hud-pill ${ugClaim > 0 ? "is-good" : ""}" data-jump-group="explore" data-jump-tab="underground">${ugClaim > 0 ? `\u5730\u4E0B ${ugClaim}\u53EF\u9886` : `\u5730\u4E0B\u4F59${ugLeft}`}</button>`,
-      `<button type="button" class="pd-nw-hud-pill" data-jump-group="combat" data-jump-tab="hub">\u4F5C\u6218\u4E2D\u67A2 \u2197</button>`
+      `<button type="button" class="pd-nw-hud-pill" data-jump-group="combat" data-jump-tab="raid">\u56E2\u6218\u6A21\u62DF \u2197</button>`
     ].filter(Boolean).join("");
     hud.innerHTML = `<span class="pd-nw-strip-tag">\u6C34\u7BAD\u9F9F</span>${pills}`;
   }
@@ -23810,7 +24713,6 @@
       tag: "BATTLE",
       icon: ICONS.combat,
       tabs: [
-        { key: "hub", label: "\u4E2D\u67A2", tag: "BATTLE HUB", orb: "crimson" },
         { key: "raid", label: "\u56E2\u6218", tag: "RAID 60", orb: "crimson" },
         { key: "tower", label: "\u5854\u5C42", tag: "TOWER", orb: "indigo" },
         { key: "candy", label: "\u7CD6\u679C", tag: "CANDY", orb: "pink" },
@@ -23889,6 +24791,8 @@
     arceusEliteRes: null,
     belueToast: "",
     burnToast: "",
+    eggFillBusy: false,
+    eggFillToast: "",
     syncBusy: false,
     syncErr: "",
     offlineCodeBox: "",
@@ -23982,7 +24886,6 @@
       case "mega":
         return renderMegaStonesView(T);
       case "hub":
-        return renderCombatHubView(T, uiState);
       case "raid":
         return renderRaidView(T, uiState);
       case "tower":
@@ -24112,7 +25015,7 @@
     if (megaHotLabel) quickPills.push(`<button class="pd-home-qpill is-hot" type="button" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="mega">${escHtml(megaHotLabel)}</button>`);
     if (ugClaim > 0) quickPills.push(`<button class="pd-home-qpill is-warn" type="button" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="underground">\u5730\u4E0B ${ugClaim} \u69FD\u53EF\u9886</button>`);
     else if (ugLeft > 0) quickPills.push(`<button class="pd-home-qpill" type="button" data-pd-act="go-tab" data-pd-group="explore" data-pd-tab="underground">\u5730\u4E0B\u4F59 ${ugLeft} \u8D9F</button>`);
-    if (candyLeft > 0 || blocLeft > 0) quickPills.push(`<button class="pd-home-qpill" type="button" data-pd-act="go-tab" data-pd-group="combat" data-pd-tab="hub">\u7CD6\u679C${candyLeft}/\u65B9\u5757${blocLeft}</button>`);
+    if (candyLeft > 0 || blocLeft > 0) quickPills.push(`<button class="pd-home-qpill" type="button" data-pd-act="go-tab" data-pd-group="combat" data-pd-tab="candy">\u7CD6\u679C${candyLeft}/\u65B9\u5757${blocLeft}</button>`);
     if (shinyNext != null) quickPills.push(`<button class="pd-home-qpill is-good" type="button" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="shiny">\u9047\u95EA\u5012\u6570 #${shinyNext}</button>`);
     const titleChars = [
       { ch: "\u8DD1", cls: "" },
@@ -24237,11 +25140,11 @@
     const railBtns = NAV_GROUPS.map((g) => `<button class="pd-rail-btn ${!onHome && settings.group === g.key ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="${g.key}" type="button">${g.icon}<span>${g.label}</span></button>`).join("");
     const dockBtns = NAV_GROUPS.map((g) => `<button class="pd-dock-btn ${!onHome && !uiState.menuOpen && settings.group === g.key ? "is-active" : ""}" data-pd-act="nav-group" data-pd-group="${g.key}" type="button">${g.icon}<span>${g.label}</span></button>`).join("");
     const menuBtn = `<button class="pd-dock-btn pd-dock-menu ${uiState.menuOpen ? "is-active" : ""}" data-pd-act="toggle-menu" type="button">${ICONS.menuGrid}<span>\u5168\u90E8\u529F\u80FD</span></button>`;
-    const tabsHtml = !onHome && grp.tabs.length ? `<div class="pd-tabs">${grp.tabs.map((t) => `<button class="pd-tab ${settings.tab === t.key ? "is-active" : ""}" data-pd-act="nav-tab" data-pd-tab="${t.key}" type="button">${t.label}</button>`).join("")}</div>` : "";
+    const tabsHtml = !onHome && grp.tabs.length ? `<div class="pd-tabs">${grp.tabs.map((t) => `<button class="pd-tab ${settings.tab === t.key ? "is-active" : ""}" data-pd-act="nav-tab" data-pd-tab="${t.key}" type="button"><span class="pd-tab-ic" aria-hidden="true">${FEATURE_ICONS[t.key] || ""}</span><span>${t.label}</span></button>`).join("")}</div>` : "";
     const bannerIcon = FEATURE_ICONS[activeTab.key] || ICONS.monitor;
     const bannerHtml = !onHome ? `<div class="pd-banner pd-banner-${activeTab.orb || "crimson"}">
     <div class="pd-banner-left">
-      <span class="pd-banner-title">${escHtml(activeTab.label === "\u4E2D\u67A2" ? "\u4F5C\u6218\u4E2D\u67A2" : activeTab.label === "\u56E2\u6218" ? "\u56E2\u6218\u6A21\u62DF" : activeTab.label === "\u5854\u5C42" ? "\u5854\u5C42\u9884\u6D4B" : activeTab.label === "\u7CD6\u679C" ? "\u7CD6\u679C\u5DE5\u5382" : activeTab.label === "\u65B9\u5757" ? "\u65B9\u5757\u9996\u9886" : activeTab.label === "\u6676\u77F3" ? "\u6676\u77F3\u57F9\u517B" : activeTab.label === "\u4EA4\u6613" ? "\u5F02\u8272\u4EA4\u6613" : activeTab.label === "\u51FA\u552E" ? "\u4E00\u952E\u51FA\u552E" : activeTab.label === "\u7981\u62DB" ? "\u7981\u62DB\u603B\u7BA1" : activeTab.label)}</span>
+      <span class="pd-banner-title">${escHtml(activeTab.label === "\u56E2\u6218" ? "\u56E2\u6218\u6A21\u62DF" : activeTab.label === "\u5854\u5C42" ? "\u5854\u5C42\u9884\u6D4B" : activeTab.label === "\u7CD6\u679C" ? "\u7CD6\u679C\u5DE5\u5382" : activeTab.label === "\u65B9\u5757" ? "\u65B9\u5757\u9996\u9886" : activeTab.label === "\u6676\u77F3" ? "\u6676\u77F3\u57F9\u517B" : activeTab.label === "\u4EA4\u6613" ? "\u5F02\u8272\u4EA4\u6613" : activeTab.label === "\u51FA\u552E" ? "\u4E00\u952E\u51FA\u552E" : activeTab.label === "\u7981\u62DB" ? "\u7981\u62DB\u603B\u7BA1" : activeTab.label)}</span>
       <span class="pd-banner-tag">${escHtml(activeTab.tag || "ROTOM")}</span>
     </div>
     <div class="pd-banner-stripes" aria-hidden="true"></div>
@@ -24510,6 +25413,41 @@
       renderShell(true);
       return;
     }
+    if (act === "mega-hide-unmet") {
+      updateSettings({ megaHideUnmet: !!el.checked });
+      renderShell(true);
+      return;
+    }
+    if (act === "ug-ignore-cost" || act === "ug-sup-gap" || act === "ug-online-target") {
+      if (act === "ug-ignore-cost") updateSettings({ ugIgnoreShardCost: !!el.checked });
+      else if (act === "ug-sup-gap") updateSettings({ ugSupGapMax: Math.max(30, Math.min(180, Number(el.value) || 80)) });
+      else if (act === "ug-online-target") updateSettings({ ugOnlineTargetFloor: Math.max(0, Number(el.value) || 0) });
+      renderShell(true);
+      if (T && uiState.ugPlan && !uiState.ugRunning) {
+        uiState.ugRunning = true;
+        uiState.ugProgress = "\u6309\u65B0\u9608\u503C\u91CD\u65B0\u8BA1\u7B97\u6362\u4E3B\u9898\u7B56\u7565\u2026";
+        uiState.ugPct = 0.12;
+        renderShell(true);
+        try {
+          const res = await taskRunner.run("ug", (budget) => solveUndergroundGlobal(T, {
+            budget,
+            onProgress: (msg, pct) => {
+              uiState.ugProgress = msg;
+              if (typeof pct === "number") uiState.ugPct = pct;
+              patchProgressUi("ug", msg, pct);
+            }
+          }));
+          uiState.ugPlan = res;
+          if (res && !res.error) writeCache("ug_plan", res);
+        } catch (e) {
+          if (e?.name !== "AbortError") uiState.ugToast = e?.message || "\u7B56\u7565\u91CD\u7B97\u5931\u8D25";
+        } finally {
+          uiState.ugRunning = false;
+          renderShell(true);
+        }
+      }
+      return;
+    }
     if (act === "go-chapter" && T) {
       collapseOnMobileJump();
       goAdventureChapter(T, Number(el.dataset.pdCh));
@@ -24690,6 +25628,31 @@
       const r = await feedBelueBerrySafely(T, cnt, { silent: false });
       uiState.belueToast = r.msg;
       renderShell(true);
+      return;
+    }
+    if (act === "nursery-fill-eggs" && T) {
+      if (uiState.eggFillBusy) return;
+      uiState.eggFillBusy = true;
+      uiState.eggFillToast = "";
+      renderShell(true);
+      try {
+        const r = await fillNurseryEggSlotsWithBerries(T);
+        uiState.eggFillToast = r.msg || "";
+      } catch (e) {
+        uiState.eggFillToast = e?.message || "\u4E00\u952E\u7528\u679C\u5931\u8D25";
+      } finally {
+        uiState.eggFillBusy = false;
+        renderShell(true);
+      }
+      return;
+    }
+    if (act === "raid-ban-jump") {
+      uiState.banJointMode = "raid";
+      uiState.banJointZoneId = Number(el.dataset.pdZone) || null;
+      uiState.banJointTier = Number(el.dataset.pdTier) || 6;
+      uiState.onHome = false;
+      updateSettings({ group: "growth", tab: "ban", onHome: false });
+      renderShell(false);
       return;
     }
     if (act === "arceus-elite-sim" && T) {
@@ -25677,7 +26640,7 @@
     } else {
       st.dataset.ver = PLUGIN_VERSION;
     }
-    st.textContent = true ? '#pd-app,#pd-fab,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],#pd-fab[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,#pd-fab,#pd-fab *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:none;background:transparent;color:var(--pd-text);cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;user-select:none;touch-action:none;transition:transform .16s ease,opacity .2s ease}#pd-fab .pd-fab-orb{position:relative;width:56px;height:56px;flex:0 0 56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;pointer-events:none}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1}#pd-fab:hover .pd-fab-orb{transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active .pd-fab-orb{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-fab .pd-fab-af-tip{display:none}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;border:1.5px solid var(--pd-border-soft);border-radius:6px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}#pd-fab.is-autofarm{width:auto;border-radius:0;justify-content:flex-start}#pd-fab:focus-visible{outline:none}#pd-fab:focus-visible .pd-fab-orb{box-shadow:0 0 0 3px var(--pd-cyan),2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-peek{opacity:.9;transform:none}#pd-fab.is-autofarm .pd-fab-orb{border-color:#22c55e;box-shadow:0 0 0 2.5px #22c55e61,2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-orb{border-color:#f59e0b;box-shadow:0 0 0 2.5px #f59e0b5c,2.5px 2.5px #07080d}#pd-fab.is-autofarm .pd-fab-dot{display:block;background:#22c55e;box-shadow:0 0 0 2px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-dot{background:#f59e0b}#pd-fab.is-autofarm.has-alert .pd-fab-dot{background:#ef4444}#pd-fab.is-autofarm .pd-fab-af-tip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:84px;max-width:158px;padding:5px 10px 5px 9px;border-radius:10px;border:2px solid var(--pd-rotom);border-left:4px solid #22c55e;background:var(--pd-surface);color:var(--pd-text);box-shadow:2.5px 2.5px 0 var(--pd-ink),0 4px 14px #00000057;text-align:left;pointer-events:none;transition:transform .16s ease}#pd-fab[data-pd-theme=dark].is-autofarm .pd-fab-af-tip{background:var(--pd-bezel-bg);color:#f8fafc}#pd-fab.is-autofarm.is-af-paused .pd-fab-af-tip{border-left-color:#f59e0b}#pd-fab.is-autofarm.is-af-pickup .pd-fab-af-tip{border-color:#22c55e;border-left-color:#22c55e}#pd-fab.is-autofarm:hover .pd-fab-af-tip{transform:translateY(-1px)}#pd-fab .pd-fab-af-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:900;line-height:1.1;letter-spacing:.3px;color:var(--pd-good)}#pd-fab.is-af-paused .pd-fab-af-badge{color:var(--pd-warn-strong)}#pd-fab .pd-fab-af-pulse{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 6px #22c55ed9;flex-shrink:0}#pd-fab.is-af-paused .pd-fab-af-pulse{background:#f59e0b;box-shadow:0 0 6px #f59e0bd9}#pd-fab .pd-fab-af-stone{width:100%;font-size:11.5px;font-weight:800;line-height:1.25;color:var(--pd-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-fab[data-pd-theme=dark] .pd-fab-af-stone{color:#f8fafc}@media(max-width:680px){#pd-fab.is-autofarm .pd-fab-af-tip{max-width:136px;padding:4px 8px}}.pd-af-card{gap:8px}#pd-app .pd-af-main-btn{min-height:38px;font-size:13.5px;font-weight:900;letter-spacing:.4px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:2px 2px 0 var(--pd-ink)}#pd-app .pd-af-main-btn.is-running{background:#15803d;border-color:#166534;color:#fff}#pd-app .pd-af-main-btn.is-running:hover{background:#dc2626;border-color:#991b1b}.pd-af-btn-dot{width:8px;height:8px;border-radius:50%;background:#86efac;box-shadow:0 0 6px #86eface6;flex-shrink:0}.pd-af-now{display:flex;flex-direction:column;gap:6px;padding:7px 9px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}.pd-af-now-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-af-now-label{font-size:11px;font-weight:900;color:var(--pd-text-sub)}.pd-af-now-label.is-run{color:var(--pd-good)}.pd-af-now-label.is-warn{color:var(--pd-warn-strong)}.pd-af-now-meta{font-size:11px;font-weight:700;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-stones{display:flex;flex-wrap:wrap;gap:6px}.pd-af-stone{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:7px;background:var(--pd-surface);border:1.5px solid var(--pd-border);box-shadow:1.5px 1.5px 0 var(--pd-ink);font-size:12px;color:var(--pd-text);max-width:100%}.pd-af-stone-ic{width:20px;height:20px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-af-stone-name{font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-empty{font-size:11.5px}.pd-af-team{font-size:11px;font-weight:700;color:var(--pd-text-sub);line-height:1.4;overflow-wrap:anywhere}.pd-check-lbl{display:inline-flex;align-items:center;gap:5px;cursor:pointer;font-size:12px;color:var(--pd-text);line-height:1.35}.pd-select-sm{padding:3px 6px;font-size:11.5px;min-width:72px}.pd-belue-list{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-belue-bar{display:flex;flex-direction:column;gap:6px;padding:8px 9px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-wish-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px}.pd-wish-tile{display:flex;flex-direction:column;gap:3px;padding:6px 7px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);min-width:0}.pd-wish-tile.is-next{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-wish-tile.is-egg{background:var(--pd-warn-bg);border-color:var(--pd-warn-strong)}.pd-wish-tile.is-rare{border-color:var(--pd-accent)}.pd-wish-sp-wrap{display:flex;justify-content:center;padding:2px 0}.pd-wish-sp{width:36px;height:36px;object-fit:contain;image-rendering:pixelated}.pd-wish-lbl{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.3;overflow-wrap:anywhere}.pd-sp-subblock{display:flex;flex-direction:column;gap:4px;padding-top:6px;border-top:1px dashed var(--pd-border-soft)}.pd-af-blocked{display:flex;flex-direction:column;gap:4px;padding-top:5px;border-top:1px dashed var(--pd-border-soft)}.pd-arceus-sim{display:flex;flex-direction:column;gap:6px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-ban-res{display:flex;flex-direction:column;gap:6px;padding:8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-ban-diff-list{display:flex;flex-direction:column;gap:4px}' : "";
+    st.textContent = true ? '#pd-app,#pd-fab,.pd-nw-root{--pd-font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", sans-serif;--pd-rotom: #dc1d34;--pd-rotom-2: #ef233c;--pd-rotom-dark: #a61428;--pd-rotom-glow: rgba(220, 29, 52, .28);--pd-ink: #121622;--pd-bg: #eef1f7;--pd-dot: rgba(18, 22, 34, .06);--pd-slash: rgba(220, 29, 52, .08);--pd-surface: #ffffff;--pd-surface-2: #f6f8fc;--pd-surface-3: #e3e8f2;--pd-bezel-bg: #141824;--pd-bezel-text: #f8fafc;--pd-border: #252d42;--pd-border-soft: #cfd7e6;--pd-text: #0f172a;--pd-text-sub: #334155;--pd-text-muted: #475569;--pd-accent: #dc1d34;--pd-accent-hover: #be123c;--pd-accent-soft: #fff1f2;--pd-on-accent: #ffffff;--pd-cyan: #0369a1;--pd-good: #15803d;--pd-good-bg: #f0fdf4;--pd-good-bd: #86efac;--pd-warn: #78350f;--pd-warn-strong: #b45309;--pd-warn-bg: #fef3c7;--pd-warn-bd: #f59e0b;--pd-danger: #dc2626;--pd-danger-bg: #fef2f2;--pd-danger-bd: #fca5a5;--pd-on-danger: #ffffff;--pd-tier-4: #7c3aed;--pd-tier-4-bg: #f5f3ff;--pd-tier-4-bd: #c4b5fd;--pd-tier-3: #b45309;--pd-tier-3-bg: #fffbeb;--pd-tier-3-bd: #fcd34d;--pd-tier-2: #1d4ed8;--pd-tier-2-bg: #eff6ff;--pd-tier-2-bd: #93c5fd;--pd-tier-1: #15803d;--pd-tier-1-bg: #f0fdf4;--pd-tier-1-bd: #86efac;--pd-tier-0: #475569;--pd-tier-0-bg: #f1f5f9;--pd-tier-0-bd: #cbd5e1;--pd-card-shadow: 2px 2px 0 rgba(18, 22, 34, .16);--pd-shadow: 0 18px 46px rgba(10, 14, 24, .34);--pd-radius: 16px;--pd-radius-sm: 8px}#pd-app[data-pd-theme=dark],#pd-fab[data-pd-theme=dark],.pd-nw-root[data-pd-theme=dark]{--pd-rotom: #e62438;--pd-rotom-2: #ff334b;--pd-rotom-dark: #9f1224;--pd-rotom-glow: rgba(230, 36, 56, .36);--pd-ink: #05070c;--pd-bg: #0d1017;--pd-dot: rgba(255, 255, 255, .045);--pd-slash: rgba(230, 36, 56, .14);--pd-surface: #151a26;--pd-surface-2: #1d2435;--pd-surface-3: #273047;--pd-bezel-bg: #090b11;--pd-bezel-text: #f8fafc;--pd-border: #333e57;--pd-border-soft: rgba(148, 163, 184, .2);--pd-text: #f4f7fb;--pd-text-sub: #d2dbe9;--pd-text-muted: #94a3b8;--pd-accent: #e62438;--pd-accent-hover: #ff334b;--pd-accent-soft: rgba(230, 36, 56, .18);--pd-on-accent: #ffffff;--pd-cyan: #38bdf8;--pd-good: #34d399;--pd-good-bg: rgba(16, 185, 129, .15);--pd-good-bd: rgba(52, 211, 153, .42);--pd-warn: #fde68a;--pd-warn-strong: #fbbf24;--pd-warn-bg: rgba(245, 158, 11, .16);--pd-warn-bd: rgba(251, 191, 36, .46);--pd-danger: #fb7185;--pd-danger-bg: rgba(244, 63, 94, .18);--pd-danger-bd: rgba(251, 113, 133, .46);--pd-on-danger: #ffffff;--pd-tier-4: #c4b5fd;--pd-tier-4-bg: rgba(167, 139, 250, .18);--pd-tier-4-bd: rgba(167, 139, 250, .46);--pd-tier-3: #fbbf24;--pd-tier-3-bg: rgba(251, 191, 36, .18);--pd-tier-3-bd: rgba(251, 191, 36, .46);--pd-tier-2: #60a5fa;--pd-tier-2-bg: rgba(96, 165, 250, .18);--pd-tier-2-bd: rgba(96, 165, 250, .46);--pd-tier-1: #4ade80;--pd-tier-1-bg: rgba(74, 222, 128, .16);--pd-tier-1-bd: rgba(74, 222, 128, .42);--pd-tier-0: #cbd5e1;--pd-tier-0-bg: rgba(148, 163, 184, .16);--pd-tier-0-bd: rgba(148, 163, 184, .34);--pd-card-shadow: 3px 3px 0 #05070c;--pd-shadow: 0 22px 54px rgba(0, 0, 0, .72), 0 0 24px rgba(230, 36, 56, .24)}:where(#pd-app,#pd-app *,#pd-fab,#pd-fab *,.pd-nw-root,.pd-nw-root *){box-sizing:border-box;font-family:var(--pd-font);-webkit-tap-highlight-color:transparent}#pd-fab{position:fixed;right:max(12px,env(safe-area-inset-right));bottom:max(76px,calc(env(safe-area-inset-bottom) + 64px));z-index:99990;width:56px;height:56px;border-radius:50%;border:none;background:transparent;color:var(--pd-text);cursor:pointer;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;user-select:none;touch-action:none;transition:transform .16s ease,opacity .2s ease}#pd-fab .pd-fab-orb{position:relative;width:56px;height:56px;flex:0 0 56px;border-radius:50%;border:2.5px solid var(--pd-rotom);background:radial-gradient(circle at 32% 28%,#1d75f0,#0d47b5 62%,#081e4f);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 16px #0e47b57a,2px 2px #07080d;transition:transform .16s ease,box-shadow .16s ease,border-color .16s ease;pointer-events:none}#pd-fab.is-peek{opacity:.78;transform:translate(10px) scale(.92)}#pd-fab:hover{opacity:1}#pd-fab:hover .pd-fab-orb{transform:scale(1.08) rotate(-3deg);box-shadow:0 8px 20px #e6243885,2px 2px #07080d}#pd-fab:active .pd-fab-orb{transform:scale(.92)}#pd-fab .pd-fab-avatar{width:48px;height:48px;border-radius:50%;overflow:hidden;display:flex;align-items:center;justify-content:center;pointer-events:none}#pd-fab .pd-fab-sp{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;transform:scale(1.62) translate(2%,-10%);filter:drop-shadow(1.5px 0 0 #ffffff) drop-shadow(-1.5px 0 0 #ffffff) drop-shadow(0 1.5px 0 #ffffff) drop-shadow(0 -1.5px 0 #ffffff);pointer-events:none}#pd-fab .pd-fab-fallback{width:44px;height:44px;pointer-events:none}#pd-fab .pd-fab-dot{position:absolute;top:2px;right:2px;width:12px;height:12px;border-radius:50%;background:#facc15;border:2px solid #111319;box-shadow:0 0 8px #facc15e6;display:none}#pd-fab.has-alert .pd-fab-dot{display:block}#pd-fab .pd-fab-af-tip{display:none}#pd-app{position:fixed;top:22px;right:16px;width:424px;max-width:calc(100vw - 24px);height:min(88vh,800px);z-index:99995;display:none;background:var(--pd-bg);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:var(--pd-radius);box-shadow:var(--pd-shadow);overflow:hidden;font-size:13px;line-height:1.45}#pd-app.is-open{display:flex;flex-direction:column}.pd-rail{display:none}.pd-main{position:relative;flex:1 1 0%;min-width:0;min-height:0;height:100%;overflow:hidden;display:flex;flex-direction:column;background:var(--pd-bg)}.pd-head{height:36px;flex:0 0 36px;display:flex;align-items:center;gap:6px;padding:0 10px;background:var(--pd-bezel-bg);color:var(--pd-bezel-text);border-bottom:1px solid rgba(255,255,255,.08);cursor:move;user-select:none}.pd-head-dot{width:8px;height:8px;border-radius:50%;background:#ef233c;box-shadow:0 0 8px #ef233c;flex-shrink:0}.pd-head-title{font-size:13px;font-weight:800;letter-spacing:.3px;color:#fff;white-space:nowrap}.pd-head-ver{font-size:10.5px;font-weight:800;padding:1px 6px;border-radius:4px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-head-spacer{flex:1;min-width:4px}.pd-icon-btn{width:26px;height:26px;border-radius:6px;border:1px solid transparent;background:#ffffff0f;color:#cbd5e1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;padding:0;flex-shrink:0;transition:background .14s,color .14s}.pd-icon-btn:hover{background:#e6243840;color:#fff}.pd-icon-btn.is-active{background:var(--pd-rotom);color:#fff}.pd-icon-btn svg{width:15px;height:15px}.pd-banner{flex:0 0 auto;display:flex;align-items:center;gap:8px;padding:7px 11px;background:linear-gradient(100deg,#161b29,#111420 70%,#1d121a);border-bottom:2px solid var(--pd-rotom);color:#fff;overflow:hidden}#pd-app[data-pd-theme=light] .pd-banner{background:linear-gradient(100deg,#181c28,#23293a 75%,#321620)}.pd-banner-left{display:flex;align-items:center;gap:7px;flex-shrink:0}.pd-banner-title{font-size:16px;font-weight:900;letter-spacing:.6px;color:#fff;text-shadow:2px 2px 0 rgba(0,0,0,.65);white-space:nowrap}.pd-banner-tag{font-size:10px;font-weight:900;letter-spacing:.9px;padding:2px 7px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-12deg);box-shadow:2px 2px #00000073;white-space:nowrap}.pd-banner-violet .pd-banner-tag{background:#7c3aed}.pd-banner-cyan .pd-banner-tag{background:#0284c7}.pd-banner-amber .pd-banner-tag{background:#d97706}.pd-banner-emerald .pd-banner-tag{background:#059669}.pd-banner-orange .pd-banner-tag{background:#ea580c}.pd-banner-indigo .pd-banner-tag{background:#4f46e5}.pd-banner-pink .pd-banner-tag{background:#db2777}.pd-banner-teal .pd-banner-tag{background:#0d9488}.pd-banner-sky .pd-banner-tag{background:#0284c7}.pd-banner-rose .pd-banner-tag{background:#e11d48}.pd-banner-gold .pd-banner-tag{background:#ca8a04}.pd-banner-lime .pd-banner-tag{background:#65a30d}.pd-banner-slate .pd-banner-tag{background:#475569}.pd-banner-stripes{flex:1 1 auto;height:11px;min-width:16px;opacity:.55;background:repeating-linear-gradient(-58deg,rgba(255,255,255,.68) 0 2.5px,transparent 2.5px 7px)}.pd-banner-emblem{width:28px;height:28px;border-radius:50%;flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;background:#141926;border:2px solid var(--pd-rotom);color:#fff;box-shadow:0 0 10px #e6243859}.pd-banner-emblem svg{width:15px;height:15px}.pd-tabs{display:flex;align-items:center;gap:5px;padding:7px 10px;background:var(--pd-surface);border-bottom:1.5px solid var(--pd-border-soft);overflow-x:auto;scrollbar-width:none;flex:0 0 auto;touch-action:pan-x}.pd-tabs::-webkit-scrollbar{display:none}#pd-app .pd-tab{position:relative;display:inline-flex;align-items:center;gap:5px;border:1.5px solid var(--pd-border-soft);border-radius:7px;background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;padding:5px 10px;white-space:nowrap;cursor:pointer;transition:background .14s,color .14s,border-color .14s,transform .12s}#pd-app .pd-tab-ic{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;flex-shrink:0;opacity:.85}#pd-app .pd-tab-ic svg{width:13px;height:13px;display:block}#pd-app .pd-tab.is-active .pd-tab-ic{opacity:1}#pd-app .pd-tab:hover{border-color:var(--pd-rotom);color:var(--pd-text)}#pd-app .pd-tab.is-active{background:var(--pd-rotom);border-color:var(--pd-rotom);color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-body{flex:1 1 0%;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding:10px 10px 18px;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:rgba(230,36,56,.55) transparent;background-color:var(--pd-bg);background-image:linear-gradient(135deg,transparent 76%,var(--pd-slash) 76%,rgba(230,36,56,.03) 93%,transparent 93%),radial-gradient(var(--pd-dot) 1.2px,transparent 1.2px);background-size:100% 100%,9px 9px}.pd-body::-webkit-scrollbar,.pd-drawer::-webkit-scrollbar,.pd-modal-list::-webkit-scrollbar{width:5px;height:5px}.pd-body::-webkit-scrollbar-track,.pd-drawer::-webkit-scrollbar-track,.pd-modal-list::-webkit-scrollbar-track{background:transparent}.pd-body::-webkit-scrollbar-thumb,.pd-drawer::-webkit-scrollbar-thumb,.pd-modal-list::-webkit-scrollbar-thumb{background:#e624387a;border-radius:999px}.pd-body::-webkit-scrollbar-thumb:hover,.pd-drawer::-webkit-scrollbar-thumb:hover,.pd-modal-list::-webkit-scrollbar-thumb:hover{background:#e62438cc}.pd-body>*{flex-shrink:0}.pd-dock{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;background:var(--pd-bezel-bg);border-top:2px solid rgba(230,36,56,.65);padding:5px 6px 6px;flex:0 0 auto;position:relative;z-index:25}#pd-app .pd-dock-btn{border:1px solid transparent;background:transparent;color:#94a3b8;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:44px;border-radius:8px;font-size:11px;font-weight:700;cursor:pointer;padding:4px 2px;transition:background .14s,color .14s,transform .12s}#pd-app .pd-dock-btn:hover{background:#ffffff12;color:#f8fafc}#pd-app .pd-dock-btn.is-active{background:var(--pd-rotom);color:#fff;box-shadow:0 2px 10px #e6243873}#pd-app .pd-dock-btn svg{width:18px;height:18px;flex-shrink:0}#pd-app .pd-dock-btn span{white-space:nowrap}.pd-drawer-mask{position:absolute;inset:36px 0 56px;z-index:22;background:#06080ed6;display:flex;flex-direction:column;justify-content:flex-end;padding:10px 8px 6px}.pd-main.is-home .pd-drawer-mask{inset:36px 0 0}.pd-drawer{background:#121622;color:#f8fafc;border:2px solid var(--pd-rotom);border-radius:16px;padding:8px 10px 12px;box-shadow:0 -10px 30px #000000a6;display:flex;flex-direction:column;gap:8px;max-height:100%;overflow-y:auto}.pd-drawer-handle{width:36px;height:4px;border-radius:999px;background:#ffffff40;margin:0 auto}.pd-drawer-head{display:flex;align-items:center;gap:7px;padding:0 2px}.pd-drawer-title{font-size:13.5px;font-weight:900;color:#fff}.pd-drawer-tag{font-size:9.5px;font-weight:800;letter-spacing:.7px;padding:1px 6px;border-radius:3px;background:var(--pd-rotom);color:#fff;transform:skew(-10deg)}.pd-drawer-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 6px}#pd-app .pd-app-tile{border:none;background:transparent;color:#e2e8f0;display:flex;flex-direction:column;align-items:center;gap:5px;padding:4px 2px;border-radius:10px;cursor:pointer;transition:transform .14s,background .14s}#pd-app .pd-app-tile:hover{background:#ffffff0f;transform:translateY(-2px)}#pd-app .pd-app-tile.is-active .pd-app-lbl{color:#ff6b7d;font-weight:800}#pd-app .pd-app-tile.is-active .pd-app-orb{box-shadow:0 0 0 2.5px #fff,0 0 14px var(--pd-rotom);transform:scale(1.06)}.pd-app-orb{width:46px;height:46px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:radial-gradient(circle at 32% 28%,#273049,#121724 72%);border:2.5px solid #e62438;color:#fff;box-shadow:0 4px 10px #00000080;transition:transform .14s,box-shadow .14s}.pd-app-orb svg{width:21px;height:21px}.pd-app-lbl{font-size:11px;font-weight:700;color:#dbe4f0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-orb-crimson{border-color:#ef233c;color:#ff6b7d}.pd-orb-cyan{border-color:#38bdf8;color:#7dd3fc}.pd-orb-amber{border-color:#f59e0b;color:#fde047}.pd-orb-emerald{border-color:#10b981;color:#6ee7b7}.pd-orb-orange{border-color:#f97316;color:#fdba74}.pd-orb-violet{border-color:#a855f7;color:#d8b4fe}.pd-orb-indigo{border-color:#6366f1;color:#a5b4fc}.pd-orb-pink{border-color:#ec4899;color:#f9a8d4}.pd-orb-teal{border-color:#14b8a6;color:#5eead4}.pd-orb-sky{border-color:#0ea5e9;color:#7dd3fc}.pd-orb-rose{border-color:#f43f5e;color:#fda4af}.pd-orb-gold{border-color:#eab308;color:#fef08a}.pd-orb-lime{border-color:#84cc16;color:#bef264}.pd-orb-slate{border-color:#94a3b8;color:#e2e8f0}#pd-app .pd-team-panel{border-radius:10px;border:2px solid var(--pd-rotom);background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}#pd-app .pd-team-head{display:flex;align-items:center;justify-content:space-between;padding:6px 10px;background:var(--pd-rotom);color:#fff}#pd-app .pd-team-head-title{font-size:12.5px;font-weight:900;letter-spacing:.4px}#pd-app .pd-team-head-cnt{font-size:11px;font-weight:800;padding:1px 7px;border-radius:999px;background:#00000047;color:#fff}#pd-app .pd-team-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:8px;background:#141824}#pd-app[data-pd-theme=light] .pd-team-grid{background:#f1f5f9}#pd-app .pd-team-card{appearance:none;border:2px solid #141824;border-radius:8px;background:#fff;color:#0f172a;padding:6px 7px;display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;cursor:pointer;box-shadow:2px 2px #07090e;transition:transform .12s,border-color .12s;min-width:0}#pd-app .pd-team-card:hover{transform:translateY(-2px);border-color:var(--pd-rotom)}#pd-app .pd-team-card.is-shiny{background:linear-gradient(155deg,#fff 68%,#fef3c7)}#pd-app .pd-team-card.is-empty{background:#ffffff14;border:1.5px dashed #475569;color:#94a3b8;box-shadow:none;cursor:default;align-items:center;justify-content:center;min-height:60px}#pd-app[data-pd-theme=light] .pd-team-card.is-empty{background:#e2e8f0;color:#64748b}#pd-app .pd-team-top{width:100%;display:flex;align-items:center;gap:3px}#pd-app .pd-team-idx{font-size:10px;font-weight:800;color:#64748b}#pd-app .pd-team-star{font-size:11px;font-weight:900;color:#d97706}#pd-app .pd-team-rk{margin-left:auto;font-size:10px;font-weight:900;padding:0 5px;border-radius:4px;background:#141824;color:#fff}#pd-app .pd-team-name{width:100%;font-size:12px;font-weight:900;color:#0f172a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-app .pd-team-lv{font-size:10.5px;font-weight:800;color:#dc1d34}#pd-app .pd-team-lv b{font-size:9.5px;padding:0 3px;border-radius:3px;background:#dc1d34;color:#fff;margin-left:2px}#pd-app .pd-team-empty-idx{font-size:10px;font-weight:700}#pd-app .pd-team-empty-lbl{font-size:11px}#pd-app .pd-shiny-hero{position:relative;overflow:hidden;border:2px solid var(--pd-rotom);border-left:5px solid var(--pd-rotom);background:linear-gradient(125deg,var(--pd-surface) 64%,var(--pd-accent-soft) 64%)}.pd-card{background:var(--pd-surface);border:1.5px solid var(--pd-border);border-radius:10px;padding:10px 12px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--pd-card-shadow)}.pd-card-accent{border-left:4px solid var(--pd-rotom)}.pd-card-warn{background:var(--pd-warn-bg);border:1.5px solid var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}.pd-card-good{background:var(--pd-good-bg);border:1.5px solid var(--pd-good-bd);border-left:4px solid var(--pd-good);color:var(--pd-good)}.pd-card-title{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:var(--pd-text)}.pd-row{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-row-wrap{display:flex;align-items:center;flex-wrap:wrap;gap:5px}.pd-scroll-row{display:flex;align-items:center;flex-wrap:nowrap;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.pd-scroll-row::-webkit-scrollbar{display:none}.pd-btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:32px;padding:5px 11px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer;transition:transform .1s,background .14s,border-color .14s}.pd-btn:hover{background:var(--pd-surface-3);border-color:var(--pd-rotom)}.pd-btn:active{transform:translateY(1px)}.pd-btn:disabled{opacity:.48;cursor:not-allowed}.pd-btn-pri{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-pri:hover{background:var(--pd-accent-hover);border-color:var(--pd-accent-hover)}.pd-btn-accent{background:#0284c7;border-color:#0369a1;color:#fff;box-shadow:2px 2px 0 var(--pd-ink)}.pd-btn-accent:hover{background:#0369a1;border-color:#075985}#pd-app[data-pd-theme=dark] .pd-btn-accent,.pd-nw-root[data-pd-theme=dark] .pd-btn-accent{background:#0284c7;border-color:#38bdf8;color:#fff}.pd-btn-danger{background:var(--pd-danger);border-color:var(--pd-danger);color:var(--pd-on-danger);box-shadow:2px 2px 0 var(--pd-ink)}#pd-app[data-pd-theme=dark] .pd-btn-danger,.pd-nw-root[data-pd-theme=dark] .pd-btn-danger{background:#dc2626;border-color:#dc2626;color:#fff}.pd-btn-sm{min-height:27px;padding:3px 9px;font-size:11.5px}.pd-btn-block{width:100%;min-height:37px;font-size:13px;font-weight:800}.pd-btn-link{border:none;background:transparent;color:var(--pd-cyan);padding:2px 4px;min-height:24px;font-size:12px;font-weight:700;cursor:pointer;white-space:nowrap}.pd-chip{display:inline-flex;align-items:center;gap:4px;padding:4px 10px;border-radius:6px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text-sub);font-size:12px;font-weight:700;white-space:nowrap;cursor:pointer}.pd-chip:hover{border-color:var(--pd-rotom)}.pd-chip.is-active{background:var(--pd-accent);border-color:var(--pd-accent);color:var(--pd-on-accent);box-shadow:2px 2px 0 var(--pd-ink)}.pd-chip.is-muted{opacity:.5}.pd-badge{display:inline-flex;align-items:center;gap:3px;padding:2px 7px;border-radius:5px;font-size:11px;font-weight:700;white-space:nowrap;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.pd-badge-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-badge-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-badge-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-badge-accent{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-rotom)}#pd-app[data-pd-theme=dark] .pd-badge-accent{color:#ff6b7d}.pd-tier-4{background:var(--pd-tier-4-bg);border-color:var(--pd-tier-4-bd);color:var(--pd-tier-4)}.pd-tier-3{background:var(--pd-tier-3-bg);border-color:var(--pd-tier-3-bd);color:var(--pd-tier-3)}.pd-tier-2{background:var(--pd-tier-2-bg);border-color:var(--pd-tier-2-bd);color:var(--pd-tier-2)}.pd-tier-1{background:var(--pd-tier-1-bg);border-color:var(--pd-tier-1-bd);color:var(--pd-tier-1)}.pd-tier-0{background:var(--pd-tier-0-bg);border-color:var(--pd-tier-0-bd);color:var(--pd-tier-0)}.pd-kpi-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.pd-kpi-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}.pd-kpi{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-top:2.5px solid var(--pd-rotom);border-radius:8px;padding:7px 9px;display:flex;flex-direction:column;gap:2px}.pd-kpi-label{font-size:11px;color:var(--pd-text-muted);font-weight:700}.pd-kpi-val{font-size:14.5px;font-weight:900;color:var(--pd-text);font-variant-numeric:tabular-nums;white-space:nowrap}.pd-kpi-sub{font-size:10.5px;color:var(--pd-text-muted);font-variant-numeric:tabular-nums}.pd-bar{width:100%;height:7px;border-radius:4px;background:var(--pd-surface-3);border:1px solid var(--pd-border-soft);overflow:hidden}.pd-bar>i{display:block;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--pd-rotom) 0%,#ff5a36 100%);transition:width .2s ease}.pd-seg{display:inline-flex;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:7px;padding:2px;gap:2px}.pd-seg button{border:none;background:transparent;color:var(--pd-text-muted);font-size:12px;font-weight:700;padding:4px 10px;border-radius:5px;cursor:pointer;white-space:nowrap}.pd-seg button.is-active{background:var(--pd-accent);color:var(--pd-on-accent)}.pd-alert{padding:8px 10px;border-radius:8px;font-size:12px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub);display:flex;flex-direction:column;gap:4px}.pd-alert-warn{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);color:var(--pd-warn)}.pd-alert-good{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.pd-alert-danger{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.pd-input,.pd-select{width:100%;min-height:34px;padding:6px 10px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);color:var(--pd-text);font-size:13px}.pd-muted{color:var(--pd-text-muted);font-size:12px}.pd-num{font-variant-numeric:tabular-nums;white-space:nowrap}.pd-t-good{color:var(--pd-good);font-weight:700}.pd-t-warn{color:var(--pd-warn-strong);font-weight:700}.pd-t-danger{color:var(--pd-danger);font-weight:700}.pd-t-accent{color:var(--pd-cyan);font-weight:800}.pd-empty{text-align:center;padding:18px 12px;color:var(--pd-text-muted);font-size:12.5px;border:1.5px dashed var(--pd-border-soft);border-radius:9px;background:var(--pd-surface)}.pd-details{border:1.5px solid var(--pd-border);border-radius:9px;background:var(--pd-surface);overflow:hidden;box-shadow:var(--pd-card-shadow)}.pd-details>summary{list-style:none;cursor:pointer;padding:9px 11px;min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:800;color:var(--pd-text);user-select:none}.pd-details>summary::-webkit-details-marker{display:none}.pd-details-body{padding:8px 11px 10px;display:flex;flex-direction:column;gap:6px;border-top:1px solid var(--pd-border-soft)}.pd-modal-mask{position:fixed;inset:0;z-index:100020;background:#070a12c7;display:flex;align-items:center;justify-content:center;padding:16px}.pd-modal{width:min(420px,100%);max-height:84dvh;background:var(--pd-surface);color:var(--pd-text);border:3px solid var(--pd-rotom);border-radius:14px;box-shadow:var(--pd-shadow);padding:15px;display:flex;flex-direction:column;gap:11px;overflow:hidden}.pd-modal-list{overflow-y:auto;max-height:230px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.pd-sell-item{background:var(--pd-surface);border:1.5px solid var(--pd-border-soft);border-radius:6px;padding:6px 8px;display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:12px;color:var(--pd-text)}.pd-muted-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 9px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft);font-size:12px;color:var(--pd-text-sub)}.pd-nw-toast{position:fixed;top:max(12px,env(safe-area-inset-top));left:50%;transform:translate(-50%);z-index:100050;background:var(--pd-bezel-bg);color:#fff;border:2px solid var(--pd-rotom);border-radius:999px;padding:7px 14px;box-shadow:var(--pd-shadow);display:flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;white-space:nowrap}#pd-app .pd-chip.is-active{background:var(--pd-accent);color:var(--pd-on-accent);border-color:var(--pd-accent)}#pd-app .pd-card-sss{border-color:var(--pd-tier-4);border-left:5px solid var(--pd-tier-4);box-shadow:inset 0 0 0 1px var(--pd-tier-4),var(--pd-card-shadow)}#pd-app .pd-card-danger{border-color:var(--pd-danger-bd);border-left:4px solid var(--pd-danger)}#pd-app .pd-summary-card{gap:7px;border-top:3px solid var(--pd-rotom)}#pd-app .pd-sum-grid-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#pd-app .pd-sum-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}#pd-app .pd-sum-box{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 8px;display:flex;flex-direction:column;gap:3px;cursor:pointer;transition:border-color .14s,transform .1s}#pd-app .pd-sum-box:hover{border-color:var(--pd-rotom);transform:translateY(-1px)}#pd-app .pd-sum-lbl{font-size:10.5px;color:var(--pd-text-muted);font-weight:700}#pd-app .pd-sum-val{font-size:12.5px;font-weight:800;color:var(--pd-text)}#pd-app .pd-sum-row{background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-radius:8px;padding:7px 9px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:12px;cursor:pointer;transition:border-color .14s}#pd-app .pd-sum-row:hover{border-color:var(--pd-rotom)}#pd-app .pd-sum-row.is-highlight{background:var(--pd-accent-soft);border-color:var(--pd-rotom)}#pd-app .pd-train-card{gap:5px;padding:8px 10px}#pd-app .pd-train-row{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}#pd-app .pd-train-maxed{padding:5px 8px;border-radius:7px}#pd-app .pd-train-head-left{gap:4px;min-width:0}#pd-app .pd-train-head-right{gap:5px;flex-shrink:0}#pd-app .pd-train-eta{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-train-btn{min-height:24px;padding:2px 8px;font-size:11.5px}#pd-app .pd-train-bar{height:5px}#pd-app .pd-train-meta{display:flex;flex-direction:column;gap:1px;font-size:11px;line-height:1.32}#pd-app .pd-train-meta-line{white-space:normal;word-break:break-word}#pd-app .pd-ug-live-list{display:flex;flex-direction:column;gap:5px}#pd-app .pd-ug-live-item{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);border-left:3px solid var(--pd-rotom)}#pd-app .pd-ug-live-item.is-done{background:var(--pd-good-bg);border-color:var(--pd-good-bd);border-left:3px solid var(--pd-good)}#pd-app .pd-ug-live-title{font-size:12.5px;min-width:0}#pd-app .pd-ug-live-eta{font-size:12px;font-weight:800;white-space:nowrap;flex-shrink:0}#pd-app .pd-ug-live-sub{font-size:11px;line-height:1.25}#pd-app .pd-ug-live-geodes{gap:4px}#pd-app .pd-mega-compact{display:flex;flex-direction:column;gap:3px;padding:6px 8px;border-radius:7px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);font-size:12px;overflow:hidden}#pd-app .pd-mega-compact.is-hot{background:var(--pd-warn-bg);border-color:var(--pd-warn-bd);border-left:4px solid var(--pd-warn-strong);color:var(--pd-warn)}#pd-app .pd-mega-top{display:flex;align-items:center;justify-content:space-between;gap:6px;min-width:0}#pd-app .pd-mega-top-left{display:flex;align-items:center;flex-wrap:wrap;gap:4px;min-width:0;flex:1 1 auto}#pd-app .pd-mega-top-left .pd-badge{max-width:100%;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-top-right{display:flex;align-items:center;gap:5px;flex-shrink:0}#pd-app .pd-mega-status{font-size:11px;font-weight:800;white-space:nowrap}#pd-app .pd-mega-desc{font-size:11px;line-height:1.38;color:var(--pd-text-sub);white-space:normal;overflow-wrap:anywhere}#pd-app .pd-mega-prog{font-size:11px;line-height:1.38;color:var(--pd-cyan);background:var(--pd-accent-soft);border:1px solid var(--pd-border-soft);border-radius:5px;padding:3px 6px;white-space:normal;overflow-wrap:anywhere}#pd-app .pd-offer-row{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}#pd-app .pd-offer-sugs{display:flex;align-items:center;flex-wrap:wrap;gap:4px;font-size:11px}#pd-app .pd-offer-low{font-size:11px;line-height:1.35;white-space:normal;overflow-wrap:anywhere}.pd-mine-tag{display:inline-flex;align-items:center;font-style:normal;font-size:10px;font-weight:700;line-height:1;padding:2px 5px;border-radius:4px;margin-left:4px;vertical-align:middle}.pd-mine-tag.is-in{background:#0284c7;color:#fff}.pd-mine-tag.is-done{background:#d97706;color:#fff}.pd-nw-mine-tag{position:absolute;top:2px;right:2px;z-index:4;margin-left:0;pointer-events:none}.paoye-cm{margin:8px 0 4px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:8px}.paoye-cm[hidden]{display:none}.paoye-cm-h{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}.paoye-cm-h b{font-size:12.5px;color:var(--pd-rotom)}.paoye-cm-presets button{font-size:11px;padding:2px 7px;min-height:24px}.paoye-cm-r{display:flex;align-items:center;gap:8px}.paoye-cm-step{width:28px;height:28px;border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:15px;font-weight:700;cursor:pointer;flex:0 0 auto}.paoye-cm-t{position:relative;flex:1 1 auto;height:28px;display:flex;align-items:center}.paoye-cm-bar{position:absolute;left:0;right:0;height:8px;border-radius:999px;background:var(--pd-surface-3);overflow:hidden;pointer-events:none}.paoye-cm-zone{position:absolute;top:0;bottom:0;left:var(--pm-lo, 40%);width:calc(var(--pm-hi, 75%) - var(--pm-lo, 40%));background:var(--pd-good);opacity:.55}.paoye-cm-rare{position:absolute;top:0;bottom:0;left:var(--pm-at, 60%);right:0;background:var(--pd-warn-strong);opacity:.72}.paoye-cm-best{position:absolute;top:-1px;bottom:-1px;left:var(--pm-best, 60%);width:2px;background:var(--pd-text)}.paoye-cm-range{position:relative;z-index:2;width:100%;height:28px;margin:0;-webkit-appearance:none;appearance:none;background:transparent;cursor:pointer;touch-action:none}.paoye-cm-range::-webkit-slider-runnable-track{height:8px;background:transparent}.paoye-cm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:24px;height:24px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59;margin-top:-8px}.paoye-cm-range::-moz-range-track{height:8px;background:transparent}.paoye-cm-range::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--pd-surface);border:2.5px solid var(--pd-rotom);box-shadow:0 2px 6px #0f172a59}.paoye-cm-note{font-size:11.5px;line-height:1.45;color:var(--pd-text-sub)}.paoye-cm-note img{width:14px;height:14px;vertical-align:-2px}.paoye-gt{margin-top:10px;padding:10px 12px;border-radius:10px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);color:var(--pd-text);font-size:12px;display:flex;flex-direction:column;gap:7px}.paoye-gt-h{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom)}.paoye-gt-rec{display:flex;flex-direction:column;gap:3px;line-height:1.45}.paoye-gt-up{color:var(--pd-good);font-weight:700}.paoye-gt-dn{color:var(--pd-danger);font-weight:700}.paoye-gt-now{color:var(--pd-warn-strong);font-weight:700;font-size:11.5px}.paoye-gt-muted{color:var(--pd-text-muted);font-size:11px}.paoye-gt-ctl{display:grid;grid-template-columns:1fr 1fr;gap:6px}.paoye-gt-sel{border-radius:7px;border:1.5px solid var(--pd-border);background:var(--pd-surface);color:var(--pd-text);font-size:11.5px;padding:4px 6px}.paoye-gt-ds{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}.paoye-gt-d{padding:4px 3px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft);text-align:center;font-size:10.5px;display:flex;flex-direction:column;gap:1px}.paoye-gt-d .n{color:var(--pd-text-muted);font-size:10px}.paoye-gt-d.hate{border-color:var(--pd-good);background:var(--pd-good-bg)}.paoye-gt-d.both{border-color:var(--pd-warn-strong);background:var(--pd-warn-bg)}.paoye-gt-sum{display:flex;justify-content:space-between;gap:8px;font-size:11.5px;flex-wrap:wrap}.paoye-wt-pred{margin-top:8px;padding:8px 10px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-left:4px solid var(--pd-rotom);color:var(--pd-text);font-size:12px;line-height:1.5}.paoye-wt-pred .pwp-hd{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--pd-rotom);margin-bottom:4px}.paoye-wt-pred .pwp-good{color:var(--pd-good);font-weight:700}.paoye-wt-pred .pwp-warn{color:var(--pd-warn);font-weight:700}.paoye-wt-pred .pwp-bad{color:var(--pd-danger);font-weight:700}.paoye-wt-pred .pwp-note{font-size:11px;color:var(--pd-text-muted);margin-top:2px}.paoye-wt-badge{margin-top:4px;padding:4px 8px;border-radius:6px;font-size:11.5px;font-weight:700;line-height:1.4;font-variant-numeric:tabular-nums;border:1px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text-sub)}.paoye-wt-badge.ok{background:var(--pd-good-bg);border-color:var(--pd-good-bd);color:var(--pd-good)}.paoye-wt-badge.fail{background:var(--pd-danger-bg);border-color:var(--pd-danger-bd);color:var(--pd-danger)}.paoye-wt-badge.wait{background:var(--pd-accent-soft);border-color:var(--pd-rotom);color:var(--pd-cyan)}@media(max-width:1024px)and (pointer:coarse){#pd-app{left:50%;right:auto;top:50%;transform:translate(-50%,-50%);width:min(92vw,480px);height:min(86vh,780px);height:min(86dvh,780px)}.pd-btn,.pd-chip{min-height:36px}}@media(max-width:680px){#pd-fab.is-panel-open{display:none}#pd-app{top:var(--pd-mobile-top, calc(env(safe-area-inset-top) + 48px) );left:0;right:0;bottom:0;transform:none;width:100vw;max-width:100vw;height:auto;max-height:none;border-radius:14px 14px 0 0;border-left:none;border-right:none;border-bottom:none;border-top:3px solid var(--pd-rotom)}.pd-head{cursor:grab;height:42px;flex-basis:42px;touch-action:none}.pd-dock{padding:5px 5px max(10px,env(safe-area-inset-bottom))}.pd-drawer-mask{inset:42px 0 60px}.pd-input,.pd-select{font-size:16px;min-height:40px}.pd-btn{min-height:36px;padding:6px 11px}.pd-chip{min-height:34px;padding:5px 10px}.pd-modal-list{grid-template-columns:1fr}.paoye-gt-sel{font-size:16px;min-height:38px;padding:6px 8px}.paoye-cm-step{width:34px;height:34px;font-size:16px}.paoye-cm-presets{flex-wrap:wrap}.paoye-cm-presets button{min-height:28px;padding:3px 8px;font-size:11.5px}.paoye-cm-range{height:34px}.paoye-cm-range::-webkit-slider-thumb{width:28px;height:28px;margin-top:-10px}.pd-train-head-left{gap:4px}.pd-train-name{font-size:12.5px}.pd-train-eta{font-size:10.5px}.pd-head-ctx{display:none}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}.pd-mini-roster.is-6{grid-template-columns:repeat(3,minmax(0,1fr))}}.pd-head-ctx{font-size:11px;color:#94a3b8;max-width:112px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-drawer-home{background:var(--pd-rotom);color:#fff;border-color:var(--pd-rotom);font-weight:800}.pd-sp-box{position:relative;display:inline-flex;align-items:center;justify-content:center;overflow:hidden;flex-shrink:0;vertical-align:middle}.pd-sp-img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;display:block;transform-origin:center center}.pd-mon-ic{width:26px;height:26px}.pd-item-ic{width:22px;height:22px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-item-ic-lg{width:30px;height:30px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-inline-mon{display:inline-flex;align-items:center;gap:5px;min-width:0}.pd-body.is-home-body{padding:0;display:flex;flex-direction:column;background:#0a101d;color:#f8fafc}#pd-app[data-pd-theme=light] .pd-body.is-home-body{background:#0a101d;color:#f8fafc}.pd-home{position:relative;display:flex;flex-direction:column;justify-content:space-between;flex:1 0 auto;min-height:100%;gap:10px;padding:10px 10px max(14px,env(safe-area-inset-bottom));overflow:hidden;background:radial-gradient(rgba(255,255,255,.08) 1.3px,transparent 1.3px),linear-gradient(103deg,#0a101d 0% 47.5%,#f8fafc 47.7% 48.5%,#1262de 48.7%,#0c47b8);background-size:9px 9px,100% 100%}.pd-home-slash{position:absolute;inset:0;background:linear-gradient(103deg,transparent 48.5%,rgba(56,189,248,.12) 48.5%,rgba(56,189,248,.04) 70%,transparent 100%);pointer-events:none}.pd-home-bg-ball{position:absolute;right:-32px;top:72px;width:224px;height:224px;border-radius:50%;border:15px solid rgba(255,255,255,.16);pointer-events:none}.pd-home-bg-ball:before{content:"";position:absolute;left:-15px;right:-15px;top:50%;height:14px;margin-top:-7px;background:#ffffff29}.pd-home-bg-ball:after{content:"";position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;background:#1057cc;border:12px solid rgba(255,255,255,.22);box-sizing:border-box}.pd-home-trainer{position:relative;z-index:2;align-self:flex-end;width:min(232px,66%);background:#0b0f1af0;border:2px solid #2b3a55;border-radius:10px;padding:7px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:5px}.pd-home-tr-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-home-tr-name{font-size:13px;font-weight:900;color:#fff}.pd-home-tr-sub{font-size:10.5px;color:#94a3b8}.pd-home-ring{width:40px;height:40px;border-radius:50%;border:3.5px solid #e62438;background:#121827;color:#fff;font-size:11px;font-weight:900;display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-home-rotom-tag{font-size:10px;font-weight:900;letter-spacing:.3px;background:var(--pd-rotom);color:#fff;padding:2px 8px;border-radius:4px;transform:skew(-10deg);align-self:flex-start;box-shadow:2px 2px #05070c}.pd-home-stage{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) 168px;gap:4px;flex:1;align-items:center;min-height:272px}.pd-home-cards{display:flex;flex-direction:column;gap:8px;position:relative;z-index:3}.pd-home-card{position:relative;text-align:left;background:#fff;color:#0f172a;border:2.5px solid #07080d;border-radius:8px;padding:0 8px 6px;box-shadow:4px 4px #07080d;cursor:pointer;transform:rotate(-1.5deg);transition:transform .12s ease;overflow:hidden}.pd-home-card:hover{transform:rotate(-1.5deg) translate(4px)}.pd-home-card:active{transform:rotate(-1.5deg) translate(1px,1px)}.pd-hc-no{display:block;margin:0 -8px 4px;font-size:9.5px;font-weight:900;letter-spacing:.6px;padding:2px 8px;color:#fff}.pd-hc-crimson .pd-hc-no{background:#e62438}.pd-hc-amber .pd-hc-no{background:#f59e0b;color:#07080d}.pd-hc-cyan .pd-hc-no{background:#0ea5e9}.pd-hc-emerald .pd-hc-no{background:#10b981}.pd-hc-body{display:flex;align-items:center;gap:7px}.pd-hc-ic{width:26px;height:26px;border-radius:6px;background:#0f172a;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}.pd-hc-ic svg{width:14px;height:14px}.pd-hc-copy{flex:1;min-width:0;display:flex;flex-direction:column}.pd-hc-copy b{font-size:14.5px;font-weight:900;line-height:1.15;color:#0f172a}.pd-hc-copy span{font-size:10px;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-hc-stat{text-align:right;flex-shrink:0;display:flex;flex-direction:column}.pd-hc-stat small{font-size:8.5px;font-weight:900;color:#64748b}.pd-hc-stat b{font-size:12px;font-weight:900;color:#e62438;white-space:nowrap}.pd-hc-amber .pd-hc-stat b{color:#b45309}.pd-hc-cyan .pd-hc-stat b{color:#0369a1}.pd-hc-emerald .pd-hc-stat b{color:#15803d}.pd-home-hero{display:flex;align-items:flex-end;justify-content:center;pointer-events:none;position:relative;z-index:2;padding-bottom:2px}.pd-home-blastoise{width:214px;height:214px;margin-left:-34px;margin-bottom:-6px;overflow:visible;filter:drop-shadow(3px 0 0 #ffffff) drop-shadow(-3px 0 0 #ffffff) drop-shadow(0 3px 0 #ffffff) drop-shadow(0 -3px 0 #ffffff) drop-shadow(0 6px 0 rgba(5,7,12,.55))}.pd-home-brand-row{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-home-tiles{display:flex;align-items:center;gap:4px}.pd-home-tile{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;background:#fff;color:#07080d;border:2px solid #07080d;font-size:13.5px;font-weight:900;box-shadow:2px 2px #07080d}.pd-home-tile.is-cyan{background:#0ea5e9;color:#fff}.pd-home-tile.is-red{background:#e62438;color:#fff}.pd-home-tile.is-amber{background:#f59e0b;color:#07080d}.pd-home-hint{font-size:10.5px;font-weight:900;color:#fde047;background:#0a101deb;border:1.5px solid #f59e0b;border-radius:6px;padding:3px 8px;white-space:nowrap;box-shadow:2px 2px #05070c}.pd-home-quick{position:relative;z-index:2;background:#0a0f1bf0;border:2px solid #f59e0b;border-radius:10px;padding:8px 10px;box-shadow:3px 3px #05070c;display:flex;flex-direction:column;gap:6px}.pd-home-qhead{display:flex;align-items:center;justify-content:space-between;font-size:12px;font-weight:900;color:#fde047}.pd-home-qpill{font-size:11px;font-weight:800;padding:3px 8px;border-radius:6px;border:1.5px solid #38bdf8;background:#17253d;color:#e0f2fe;cursor:pointer}.pd-home-qpill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-home-qpill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-home-qpill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-home-foot{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-home-fbtn{display:flex;align-items:center;justify-content:center;gap:5px;padding:9px 6px;border-radius:8px;border:2px solid #334155;background:#101829f0;color:#f8fafc;font-size:11.5px;font-weight:800;cursor:pointer;box-shadow:2px 2px #05070c}.pd-home-fbtn svg{width:15px;height:15px;flex-shrink:0}.pd-home-fbtn:hover{border-color:var(--pd-rotom);background:#1e2942}.pd-team-sprite{display:flex;justify-content:center;align-items:center;height:58px;margin:2px 0}.pd-team-sp{width:56px;height:56px}.pd-train-top{flex-wrap:nowrap;gap:6px}.pd-train-head-left{display:inline-flex;align-items:center;gap:4px;min-width:0;flex:1 1 auto;overflow:hidden}.pd-train-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-train-head-right{display:inline-flex;align-items:center;gap:5px;flex-shrink:0}.pd-shiny-hero-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.pd-shiny-hero-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}.pd-shiny-big{font-size:16px;font-weight:900;color:var(--pd-text)}.pd-shiny-big b{font-size:20px;color:var(--pd-warn-strong)}.pd-shiny-hero-art{width:84px;height:84px;border-radius:12px;background:var(--pd-surface-2);border:2px solid var(--pd-border);display:flex;align-items:center;justify-content:center;flex-shrink:0}.pd-shiny-art-img{width:74px;height:74px}.pd-berry-2col{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-berry-tile{display:flex;align-items:center;gap:7px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-shiny-track{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-shiny-node{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center}.pd-shiny-node.is-first{border-color:var(--pd-warn-bd);background:var(--pd-warn-bg)}.pd-shiny-node.is-starf{border-color:var(--pd-cyan)}.pd-shiny-node b{font-size:13px;color:var(--pd-text)}.pd-shiny-node-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-berry-4col{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.pd-berry-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-berry-mini-lbl{font-size:10px;font-weight:700;color:var(--pd-text-sub);white-space:nowrap}.pd-egg-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-egg-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 7px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);text-align:center}.pd-egg-card.is-shiny{border-color:#f59e0b;background:var(--pd-warn-bg)}.pd-egg-card.is-empty{border-style:dashed;border-color:var(--pd-border-soft);box-shadow:none;justify-content:center;min-height:86px}.pd-egg-top{width:100%;display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-egg-slot{font-size:10px;font-weight:800;color:var(--pd-text-muted)}.pd-egg-sprite{height:48px;display:flex;align-items:center;justify-content:center}.pd-egg-sp{width:46px;height:46px}.pd-egg-name{font-size:12px;color:var(--pd-text)}.pd-egg-eta{font-size:11px;color:var(--pd-text-sub)}.pd-mini-roster{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}.pd-mini-roster.is-6{grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.pd-mini-mon{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:48px;padding:3px 4px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);text-align:center;min-width:0}.pd-mini-mon.is-lend{border-color:#38bdf8;background:#38bdf824}.pd-mini-sp{width:34px;height:34px}.pd-mini-nm{font-size:10px;font-weight:700;color:var(--pd-text);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mini-rk{font-size:9.5px;font-weight:800;color:var(--pd-text-sub);white-space:nowrap}.pd-mini-mon.is-lend .pd-mini-rk{color:var(--pd-cyan)}.pd-mega-hot-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:7px}.pd-mega-hot-card{display:flex;flex-direction:column;gap:4px;min-width:0;overflow:hidden;padding:7px 8px;border-radius:9px;background:var(--pd-surface);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-mega-hot-head{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;flex-wrap:wrap}.pd-mega-hot-art{position:relative;height:56px;display:flex;align-items:center;justify-content:center}.pd-mega-hot-sp{width:52px;height:52px}.pd-mega-gem-badge{position:absolute;right:8px;bottom:0;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);border-radius:50%;padding:2px}.pd-mega-hot-name{font-size:12.5px;text-align:center;color:var(--pd-text);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-mega-hot-sub{font-size:10.5px;line-height:1.32;text-align:center;color:var(--pd-text-muted);white-space:normal;overflow-wrap:anywhere}.pd-hub-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-hub-tile{text-align:left;display:flex;flex-direction:column;gap:3px;padding:8px 9px;border-radius:9px;background:var(--pd-surface);color:var(--pd-text);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink);cursor:pointer}.pd-hub-tile:hover{border-color:var(--pd-rotom)}.pd-hub-top{display:flex;align-items:center;justify-content:space-between;gap:4px}.pd-hub-sp{width:34px;height:34px}.pd-hub-title{font-size:12.5px;font-weight:900;color:var(--pd-text)}.pd-hub-sub{font-size:10.5px;color:var(--pd-text-muted)}.pd-raid-boss{display:flex;align-items:center;gap:7px;min-width:0;flex:1}.pd-boss-sp{width:44px;height:44px}.pd-raid-rate{font-size:15px;font-weight:900}.pd-lg-card{position:relative;overflow:hidden;border-left:4px solid var(--pd-lg-accent, var(--pd-rotom))}.pd-lg-kanto{--pd-lg-accent: #e62438}.pd-lg-johto{--pd-lg-accent: #eab308}.pd-lg-hoenn{--pd-lg-accent: #0ea5e9}.pd-lg-sinnoh{--pd-lg-accent: #8b5cf6}.pd-lg-unova{--pd-lg-accent: #14b8a6}.pd-lg-kalos{--pd-lg-accent: #ec4899}.pd-lg-aces{display:flex;align-items:center;gap:6px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-lg-ace{position:relative;flex:1 1 0%;min-width:0;display:flex;flex-direction:column;align-items:center;gap:2px;padding:3px 2px;border-radius:6px;background:var(--pd-surface);border:1px solid var(--pd-border-soft)}.pd-lg-ace.is-champ{border-color:var(--pd-lg-accent, #f59e0b);background:var(--pd-warn-bg)}.pd-lg-ace-sp{width:38px;height:38px}.pd-lg-ace-tag{font-size:9px;font-weight:800;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}.pd-lg-ace.is-champ .pd-lg-ace-tag{color:var(--pd-warn-strong)}.pd-mp-adv-card{border-color:#f59e0b}.pd-mp-adv-list{display:flex;flex-direction:column;gap:6px}.pd-mp-adv-row{display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-mp-adv-sp{width:40px;height:40px}.pd-mp-adv-info{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}.pd-mp-adv-delta{text-align:right;flex-shrink:0;display:flex;flex-direction:column;align-items:flex-end;gap:2px}.pd-bloc-queue{display:flex;flex-direction:column;gap:4px}.pd-bloc-row{display:flex;align-items:center;gap:6px;padding:5px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-bloc-row.is-burst{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-bloc-idx{font-size:11px;font-weight:900;color:var(--pd-text-muted);min-width:24px}.pd-bloc-row.is-burst .pd-bloc-idx{color:var(--pd-rotom)}.pd-bloc-name{flex:1;min-width:0;font-size:12px;color:var(--pd-text);white-space:nowrap}.pd-bloc-sec{flex-shrink:0}.pd-top2-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}.pd-pick-card{display:flex;flex-direction:column;gap:4px;padding:8px;border-radius:9px;background:var(--pd-surface-2);border:2px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-pick-card.is-t0{border-color:#f59e0b}.pd-pick-art,.pd-trade-mini-art{height:50px;display:flex;align-items:center;justify-content:center}.pd-pick-sp{width:48px;height:48px}.pd-pick-name,.pd-trade-mini-nm{font-size:12px;text-align:center;color:var(--pd-text)}.pd-pick-sub{font-size:10.5px;text-align:center;color:var(--pd-text-sub)}.pd-pick-reason{font-size:10.5px;text-align:center;color:var(--pd-text-muted);min-height:28px}.pd-top3-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.pd-trade-mini{display:flex;flex-direction:column;align-items:center;gap:3px;padding:6px 4px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-matrix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}.pd-sell-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 3px;border-radius:7px;text-align:center;border:1.5px solid var(--pd-border)}.pd-sell-tile.is-sell{background:var(--pd-surface);color:var(--pd-text);box-shadow:2px 2px 0 var(--pd-ink)}.pd-sell-tile.is-shield{background:var(--pd-surface-2);color:var(--pd-text-muted);border-style:dashed}.pd-sell-tile-nm{font-size:10px;font-weight:800;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.pd-sell-tile-sub{font-size:9.5px;color:var(--pd-text-muted);white-space:nowrap}.pd-nw-ug-pill{display:inline-flex;align-items:center;gap:4px;margin:0 0 6px;padding:3px 9px;border-radius:6px;border:2px solid #07080d;font-size:11px;font-weight:900;cursor:pointer;box-shadow:2px 2px #07080d}.pd-nw-ug-pill.is-accent{background:#e62438;color:#fff}.pd-nw-ug-pill.is-good{background:#15803d;color:#fff}.pd-nw-ug-pill.is-warn{background:#f59e0b;color:#07080d}.pd-nw-ug-pill.is-danger{background:#dc2626;color:#fff}.pd-nw-rotom-strip{display:flex;align-items:center;gap:7px;width:100%;margin:0 0 8px;padding:6px 10px;border-radius:8px;border:2px solid #e62438;background:var(--pd-surface);color:var(--pd-text);font-size:12px;font-weight:800;cursor:pointer;box-shadow:2px 2px 0 var(--pd-ink);text-align:left}.pd-nw-strip-tag{font-size:10px;font-weight:900;padding:1px 6px;border-radius:4px;background:#e62438;color:#fff;transform:skew(-10deg);flex-shrink:0}.pd-nw-adv-hud{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin:0 0 8px;padding:5px 8px;border-radius:8px;border:2px solid #e62438;background:var(--pd-bezel-bg);color:#f8fafc;box-shadow:2px 2px #05070c}.pd-nw-hud-pill{font-size:11px;font-weight:800;padding:2px 7px;border-radius:5px;border:1.5px solid #334155;background:#161d2e;color:#e2e8f0;cursor:pointer}.pd-nw-hud-pill.is-hot{border-color:#ef4444;background:#3b131e;color:#fecdd3}.pd-nw-hud-pill.is-warn{border-color:#f59e0b;background:#38250b;color:#fde68a}.pd-nw-hud-pill.is-good{border-color:#22c55e;background:#0f2f21;color:#bbf7d0}.pd-raid-draw-lane{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:6px}.pd-raid-draw-tile{display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 4px;border-radius:8px;border:1.5px solid var(--pd-border);background:var(--pd-surface-2);text-align:center}.pd-raid-draw-tile.is-drawn{border-color:var(--pd-rotom);background:var(--pd-danger-bg)}.pd-raid-draw-tile.is-next{border-color:var(--pd-good);background:var(--pd-good-bg)}.pd-draw-sp{width:42px;height:42px}.pd-raid-draw-name{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.2}.pd-raid-draw-sub{font-size:10px;color:var(--pd-text-sub);line-height:1.2}@media(max-width:680px){.pd-home{gap:10px;padding:8px 10px max(14px,env(safe-area-inset-bottom))}.pd-home-trainer{width:100%;align-self:stretch}.pd-home-stage{grid-template-columns:minmax(0,1fr) 156px;gap:4px;align-items:center;flex:1;min-height:296px}.pd-home-cards{gap:10px}.pd-home-card{padding:0 10px 9px}.pd-home-blastoise{width:196px;height:196px;margin-left:-26px}}#pd-fab.is-autofarm{width:auto;border-radius:0;justify-content:flex-start}#pd-fab:focus-visible{outline:none}#pd-fab:focus-visible .pd-fab-orb{box-shadow:0 0 0 3px var(--pd-cyan),2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-peek{opacity:.9;transform:none}#pd-fab.is-autofarm .pd-fab-orb{border-color:#22c55e;box-shadow:0 0 0 2.5px #22c55e61,2.5px 2.5px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-orb{border-color:#f59e0b;box-shadow:0 0 0 2.5px #f59e0b5c,2.5px 2.5px #07080d}#pd-fab.is-autofarm .pd-fab-dot{display:block;background:#22c55e;box-shadow:0 0 0 2px #07080d}#pd-fab.is-autofarm.is-af-paused .pd-fab-dot{background:#f59e0b}#pd-fab.is-autofarm.has-alert .pd-fab-dot{background:#ef4444}#pd-fab.is-autofarm .pd-fab-af-tip{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:2px;min-width:84px;max-width:158px;padding:5px 10px 5px 9px;border-radius:10px;border:2px solid var(--pd-rotom);border-left:4px solid #22c55e;background:var(--pd-surface);color:var(--pd-text);box-shadow:2.5px 2.5px 0 var(--pd-ink),0 4px 14px #00000057;text-align:left;pointer-events:none;transition:transform .16s ease}#pd-fab[data-pd-theme=dark].is-autofarm .pd-fab-af-tip{background:var(--pd-bezel-bg);color:#f8fafc}#pd-fab.is-autofarm.is-af-paused .pd-fab-af-tip{border-left-color:#f59e0b}#pd-fab.is-autofarm.is-af-pickup .pd-fab-af-tip{border-color:#22c55e;border-left-color:#22c55e}#pd-fab.is-autofarm:hover .pd-fab-af-tip{transform:translateY(-1px)}#pd-fab .pd-fab-af-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:900;line-height:1.1;letter-spacing:.3px;color:var(--pd-good)}#pd-fab.is-af-paused .pd-fab-af-badge{color:var(--pd-warn-strong)}#pd-fab .pd-fab-af-pulse{width:7px;height:7px;border-radius:50%;background:#22c55e;box-shadow:0 0 6px #22c55ed9;flex-shrink:0}#pd-fab.is-af-paused .pd-fab-af-pulse{background:#f59e0b;box-shadow:0 0 6px #f59e0bd9}#pd-fab .pd-fab-af-stone{width:100%;font-size:11.5px;font-weight:800;line-height:1.25;color:var(--pd-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}#pd-fab[data-pd-theme=dark] .pd-fab-af-stone{color:#f8fafc}@media(max-width:680px){#pd-fab.is-autofarm .pd-fab-af-tip{max-width:136px;padding:4px 8px}}.pd-af-card{gap:8px}#pd-app .pd-af-main-btn{min-height:38px;font-size:13.5px;font-weight:900;letter-spacing:.4px;display:inline-flex;align-items:center;justify-content:center;gap:7px;box-shadow:2px 2px 0 var(--pd-ink)}#pd-app .pd-af-main-btn.is-running{background:#15803d;border-color:#166534;color:#fff}#pd-app .pd-af-main-btn.is-running:hover{background:#dc2626;border-color:#991b1b}.pd-af-btn-dot{width:8px;height:8px;border-radius:50%;background:#86efac;box-shadow:0 0 6px #86eface6;flex-shrink:0}.pd-af-now{display:flex;flex-direction:column;gap:6px;padding:7px 9px;border-radius:8px;background:var(--pd-surface-2);border:1px solid var(--pd-border-soft)}.pd-af-now-head{display:flex;align-items:center;justify-content:space-between;gap:6px}.pd-af-now-label{font-size:11px;font-weight:900;color:var(--pd-text-sub)}.pd-af-now-label.is-run{color:var(--pd-good)}.pd-af-now-label.is-warn{color:var(--pd-warn-strong)}.pd-af-now-meta{font-size:11px;font-weight:700;color:var(--pd-text-muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-stones{display:flex;flex-wrap:wrap;gap:6px}.pd-af-stone{display:inline-flex;align-items:center;gap:5px;padding:4px 8px;border-radius:7px;background:var(--pd-surface);border:1.5px solid var(--pd-border);box-shadow:1.5px 1.5px 0 var(--pd-ink);font-size:12px;color:var(--pd-text);max-width:100%}.pd-af-stone-ic{width:20px;height:20px;object-fit:contain;image-rendering:pixelated;flex-shrink:0}.pd-af-stone-name{font-size:12px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pd-af-empty{font-size:11.5px}.pd-af-team{font-size:11px;font-weight:700;color:var(--pd-text-sub);line-height:1.4;overflow-wrap:anywhere}.pd-check-lbl{display:inline-flex;align-items:center;gap:5px;cursor:pointer;font-size:12px;color:var(--pd-text);line-height:1.35}.pd-select-sm{padding:3px 6px;font-size:11.5px;min-width:72px}.pd-belue-list{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft)}.pd-belue-bar{display:flex;flex-direction:column;gap:6px;padding:8px 9px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-wish-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:6px}.pd-wish-tile{display:flex;flex-direction:column;gap:3px;padding:6px 7px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border-soft);min-width:0}.pd-wish-tile.is-next{background:var(--pd-surface);border:2px solid var(--pd-rotom);box-shadow:2px 2px 0 var(--pd-ink)}.pd-wish-tile.is-egg{background:var(--pd-warn-bg);border-color:var(--pd-warn-strong)}.pd-wish-tile.is-rare{border-color:var(--pd-accent)}.pd-wish-sp-wrap{display:flex;justify-content:center;padding:2px 0}.pd-wish-sp{width:36px;height:36px;object-fit:contain;image-rendering:pixelated}.pd-wish-lbl{font-size:11.5px;font-weight:800;color:var(--pd-text);line-height:1.3;overflow-wrap:anywhere}.pd-sp-subblock{display:flex;flex-direction:column;gap:4px;padding-top:6px;border-top:1px dashed var(--pd-border-soft)}.pd-af-blocked{display:flex;flex-direction:column;gap:4px;padding-top:5px;border-top:1px dashed var(--pd-border-soft)}.pd-arceus-sim{display:flex;flex-direction:column;gap:6px;padding:7px 8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-ban-res{display:flex;flex-direction:column;gap:6px;padding:8px;border-radius:8px;background:var(--pd-surface-2);border:1.5px solid var(--pd-border)}.pd-ban-diff-list{display:flex;flex-direction:column;gap:4px}.pd-card-title{justify-content:flex-start;line-height:1.3}.pd-ric{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;border:1.5px solid var(--pd-border-soft);background:var(--pd-surface-2);color:var(--pd-text);flex-shrink:0;box-shadow:1.5px 1.5px 0 var(--pd-ink)}.pd-ric svg{width:14px;height:14px;display:block}.pd-ric.is-accent{border-color:#38bdf88c;color:var(--pd-accent);background:#38bdf81a}.pd-ric.is-danger{border-color:#ff3b308c;color:var(--pd-rotom);background:#ff3b301a}.pd-ric.is-warn{border-color:#f59e0b8c;color:var(--pd-warn);background:#f59e0b1a}.pd-ric.is-good{border-color:#34d3998c;color:var(--pd-good);background:#34d3991a}.pd-ug-target-box{display:flex;flex-direction:column;gap:4px;padding:6px 8px;border-radius:7px;background:var(--pd-surface-2);border:1.5px dashed var(--pd-warn)}.pd-offer-hi-box{display:flex;flex-direction:column;gap:5px;padding:6px 7px;border-radius:8px;background:#34d3990f;border:1.5px solid rgba(52,211,153,.35)}#pd-app .pd-offer-row.is-hi{border-color:#34d39973}' : "";
     (document.head || document.documentElement).appendChild(st);
   }
   function bootUI() {
