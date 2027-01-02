@@ -4153,10 +4153,10 @@
       const used = { "berry-sitrus": 0, "berry-pecha": 0, "berry-oran": 0 };
       let totalUsed = 0;
       let eggsAdded = 0;
-      const baseEggMs = Number(T.CONFIG?.PENSION?.EGG_MS) || 60 * 60 * 1e3;
       const pickBestBerry = () => {
-        const curProg = Number(G.S?.pension?.egg) || 0;
-        const remMin = curProg > 0 && curProg < baseEggMs ? Math.max(1, (baseEggMs - curProg) / 6e4) : 60;
+        const goalMs = Math.max(6e4, Number(G.pensionEggGoal?.()) || 60 * 60 * 1e3);
+        const curProg = Math.max(0, Number(G.S?.pension?.egg) || 0);
+        const remMin = curProg < goalMs ? Math.max(1, (goalMs - curProg) / 6e4) : goalMs / 6e4;
         if (remMin >= 26 && stockOf("berry-sitrus") > 0) return "berry-sitrus";
         if (remMin >= 12 && stockOf("berry-pecha") > 0) return "berry-pecha";
         if (remMin < 12 && stockOf("berry-oran") > 0) return "berry-oran";
@@ -8081,6 +8081,27 @@
         }
       } catch {
       }
+      const zObj = T.LegendZones?.get?.(zid) || null;
+      const foeId = (zObj && typeof T.LegendZones?.eliteFoe === "function" ? T.LegendZones.eliteFoe(zObj) : null) || zid;
+      const foeTypes = G.DEX?.[foeId]?.types || [];
+      const chart = T.TYPE_CHART || {};
+      const typeScore = (m) => {
+        const mTypes = G.DEX?.[m.id]?.types || [];
+        if (!mTypes.length || !foeTypes.length) return 1;
+        let bestOff = 1;
+        for (const at of mTypes) {
+          let mul = 1;
+          for (const dt of foeTypes) mul *= chart[at]?.[dt] ?? 1;
+          if (mul > bestOff) bestOff = mul;
+        }
+        let worstDef = 1;
+        for (const ft of foeTypes) {
+          let mul = 1;
+          for (const dt of mTypes) mul *= chart[ft]?.[dt] ?? 1;
+          if (mul > worstDef) worstDef = mul;
+        }
+        return bestOff / Math.sqrt(Math.max(0.5, worstDef));
+      };
       const avail = getBattleAvailableMons(T, { mode: "battle" }).filter((m) => {
         if (!m || !m.uid || !m.id || m.lent) return false;
         try {
@@ -8092,8 +8113,8 @@
         const ra = typeof G.rankOf === "function" ? G.rankOf(a) : Number(a.rank) || 0;
         const rb = typeof G.rankOf === "function" ? G.rankOf(b) : Number(b.rank) || 0;
         const la = Number(a.level) || 1, lb = Number(b.level) || 1;
-        const sa = la * 100 + ra * 320 + (a.shiny ? 90 : 0);
-        const sb = lb * 100 + rb * 320 + (b.shiny ? 90 : 0);
+        const sa = (la * 100 + ra * 320 + (a.shiny ? 90 : 0)) * (0.7 + 0.3 * Math.min(2.5, typeScore(a)));
+        const sb = (lb * 100 + rb * 320 + (b.shiny ? 90 : 0)) * (0.7 + 0.3 * Math.min(2.5, typeScore(b)));
         return sb - sa;
       });
       const picked = [];
@@ -8204,7 +8225,22 @@
             try {
               if (!T.Game.S.eventTeams) T.Game.S.eventTeams = {};
               T.Game.S.eventTeams[`zone:${spot.zoneId}`] = teamUids;
-              T.Adventure.startZone(Number(spot.zoneId), wantTier);
+              if (T.Adventure.startZone(Number(spot.zoneId), wantTier) && !silent) {
+                try {
+                  T.App?.show?.("adventure");
+                } catch {
+                }
+              }
+              try {
+                T.Game?.save?.();
+              } catch {
+              }
+              if (!silent) {
+                try {
+                  T.App?.refresh?.();
+                } catch {
+                }
+              }
             } catch {
             }
           }
@@ -8236,7 +8272,22 @@
             try {
               if (!T.Game.S.eventTeams) T.Game.S.eventTeams = {};
               T.Game.S.eventTeams[`zone:${zid}`] = teamUids;
-              T.Adventure.startZone(zid, wantTier);
+              if (T.Adventure.startZone(zid, wantTier) && !silent) {
+                try {
+                  T.App?.show?.("adventure");
+                } catch {
+                }
+              }
+              try {
+                T.Game?.save?.();
+              } catch {
+              }
+              if (!silent) {
+                try {
+                  T.App?.refresh?.();
+                } catch {
+                }
+              }
             } catch {
             }
           }
@@ -8288,7 +8339,15 @@
         return null;
       }
       const adv = T.Game.S.adv || {};
-      if (adv.paused || adv.pending) return null;
+      if (adv.paused) {
+        if (this._state.phase !== "paused") {
+          this._state.phase = "paused";
+          this._state.statusText = "\u5192\u9669\u5DF2\u6682\u505C\uFF0C\u8BF7\u5728\u6E38\u620F\u5185\u53D6\u6D88\u6682\u505C\u4EE5\u7EE7\u7EED\u81EA\u52A8\u57AB\u7403";
+          emitEvent("burn-auto-update", this.getSnapshot());
+        }
+        return null;
+      }
+      if (adv.pending) return null;
       const quickPred = predictBossCatchBall(T, {
         zoneId: this._state.targetZoneId,
         mode: this._state.targetMode,
@@ -8298,7 +8357,6 @@
       const atActiveSpot = !!(this._activeSpot && this._isAtSpotNow(T, this._activeSpot));
       const urgentLastBall = !!(quickPred && quickPred.burnNeeded <= 0 && !atTarget);
       const onDesiredGround = quickPred && quickPred.burnNeeded <= 0 ? atTarget : atActiveSpot || this._activeSpot === null && atTarget && !this._state.burnSpotName;
-      if (adv.battle && onDesiredGround && !urgentLastBall) return null;
       this._busy = true;
       try {
         if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
@@ -8331,9 +8389,21 @@
           return null;
         }
         const burnLeft = pred ? pred.burnNeeded : 0;
+        const prevLeft = this._state.burnRemaining;
         this._state.burnRemaining = burnLeft;
         this._state.useBall = pred?.useBall ?? null;
         this._state.berryKey = pred?.berryKey || null;
+        if (adv.battle && onDesiredGround && !urgentLastBall) {
+          if (burnLeft > 0 && this._activeSpot) {
+            this._state.phase = "burning";
+            const nextTxt = `\u5728\u300C${this._activeSpot.name}\u300D\u9AD8\u901F\u57AB\u7403\u4E2D \xB7 \u8FD8\u5DEE ${burnLeft} \u7403\u5207\u56DE\u6293\u300C${this._state.targetName}\u300D`;
+            if (this._state.statusText !== nextTxt || prevLeft !== burnLeft) {
+              this._state.statusText = nextTxt;
+              emitEvent("burn-auto-update", this.getSnapshot());
+            }
+          }
+          return null;
+        }
         if (burnLeft <= 0) {
           this._state.phase = "catching";
           this._activeSpot = null;
@@ -8460,15 +8530,52 @@
     let sliceStart = performance.now();
     let lastPaint = sliceStart;
     let cancelled = false;
+    let ac = null;
+    try {
+      if (typeof AbortController === "function") ac = new AbortController();
+    } catch {
+    }
+    const listeners2 = /* @__PURE__ */ new Set();
+    const fallbackSignal = {
+      get aborted() {
+        return cancelled;
+      },
+      addEventListener(type, fn) {
+        if (type !== "abort" || typeof fn !== "function") return;
+        if (cancelled) {
+          try {
+            fn();
+          } catch {
+          }
+          return;
+        }
+        listeners2.add(fn);
+      },
+      removeEventListener(type, fn) {
+        if (type === "abort") listeners2.delete(fn);
+      }
+    };
     return {
       cancel() {
+        if (cancelled) return;
         cancelled = true;
+        try {
+          ac?.abort?.();
+        } catch {
+        }
+        for (const fn of Array.from(listeners2)) {
+          try {
+            fn();
+          } catch {
+          }
+        }
+        listeners2.clear();
       },
       get cancelled() {
         return cancelled;
       },
       get signal() {
-        return { aborted: cancelled };
+        return ac ? ac.signal : fallbackSignal;
       },
       async yieldFrame() {
         if (cancelled) throw new DOMException("TaskCancelled", "AbortError");
@@ -15505,7 +15612,9 @@
       if (!fsArena) return null;
       if (budget?.signal) {
         if (budget.signal.aborted) return null;
-        budget.signal.addEventListener("abort", onAbort, { once: true });
+        if (typeof budget.signal.addEventListener === "function") {
+          budget.signal.addEventListener("abort", onAbort, { once: true });
+        }
       }
       task = T.FightSearch.start({
         arena: fsArena,
@@ -15546,7 +15655,7 @@
       return null;
     } finally {
       if (timer) clearTimeout(timer);
-      if (budget?.signal) {
+      if (budget?.signal && typeof budget.signal.removeEventListener === "function") {
         try {
           budget.signal.removeEventListener("abort", onAbort);
         } catch {
@@ -15579,7 +15688,9 @@
       if (!ground) return null;
       if (budget?.signal) {
         if (budget.signal.aborted) return null;
-        budget.signal.addEventListener("abort", onAbort, { once: true });
+        if (typeof budget.signal.addEventListener === "function") {
+          budget.signal.addEventListener("abort", onAbort, { once: true });
+        }
       }
       task = T.RoadSearch.start({
         ground,
@@ -15618,7 +15729,7 @@
       return null;
     } finally {
       if (timer) clearTimeout(timer);
-      if (budget?.signal) {
+      if (budget?.signal && typeof budget.signal.removeEventListener === "function") {
         try {
           budget.signal.removeEventListener("abort", onAbort);
         } catch {
@@ -20932,7 +21043,7 @@
     const headHtml = `<div class="pd-card" style="padding:10px 12px">
     <div class="pd-row">
       <div>
-        <div class="pd-card-title">\u7EC3\u7EA7\u5B9E\u65F6\u6548\u7387</div>
+        <div class="pd-card-title">${rotomIcon("bolt", "accent")}<span>\u7EC3\u7EA7\u5B9E\u65F6\u6548\u7387</span></div>
         <div class="pd-muted">${escHtml(data.sourceLabel)} \xB7 \u57FA\u51C6 <b class="pd-num pd-t-accent">${fmtNum(data.blendedBase)} XP/h</b></div>
       </div>
       <div class="pd-seg" data-pd-seg="candyAt">
@@ -20943,7 +21054,7 @@
     </div>
   </div>`;
     const teamRows = data.rows.length ? `<div class="pd-card pd-train-card">
-        <div class="pd-card-title">\u51FA\u6218\u961F\u4F0D\uFF08${data.rows.length} \u5BA0\uFF09</div>
+        <div class="pd-card-title">${rotomIcon("ball", "danger")}<span>\u51FA\u6218\u961F\u4F0D\uFF08${data.rows.length} \u5BA0\uFF09</span></div>
         ${data.rows.map((r, idx) => {
       const name = escHtml(monName(T, r.id));
       const ic = monSpriteImg(T, r.id, !!r.shiny, "pd-mon-ic", name);
@@ -20976,7 +21087,7 @@
       </div>` : '<div class="pd-empty">\u5F53\u524D\u51FA\u6218\u961F\u4F0D\u4E3A\u7A7A</div>';
     const nurseryHtml = `<div class="pd-card pd-train-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u57F9\u80B2\u5C4B\u7ECF\u9A8C\u6EE1\u7EA7\u8FDB\u5EA6\uFF08${nursery.length} \u5BA0\uFF09</span>
+      <span class="pd-card-title">${rotomIcon("egg", "good")}<span>\u57F9\u80B2\u5C4B\u7ECF\u9A8C\u6EE1\u7EA7\u8FDB\u5EA6\uFF08${nursery.length} \u5BA0\uFF09</span></span>
       <button class="pd-btn-link" data-pd-act="go-tab" data-pd-group="monitor" data-pd-tab="nursery">\u770B\u95EA\u5149\u86CB\u9884\u6D4B \u2197</button>
     </div>
     ${nursery.length ? nursery.map((x, idx) => {
@@ -21049,7 +21160,7 @@
     </div>`;
       compareCard = `<div class="pd-card">
       <div class="pd-row">
-        <span class="pd-card-title">\u91CE\u751F\u9047\u95EA\u7CBE\u51C6\u9884\u6D4B\uFF08\u5BF9\u7167\u5E8F\u5217\uFF09</span>
+        <span class="pd-card-title">${rotomIcon("radar", "accent")}<span>\u91CE\u751F\u9047\u95EA\u7CBE\u51C6\u9884\u6D4B</span></span>
         ${pred.buffOn ? '<span class="pd-badge pd-badge-good">\u661F\u6843\u679C\u751F\u6548\u4E2D</span>' : '<span class="pd-badge">\u5E38\u89C4\u6982\u7387</span>'}
       </div>
       <div class="pd-kpi-grid">
@@ -21070,7 +21181,7 @@
       if (nodes.length) {
         trackCard = `<div class="pd-card">
         <div class="pd-row">
-          <span class="pd-card-title">\u540E\u7EED 4 \u6B21\u9047\u95EA\u8282\u70B9\u8F68\u8FF9\uFF08\u5F00\u661F\u6843\xD72 \u5BF9\u7167\uFF09</span>
+          <span class="pd-card-title">${rotomIcon("sparkle", "warn")}<span>\u540E\u7EED 4 \u6B21\u9047\u95EA\u8F68\u8FF9</span></span>
           <span class="pd-badge">1 \u5C4F\u76F4\u89C8</span>
         </div>
         <div class="pd-shiny-track">
@@ -21088,7 +21199,7 @@
     }
     const berryCard = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u6838\u5FC3\u9047\u95EA\u6811\u679C\u51B3\u7B56\uFF08\u4EC5\u5B9E\u6218 2 \u679C\uFF09</span>
+      <span class="pd-card-title">${rotomIcon("berry", "good")}<span>\u6838\u5FC3\u9047\u95EA\u6811\u679C\u51B3\u7B56</span></span>
       <span class="pd-badge">${escHtml(chName)}</span>
     </div>
     <div class="pd-berry-2col">
@@ -21676,8 +21787,7 @@
       const up2h = settings.megaForecast2h && data.upcoming2h.length ? `<div class="pd-muted" style="font-size:11px">2h \u9884\u544A\uFF1A${data.upcoming2h.slice(0, 4).map((u) => `<b>${escHtml(u.name)}</b>(${escHtml(u.weatherLabel)} ${fmtClockHM(u.at)})`).join(" \xB7 ")}</div>` : "";
       readyCard = `<div class="pd-card pd-card-warn">
       <div class="pd-card-title">
-        <span>\u6B64\u523B\u6761\u4EF6\u5DF2\u8FBE\u6210 \xB7 \u7ACB\u5373\u53BB\u5237 (${data.readyNow.length})</span>
-        <span class="pd-muted">\u91CE\u751F\u7A00\u6709\u5929\u6C14 &amp; \u5B9A\u70B9\u4F18\u5148</span>
+        ${rotomIcon("bolt", "warn")}<span>\u6B64\u523B\u6761\u4EF6\u5DF2\u8FBE\u6210 \xB7 \u7ACB\u5373\u53BB\u5237 (${data.readyNow.length})</span>
       </div>
       ${cardsHtml ? `<div class="pd-mega-hot-grid">${cardsHtml}</div>` : '<div class="pd-muted">\u6B64\u523B\u6682\u65E0\u9650\u65F6\u6761\u4EF6\u8FBE\u6210\u9879</div>'}
       ${up2h}
@@ -21830,7 +21940,10 @@
   }
   function renderArceusInsightCard(T, state) {
     const wb = analyzeArceusWorldBoss(T);
-    if (!wb || wb.caught) return "";
+    if (!wb) return "";
+    const needSecondShieldAttack = !!(wb.isSecondShield && wb.barsLeft > 0 && wb.leftAttacks > 0);
+    if (wb.isSecondShield && wb.chromaStage === 3) return "";
+    if (wb.caught && !needSecondShieldAttack) return "";
     const busy = !!state.arceusRunning;
     const sim = state.arceusEliteRes;
     const phaseMap = { shield: wb.isSecondShield ? "\u4E8C\u76FE\u7834\u76FE\u671F" : "\u4E00\u76FE\u7834\u76FE\u671F", capture: "\u6355\u83B7\u5F00\u653E\u671F", idle: "\u4F11\u6574\u671F" };
@@ -21944,7 +22057,7 @@
   </div>`;
     const spotsHtml = data.burnSpots.length ? `<div class="pd-card">
         <div class="pd-row">
-          <span class="pd-card-title">\u63A8\u8350\u9AD8\u901F\u57AB\u7403\u70B9\uFF08\u6309\u5355\u7403\u901F\u5EA6\u6392\u5E8F\uFF09</span>
+          <span class="pd-card-title">${rotomIcon("bolt", "warn")}<span>\u63A8\u8350\u9AD8\u901F\u57AB\u7403\u70B9</span></span>
           <span class="pd-badge pd-num">${data.burnSpots.length} \u5904\u53EF\u7528</span>
         </div>
         ${data.burnSpots.map((s, idx) => `<div class="pd-muted-row">
@@ -22307,7 +22420,7 @@
       <span class="pd-badge pd-badge-warn">\u6838\u5FC3\u9501\u7559</span>
     </div>`).join("");
       reserveHtml = `<div class="pd-card pd-card-warn">
-      <div class="pd-card-title">\u9AD8\u4F18\u6838\u5FC3\u7559\u77F3\u9501\uFF08\u4EC5 T0/T0.5 \u89E6\u53D1\uFF0C\u9632\u82B1\u9519\u7ED9\u8FB9\u7F18\u5BA0\uFF09</div>
+      <div class="pd-card-title">${rotomIcon("shield", "warn")}<span>\u9AD8\u4F18\u6838\u5FC3\u7559\u77F3\u9501</span></div>
       ${rRows}
     </div>`;
     }
@@ -22315,7 +22428,7 @@
     const restPicks = (plan.picks || []).slice(2);
     const picksHtml = top2Picks.length ? `<div class="pd-card">
         <div class="pd-row">
-          <span class="pd-card-title">\u63A8\u8350\u7ACB\u5373\u5347\u9636 \xB7 Top ${top2Picks.length} \u7CBE\u9009</span>
+          <span class="pd-card-title">${rotomIcon("crown", "warn")}<span>\u63A8\u8350\u7ACB\u5373\u5347\u9636 \xB7 Top ${top2Picks.length}</span></span>
           <span class="pd-badge pd-badge-accent">CRN \u5B9E\u6D4B</span>
         </div>
         <div class="pd-top2-grid">
@@ -22520,7 +22633,7 @@
         </div>` : "";
       adviceHtml = `<div class="pd-card pd-card-warn pd-mp-adv-card">
       <div class="pd-row">
-        <span class="pd-card-title">\u{1F3AF} \u51B2 90%+ \u80DC\u7387 \xB7 \u57F9\u517B\u4E0E\u83B7\u53D6\u6307\u5357</span>
+        <span class="pd-card-title">${rotomIcon("radar", "warn")}<span>\u51B2 90%+ \u80DC\u7387 \xB7 \u57F9\u517B\u4E0E\u83B7\u53D6\u6307\u5357</span></span>
         <span class="pd-badge pd-badge-warn pd-num">\u5F53\u524D\u6700\u9AD8 ${basePct}</span>
       </div>
       ${comboBanner}
@@ -22549,7 +22662,7 @@
   </div>`;
     const activeHtml = activeTrades.length ? `<div class="pd-card pd-card-accent">
         <div class="pd-row">
-          <span class="pd-card-title">\u6B63\u5728\u4EA4\u6613\u4E2D\uFF08\u7CBE\u786E\u6210\u4EA4\u5012\u8BA1\u65F6\uFF09</span>
+          <span class="pd-card-title">${rotomIcon("bolt", "accent")}<span>\u6B63\u5728\u4EA4\u6613\u4E2D\uFF08\u7CBE\u786E\u6210\u4EA4\u5012\u8BA1\u65F6\uFF09</span></span>
           <span class="pd-badge pd-badge-accent pd-num">${activeTrades.length} \u7B14</span>
         </div>
         ${activeTrades.map((tr) => {
@@ -22577,7 +22690,7 @@
     const toneClsMap = { good: "pd-badge-good", warn: "pd-badge-warn", muted: "" };
     const todayShinyHtml = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u4ECA\u65E5\u5DF2\u83B7\u5F97\u5F02\u8272\uFF08${escHtml(data.todayDateLabel || "")}\uFF09</span>
+      <span class="pd-card-title">${rotomIcon("sparkle", "warn")}<span>\u4ECA\u65E5\u5DF2\u83B7\u5F97\u5F02\u8272\uFF08${escHtml(data.todayDateLabel || "")}\uFF09</span></span>
       <span class="pd-badge pd-badge-accent pd-num">${todayList.length} \u53EA</span>
     </div>
     ${waitEggs.length ? `<div class="pd-alert pd-alert-warn"><span>\u2726 \u57F9\u80B2\u5C4B\u53E6\u6709 <b>${waitEggs.length}</b> \u9897\u5DF2\u51FA\u95EA\u7684\u86CB\u5F85\u5B75\u5316\uFF1A${waitEggs.map((e) => escHtml(e.name)).join("\u3001")}</span></div>` : ""}
@@ -22638,7 +22751,7 @@
         <div class="pd-muted pd-num" style="font-size:10.5px">\u4F59 ${tier.rem} \u6B21</div>
       </div>`).join("")}</div>` : "";
     const wantHtml = `<div class="pd-card pd-card-accent">
-    <div class="pd-card-title">${allCoreDone ? "\u4ECA\u65E5\u56FE\u9274\u8865\u95EA\u63A8\u8350\uFF08\u6838\u5FC3\u6C60\u5F02\u8272\u5DF2\u5168\u6BD5\u4E1A\uFF09" : "\u4ECA\u65E5\u6700\u4F18\u5148\u6C42\u6362 \xB7 Top 3 \u6838\u5FC3\u672A\u95EA"}</div>
+    <div class="pd-card-title">${rotomIcon("crown", "accent")}<span>${allCoreDone ? "\u4ECA\u65E5\u56FE\u9274\u8865\u95EA\u63A8\u8350\uFF08\u6838\u5FC3\u5DF2\u5168\u95EA\uFF09" : "\u4ECA\u65E5\u6700\u4F18\u5148\u6C42\u6362 \xB7 Top 3 \u6838\u5FC3\u672A\u95EA"}</span></div>
     ${allCoreDone ? '<div class="pd-alert pd-alert-good"><span>\u2713 \u6838\u5FC3\u57F9\u517B\u6C60\u7EC8\u6001\u5F02\u8272\u5DF2\u5168\u90E8\u62E5\u6709\uFF01\u4EE5\u4E0B\u81EA\u52A8\u8854\u63A5\u672A\u5F00\u95EA\u56FE\u9274\uFF08\u4F18\u5148 1 \u6362\u591A\u5F00\u6574\u6761\u8FDB\u5316\u94FE\uFF09\u3002</span></div>' : ""}
     ${top3CardsHtml}
     ${activeTiers.length ? activeTiers.map((t) => renderWantBlock(t, false)).join("") : '<div class="pd-muted">\u4ECA\u65E5\u6709\u4F59\u989D\u7A00\u6709\u5EA6\u7684\u672A\u5F00\u95EA\u76EE\u6807\u5DF2\u5168\u9F50\uFF08\u6216\u4ECA\u65E5\u4EA4\u6613\u6B21\u6570\u5DF2\u7528\u5C3D\uFF09</div>'}
@@ -22930,7 +23043,7 @@
     const canNet = cap.canBypassCsp;
     const lastSyncStr = settings.lastSyncAt ? `\u4E0A\u6B21\u540C\u6B65\uFF1A${fmtClockHM(settings.lastSyncAt)}` : "\u5C1A\u672A\u540C\u6B65";
     const appearCard = `<div class="pd-card">
-    <div class="pd-card-title">\u754C\u9762\u4E0E\u63D0\u9192</div>
+    <div class="pd-card-title">${rotomIcon("rotomEye", "accent")}<span>\u754C\u9762\u4E0E\u63D0\u9192</span></div>
     <div class="pd-row">
       <div>
         <b>\u80CC\u666F\u4E3B\u9898</b>
@@ -22975,7 +23088,7 @@
   </div>`;
     const syncCard = `<div class="pd-card">
     <div class="pd-row">
-      <span class="pd-card-title">\u8DE8\u8BBE\u5907\u540C\u6B65</span>
+      <span class="pd-card-title">${rotomIcon("radar", "good")}<span>\u8DE8\u8BBE\u5907\u540C\u6B65</span></span>
       <span class="pd-badge ${canNet ? "pd-badge-good" : "pd-badge-warn"}">${canNet ? "\u4E91\u7AEF\u76F4\u8FDE\u53EF\u7528" : "\u79BB\u7EBF\u540C\u6B65\u7801\u6A21\u5F0F"}</span>
     </div>
     ${canNet ? `${gistFields}<div class="pd-muted" style="padding-top:4px;border-top:1px solid var(--pd-border-soft)">\u5907\u7528\uFF1A\u79BB\u7EBF\u540C\u6B65\u7801\uFF08\u65E0\u9700 Token \u5373\u53EF\u8DE8\u7AEF\u8FC1\u79FB\uFF09</div>${offlineBlock}` : `<div class="pd-alert pd-alert-warn">\u5F53\u524D\u6CB9\u7334\u7BA1\u7406\u5668\u672A\u63D0\u4F9B\u8DE8\u57DF\u6743\u9650\uFF0C\u5DF2\u81EA\u52A8\u5207\u6362\u4E3A\u79BB\u7EBF\u540C\u6B65\u7801\u4E3B\u6A21\u5F0F\uFF08\u590D\u5236\u4E00\u4E32\u6587\u672C\u5373\u53EF\u5728 PC / \u624B\u673A\u95F4\u4E92\u901A\uFF09\u3002</div>${offlineBlock}
@@ -23258,10 +23371,20 @@
   function cmaxStartLvOf(w) {
     if (!w) return 0;
     try {
-      const lvEl = w.querySelector(".cmax-from, .cmax-facts .dc-fact b, .dc-fact .lvl");
-      if (lvEl) {
-        const m0 = String(lvEl.textContent || "").match(/\d+/);
+      const explicitFrom = w.querySelector(".cmax-from, .dc-fact .lvl");
+      if (explicitFrom) {
+        const m0 = String(explicitFrom.textContent || "").match(/\d+/);
         if (m0) return parseInt(m0[0], 10) || 0;
+      }
+      const factB = w.querySelector(".cmax-facts .dc-fact b");
+      if (factB) {
+        let leadTxt = "";
+        for (const node of factB.childNodes) {
+          if (node.nodeType === 1 && (node.classList?.contains("cmax-arr") || node.classList?.contains("cmax-to"))) break;
+          leadTxt += node.textContent || "";
+        }
+        const mLead = leadTxt.match(/\d+/);
+        if (mLead) return parseInt(mLead[0], 10) || 0;
       }
       const m1 = String(w.textContent || "").match(/(?:等级|Lv\.?|Niv\.?)[^\d]{0,12}(\d{1,3})\s*[>›→»]/i);
       if (m1) return parseInt(m1[1], 10) || 0;
@@ -23370,7 +23493,8 @@
     const use = {};
     let need = -(Number(m.xp) || 0);
     let less = ids.reduce((s, id) => s + (Number(G.itemCount?.(id)) || 0) * (Number(G.expCandyXp?.(id)) || 0), 0);
-    let start = Number(m.level) || 1;
+    const initLv = Number(m.level) || 1;
+    let start = initLv;
     let xp = Number(m.xp) || 0;
     for (let l = start; l < from; l++) need += Number(G.xpForNext?.(l, m)) || 0;
     for (const id of ids) {
@@ -23389,7 +23513,7 @@
       xp -= Number(G.xpForNext?.(start, m)) || 0;
       start++;
     }
-    const last = start < at ? 0 : Math.min(rare, top - start);
+    const last = at >= top || start < at && start > initLv ? 0 : Math.min(rare, top - start);
     if (last > 0) use[RARE_CANDY] = last;
     return { use, from, start, to: start + last, bigOn };
   }
@@ -23583,7 +23707,8 @@
     if (rangeRow) rangeRow.hidden = !p;
     const curAt = Number(settings.candyAt) || CANDY_AT_DEF;
     const rareCnt = p ? Number(p.use?.[RARE_CANDY]) || 0 : 0;
-    const effAt = p ? p.from > p.at && rareCnt > 0 ? p.from : p.at : 1;
+    const rareHave = typeof T.Game?.itemCount === "function" ? Number(T.Game.itemCount(RARE_CANDY)) || 0 : 0;
+    const effAt = p ? rareCnt > 0 && p.start === Number(p.m.level) ? p.start : p.from > p.at && rareCnt > 0 ? p.from : p.at : 1;
     put(
       row.querySelector(".paoye-cm-title"),
       !p ? "\u795E\u5947\u7CD6\u679C\u6700\u4F18\u8D77\u5582\u7EBF" : effAt < p.top ? `\u667A\u80FD\u6DF7\u5582 \xB7 Lv.${effAt} \u8D77\u5207\u795E\u5947\u7CD6${rareCnt > 0 ? `\uFF08\xD7${rareCnt}\uFF09` : ""}` : "\u5F53\u524D\u5168\u90E8\u7528\u7ECF\u9A8C\u7CD6\uFF08\u4E0D\u8017\u795E\u5947\u7CD6\uFF09"
@@ -23601,8 +23726,10 @@
     let html = "";
     if (!p) {
       html = "\u8BF7\u4ECE\u5B9D\u53EF\u68A6\u8BE6\u60C5\u5361\u8FDB\u5165\u4EE5\u542F\u7528\u6700\u4F18\u6DF7\u5582\u3002";
+    } else if (rareCnt > 0 && p.start === Number(p.m.level)) {
+      html = `Lv.${p.m.level}\u2192${p.to} \u76F4\u63A5\u5582\u795E\u5947\u7CD6 \xD7<b>${rareCnt}</b>${p.start < p.at ? "\uFF08\u7ECF\u9A8C\u7CD6\u4E0D\u8DB3\u5347 1 \u7EA7\uFF0C\u5DF2\u81EA\u52A8\u5207\u795E\u5947\u7CD6\uFF09" : "\u6700\u7701\u7ECF\u9A8C\u7CD6"}\u3002`;
     } else if (p.start < p.at) {
-      html = `\u7ECF\u9A8C\u7CD6\u5E93\u5B58\u4E0D\u8DB3\uFF0C\u4EC5\u591F\u5148\u5582\u5230 Lv.${p.start}\uFF08\u6682\u4E0D\u52A8\u795E\u5947\u7CD6\u679C\uFF09\u3002`;
+      html = `\u7ECF\u9A8C\u7CD6\u5E93\u5B58\u4EC5\u591F\u5148\u5582\u5230 Lv.${p.start}${rareHave > 0 ? `\uFF08\u5C06\u6ED1\u5757\u5DE6\u62C9\u81F3 Lv.${p.start} \u53EF\u63A5\u7740\u8865\u5582\u795E\u5947\u7CD6\uFF09` : "\uFF08\u6682\u4E0D\u52A8\u795E\u5947\u7CD6\u679C\uFF09"}\u3002`;
     } else if (rareCnt > 0 && p.from > p.at) {
       html = `\u795E\u5947\u7CD6\u679C\u4EC5\u591F\u6700\u540E <b>${rareCnt}</b> \u7EA7\uFF0C\u5C06\u5148\u7528\u7ECF\u9A8C\u7CD6\u5582\u5230 Lv.${p.start}\uFF08\u70B9 + \u6216\u53F3\u62D6\u53EF\u51CF\u81F3 ${Math.max(0, rareCnt - 1)} \u9897\uFF09\u3002`;
     } else if (effAt >= p.top) {
@@ -23688,7 +23815,8 @@
       const rareHave = typeof T.Game?.itemCount === "function" ? Number(T.Game.itemCount(RARE_CANDY)) || 0 : 0;
       const minEffLv = rareHave > 0 ? Math.max(mLv, p.top - rareHave) : mLv;
       let clamped = Math.max(mLv, Math.min(p.top, Math.round(nextLv)));
-      if (persist && rareHave > 0 && clamped < minEffLv) clamped = minEffLv;
+      const expOnlyReach = candyPlan(T, p.m, p.top, p.top, p.bigOn).start;
+      if (persist && rareHave > 0 && expOnlyReach >= minEffLv && clamped < minEffLv) clamped = minEffLv;
       row.dataset.atLv = String(clamped);
       const nextAt = clamped >= p.top ? 999 : candyDrag(T, p.m, p.top, clamped);
       if (persist) updateSettings({ candyAt: nextAt });
