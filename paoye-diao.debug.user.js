@@ -4086,23 +4086,62 @@
     if (!G?.S) return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
     const pen = G.S.pension;
     if (!pen) return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u57F9\u80B2\u5C4B\u5C1A\u672A\u89E3\u9501" };
-    const getOpenCap = () => Math.max(1, Number(G.penOpen?.("eggs")) || Number(T.CONFIG?.PENSION?.INCUBATOR) || 4);
-    let openCap = getOpenCap();
-    const goalOf = () => targetSlots != null ? Math.min(getOpenCap(), Math.max(1, Number(targetSlots))) : getOpenCap();
+    const getOpenCap = (g = G) => Math.max(1, Number(g?.penOpen?.("eggs")) || Number(T.CONFIG?.PENSION?.INCUBATOR) || 4);
+    const goalOf = (g = G) => targetSlots != null ? Math.min(getOpenCap(g), Math.max(1, Number(targetSlots))) : getOpenCap(g);
+    const hasDittoOf = (g = G) => {
+      if (typeof g?.pensionHasDitto === "function") return !!g.pensionHasDitto();
+      const mons = g?.S?.pension?.mons;
+      return Array.isArray(mons) && mons.some((sl) => Number(sl?.mon?.id ?? sl?.id) === 132);
+    };
+    const eggGoalMsOf = (g = G) => {
+      if (typeof g?.pensionEggGoal === "function") return Math.max(0, Number(g.pensionEggGoal()) || 0);
+      if (typeof g?.pensionLayers === "function") return (g.pensionLayers() || []).length > 0 ? 60 * 60 * 1e3 : 0;
+      const mons = g?.S?.pension?.mons;
+      const hasLayer = Array.isArray(mons) && mons.some((sl) => {
+        const m = sl?.mon || sl;
+        if (!m || !m.id || Number(m.id) === 132) return false;
+        return typeof g?.canLay === "function" ? !!g.canLay(m) : true;
+      });
+      return hasLayer ? 60 * 60 * 1e3 : 0;
+    };
+    if (!hasDittoOf(G)) {
+      return { ok: false, usedTotal: 0, eggsAdded: 0, blocked: "no-ditto", msg: "\u57F9\u80B2\u5C4B\u672A\u653E\u5165\u767E\u53D8\u602A\uFF0C\u65E0\u6CD5\u4EA7\u86CB\uFF08\u5DF2\u5B89\u5168\u62E6\u622A\uFF0C\u672A\u6D88\u8017\u6811\u679C\uFF09" };
+    }
+    if (eggGoalMsOf(G) <= 0) {
+      return { ok: false, usedTotal: 0, eggsAdded: 0, blocked: "no-layer", msg: "\u57F9\u80B2\u5C4B\u6682\u65E0\u53EF\u4EA7\u86CB\u5B9D\u53EF\u68A6\uFF0C\u65E0\u6CD5\u4EA7\u86CB\uFF08\u5DF2\u5B89\u5168\u62E6\u622A\uFF0C\u672A\u6D88\u8017\u6811\u679C\uFF09" };
+    }
     const startEggs = Array.isArray(pen.eggs) ? pen.eggs.length : 0;
-    if (startEggs >= goalOf()) {
-      return { ok: true, usedTotal: 0, eggsAdded: 0, full: true, msg: `\u86CB\u69FD\u5DF2\u6EE1\uFF08${startEggs}/${goalOf()}\uFF09\uFF0C\u65E0\u9700\u5582\u679C` };
+    if (startEggs >= goalOf(G)) {
+      return { ok: true, usedTotal: 0, eggsAdded: 0, full: true, msg: `\u86CB\u69FD\u5DF2\u6EE1\uFF08${startEggs}/${goalOf(G)}\uFF09\uFF0C\u65E0\u9700\u5582\u679C` };
     }
     const BERRY_SPECS = [
       { key: "berry-sitrus", label: "\u6587\u67DA", min: 30 },
       { key: "berry-pecha", label: "\u6843\u6843", min: 15 },
       { key: "berry-oran", label: "\u6A59\u6A59", min: 5 }
     ];
-    const stockOf = (k) => Math.max(0, Number(G.itemCount?.(k)) || Number(G.S?.items?.[k]) || 0);
-    const totalStock = BERRY_SPECS.reduce((s, b) => s + stockOf(b.key), 0);
+    const stockOf = (k, g = G) => Math.max(0, Number(g?.itemCount?.(k)) || Number(g?.S?.items?.[k]) || 0);
+    const totalStock = BERRY_SPECS.reduce((s, b) => s + stockOf(b.key, G), 0);
     if (totalStock <= 0) {
       return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u80CC\u5305\u6682\u65E0\u53EF\u7528\u57F9\u80B2\u5C4B\u52A0\u901F\u679C\uFF08\u6587\u67DA/\u6843\u6843/\u6A59\u6A59\u679C\uFF09" };
     }
+    const pickBestBerry = (g = G, allowedKeys = null) => {
+      const canUse = (k) => (!allowedKeys || allowedKeys.has(k)) && stockOf(k, g) > 0;
+      const goalMs = Math.max(6e4, eggGoalMsOf(g) || 60 * 60 * 1e3);
+      const curProg = Math.max(0, Number(g?.S?.pension?.egg) || 0);
+      const remMin = curProg < goalMs ? Math.max(1, (goalMs - curProg) / 6e4) : goalMs / 6e4;
+      if (remMin >= 26 && canUse("berry-sitrus")) return "berry-sitrus";
+      if (remMin >= 12 && canUse("berry-pecha")) return "berry-pecha";
+      if (remMin < 12 && canUse("berry-oran")) return "berry-oran";
+      for (const b of BERRY_SPECS) {
+        if (canUse(b.key)) return b.key;
+      }
+      if (allowedKeys) {
+        for (const b of BERRY_SPECS) {
+          if (allowedKeys.has(b.key)) return b.key;
+        }
+      }
+      return null;
+    };
     if (_isolated) {
       try {
         let row = document.querySelector("#pen-berries");
@@ -4112,35 +4151,59 @@
           row = await domWaitFor(() => document.querySelector("#pen-berries"), 900);
         }
         if (!row) return { ok: false, isolated: true, usedTotal: 0, eggsAdded: 0, msg: "\u624B\u673A\u7AEF\u8BF7\u5148\u8FDB\u5165\u57F9\u80B2\u5C4B\u9875\u540E\u518D\u70B9\u51FB\u4E00\u952E\u7528\u679C" };
+        const readIsoEggs = (g) => {
+          const fromSave = Array.isArray(g?.S?.pension?.eggs) ? g.S.pension.eggs.length : 0;
+          const fromDom = document.querySelectorAll("#pen-eggs [data-egg]").length;
+          return Math.max(fromSave, fromDom);
+        };
         const used = { "berry-sitrus": 0, "berry-pecha": 0, "berry-oran": 0 };
         let totalUsed = 0;
+        let stalled = false;
         for (let step = 0; step < 240; step++) {
-          let clicked = false;
+          const curG = getApi()?.Game || G;
+          const curGoal = goalOf(curG);
+          const curEggs = readIsoEggs(curG);
+          if (curEggs >= curGoal) break;
+          if (!hasDittoOf(curG) || eggGoalMsOf(curG) <= 0) break;
+          const enabledMap = /* @__PURE__ */ new Map();
           for (const b of BERRY_SPECS) {
-            const btn = document.querySelector(`#pen-berries [data-berry="${b.key}"]:not(:disabled)`);
-            if (btn) {
-              btn.click();
-              used[b.key]++;
-              totalUsed++;
-              clicked = true;
-              await domSleep(45);
-              break;
-            }
+            const btn2 = document.querySelector(`#pen-berries [data-berry="${b.key}"]:not(:disabled)`);
+            if (btn2) enabledMap.set(b.key, btn2);
           }
-          if (!clicked) break;
+          if (!enabledMap.size) break;
+          const prevProg = Math.max(0, Number(curG?.S?.pension?.egg) || 0);
+          const bk = pickBestBerry(curG, new Set(enabledMap.keys()));
+          const btn = bk ? enabledMap.get(bk) : null;
+          if (!btn) break;
+          btn.click();
+          used[bk]++;
+          totalUsed++;
+          await domSleep(60);
+          refreshIsolatedSaveIfNeeded(true);
+          const nextG = getApi()?.Game || curG;
+          const nextEggs = readIsoEggs(nextG);
+          const nextProg = Math.max(0, Number(nextG?.S?.pension?.egg) || 0);
+          if (nextEggs >= goalOf(nextG)) break;
+          if (nextEggs <= curEggs && nextProg <= prevProg) {
+            stalled = true;
+            break;
+          }
         }
         refreshIsolatedSaveIfNeeded(true);
-        const afterEggs = Array.isArray(T.Game?.S?.pension?.eggs) ? T.Game.S.pension.eggs.length : startEggs;
-        const goalNow = goalOf();
+        const finalG = getApi()?.Game || G;
+        const afterEggs = readIsoEggs(finalG);
+        const goalNow = goalOf(finalG);
         const added = Math.max(0, afterEggs - startEggs);
         const parts = BERRY_SPECS.filter((b) => used[b.key] > 0).map((b) => `${b.label}\xD7${used[b.key]}`);
+        const full = afterEggs >= goalNow;
         return {
-          ok: totalUsed > 0,
+          ok: totalUsed > 0 && !stalled,
           isolated: true,
           usedTotal: totalUsed,
           eggsAdded: added,
-          full: afterEggs >= goalNow,
-          msg: totalUsed > 0 ? `\u2713 \u624B\u673A\u7AEF\u5DF2\u81EA\u52A8\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u86CB\u69FD ${afterEggs}/${goalNow}` : "\u672A\u80FD\u89E6\u53D1\u52A0\u901F\u6811\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u6709\u767E\u53D8\u602A\u4E0E\u5B9D\u53EF\u68A6\uFF0C\u4E14\u86CB\u69FD\u672A\u6EE1\uFF09"
+          full,
+          stalled,
+          msg: stalled ? `\u26A0 \u624B\u673A\u7AEF\u5582\u5165 1 \u9897\u6811\u679C\u540E\u4EA7\u86CB\u8FDB\u5EA6\u672A\u63A8\u8FDB\uFF0C\u5DF2\u7ACB\u5373\u4E2D\u6B62\u9632\u70E7\u679C\uFF08\u86CB\u69FD ${afterEggs}/${goalNow}\uFF09` : totalUsed > 0 ? `\u2713 \u624B\u673A\u7AEF\u5DF2\u81EA\u52A8\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u86CB\u69FD ${afterEggs}/${goalNow}${full ? "\uFF08\u5DF2\u585E\u6EE1\uFF01\uFF09" : ""}` : "\u672A\u80FD\u89E6\u53D1\u52A0\u901F\u6811\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u6709\u767E\u53D8\u602A\u4E0E\u53EF\u751F\u86CB\u5B9D\u53EF\u68A6\uFF0C\u4E14\u86CB\u69FD\u672A\u6EE1\uFF09"
         };
       } catch (e) {
         return { ok: false, isolated: true, usedTotal: 0, eggsAdded: 0, msg: e?.message || "\u624B\u673A\u7AEF\u4E00\u952E\u7528\u679C\u5931\u8D25" };
@@ -4153,32 +4216,31 @@
       const used = { "berry-sitrus": 0, "berry-pecha": 0, "berry-oran": 0 };
       let totalUsed = 0;
       let eggsAdded = 0;
-      const pickBestBerry = () => {
-        const goalMs = Math.max(6e4, Number(G.pensionEggGoal?.()) || 60 * 60 * 1e3);
-        const curProg = Math.max(0, Number(G.S?.pension?.egg) || 0);
-        const remMin = curProg < goalMs ? Math.max(1, (goalMs - curProg) / 6e4) : goalMs / 6e4;
-        if (remMin >= 26 && stockOf("berry-sitrus") > 0) return "berry-sitrus";
-        if (remMin >= 12 && stockOf("berry-pecha") > 0) return "berry-pecha";
-        if (remMin < 12 && stockOf("berry-oran") > 0) return "berry-oran";
-        for (const b of BERRY_SPECS) {
-          if (stockOf(b.key) > 0) return b.key;
-        }
-        return null;
-      };
+      let stalled = false;
       for (let guard = 0; guard < 400; guard++) {
         const curEggs = Array.isArray(G.S?.pension?.eggs) ? G.S.pension.eggs.length : 0;
-        if (curEggs >= goalOf()) break;
-        const bk = pickBestBerry();
+        if (curEggs >= goalOf(G)) break;
+        if (!hasDittoOf(G) || eggGoalMsOf(G) <= 0) break;
+        const bk = pickBestBerry(G);
         if (!bk) break;
+        const prevProg = Math.max(0, Number(G.S?.pension?.egg) || 0);
         const res = G.usePensionBerry(bk);
         if (!res) break;
         used[bk] = (used[bk] || 0) + 1;
         totalUsed++;
-        if (Array.isArray(res.eggs)) eggsAdded += res.eggs.length;
-        if (res.full && (Array.isArray(G.S?.pension?.eggs) ? G.S.pension.eggs.length : 0) >= goalOf()) break;
+        const newlyLaid = Array.isArray(res.eggs) ? res.eggs.length : 0;
+        eggsAdded += newlyLaid;
+        const afterEggs = Array.isArray(G.S?.pension?.eggs) ? G.S.pension.eggs.length : curEggs;
+        const afterProg = Math.max(0, Number(G.S?.pension?.egg) || 0);
+        if (afterEggs >= goalOf(G)) break;
+        if (newlyLaid <= 0 && afterEggs <= curEggs && afterProg <= prevProg) {
+          stalled = true;
+          break;
+        }
+        if (res.full && afterEggs >= goalOf(G)) break;
       }
       const endEggs = Array.isArray(G.S?.pension?.eggs) ? G.S.pension.eggs.length : startEggs;
-      const goalFinal = goalOf();
+      const goalFinal = goalOf(G);
       if (totalUsed > 0) {
         try {
           if (typeof G.save === "function") G.save();
@@ -4190,11 +4252,12 @@
       const parts = BERRY_SPECS.filter((b) => used[b.key] > 0).map((b) => `${b.label}\xD7${used[b.key]}`);
       const full = endEggs >= goalFinal;
       return {
-        ok: totalUsed > 0,
+        ok: totalUsed > 0 && !stalled,
         usedTotal: totalUsed,
         eggsAdded: Math.max(eggsAdded, endEggs - startEggs),
         full,
-        msg: totalUsed > 0 ? `\u2713 \u5DF2\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u65B0\u4EA7 ${Math.max(eggsAdded, endEggs - startEggs)} \u9897\u86CB\uFF0C\u86CB\u69FD ${endEggs}/${goalFinal}${full ? "\uFF08\u5DF2\u585E\u6EE1\uFF01\uFF09" : "\uFF08\u6811\u679C\u4E0D\u8DB3\uFF09"}` : "\u672A\u80FD\u4F7F\u7528\u52A0\u901F\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u653E\u5165\u767E\u53D8\u602A\u4E0E\u53EF\u751F\u86CB\u5B9D\u53EF\u68A6\uFF09"
+        stalled,
+        msg: stalled ? `\u26A0 \u5582\u5165\u6811\u679C\u540E\u65E2\u672A\u4EA7\u86CB\u4E5F\u672A\u63A8\u8FDB\u4EA7\u86CB\u8FDB\u5EA6\uFF0C\u5DF2\u7ACB\u5373\u4E2D\u6B62\u9632\u70E7\u679C\uFF08\u5DF2\u7528 ${parts.join(" \xB7 ")}\uFF0C\u86CB\u69FD ${endEggs}/${goalFinal}\uFF09` : totalUsed > 0 ? `\u2713 \u5DF2\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u65B0\u4EA7 ${Math.max(eggsAdded, endEggs - startEggs)} \u9897\u86CB\uFF0C\u86CB\u69FD ${endEggs}/${goalFinal}${full ? "\uFF08\u5DF2\u585E\u6EE1\uFF01\uFF09" : "\uFF08\u6811\u679C\u4E0D\u8DB3\uFF09"}` : "\u672A\u80FD\u4F7F\u7528\u52A0\u901F\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u653E\u5165\u767E\u53D8\u602A\u4E0E\u53EF\u751F\u86CB\u5B9D\u53EF\u68A6\uFF09"
       };
     } catch (e) {
       return { ok: false, usedTotal: 0, eggsAdded: 0, msg: e?.message || "\u4E00\u952E\u7528\u679C\u5931\u8D25" };
@@ -8980,7 +9043,7 @@
         let ugFoeSeq = 0;
         let ended = null, ties = 0, tied = null;
         const figs = ugFast ? null : /* @__PURE__ */ new WeakMap();
-        const fig = (m) => {
+        const figSlow = (m) => {
           let x = ugFast ? m._fig : figs.get(m);
           const sh = !!m.shiny;
           if (!x || x.id !== m.id || x.lv !== m.level || x.rk !== m.rank || x.sm !== m.statMult || x.hm !== m.hpMult || x.sh !== sh || x.sb !== m.sb) {
@@ -8988,20 +9051,36 @@
               const fk = `${m.id}|${m.level}|${m.rank || 0}|${m.statMult || 1}|${m.hpMult || 1}|${sh ? 1 : 0}|${m.sb ?? ""}`;
               let cx = foeFigCache.get(fk);
               if (!cx) {
-                cx = { id: m.id, lv: m.level, rk: m.rank, sm: m.statMult, hm: m.hpMult, sh, sb: m.sb, s: G.statsOf(m), hp: G.maxHp(m), l: G.lvl(m) };
+                cx = { id: m.id, lv: m.level, rk: m.rank, sm: m.statMult, hm: m.hpMult, sh, sb: m.sb, fk, s: G.statsOf(m), hp: G.maxHp(m), l: G.lvl(m) };
                 foeFigCache.set(fk, cx);
               }
               if (ugFast) m._fig = cx;
               else figs.set(m, cx);
               return cx;
             }
-            x = { id: m.id, lv: m.level, rk: m.rank, sm: m.statMult, hm: m.hpMult, sh, sb: m.sb, s: G.statsOf(m), hp: G.maxHp(m), l: G.lvl(m) };
+            const mk = ugFast ? `${m.uid}|${m.id}|${m.level}|${m.rank || 0}` : "";
+            x = { id: m.id, lv: m.level, rk: m.rank, sm: m.statMult, hm: m.hpMult, sh, sb: m.sb, mk, s: G.statsOf(m), hp: G.maxHp(m), l: G.lvl(m) };
             if (ugFast) m._fig = x;
             else figs.set(m, x);
           }
           return x;
         };
-        const statsOf = (m) => fig(m).s, maxHp = (m) => fig(m).hp, lvl = (m) => fig(m).l;
+        const fig = ugFast ? (m) => {
+          const x = m._fig;
+          return x && x.id === m.id && x.lv === m.level ? x : figSlow(m);
+        } : figSlow;
+        const statsOf = ugFast ? (m) => {
+          const x = m._fig;
+          return x && x.id === m.id && x.lv === m.level ? x.s : figSlow(m).s;
+        } : (m) => figSlow(m).s;
+        const maxHp = ugFast ? (m) => {
+          const x = m._fig;
+          return x && x.id === m.id && x.lv === m.level ? x.hp : figSlow(m).hp;
+        } : (m) => figSlow(m).hp;
+        const lvl = ugFast ? (m) => {
+          const x = m._fig;
+          return x && x.id === m.id && x.lv === m.level ? x.l : figSlow(m).l;
+        } : (m) => figSlow(m).l;
         const part = (m) => {
           const x = fig(m), s = x.s;
           return x.part ?? (x.part = m.foe && (m.ban || m.src) ? "" : `${m.foe ? "" : `${m.uid}|${m.ban || ""}|`}${m.id}|${m.level}|${x.l}|${x.hp}|${s.atk}|${s.def}|${s.spa}|${s.spd}`);
@@ -9142,7 +9221,7 @@
           return v;
         };
         const whos = ugFast ? null : /* @__PURE__ */ new WeakMap();
-        const who = (m) => {
+        const whoSlow = (m) => {
           let x = ugFast ? m._who : whos.get(m);
           if (!x || x.id !== m.id || x.lv !== m.level || x.rk !== m.rank || x.st !== m.status || ugFast && (x.sm !== m.statMult || x.hm !== m.hpMult)) {
             const k = ugFast && m.foe ? `f|${m.id}|${m.level}|${m.rank || 0}|${m.statMult || 1}|${m.hpMult || 1}|${m.status || ""}` : `${m.uid}|${m.id}|${m.level}|${m.rank || 0}|${m.status || ""}`;
@@ -9152,6 +9231,10 @@
           }
           return x.k;
         };
+        const who = ugFast ? (m) => {
+          const x = m._who;
+          return x && x.id === m.id && x.lv === m.level && x.st === m.status ? x.k : whoSlow(m);
+        } : whoSlow;
         const inner = (map, m) => {
           const k = who(m);
           let x = map.get(k);
@@ -9406,7 +9489,17 @@
           return { v: Math.log2(inInfo.hits / outInfo.hits), in: inInfo.hits, out: outInfo.hits, weak: inInfo.eff };
         };
         function matchup(mon, foe) {
-          const key = ugFast ? `${mon.uid}|${mon.id}|${mon.level}|${mon.rank || 0}|${foe.id}|${foe.level}|${foe.rank || 0}|${foe.statMult || 1}|${foe.hpMult || 1}` : `${mon.uid}|${mon.id}|${mon.level}|${mon.rank || 0}|${foe.uid}|${foe.id}`;
+          if (ugFast) {
+            const fm = fig(mon), ff = fig(foe);
+            const mk = fm.mk || `${mon.uid}|${mon.id}|${mon.level}|${mon.rank || 0}`;
+            const fk = ff.fk || `${foe.id}|${foe.level}|${foe.rank || 0}|${foe.statMult || 1}|${foe.hpMult || 1}`;
+            let by = memo.get(mk);
+            if (!by) memo.set(mk, by = /* @__PURE__ */ new Map());
+            let v2 = by.get(fk);
+            if (v2 === void 0) by.set(fk, v2 = known("meet", calm(mon), calm(foe), meets));
+            return v2;
+          }
+          const key = `${mon.uid}|${mon.id}|${mon.level}|${mon.rank || 0}|${foe.uid}|${foe.id}`;
           let v = memo.get(key);
           if (v == null) memo.set(key, v = known("meet", calm(mon), calm(foe), meets));
           return v;
@@ -10161,6 +10254,8 @@
           const k = (c.slots >= C.TEAM_SIZE ? 1 + C.ENEMY_HP_PER_ALLY * (C.TEAM_SIZE - 1) : 1) * g * (c.hpPower ?? c.power ?? 1) * (c.horde ? C.HORDE.HP : 1);
           for (const m of enemiesUp(c)) {
             m.hpMult = k;
+            m._fig = null;
+            m._who = null;
             m.hp = maxHp(m);
           }
         }
@@ -11353,23 +11448,25 @@
     const themes = UC?.THEMES || [];
     if (!G || !themes.length) return { byTheme: {}, monCoverage: /* @__PURE__ */ new Map(), weakThemes: [], avgScore: 0 };
     const rawMons = Array.isArray(ownedMons) ? ownedMons : getAllOwnedMons(T).filter((m) => m && m.id && !m.lent && (Number(m.level) || 1) >= 40);
+    const highLvMons = rawMons.length > 36 ? rawMons.filter((m) => (Number(m.level) || 1) >= 40) : rawMons;
+    const baseMons = highLvMons.length >= 18 ? highLvMons : rawMons;
     const powerMap = /* @__PURE__ */ new Map();
-    for (const m of rawMons) powerMap.set(m.uid, getMonPower(T, m));
-    let mons = rawMons;
-    if (rawMons.length > 96) {
-      const sortedPow = rawMons.slice().sort((a, b) => (powerMap.get(b.uid) || 0) - (powerMap.get(a.uid) || 0));
+    for (const m of baseMons) powerMap.set(m.uid, getMonPower(T, m));
+    let mons = baseMons;
+    if (baseMons.length > 60) {
+      const sortedPow = baseMons.slice().sort((a, b) => (powerMap.get(b.uid) || 0) - (powerMap.get(a.uid) || 0));
       const sel = [];
       const seen = /* @__PURE__ */ new Set();
       const tpCnt = /* @__PURE__ */ Object.create(null);
       for (let i = 0; i < sortedPow.length; i++) {
         const m = sortedPow[i];
-        if (i < 72) {
+        if (i < 48) {
           sel.push(m);
           seen.add(m.uid);
           for (const tp of G.DEX?.[m.id]?.types || []) tpCnt[tp] = (tpCnt[tp] || 0) + 1;
         } else {
           const tps = G.DEX?.[m.id]?.types || [];
-          if (tps.some((tp) => (tpCnt[tp] || 0) < 6) && !seen.has(m.uid)) {
+          if (tps.some((tp) => (tpCnt[tp] || 0) < 4) && !seen.has(m.uid)) {
             sel.push(m);
             seen.add(m.uid);
             for (const tp of tps) tpCnt[tp] = (tpCnt[tp] || 0) + 1;
@@ -12413,7 +12510,7 @@
           seenInit.add(k);
           candTeams.push(warmEv.team);
         }
-        for (const sd of seeds.slice(0, fastProbe ? 3 : 5)) {
+        for (const sd of seeds.slice(0, fastProbe ? 2 : 5)) {
           const k = sortedUidsKey(sd);
           if (!seenInit.has(k)) {
             seenInit.add(k);
@@ -12427,7 +12524,11 @@
         prelim.sort((a, b) => isBetterOnlineEv(a, b) ? -1 : 1);
         if (fastProbe) return prelim[0] || null;
         let best = null;
-        for (const cand of prelim.slice(0, 3)) {
+        const fullChecked = /* @__PURE__ */ new Set();
+        for (let pi = 0; pi < Math.min(2, prelim.length); pi++) {
+          const cand = prelim[pi];
+          if (pi > 0 && prelim[0] && cand.hiOpt < prelim[0].hiOpt - 350) continue;
+          fullChecked.add(sortedUidsKey(cand.team));
           const evC = evalTeamOnSeeds(cand.team, themeObj, topStart, fullSeeds, { acePenMap });
           if (isBetterOnlineEv(evC, best)) best = evC;
         }
@@ -12447,9 +12548,11 @@
               const trial = best.team.slice();
               trial[slot] = cm;
               if (!isValidUgTeam(T, trial, friendUsed3)) continue;
+              const tk0 = sortedUidsKey(trial);
+              if (fullChecked.has(tk0)) continue;
               const q2 = evalTeamOnSeeds(trial, themeObj, topStart, quickSeeds, { acePenMap });
               if (!q2) continue;
-              if (!baseQ || isBetterOnlineEv(q2, baseQ) || q2.hiOpt >= baseQ.hiOpt - 120) {
+              if (!baseQ || isBetterOnlineEv(q2, baseQ) || q2.hiOpt >= baseQ.hiOpt - 60) {
                 trialQuick.push(q2);
               }
             }
@@ -12459,10 +12562,11 @@
           let roundBest = best;
           let improved = false;
           const checked = /* @__PURE__ */ new Set();
-          for (const tq of trialQuick.slice(0, 4)) {
+          for (const tq of trialQuick.slice(0, 2)) {
             const tk = sortedUidsKey(tq.team);
-            if (checked.has(tk)) continue;
+            if (checked.has(tk) || fullChecked.has(tk)) continue;
             checked.add(tk);
+            fullChecked.add(tk);
             const qF = evalTeamOnSeeds(tq.team, themeObj, topStart, fullSeeds, { acePenMap });
             if (isBetterOnlineEv(qF, roundBest)) {
               roundBest = qF;
@@ -12546,14 +12650,14 @@
                 if (beingKeyOf(T, monA) === beingKeyOf(T, monB) && !(isMegaMon(T, monA) && isMegaMon(T, monB) && monA.id !== monB.id)) continue;
                 const oldFit = getThemeCounterScore(T, monA, a.theme, poolCache, powerMap) + getThemeCounterScore(T, monB, b.theme, poolCache, powerMap);
                 const newFit = getThemeCounterScore(T, monB, a.theme, poolCache, powerMap) + getThemeCounterScore(T, monA, b.theme, poolCache, powerMap);
-                if (newFit < oldFit * 0.96) continue;
+                if (newFit < oldFit * 0.98) continue;
                 const tA = a.ev.team.slice(), tB = b.ev.team.slice();
                 tA[sa] = monB;
                 tB[sb] = monA;
                 if (!isValidUgTeam(T, tA) || !isValidUgTeam(T, tB)) continue;
                 const qA2 = evalTeamOnSeeds(tA, a.theme, a.ev.start, swapQuick, { acePenMap: a.usePen });
                 const qB2 = evalTeamOnSeeds(tB, b.theme, b.ev.start, swapQuick, { acePenMap: b.usePen });
-                if (!qA2 || !qB2 || qA2.hiOpt + qB2.hiOpt <= oldHi - 20) continue;
+                if (!qA2 || !qB2 || qA2.hiOpt + qB2.hiOpt <= oldHi + 10) continue;
                 const qA = evalTeamOnSeeds(tA, a.theme, a.ev.start, swapConfirm, { acePenMap: a.usePen });
                 const qB = evalTeamOnSeeds(tB, b.theme, b.ev.start, swapConfirm, { acePenMap: b.usePen });
                 if (!qA || !qB) continue;
@@ -12589,7 +12693,7 @@
               trial[slot] = lm;
               if (!isValidUgTeam(T, trial, friendUsed2)) continue;
               const q2 = evalTeamOnSeeds(trial, item.theme, item.ev.start, lendQuick, { acePenMap: item.usePen });
-              if (!q2 || curQ && q2.hiOpt < curQ.hiOpt - 120) continue;
+              if (!q2 || curQ && q2.hiOpt < curQ.hiOpt - 60) continue;
               const q = evalTeamOnSeeds(trial, item.theme, item.ev.start, trainSeeds, { acePenMap: item.usePen });
               if (q && isBetterOnlineEv(q, bestSwap)) {
                 bestSwap = q;
@@ -12614,8 +12718,16 @@
       const totGeodes2 = [0, 0, 0, 0, 0];
       for (const item of assigned) {
         if (budget) await budget.maybeYield();
-        const fin = evalTeamOnSeeds(item.ev.team, item.theme, item.ev.start, evalSeeds, { needEnd: true });
+        const fin = evalTeamOnSeeds(item.ev.team, item.theme, item.ev.start, evalSeeds, { needEnd: false });
         if (!fin) continue;
+        let wallStepsEst = 0;
+        if (typeof U?.wallMs === "function" && fin.floors >= fin.start) {
+          const stepMs = Number(UC.STEP_MS) || 2800;
+          const floorExtra = Number(UC.FLOOR_EXTRA) || 0;
+          for (let fl = fin.start; fl <= fin.floors; fl++) {
+            wallStepsEst += floorExtra + U.wallMs(3, fin.start, fl) / stepMs;
+          }
+        }
         const worth = Math.round(fin.rawWorth);
         const actualTier = classifyMineTier(worth, tierUnit, { pushed: fin.pushed, mode: "online" });
         const ceilingTier = classifyMineTier(Math.max(item.ceilWorth, worth), tierUnit, { pushed: 999, mode: "online" });
@@ -12630,7 +12742,7 @@
         const lmFin = getTeamFriendLootBonus(fin.team);
         const extraMoneyFin = lmFin > 1 ? Math.round(fin.money * (1 - 1 / lmFin)) : 0;
         const extraShardsFin = lmFin > 1 ? Math.round(fin.shards * (1 - 1 / lmFin)) : 0;
-        const durMs = Math.round(fin.steps * (UC.STEP_MS || 2800));
+        const durMs = Math.round((fin.steps + wallStepsEst) * (UC.STEP_MS || 2800));
         const highG = Math.round(((fin.geodes[3] || 0) + (fin.geodes[4] || 0)) * 10) / 10;
         totFloors2 += fin.floors;
         totWorth2 += worth;
@@ -18266,7 +18378,7 @@
     const need = rk + 1;
     return { rk, nextRk: rk + 1, tier, types, need };
   }
-  function classifyCoreProfile(T, m) {
+  function classifyCoreProfile(T, m, r5ShinyIds = null) {
     const id = Number(m.id);
     if (LEGEND_CORE[id]) return { track: "legend", trackLabel: "\u4F20\u8BF4\u6838\u5FC3\u8F68", ...LEGEND_CORE[id] };
     const isArceusForm = typeof T?.Game?.isArceus === "function" && T.Game.isArceus(id) || id >= 49301 && id <= 49317;
@@ -18285,6 +18397,8 @@
     if (m.shiny && !(T.Game.isLegend && T.Game.isLegend(id)) && id < 1e4) {
       const seen = /* @__PURE__ */ new Set([id]);
       const queue = [id];
+      let bestTo = 0;
+      let bestCore = null;
       while (queue.length) {
         const cur = queue.shift();
         for (const e of T.EVOLUTIONS && T.EVOLUTIONS[cur] || []) {
@@ -18292,17 +18406,25 @@
           if (!to || seen.has(to)) continue;
           seen.add(to);
           if (SHINY_CORE[to]) {
-            return {
-              track: "shiny",
-              trackLabel: "\u95EA\u5149\u80DA\u5B50\u6295\u5F71",
-              tier: "T1",
-              base: Math.min(72, SHINY_CORE[to].base - 18),
-              isEmbryo: true,
-              role: `\u672A\u8FDB\u5316\u80DA\u5B50\uFF08\u8FDB\u5316\u540E\u4E3A${SHINY_CORE[to].role}\uFF09`
-            };
+            if (!bestCore || SHINY_CORE[to].base > bestCore.base) {
+              bestCore = SHINY_CORE[to];
+              bestTo = to;
+            }
           }
           queue.push(to);
         }
+      }
+      if (bestCore) {
+        if (r5ShinyIds && r5ShinyIds.has(bestTo)) return null;
+        return {
+          track: "shiny",
+          trackLabel: "\u95EA\u5149\u80DA\u5B50\u6295\u5F71",
+          tier: "T1",
+          base: Math.min(72, bestCore.base - 18),
+          isEmbryo: true,
+          targetId: bestTo,
+          role: `\u672A\u8FDB\u5316\u80DA\u5B50\uFF08\u8FDB\u5316\u540E\u4E3A${bestCore.role}\uFF09`
+        };
       }
     }
     return null;
@@ -18388,10 +18510,12 @@
     }
     const owned = (typeof G.ownedMons === "function" ? G.ownedMons() : G.S.mons || []).filter((m) => m && m.id && !m.lent);
     const r5ByType = /* @__PURE__ */ Object.create(null);
+    const r5ShinyIds = /* @__PURE__ */ new Set();
     for (const m of owned) {
       const rk = G.rankOf ? G.rankOf(m) : Number(m.rank) || 0;
       if (rk >= 5) {
         for (const tp of G.DEX[m.id]?.types || []) r5ByType[tp] = (r5ByType[tp] || 0) + 1;
+        if (m.shiny) r5ShinyIds.add(Number(m.id));
       }
     }
     const megaTeamUids = new Set(megaBestTeam.map((m) => String(m.uid)));
@@ -18401,7 +18525,7 @@
       const rk = G.rankOf ? G.rankOf(m) : Number(m.rank) || 0;
       if (rk >= 5) continue;
       if (!includeLowLv && (Number(m.level) || 1) < 100) continue;
-      let profile = classifyCoreProfile(T, m);
+      let profile = classifyCoreProfile(T, m, r5ShinyIds);
       const inMegaNeed = megaBaseRes && megaBaseRes.winRate < 0.92 && megaTeamUids.has(String(m.uid));
       const resRole = reserveTeamRole.get(String(m.uid)) || "";
       const isDeepInvested = (Number(m.level) || 1) >= 80 && (rk >= 4 || rk >= 3 && (!!resRole || m.shiny));
