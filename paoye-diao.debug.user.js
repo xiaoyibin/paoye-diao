@@ -872,7 +872,7 @@
         megaCount++;
         if (maxMega != null && megaCount > maxMega) return false;
       }
-      if (maxArceus != null && typeof T?.Game?.isArceus === "function" && T.Game.isArceus(m.id)) {
+      if (maxArceus != null && isArceusMon(T, m)) {
         arceusCount++;
         if (arceusCount > maxArceus) return false;
       }
@@ -1173,7 +1173,7 @@
           megaCnt++;
           if (megaCnt > 1) missing.push({ uid: String(a.uid || ""), why: "\u8D85\u8FC71\u53EAMega" });
         }
-        if (mode === "underground" && typeof G.isArceus === "function" && G.isArceus(a.id)) {
+        if (mode === "underground" && isArceusMon(T, a)) {
           arceusCnt++;
           if (arceusCnt > 1) missing.push({ uid: String(a.uid || ""), why: "\u6BCF\u961F\u96501\u53EA\u963F\u5C14\u5B99\u65AF" });
         }
@@ -8658,6 +8658,8 @@
         targetCh: null,
         targetLabel: "",
         afterFlashN: null,
+        customAfterN: false,
+        lastBuffOn: false,
         statusText: "",
         lastReturnMsg: ""
       };
@@ -8679,6 +8681,8 @@
             targetCh: this._state.targetCh,
             targetLabel: this._state.targetLabel,
             afterFlashN: this._state.afterFlashN,
+            customAfterN: !!this._state.customAfterN,
+            lastBuffOn: !!this._state.lastBuffOn,
             savedAt: Date.now()
           }));
         } else {
@@ -8693,7 +8697,7 @@
         const raw = localStorage.getItem(SHINY_RETURN_STORAGE_KEY);
         if (!raw) return;
         const p = JSON.parse(raw);
-        if (!p || !Number.isInteger(Number(p.originCh)) || !Number.isFinite(Number(p.afterFlashN))) {
+        if (!p || p.originCh == null || p.afterFlashN == null || !Number.isInteger(Number(p.originCh)) || Number(p.originCh) < 0 || !Number.isFinite(Number(p.afterFlashN)) || Number(p.afterFlashN) <= 0) {
           localStorage.removeItem(SHINY_RETURN_STORAGE_KEY);
           return;
         }
@@ -8709,6 +8713,8 @@
           targetCh: p.targetCh != null ? Number(p.targetCh) : null,
           targetLabel: String(p.targetLabel || ""),
           afterFlashN: Number(p.afterFlashN),
+          customAfterN: !!p.customAfterN,
+          lastBuffOn: !!p.lastBuffOn,
           statusText: `\u6293\u5B8C\u540E\u81EA\u52A8\u8FD4\u56DE\u539F\u5FAA\u73AF \xB7 ${String(p.originLabel || `\u7B2C ${Number(p.originCh) + 1} \u7AE0`)}`,
           lastReturnMsg: ""
         };
@@ -8740,26 +8746,35 @@
     }
     // 接闪跳章并默认挂载「抓完自动回原循环」（连续接闪时保留最初的 originCh 不丢原目标！）
     async jumpForShiny(T, targetCh, { afterFlashN = null } = {}) {
+      const fail = (msg) => {
+        this._state.lastReturnMsg = `\u26A0 ${msg}`;
+        emitEvent("wild-shiny-return-update", this.getSnapshot());
+        return { ok: false, msg };
+      };
       const api = T || getApi();
-      if (!api?.Game?.S) return { ok: false, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
+      if (!api?.Game?.S) return fail("\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA");
       if (megaAutoRunner.isRunning() || burnAutoRunner.isRunning()) {
-        return { ok: false, msg: "\u5F53\u524D\u6B63\u5728\u8FD0\u884C\u81EA\u52A8\u5237\u4EFB\u52A1\uFF0C\u8BF7\u5148\u505C\u6B62\u540E\u518D\u63A5\u95EA\u8DF3\u7AE0" };
+        return fail("\u5F53\u524D\u6B63\u5728\u8FD0\u884C\u81EA\u52A8\u5237\u4EFB\u52A1\uFF0C\u8BF7\u5148\u505C\u6B62\u540E\u518D\u63A5\u95EA\u8DF3\u7AE0");
       }
       const dstCh = Number(targetCh);
-      if (!Number.isInteger(dstCh) || dstCh < 0) return { ok: false, msg: "\u76EE\u6807\u7AE0\u8282\u65E0\u6548" };
+      if (!Number.isInteger(dstCh) || dstCh < 0) return fail("\u76EE\u6807\u7AE0\u8282\u65E0\u6548");
       const adv = api.Game.S.adv || {};
+      if (adv.tower || adv.event || adv.zone || adv.league) {
+        return fail("\u5F53\u524D\u6B63\u5904\u4E8E\u5BF9\u6218\u5854/\u7CBE\u82F1\u8054\u76DF/\u56E2\u6218/\u4F20\u8BF4\u533A\u4E2D\uFF0C\u8BF7\u5148\u7ED3\u675F\u518D\u63A5\u95EA\u8DF3\u7AE0");
+      }
       const curCh = Number(adv.chapter);
-      const curWildN = Math.max(0, Number(api.Game.S.wildN) || 0);
-      const pred = predictWildShiny(api);
-      const nextDist = pred ? Math.max(1, Number(pred.buffOn ? pred.nextOn : pred.nextOff) || 1) : 1;
-      const computedAfterN = Number.isFinite(Number(afterFlashN)) ? Number(afterFlashN) : curWildN + nextDist;
       const keepOrigin = this._state.active && this._state.originCh != null;
       const originCh = keepOrigin ? this._state.originCh : Number.isInteger(curCh) && curCh >= 0 ? curCh : dstCh;
       const originIsLeague = keepOrigin ? this._state.originIsLeague : !!api.STORY?.CHAPTERS?.[originCh]?.league;
       const originLabel = keepOrigin ? this._state.originLabel : `${chapterName(api, originCh)}${originIsLeague ? "\uFF08\u8054\u76DF\u5FAA\u73AF\uFF09" : ""}`;
       const targetLabel = chapterName(api, dstCh);
       const sw = await switchOrRestartChapter(api, dstCh, { restart: false, silent: false });
-      if (!sw?.ok) return { ok: false, msg: sw?.msg || "\u5207\u6362\u63A5\u95EA\u7AE0\u8282\u5931\u8D25" };
+      if (!sw?.ok) return fail(sw?.msg || "\u5207\u6362\u63A5\u95EA\u7AE0\u8282\u5931\u8D25");
+      const hasCustomAfterN = afterFlashN != null && afterFlashN !== "" && Number.isFinite(Number(afterFlashN)) && Number(afterFlashN) > 0;
+      const curWildN = Math.max(0, Number(api.Game.S.wildN) || 0);
+      const pred = predictWildShiny(api);
+      const nextDist = pred ? Math.max(1, Number(pred.buffOn ? pred.nextOn : pred.nextOff) || 1) : 1;
+      const computedAfterN = hasCustomAfterN ? Math.floor(Number(afterFlashN)) : curWildN + nextDist;
       if (originCh !== dstCh) {
         this._state = {
           active: true,
@@ -8769,6 +8784,8 @@
           targetCh: dstCh,
           targetLabel,
           afterFlashN: computedAfterN,
+          customAfterN: hasCustomAfterN,
+          lastBuffOn: !!pred?.buffOn,
           statusText: `\u6293\u5B8C\u540E\u81EA\u52A8\u8FD4\u56DE\u539F\u5FAA\u73AF \xB7 ${originLabel}`,
           lastReturnMsg: ""
         };
@@ -8792,6 +8809,8 @@
         targetCh: null,
         targetLabel: "",
         afterFlashN: null,
+        customAfterN: false,
+        lastBuffOn: false,
         statusText: "",
         lastReturnMsg: reason
       };
@@ -8806,8 +8825,19 @@
       if (!T?.Game?.S) return null;
       if (T.TabLock?.lost || T.CatchUp?.busy || T.CatchUp?.pending || T.Sleep?.on) return null;
       if (megaAutoRunner.isRunning() || burnAutoRunner.isRunning()) return null;
+      if (isIsolatedMode()) refreshIsolatedSaveIfNeeded();
       const S = T.Game.S;
       const curWildN = Math.max(0, Number(S.wildN) || 0);
+      if (!this._state.customAfterN && curWildN < Number(this._state.afterFlashN || 0)) {
+        const pred = predictWildShiny(T);
+        if (pred && !!pred.buffOn !== !!this._state.lastBuffOn) {
+          const nextDist = Math.max(1, Number(pred.buffOn ? pred.nextOn : pred.nextOff) || 1);
+          this._state.afterFlashN = curWildN + nextDist;
+          this._state.lastBuffOn = !!pred.buffOn;
+          this._persist();
+          emitEvent("wild-shiny-return-update", this.getSnapshot());
+        }
+      }
       if (curWildN < Number(this._state.afterFlashN || 0)) return null;
       const adv = S.adv || {};
       const inSpecial = !!(adv.event || adv.zone || adv.league || adv.tower);
@@ -8824,6 +8854,8 @@
           targetCh: null,
           targetLabel: "",
           afterFlashN: null,
+          customAfterN: false,
+          lastBuffOn: false,
           statusText: "",
           lastReturnMsg: `\u2713 \u8DEF\u95EA\u5DF2\u8FC7\uFF0C\u5DF2\u4F4D\u4E8E\u539F\u5FAA\u73AF \xB7 ${originLabel}`
         };
@@ -8846,6 +8878,8 @@
             targetCh: null,
             targetLabel: "",
             afterFlashN: null,
+            customAfterN: false,
+            lastBuffOn: false,
             statusText: "",
             lastReturnMsg: `\u2713 \u8DEF\u95EA\u6293\u5B8C/\u5DF2\u8FC7\uFF0C\u5DF2\u81EA\u52A8\u56DE\u5230\u539F\u5FAA\u73AF \xB7 ${originLabel}`
           };
@@ -11945,9 +11979,52 @@
     const vals = uniqPool.map((k) => Number(valByTheme[k]?.worth) || 0);
     const targetFlags = uniqPool.map((k) => valByTheme[k]?.reachesTarget ? 1 : 0);
     const resetKeys = Array.from(new Set((Array.isArray(resetPool) && resetPool.length ? resetPool : Object.keys(valByTheme || {})).filter((k) => k && valByTheme && valByTheme[k])));
-    const resetMean = resetKeys.length ? resetKeys.reduce((s, k) => s + (Number(valByTheme[k]?.worth) || 0), 0) / resetKeys.length : vals.reduce((s, v) => s + v, 0) / n;
-    const resetTargetProb = resetKeys.length ? resetKeys.reduce((s, k) => s + (valByTheme[k]?.reachesTarget ? 1 : 0), 0) / resetKeys.length : 0;
-    const resetUpProb = resetKeys.length ? resetKeys.reduce((s, k) => s + ((Number(valByTheme[k]?.worth) || 0) > curVal + 1 ? 1 : 0), 0) / resetKeys.length : 0;
+    const resetVals = resetKeys.length ? resetKeys.map((k) => Number(valByTheme[k]?.worth) || 0) : vals.slice();
+    const resetTargets = resetKeys.length ? resetKeys.map((k) => valByTheme[k]?.reachesTarget ? 1 : 0) : targetFlags.slice();
+    const resetN = Math.max(1, resetVals.length);
+    const qReset = new Float64Array(H + 1);
+    qReset[H] = -Infinity;
+    for (let k = H - 1; k >= 0; k--) {
+      const cWorth = stepCostOf(k) * shadowPrice;
+      const qNext = qReset[k + 1];
+      let acc = 0;
+      for (let i = 0; i < resetVals.length; i++) acc += resetVals[i] >= qNext ? resetVals[i] : qNext;
+      qReset[k] = -cWorth + acc / resetN;
+    }
+    const pReset = new Array(H);
+    for (let k = H - 1; k >= 0; k--) {
+      const cShards = stepCostOf(k);
+      const qNext = qReset[k + 1];
+      const sub = k + 1 < H ? pReset[k + 1] : null;
+      let sR = 0, sC = 0, sG = 0, sUp = 0, sTg = 0, sDn = 0;
+      for (let i = 0; i < resetVals.length; i++) {
+        const v = resetVals[i];
+        if (v >= qNext || !sub) {
+          sR += 1;
+          sC += cShards;
+          sG += v;
+          if (v > curVal + 1) sUp += 1;
+          if (resetTargets[i]) sTg += 1;
+          if (v < curVal - 1) sDn += 1;
+        } else {
+          sR += 1 + sub.expRerolls;
+          sC += cShards + sub.expShards;
+          sG += sub.expGrossWorth;
+          sUp += sub.pUpgrade;
+          sTg += sub.pReachTarget;
+          sDn += sub.pDownside;
+        }
+      }
+      const inv = 1 / resetN;
+      pReset[k] = {
+        expRerolls: sR * inv,
+        expShards: sC * inv,
+        expGrossWorth: sG * inv,
+        pUpgrade: sUp * inv,
+        pReachTarget: sTg * inv,
+        pDownside: sDn * inv
+      };
+    }
     const meanPool0 = vals.reduce((s, v) => s + v, 0) / n;
     const oneStepEv = meanPool0 - curVal - firstCost * shadowPrice;
     const qMemo = /* @__PURE__ */ new Map();
@@ -11956,12 +12033,12 @@
       const mk = mask * 8 + k;
       const hit = qMemo.get(mk);
       if (hit !== void 0) return hit;
-      const cWorth = stepCostOf(k) * shadowPrice;
       if (mask === 0) {
-        const res2 = resetMean - cWorth;
+        const res2 = qReset[k];
         qMemo.set(mk, res2);
         return res2;
       }
+      const cWorth = stepCostOf(k) * shadowPrice;
       let cnt = 0;
       let sum = 0;
       for (let i = 0; i < n; i++) {
@@ -11983,19 +12060,12 @@
       const mk = mask * 8 + k;
       const hit = pMemo.get(mk);
       if (hit !== void 0) return hit;
-      const cShards = stepCostOf(k);
       if (mask === 0) {
-        const out2 = {
-          expRerolls: 1,
-          expShards: cShards,
-          expGrossWorth: resetMean,
-          pUpgrade: resetUpProb,
-          pReachTarget: resetTargetProb,
-          pDownside: Math.max(0, 1 - resetUpProb)
-        };
+        const out2 = pReset[Math.min(H - 1, Math.max(0, k))];
         pMemo.set(mk, out2);
         return out2;
       }
+      const cShards = stepCostOf(k);
       let cnt = 0;
       let sR = 0, sC = 0, sG = 0, sUp = 0, sTg = 0, sDn = 0;
       for (let i = 0; i < n; i++) {
@@ -12326,25 +12396,49 @@
         if (maxH === 0) {
           return { expTotal: Math.round(curActualTotal), gain: 0, netGain: -costWorth, poolSample, dp: null };
         }
-        let qNext = -Infinity;
-        let qCur = curActualTotal;
+        const qStep = new Float64Array(maxH + 1);
+        qStep[maxH] = -Infinity;
         for (let k = maxH - 1; k >= 0; k--) {
           const cW = baseRerollCost * (rerollCount + 1 + k) * shadowPrice;
+          const qNext = qStep[k + 1];
           let acc = 0;
           for (let t = 0; t < N_MC; t++) acc += samples[t] >= qNext ? samples[t] : qNext;
-          qCur = -cW + acc / N_MC;
-          qNext = qCur;
+          qStep[k] = -cW + acc / N_MC;
         }
-        let sum1 = 0, upCnt = 0;
-        for (let t = 0; t < N_MC; t++) {
-          sum1 += samples[t];
-          if (samples[t] > curActualTotal + 1) upCnt++;
+        let polR = 0, polC = 0, polG = 0, polUp = 0, polDn = 0;
+        for (let k = maxH - 1; k >= 0; k--) {
+          const cS = baseRerollCost * (rerollCount + 1 + k);
+          const qNext = qStep[k + 1];
+          let sR = 0, sC = 0, sG = 0, sUp = 0, sDn = 0;
+          for (let t = 0; t < N_MC; t++) {
+            const v = samples[t];
+            if (v >= qNext || k + 1 >= maxH) {
+              sR += 1;
+              sC += cS;
+              sG += v;
+              if (v > curActualTotal + 1) sUp += 1;
+              if (v < curActualTotal - 1) sDn += 1;
+            } else {
+              sR += 1 + polR;
+              sC += cS + polC;
+              sG += polG;
+              sUp += polUp;
+              sDn += polDn;
+            }
+          }
+          polR = sR / N_MC;
+          polC = sC / N_MC;
+          polG = sG / N_MC;
+          polUp = sUp / N_MC;
+          polDn = sDn / N_MC;
         }
+        let sum1 = 0;
+        for (let t = 0; t < N_MC; t++) sum1 += samples[t];
         const oneStepMean = sum1 / N_MC;
-        const dpNetGain = Math.round(qCur - curActualTotal);
-        const gain = Math.round(Math.max(oneStepMean, qCur + costWorth) - curActualTotal);
+        const dpNetGain = Math.round(qStep[0] - curActualTotal);
+        const gain = Math.round(polG - curActualTotal);
         return {
-          expTotal: Math.round(curActualTotal + gain),
+          expTotal: Math.round(polG),
           gain,
           netGain: dpNetGain,
           poolSample,
@@ -12353,9 +12447,10 @@
             horizon: maxH,
             oneStepEv: Math.round(oneStepMean - curActualTotal - costWorth),
             dpNetGain,
-            expRerolls: maxH > 1 && upCnt < N_MC * 0.6 ? Math.round(1 / Math.max(0.25, upCnt / N_MC) * 10) / 10 : 1,
-            expShards: cost,
-            pUpgrade: Math.round(upCnt / N_MC * 100)
+            expRerolls: Math.max(1, Math.round(polR * 10) / 10),
+            expShards: Math.round(polC),
+            pUpgrade: Math.round(polUp * 100),
+            pDownside: Math.round(polDn * 100)
           }
         };
       };
@@ -12553,13 +12648,22 @@
         reachesTarget: false,
         simulated: true
       };
-      const altStartCand = Array.isArray(descStarts) && descStarts[0] && descStarts[0] !== st.start && rObj?.prefixes?.[descStarts[0]] ? descStarts[0] : null;
+      const altStartCands = [];
+      if (Array.isArray(descStarts) && rObj?.prefixes) {
+        for (const ds of descStarts) {
+          if (ds && ds !== st.start && ds > (st.start || 1) && rObj.prefixes[ds] && !altStartCands.includes(ds)) {
+            altStartCands.push(ds);
+            if (altStartCands.length >= 2) break;
+          }
+        }
+      }
       let simulatedCount = 0;
       let bestAltTheme = null;
       if (pfx && allThemeKeys.length > 1) {
         const sortedAltKeys = allThemeKeys.filter((k) => k !== st.theme).sort((a, b) => (effAtlas?.byTheme?.[b]?.mainPower || 0) - (effAtlas?.byTheme?.[a]?.mainPower || 0));
         const isFocusBay = finalSteps.length <= 2 || targetFloor > 0;
         const simLimit = isFocusBay ? sortedAltKeys.length : Math.min(6, sortedAltKeys.length);
+        const altStartLimit = isFocusBay ? Math.min(6, sortedAltKeys.length) : Math.min(3, sortedAltKeys.length);
         let simRatioAcc = 0, simRatioCnt = 0;
         for (let ki = 0; ki < sortedAltKeys.length; ki++) {
           const thK = sortedAltKeys[ki];
@@ -12572,8 +12676,9 @@
           const thObj = themeObjByKey[thK];
           if (port?.ugSim && thObj && st.seed != null && ki < simLimit) {
             const candTeams = [];
+            let cPool = [];
             if (hasLivePool) {
-              const cPool = buildPrunedPool(T, effectiveOwn, eligLend || [], thObj, lockedUids, effPoolCache, effPowerMap, 10, 5);
+              cPool = buildPrunedPool(T, effectiveOwn, eligLend || [], thObj, lockedUids, effPoolCache, effPowerMap, 10, 5);
               const cSeeds = buildDiverseSeeds(T, cPool, effPowerMap, lockedFriendUsed);
               if (cSeeds[0]) candTeams.push(cSeeds[0]);
               if (isFocusBay && ki < 3 && cSeeds.length > 1) {
@@ -12587,36 +12692,55 @@
             if (candTeams.length) {
               let simBestFl = 0;
               let simBestW = -1;
+              let simBestHi = -1;
               let simBestStart = st.start;
-              for (const tm of candTeams) {
+              let simBestTeam = candTeams[0];
+              const acceptAlt = (w, hi, fl, startVal, tm) => {
+                const betterHi = Math.abs(hi - simBestHi) > 1 ? hi > simBestHi : false;
+                const tieHi = Math.abs(hi - simBestHi) <= 1;
+                if (simBestW < 0 || betterHi || tieHi && (w > simBestW + 1 || Math.abs(w - simBestW) <= 1 && fl > simBestFl)) {
+                  simBestW = w;
+                  simBestHi = hi;
+                  simBestFl = fl;
+                  simBestStart = startVal;
+                  simBestTeam = tm;
+                }
+              };
+              const evalCandAtStart = (tm, startVal) => {
+                const pUse = rObj?.prefixes?.[startVal];
+                if (!pUse) return;
                 try {
-                  const sim = port.ugSim(tm, thObj, st.start || 1, st.seed, effJob, true, true);
+                  const sim = port.ugSim(tm, thObj, startVal, st.seed, effJob, true, true);
                   if (sim && Number.isFinite(sim.floors) && sim.floors > 0) {
-                    const fl = Math.min(pfx.worth.length - 1, Math.max(st.start || 1, Math.round(sim.floors)));
-                    const w = Number(pfx.worth[fl] || 0);
-                    if (w > simBestW || w === simBestW && fl > simBestFl) {
-                      simBestW = w;
-                      simBestFl = fl;
-                      simBestStart = st.start;
-                    }
+                    const fl = Math.min(pUse.worth.length - 1, Math.max(startVal, Math.round(sim.floors)));
+                    const w = Number(pUse.worth[fl] || 0);
+                    const hi = pUse.hiWorth ? Number(pUse.hiWorth[fl] || 0) : w;
+                    acceptAlt(w, hi, fl, startVal, tm);
                     wasSim = true;
                   }
                 } catch {
                 }
-                if (isFocusBay && altStartCand && ki < 2) {
-                  try {
-                    const pAlt = rObj.prefixes[altStartCand];
-                    const simA = port.ugSim(tm, thObj, altStartCand, st.seed, effJob, true, true);
-                    if (simA && Number.isFinite(simA.floors) && simA.floors > 0) {
-                      const flA = Math.min(pAlt.worth.length - 1, Math.max(altStartCand, Math.round(simA.floors)));
-                      const wA = Number(pAlt.worth[flA] || 0);
-                      if (wA > simBestW + 200) {
-                        simBestW = wA;
-                        simBestFl = flA;
-                        simBestStart = altStartCand;
-                      }
-                    }
-                  } catch {
+              };
+              for (const tm of candTeams) {
+                evalCandAtStart(tm, st.start || 1);
+                if (altStartCands.length && ki < altStartLimit) {
+                  for (const aSt of altStartCands) evalCandAtStart(tm, aSt);
+                }
+              }
+              if (wasSim && isFocusBay && hasLivePool && ki < 3 && simBestTeam?.length === 3 && cPool.length > 3) {
+                const topSwaps = cPool.slice(0, 6);
+                const baseTeam = simBestTeam.slice();
+                const baseStart = simBestStart;
+                for (let slot = 0; slot < 3; slot++) {
+                  let tested = 0;
+                  for (const cand of topSwaps) {
+                    if (tested >= 3) break;
+                    if (baseTeam.some((m) => m.uid === cand.uid)) continue;
+                    const trial = baseTeam.slice();
+                    trial[slot] = cand;
+                    if (!isValidUgTeam(T, trial, lockedFriendUsed)) continue;
+                    tested++;
+                    evalCandAtStart(trial, baseStart);
                   }
                 }
               }
@@ -12632,7 +12756,8 @@
               }
             }
           }
-          const reachesTarget = targetFloor > 0 ? bestStart === st.start ? cliffSups.length ? cliffSups.some((f) => f <= estFl) : cliffLegs.filter((f) => f <= estFl).length >= 2 : bestW >= Number(pfx.worth[Math.min(targetFloor, pfx.worth.length - 1)] || 0) : bestW >= curStartWorth + (legPrice || 1e3);
+          const pBest = rObj?.prefixes?.[bestStart] || pfx;
+          const reachesTarget = targetFloor > 0 ? bestStart === st.start ? cliffSups.length ? cliffSups.some((f) => f <= estFl) : cliffLegs.filter((f) => f <= estFl).length >= 2 : bestW > curStartWorth && (cliffSups.length ? pBest?.sup && pfx?.sup && pBest.sup[Math.min(estFl, pBest.sup.length - 1)] > pfx.sup[Math.min(st.floors, pfx.sup.length - 1)] || cliffSups.some((f) => f >= bestStart && f <= estFl) : pBest?.high && pfx?.high && pBest.high[Math.min(estFl, pBest.high.length - 1)] >= pfx.high[Math.min(st.floors, pfx.high.length - 1)] + 2 || cliffLegs.filter((f) => f >= bestStart && f <= estFl).length >= 2) : bestW >= curStartWorth + (legPrice || 1e3);
           valByTheme[thK] = {
             key: thK,
             floors: estFl,
@@ -16549,12 +16674,13 @@
           budget.signal.addEventListener("abort", onAbort, { once: true });
         }
       }
+      const isWb = Number(zoneId) === 493 || !!T?.LegendZones?.get?.(zoneId)?.wb;
       task = T.FightSearch.start({
         arena: fsArena,
         mons: owned,
         size: 6,
         guests: lends,
-        free: !eliteNum,
+        free: !eliteNum && !isWb,
         cap: 1,
         tier: eliteNum,
         effort,
@@ -17638,7 +17764,8 @@
       if (onProgress) onProgress(`\u5F53\u524D\u6700\u9AD8 ${Math.round(bestAchieved * 100)}%\uFF0C\u6B63\u5728\u63A8\u6F14\u51B2 90%+ \u57F9\u517B\u4E0E\u83B7\u53D6\u65B9\u6848\u2026`);
       const baseT = upgTeam.slice();
       const baseWr = upgRes.winRate;
-      const teamRules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend ? 1 : 0, uniqueSpecies: true };
+      const isWbPrep = Number(z.id) === 493 || !!z.wb;
+      const teamRules = { maxLen: 6, maxLegend: 1, maxMega: 1, maxLent: includeLend && !isWbPrep ? 1 : 0, uniqueSpecies: true, uniqueBySpecies: true, banArceus: isWbPrep };
       const slotOrderByWeak = baseT.map((m, idx) => ({ idx, share: shares[idx] || 0, leg: isLegend(T, m), mega: isMegaMon(T, m) })).sort((a, b) => a.share - b.share);
       const speciesBaseOf = (mOrId) => {
         const id = typeof mOrId === "object" ? Number(mOrId?.id) : Number(mOrId);
@@ -19683,14 +19810,14 @@
     monitor: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="3.2" fill="rgba(239,68,68,0.16)"/><circle cx="8.5" cy="6.8" r="2.1" fill="rgba(56,189,248,0.5)"/><circle cx="13.2" cy="6.2" r="0.9" fill="currentColor" stroke="none"/><circle cx="16.2" cy="6.2" r="0.9" fill="currentColor" stroke="none"/><rect x="7" y="11" width="10" height="7.2" rx="1.4" fill="rgba(56,189,248,0.22)"/><path d="M9.5 14.6h5"/></svg>',
     // 神奥地下探险套装（棱面晶石 + 寻宝星芒）
     explore: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2.2 19.8 8.5 16.6 20.8 7.4 20.8 4.2 8.5 12 2.2" fill="rgba(245,158,11,0.2)"/><path d="M4.2 8.5h15.6M12 2.2l-2.8 6.3L12 20.8l2.8-12.3L12 2.2z"/><circle cx="12" cy="11.2" r="1.4" fill="currentColor" stroke="none"/></svg>',
-    // 对战大师球 / 高级球（顶部 M 纹 + 对战能量环）
-    combat: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0" fill="rgba(239,68,68,0.24)"/><circle cx="12" cy="12" r="9"/><path d="M3 12h5.8m6.4 0H21"/><circle cx="12" cy="12" r="3.2" fill="rgba(255,255,255,0.24)"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><path d="M7.5 6.4c1.3 1.4 2.5 1.8 4.5 1.8s3.2-.4 4.5-1.8"/></svg>',
+    // 对战大师球（标志性紫色顶拱 + 两侧 M 凸饰 + 中线精灵球钮）
+    combat: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 18 0" fill="rgba(168,85,247,0.28)"/><circle cx="12" cy="12" r="9"/><path d="M3 12h5.8m6.4 0H21"/><circle cx="12" cy="12" r="3.1" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/><path d="M9.4 8.6V5.6l2.6 2.1 2.6-2.1v3"/><circle cx="6.2" cy="8.4" r="1.2" fill="rgba(236,72,153,0.45)" stroke="none"/><circle cx="17.8" cy="8.4" r="1.2" fill="rgba(236,72,153,0.45)" stroke="none"/></svg>',
     // 进化之石 / 神奇糖果星徽（棱角光石 + 闪光星核）
     growth: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l6.5 4.2v10.6L12 21.5l-6.5-4.2V6.7L12 2.5z" fill="rgba(52,211,153,0.18)"/><path d="M12 7l1.3 3.7L17 12l-3.7 1.3L12 17l-1.3-3.7L7 12l3.7-1.3L12 7z" fill="rgba(250,204,21,0.34)"/></svg>',
-    // 2×2 四颗迷你精灵球菜单
-    menuGrid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="6.8" cy="6.8" r="3.8" fill="rgba(239,68,68,0.18)"/><path d="M3 6.8h7.6"/><circle cx="6.8" cy="6.8" r="1.1" fill="currentColor" stroke="none"/><circle cx="17.2" cy="6.8" r="3.8" fill="rgba(56,189,248,0.18)"/><path d="M13.4 6.8H21"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/><circle cx="6.8" cy="17.2" r="3.8" fill="rgba(245,158,11,0.18)"/><path d="M3 17.2h7.6"/><circle cx="6.8" cy="17.2" r="1.1" fill="currentColor" stroke="none"/><circle cx="17.2" cy="17.2" r="3.8" fill="rgba(52,211,153,0.18)"/><path d="M13.4 17.2H21"/><circle cx="17.2" cy="17.2" r="1.1" fill="currentColor" stroke="none"/></svg>',
-    // 齿轮儿 / 宝可装置（齿轮 + 精灵球核心）
-    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5" fill="rgba(148,163,184,0.18)"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/><path d="M5.6 12h4m4.8 0h4"/><circle cx="12" cy="12" r="2.3" fill="rgba(239,68,68,0.28)"/></svg>',
+    // 2×2 四颗彩盖迷你精灵球菜单（红/蓝/金/绿上盖，16px 下清晰可辨）
+    menuGrid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M2.7 6.8a4.1 4.1 0 0 1 8.2 0Z" fill="rgba(239,68,68,0.38)"/><circle cx="6.8" cy="6.8" r="4.1"/><circle cx="6.8" cy="6.8" r="1.15" fill="currentColor" stroke="none"/><path d="M13.1 6.8a4.1 4.1 0 0 1 8.2 0Z" fill="rgba(56,189,248,0.38)"/><circle cx="17.2" cy="6.8" r="4.1"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor" stroke="none"/><path d="M2.7 17.2a4.1 4.1 0 0 1 8.2 0Z" fill="rgba(245,158,11,0.38)"/><circle cx="6.8" cy="17.2" r="4.1"/><circle cx="6.8" cy="17.2" r="1.15" fill="currentColor" stroke="none"/><path d="M13.1 17.2a4.1 4.1 0 0 1 8.2 0Z" fill="rgba(52,211,153,0.38)"/><circle cx="17.2" cy="17.2" r="4.1"/><circle cx="17.2" cy="17.2" r="1.15" fill="currentColor" stroke="none"/></svg>',
+    // 宝可梦齿轮儿 / 精灵球调校环（粗六齿精灵球，彻底告别系统齿轮）
+    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12a6.5 6.5 0 0 1 13 0" fill="rgba(239,68,68,0.28)"/><circle cx="12" cy="12" r="6.5"/><path d="M5.5 12h4.1m4.8 0h4.1"/><circle cx="12" cy="12" r="2.3" fill="rgba(255,255,255,0.3)"/><path d="M10.4 3h3.2l.5 2.5h-4.2L10.4 3zM10.4 21h3.2l.5-2.5h-4.2l.5 2.5zM3 10.4v3.2l2.5.5v-4.2L3 10.4zM21 10.4v3.2l-2.5.5v-4.2l2.5.5z" fill="rgba(148,163,184,0.24)"/></svg>',
     // 精灵球环绕刷新
     refresh: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4.5v5.2h-5.2"/><path d="M19.8 14.5A8.5 8.5 0 1 1 18.6 6.8L21 9.7"/><circle cx="12" cy="12" r="2.4" fill="rgba(239,68,68,0.25)"/></svg>',
     close: '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
@@ -19698,54 +19825,54 @@
   var FEATURE_ICONS = {
     // 每日总览：宝可梦图鉴
     daily: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2.5" width="16" height="19" rx="3" fill="rgba(239,68,68,0.18)"/><circle cx="8.5" cy="6.6" r="2" fill="rgba(56,189,248,0.45)"/><circle cx="13.5" cy="6.2" r="0.9" fill="currentColor" stroke="none"/><circle cx="16.3" cy="6.2" r="0.9" fill="currentColor" stroke="none"/><rect x="7" y="10.8" width="10" height="7.4" rx="1.3" fill="rgba(56,189,248,0.2)"/><path d="M9.5 14.5h5"/></svg>',
-    // 练级进度：学习装置（Exp. Share 弧冠 + 经验电核）
-    train: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a7 7 0 0 1 14 0"/><rect x="3.5" y="12.5" width="3.8" height="6.5" rx="1.8" fill="rgba(56,189,248,0.28)"/><rect x="16.7" y="12.5" width="3.8" height="6.5" rx="1.8" fill="rgba(56,189,248,0.28)"/><path d="M12.6 9.5L9.5 14.2h2.7l-.8 4.3 3.4-5h-2.7l.5-4z" fill="rgba(250,204,21,0.45)"/></svg>',
+    // 练级进度：精灵球升级徽章（精灵球 + 双层升级箭）
+    train: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 14a7.8 7.8 0 0 1 15.6 0" fill="rgba(56,189,248,0.22)"/><circle cx="12" cy="14" r="7.8"/><path d="M4.5 14h4.7m5.6 0h4.7"/><circle cx="12" cy="14" r="2.2" fill="rgba(250,204,21,0.4)"/><path d="M8.5 6.2L12 2.8l3.5 3.4M9.8 9.2L12 7l2.2 2.2"/></svg>',
     // 野生闪光：宝可梦经典三星遇闪特效（1大2小四角星）
     shiny: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 3l2.1 5.9L18.5 11l-5.9 2.1L10.5 19l-2.1-5.9L2.5 11l5.9-2.1L10.5 3z" fill="rgba(250,204,21,0.34)"/><path d="M18.8 3.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8.8-2.2z" fill="rgba(250,204,21,0.4)"/><path d="M18.2 15.2l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7.7-1.8z" fill="rgba(250,204,21,0.4)"/></svg>',
     // 培育屋：经典斑点宝可梦蛋
     nursery: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8C8.3 2.8 5.2 8.8 5.2 14.2a6.8 6.8 0 0 0 13.6 0c0-5.4-3.1-11.4-6.8-11.4z" fill="rgba(52,211,153,0.22)"/><circle cx="9.6" cy="11.4" r="1.7" fill="rgba(52,211,153,0.45)"/><circle cx="14.5" cy="15.2" r="1.5" fill="rgba(52,211,153,0.45)"/><circle cx="13.8" cy="9.2" r="1" fill="currentColor" stroke="none"/></svg>',
-    // 地下探险：神奥地下镐 + 晶洞矿脉
-    underground: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 19.5l9-9"/><path d="M8.5 5c3.5-2.2 7.8-1.8 10.5.9s3.1 7 .9 10.5l-3.6-3.6-4.2-4.2L8.5 5z" fill="rgba(245,158,11,0.28)"/><polygon points="17.2 15.5 20.5 17.8 19.3 21.2 15.5 21.2 14.5 17.8" fill="rgba(56,189,248,0.32)"/></svg>',
-    // Mega 石：超进化钥石 DNA 双螺旋
-    mega: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2" fill="rgba(168,85,247,0.22)"/><path d="M8.2 7.2c4.8 1.8 2.8 7.8 7.6 9.6"/><path d="M15.8 7.2c-4.8 1.8-2.8 7.8-7.6 9.6"/><path d="M9.4 9.6h5.2M9.4 14.4h5.2"/></svg>',
+    // 地下探险：神奥地下镐 + 独立晶洞（零重叠，一眼可辨）
+    underground: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l9.2-9.2"/><path d="M7.2 4.8c3.6-1.9 7.8-1.2 10.6 1.6 1.1 1.1 1.8 2.4 2.2 3.8l-3.4-1.2-3.8-3.8-5.6-.4z" fill="rgba(245,158,11,0.32)"/><polygon points="16.8 14.2 20.8 17.5 16.8 21.2 12.8 17.5" fill="rgba(56,189,248,0.36)"/></svg>',
+    // Mega 石：标志性超进化钥石（彩虹核 + 竖向 DNA 双螺旋 8 字环）
+    mega: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2" fill="rgba(168,85,247,0.24)"/><path d="M12 5.2c3.2 1.2 3.2 5.2 0 6.8-3.2 1.6-3.2 5.6 0 6.8"/><path d="M12 5.2c-3.2 1.2-3.2 5.2 0 6.8 3.2 1.6 3.2 5.6 0 6.8"/><circle cx="12" cy="8.6" r="1.2" fill="rgba(56,189,248,0.65)" stroke="none"/><circle cx="12" cy="15.4" r="1.2" fill="rgba(244,63,94,0.65)" stroke="none"/></svg>',
     // 团战：极巨/精英对战精灵球 + 爆发光刺
     raid: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14a7 7 0 0 1 14 0" fill="rgba(239,68,68,0.26)"/><circle cx="12" cy="14" r="7"/><path d="M5 14h4.5m5 0H19"/><circle cx="12" cy="14" r="2.2" fill="rgba(255,255,255,0.3)"/><path d="M12 2.5v2.8M6.5 4.5l1.6 2.1M17.5 4.5l-1.6 2.1"/></svg>',
-    // 塔层：对战塔 + 顶部精灵球徽章
-    tower: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5.2" r="2.6" fill="rgba(239,68,68,0.26)"/><path d="M9.5 5.2h5"/><path d="M6 21h12M8 21V11.5l1.5-2.5h5l1.5 2.5V21"/><path d="M10.5 14.5h3M10.5 18h3" fill="rgba(99,102,241,0.25)"/></svg>',
+    // 塔层：神奥对战塔（三阶塔楼 + 塔顶冠星，告别钥匙孔观感）
+    tower: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14M7 21v-7h10v7" fill="rgba(99,102,241,0.2)"/><path d="M8.5 14V8.5h7V14" fill="rgba(56,189,248,0.24)"/><path d="M10 8.5L12 3.5l2 5"/><path d="M10.5 21v-3.5h3V21M10.8 11.2h2.4"/></svg>',
     // 糖果：经典神奇糖果（Rare Candy）
     candy: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5.2" fill="rgba(56,189,248,0.28)"/><path d="M7.8 7.8L3.5 5l1.8 4.6M16.2 16.2L20.5 19l-1.8-4.6M16.2 7.8L20.5 5l-1.8 4.6M7.8 16.2L3.5 19l1.8-4.6"/><path d="M9.8 10.2c1.2-.8 2.8-.8 4.4 0"/></svg>',
     // 方块：宝可方块（Pokéblock 彩糖立方）
     bloc: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8.2 4.6v9.2L12 21.2l-8.2-4.6V7.4L12 2.8z" fill="rgba(45,212,191,0.24)"/><path d="M3.8 7.4L12 12l8.2-4.6M12 12v9.2"/><circle cx="12" cy="7.4" r="1.3" fill="currentColor" stroke="none"/></svg>',
     // 晶石：神奥升阶至尊晶石
     cult: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="6.5 3 17.5 3 21.5 9.2 12 21.2 2.5 9.2 6.5 3" fill="rgba(56,189,248,0.24)"/><path d="M2.5 9.2h19M9.5 3l-1.5 6.2L12 21.2l4-12L14.5 3"/></svg>',
-    // 超团备战：坚盾剑怪 / Mega 备战盾徽
-    mega_prep: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3.3v5.7c0 5-3.2 8.7-7.5 10-4.3-1.3-7.5-5-7.5-10V5.8L12 2.5z" fill="rgba(244,63,94,0.2)"/><path d="M9.5 8.5c2.6 1 2.4 5 5 6M14.5 8.5c-2.6 1-2.4 5-5 6"/></svg>',
+    // 超团备战：Mega 护盾 + 竖向 DNA 双螺旋核心（零错号 X 观感）
+    mega_prep: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l7.5 3.3v5.7c0 5-3.2 8.7-7.5 10-4.3-1.3-7.5-5-7.5-10V5.8L12 2.5z" fill="rgba(244,63,94,0.22)"/><path d="M12 6.8c2.4 1 2.4 3.8 0 4.9-2.4 1.1-2.4 3.9 0 4.9M12 6.8c-2.4 1-2.4 3.8 0 4.9 2.4 1.1 2.4 3.9 0 4.9"/></svg>',
     // 交易：奇迹交换双精灵球
     trade: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="7" r="4.2" fill="rgba(245,158,11,0.24)"/><path d="M2.8 7h8.4"/><circle cx="7" cy="7" r="1.2" fill="currentColor" stroke="none"/><circle cx="17" cy="17" r="4.2" fill="rgba(56,189,248,0.24)"/><path d="M12.8 17h8.4"/><circle cx="17" cy="17" r="1.2" fill="currentColor" stroke="none"/><path d="M14 5h4.5v4.5M10 19H5.5v-4.5"/></svg>',
-    // 出售：宝可币（₽ 金币）
-    sell: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(245,158,11,0.24)"/><path d="M9.5 17.5V7h3.6a2.8 2.8 0 0 1 0 5.6H8.2M8.2 14.8h5.5"/></svg>',
+    // 出售：经典双杠宝可币（Pokédollar ₽）
+    sell: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(245,158,11,0.26)"/><path d="M9.6 17.6V6.8h3.3a2.6 2.6 0 0 1 0 5.2H8.2M8.2 14.3h5.6"/></svg>',
     // 禁招：封印技能机器（TM 光盘 + 封禁斜线）
     ban: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(239,68,68,0.16)"/><circle cx="12" cy="12" r="2.8" fill="rgba(255,255,255,0.22)"/><line x1="5.8" y1="5.8" x2="18.2" y2="18.2"/></svg>',
-    // 设置：齿轮儿 / 宝可装置
-    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6.5" fill="rgba(148,163,184,0.2)"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M18.7 5.3l-2.1 2.1M7.4 16.6l-2.1 2.1"/><path d="M5.6 12h4m4.8 0h4"/><circle cx="12" cy="12" r="2.2" fill="rgba(239,68,68,0.28)"/></svg>'
+    // 设置：宝可梦齿轮儿 / 精灵球调校环
+    settings: '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12a6.5 6.5 0 0 1 13 0" fill="rgba(239,68,68,0.28)"/><circle cx="12" cy="12" r="6.5"/><path d="M5.5 12h4.1m4.8 0h4.1"/><circle cx="12" cy="12" r="2.3" fill="rgba(255,255,255,0.3)"/><path d="M10.4 3h3.2l.5 2.5h-4.2L10.4 3zM10.4 21h3.2l.5-2.5h-4.2l.5 2.5zM3 10.4v3.2l2.5.5v-4.2L3 10.4zM21 10.4v3.2l-2.5.5v-4.2l2.5.5z" fill="rgba(148,163,184,0.24)"/></svg>'
   };
   var ROTOM_ICONS = {
     // 皮卡丘锯齿闪电尾
     bolt: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19l4.5-4-2-2.2 5.2-4.3-2-2.3L19.5 3 16 10.8l2 2-5.4 4.2 1.8 2L7.2 21 4 19z" fill="rgba(250,204,21,0.34)"/></svg>',
     // 经典精灵球（上红半弧 + 中线 + 中心按钮）
     ball: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2.8 12a9.2 9.2 0 0 1 18.4 0" fill="rgba(239,68,68,0.3)"/><circle cx="12" cy="12" r="9.2"/><path d="M2.8 12h6.2m6 0h6.2"/><circle cx="12" cy="12" r="3" fill="rgba(255,255,255,0.28)"/><circle cx="12" cy="12" r="1.1" fill="currentColor" stroke="none"/></svg>',
-    // 神奥宝可雷达（天线 + 扫描波 + 精灵球盘）
-    radar: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5" fill="rgba(56,189,248,0.18)"/><path d="M12 6V2.5M8 4.2a6.2 6.2 0 0 1 8 0"/><path d="M4.8 13.5h4.7m5 0h4.7"/><circle cx="12" cy="13.5" r="2.3" fill="rgba(245,158,11,0.35)"/></svg>',
+    // 神奥宝可雷达（精灵球探测器 + 右上双层扫描波）
+    radar: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 14.2a6.8 6.8 0 0 1 13.6 0" fill="rgba(56,189,248,0.26)"/><circle cx="10" cy="14.2" r="6.8"/><path d="M3.2 14.2h4.6m4.4 0h4.6"/><circle cx="10" cy="14.2" r="2.1" fill="rgba(245,158,11,0.4)"/><path d="M14.5 5.8a6.2 6.2 0 0 1 5.2 5.2M15.8 2.8a9.5 9.5 0 0 1 6.8 6.8"/></svg>',
     // 神奥升阶晶石
     crystal: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><polygon points="6.5 3 17.5 3 21.5 9.2 12 21.2 2.5 9.2 6.5 3" fill="rgba(56,189,248,0.24)"/><path d="M2.5 9.2h19M9.5 3l-1.5 6.2L12 21.2l4-12L14.5 3"/></svg>',
     // 橙橙果 / 文柚果（双叶宝可梦树果）
     berry: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5c-4.2 0-7.2 3-7.2 7.2S7.8 21 12 21s7.2-3.1 7.2-7.3S16.2 6.5 12 6.5z" fill="rgba(52,211,153,0.24)"/><path d="M12 6.5V3M12 5.5c1.8-2.2 4.6-2.6 5.6-1.4-.6 1.6-2.8 2.4-5.6 1.4zM12 5.5c-1.8-2.2-4.6-2.6-5.6-1.4.6 1.6 2.8 2.4 5.6 1.4z"/><path d="M9.2 11.5c-.7 1-.9 2.2-.6 3.4"/></svg>',
     // 斑点宝可梦蛋
     egg: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5C8.3 2.5 5.2 8.6 5.2 14a6.8 6.8 0 0 0 13.6 0c0-5.4-3.1-11.5-6.8-11.5z" fill="rgba(250,204,21,0.24)"/><circle cx="9.6" cy="11.8" r="1.6" fill="rgba(52,211,153,0.4)"/><circle cx="14.6" cy="15.2" r="1.4" fill="rgba(52,211,153,0.4)"/></svg>',
-    // 地下通道探险镐 + 晶石
-    mine: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4.2 19.8l9-9"/><path d="M8.5 5c3.5-2.2 7.8-1.8 10.5.9s3.1 7 .9 10.5l-3.6-3.6-4.2-4.2L8.5 5z" fill="rgba(245,158,11,0.28)"/><polygon points="17.2 15.8 20.4 18 19.2 21.2 15.5 21.2 14.5 18" fill="rgba(56,189,248,0.34)"/></svg>',
-    // Mega 超进化钥石 DNA
-    mega: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2" fill="rgba(168,85,247,0.22)"/><path d="M8.2 7.2c4.8 1.8 2.8 7.8 7.6 9.6"/><path d="M15.8 7.2c-4.8 1.8-2.8 7.8-7.6 9.6"/><path d="M9.4 9.6h5.2M9.4 14.4h5.2"/></svg>',
+    // 地下通道探险镐 + 独立晶洞（零重叠）
+    mine: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 20.5l9.2-9.2"/><path d="M7.2 4.8c3.6-1.9 7.8-1.2 10.6 1.6 1.1 1.1 1.8 2.4 2.2 3.8l-3.4-1.2-3.8-3.8-5.6-.4z" fill="rgba(245,158,11,0.32)"/><polygon points="16.8 14.2 20.8 17.5 16.8 21.2 12.8 17.5" fill="rgba(56,189,248,0.36)"/></svg>',
+    // Mega 超进化钥石（彩虹核 + 竖向 DNA 双螺旋）
+    mega: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2" fill="rgba(168,85,247,0.24)"/><path d="M12 5.2c3.2 1.2 3.2 5.2 0 6.8-3.2 1.6-3.2 5.6 0 6.8"/><path d="M12 5.2c-3.2 1.2-3.2 5.2 0 6.8 3.2 1.6 3.2 5.6 0 6.8"/><circle cx="12" cy="8.6" r="1.2" fill="rgba(56,189,248,0.65)" stroke="none"/><circle cx="12" cy="15.4" r="1.2" fill="rgba(244,63,94,0.65)" stroke="none"/></svg>',
     // 对战精灵球 + 突刺光束
     sword: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14a7 7 0 0 1 14 0" fill="rgba(239,68,68,0.26)"/><circle cx="12" cy="14" r="7"/><path d="M5 14h4.5m5 0H19"/><circle cx="12" cy="14" r="2.2"/><path d="M12 2.5v2.8M6.5 4.5l1.6 2.1M17.5 4.5l-1.6 2.1"/></svg>',
     // 道馆徽章 / 坚盾剑怪护盾
@@ -19758,16 +19885,16 @@
     crown: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18.5h18l-1.6-10.5-4.4 4.2-3-6.2-3 6.2-4.4-4.2L3 18.5z" fill="rgba(245,158,11,0.28)"/><circle cx="12" cy="14.2" r="1.6" fill="rgba(239,68,68,0.5)"/></svg>',
     // 神奇糖果
     candy: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5.2" fill="rgba(56,189,248,0.28)"/><path d="M7.8 7.8L3.5 5l1.8 4.6M16.2 16.2L20.5 19l-1.8-4.6M16.2 7.8L20.5 5l-1.8 4.6M7.8 16.2L3.5 19l1.8-4.6"/></svg>',
-    // 对战塔 + 精灵球
-    tower: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5.2" r="2.6" fill="rgba(239,68,68,0.26)"/><path d="M6 21h12M8 21V11.5l1.5-2.5h5l1.5 2.5V21"/><path d="M10.5 14.5h3M10.5 18h3"/></svg>',
+    // 神奥对战塔（三阶塔楼）
+    tower: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21h14M7 21v-7h10v7" fill="rgba(99,102,241,0.2)"/><path d="M8.5 14V8.5h7V14" fill="rgba(56,189,248,0.24)"/><path d="M10 8.5L12 3.5l2 5"/><path d="M10.5 21v-3.5h3V21"/></svg>',
     // 宝可方块
     cube: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8l8.2 4.6v9.2L12 21.2l-8.2-4.6V7.4L12 2.8z" fill="rgba(45,212,191,0.24)"/><path d="M3.8 7.4L12 12l8.2-4.6M12 12v9.2"/></svg>',
     // 招式学习器 TM 封印盘
     ban: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(239,68,68,0.18)"/><circle cx="12" cy="12" r="2.6"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
     // 洛托姆图鉴电眼（闪电头冠 + 蓝眼）
     rotomEye: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5l-1.5 3.8h3L12 2.5z" fill="rgba(250,204,21,0.45)"/><rect x="3.5" y="6.8" width="17" height="13.2" rx="4.2" fill="rgba(239,68,68,0.2)"/><circle cx="9.2" cy="13.4" r="2.2" fill="rgba(56,189,248,0.55)"/><circle cx="14.8" cy="13.4" r="2.2" fill="rgba(56,189,248,0.55)"/></svg>',
-    // 宝可币（₽）
-    coin: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(245,158,11,0.24)"/><path d="M9.5 17.5V7h3.6a2.8 2.8 0 0 1 0 5.6H8.2M8.2 14.8h5.5"/></svg>'
+    // 经典双杠宝可币（₽）
+    coin: '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" fill="rgba(245,158,11,0.26)"/><path d="M9.6 17.6V6.8h3.3a2.6 2.6 0 0 1 0 5.2H8.2M8.2 14.3h5.6"/></svg>'
   };
   function rotomIcon(key, tone = "") {
     const svg = ROTOM_ICONS[key];
