@@ -4082,10 +4082,22 @@
     }
   }
   async function fillNurseryEggSlotsWithBerries(T, { targetSlots = null } = {}) {
+    if (_isolated) {
+      refreshIsolatedSaveIfNeeded(true);
+      T = getApi() || T;
+    }
     const G = T?.Game;
     if (!G?.S) return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u6E38\u620F\u5C1A\u672A\u5C31\u7EEA" };
     const pen = G.S.pension;
-    if (!pen) return { ok: false, usedTotal: 0, eggsAdded: 0, msg: "\u57F9\u80B2\u5C4B\u5C1A\u672A\u89E3\u9501" };
+    if (!pen || typeof G.pensionUnlocked === "function" && !G.pensionUnlocked()) {
+      return { ok: false, usedTotal: 0, eggsAdded: 0, blocked: "locked", msg: "\u57F9\u80B2\u5C4B\u5C1A\u672A\u89E3\u9501" };
+    }
+    if (!_isolated && typeof G.pensionTick === "function") {
+      try {
+        G.pensionTick();
+      } catch {
+      }
+    }
     const getOpenCap = (g = G) => Math.max(1, Number(g?.penOpen?.("eggs")) || Number(T.CONFIG?.PENSION?.INCUBATOR) || 4);
     const goalOf = (g = G) => targetSlots != null ? Math.min(getOpenCap(g), Math.max(1, Number(targetSlots))) : getOpenCap(g);
     const hasDittoOf = (g = G) => {
@@ -4110,7 +4122,7 @@
     if (eggGoalMsOf(G) <= 0) {
       return { ok: false, usedTotal: 0, eggsAdded: 0, blocked: "no-layer", msg: "\u57F9\u80B2\u5C4B\u6682\u65E0\u53EF\u4EA7\u86CB\u5B9D\u53EF\u68A6\uFF0C\u65E0\u6CD5\u4EA7\u86CB\uFF08\u5DF2\u5B89\u5168\u62E6\u622A\uFF0C\u672A\u6D88\u8017\u6811\u679C\uFF09" };
     }
-    const startEggs = Array.isArray(pen.eggs) ? pen.eggs.length : 0;
+    let startEggs = Array.isArray(pen.eggs) ? pen.eggs.length : 0;
     if (startEggs >= goalOf(G)) {
       return { ok: true, usedTotal: 0, eggsAdded: 0, full: true, msg: `\u86CB\u69FD\u5DF2\u6EE1\uFF08${startEggs}/${goalOf(G)}\uFF09\uFF0C\u65E0\u9700\u5582\u679C` };
     }
@@ -4119,6 +4131,7 @@
       { key: "berry-pecha", label: "\u6843\u6843", min: 15 },
       { key: "berry-oran", label: "\u6A59\u6A59", min: 5 }
     ];
+    const BERRY_ASC = [BERRY_SPECS[2], BERRY_SPECS[1], BERRY_SPECS[0]];
     const stockOf = (k, g = G) => Math.max(0, Number(g?.itemCount?.(k)) || Number(g?.S?.items?.[k]) || 0);
     const totalStock = BERRY_SPECS.reduce((s, b) => s + stockOf(b.key, G), 0);
     if (totalStock <= 0) {
@@ -4129,14 +4142,25 @@
       const goalMs = Math.max(6e4, eggGoalMsOf(g) || 60 * 60 * 1e3);
       const curProg = Math.max(0, Number(g?.S?.pension?.egg) || 0);
       const remMin = curProg < goalMs ? Math.max(1, (goalMs - curProg) / 6e4) : goalMs / 6e4;
-      if (remMin >= 26 && canUse("berry-sitrus")) return "berry-sitrus";
-      if (remMin >= 12 && canUse("berry-pecha")) return "berry-pecha";
-      if (remMin < 12 && canUse("berry-oran")) return "berry-oran";
-      for (const b of BERRY_SPECS) {
-        if (canUse(b.key)) return b.key;
+      const juiceCnt = typeof g?.penJuice === "function" ? Math.max(0, Number(g.penJuice()) || 0) : 0;
+      const juiceVal = juiceCnt > 0 && typeof g?.penJuiceValue === "function" ? Math.max(0, Number(g.penJuiceValue()) || 0) : 0;
+      const effMinOf = (b) => juiceVal > 0 && remMin > b.min ? b.min * (1 + juiceVal) : b.min;
+      for (const b of BERRY_ASC) {
+        if (canUse(b.key) && effMinOf(b) >= remMin) return b.key;
+      }
+      if (remMin >= 26) {
+        for (const b of BERRY_SPECS) if (canUse(b.key)) return b.key;
+      } else if (remMin >= 12) {
+        if (canUse("berry-pecha")) return "berry-pecha";
+        if (remMin <= 15 && canUse("berry-oran")) return "berry-oran";
+        if (canUse("berry-sitrus")) return "berry-sitrus";
+        if (canUse("berry-oran")) return "berry-oran";
+      } else {
+        for (const b of BERRY_ASC) if (canUse(b.key)) return b.key;
       }
       if (allowedKeys) {
-        for (const b of BERRY_SPECS) {
+        const order = remMin < 26 ? BERRY_ASC : BERRY_SPECS;
+        for (const b of order) {
           if (allowedKeys.has(b.key)) return b.key;
         }
       }
@@ -4149,6 +4173,7 @@
           domClickScreen("pension");
           await domSleep(260);
           row = await domWaitFor(() => document.querySelector("#pen-berries"), 900);
+          refreshIsolatedSaveIfNeeded(true);
         }
         if (!row) return { ok: false, isolated: true, usedTotal: 0, eggsAdded: 0, msg: "\u624B\u673A\u7AEF\u8BF7\u5148\u8FDB\u5165\u57F9\u80B2\u5C4B\u9875\u540E\u518D\u70B9\u51FB\u4E00\u952E\u7528\u679C" };
         const readIsoEggs = (g) => {
@@ -4156,6 +4181,11 @@
           const fromDom = document.querySelectorAll("#pen-eggs [data-egg]").length;
           return Math.max(fromSave, fromDom);
         };
+        const initIsoG = getApi()?.Game || G;
+        startEggs = readIsoEggs(initIsoG);
+        if (startEggs >= goalOf(initIsoG)) {
+          return { ok: true, isolated: true, usedTotal: 0, eggsAdded: 0, full: true, msg: `\u86CB\u69FD\u5DF2\u6EE1\uFF08${startEggs}/${goalOf(initIsoG)}\uFF09\uFF0C\u65E0\u9700\u5582\u679C` };
+        }
         const used = { "berry-sitrus": 0, "berry-pecha": 0, "berry-oran": 0 };
         let totalUsed = 0;
         let stalled = false;
@@ -4197,13 +4227,13 @@
         const parts = BERRY_SPECS.filter((b) => used[b.key] > 0).map((b) => `${b.label}\xD7${used[b.key]}`);
         const full = afterEggs >= goalNow;
         return {
-          ok: totalUsed > 0 && !stalled,
+          ok: totalUsed > 0 && !stalled || totalUsed === 0 && full,
           isolated: true,
           usedTotal: totalUsed,
           eggsAdded: added,
           full,
           stalled,
-          msg: stalled ? `\u26A0 \u624B\u673A\u7AEF\u5582\u5165 1 \u9897\u6811\u679C\u540E\u4EA7\u86CB\u8FDB\u5EA6\u672A\u63A8\u8FDB\uFF0C\u5DF2\u7ACB\u5373\u4E2D\u6B62\u9632\u70E7\u679C\uFF08\u86CB\u69FD ${afterEggs}/${goalNow}\uFF09` : totalUsed > 0 ? `\u2713 \u624B\u673A\u7AEF\u5DF2\u81EA\u52A8\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u86CB\u69FD ${afterEggs}/${goalNow}${full ? "\uFF08\u5DF2\u585E\u6EE1\uFF01\uFF09" : ""}` : "\u672A\u80FD\u89E6\u53D1\u52A0\u901F\u6811\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u6709\u767E\u53D8\u602A\u4E0E\u53EF\u751F\u86CB\u5B9D\u53EF\u68A6\uFF0C\u4E14\u86CB\u69FD\u672A\u6EE1\uFF09"
+          msg: stalled ? `\u26A0 \u624B\u673A\u7AEF\u5582\u5165 1 \u9897\u6811\u679C\u540E\u4EA7\u86CB\u8FDB\u5EA6\u672A\u63A8\u8FDB\uFF0C\u5DF2\u7ACB\u5373\u4E2D\u6B62\u9632\u70E7\u679C\uFF08\u86CB\u69FD ${afterEggs}/${goalNow}\uFF09` : totalUsed > 0 ? `\u2713 \u624B\u673A\u7AEF\u5DF2\u81EA\u52A8\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u86CB\u69FD ${afterEggs}/${goalNow}${full ? "\uFF08\u5DF2\u585E\u6EE1\uFF01\uFF09" : ""}` : full ? `\u86CB\u69FD\u5DF2\u6EE1\uFF08${afterEggs}/${goalNow}\uFF09\uFF0C\u65E0\u9700\u5582\u679C` : "\u672A\u80FD\u89E6\u53D1\u52A0\u901F\u6811\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u6709\u767E\u53D8\u602A\u4E0E\u53EF\u751F\u86CB\u5B9D\u53EF\u68A6\uFF0C\u4E14\u86CB\u69FD\u672A\u6EE1\uFF09"
         };
       } catch (e) {
         return { ok: false, isolated: true, usedTotal: 0, eggsAdded: 0, msg: e?.message || "\u624B\u673A\u7AEF\u4E00\u952E\u7528\u679C\u5931\u8D25" };
@@ -4252,12 +4282,12 @@
       const parts = BERRY_SPECS.filter((b) => used[b.key] > 0).map((b) => `${b.label}\xD7${used[b.key]}`);
       const full = endEggs >= goalFinal;
       return {
-        ok: totalUsed > 0 && !stalled,
+        ok: totalUsed > 0 && !stalled || totalUsed === 0 && full,
         usedTotal: totalUsed,
         eggsAdded: Math.max(eggsAdded, endEggs - startEggs),
         full,
         stalled,
-        msg: stalled ? `\u26A0 \u5582\u5165\u6811\u679C\u540E\u65E2\u672A\u4EA7\u86CB\u4E5F\u672A\u63A8\u8FDB\u4EA7\u86CB\u8FDB\u5EA6\uFF0C\u5DF2\u7ACB\u5373\u4E2D\u6B62\u9632\u70E7\u679C\uFF08\u5DF2\u7528 ${parts.join(" \xB7 ")}\uFF0C\u86CB\u69FD ${endEggs}/${goalFinal}\uFF09` : totalUsed > 0 ? `\u2713 \u5DF2\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u65B0\u4EA7 ${Math.max(eggsAdded, endEggs - startEggs)} \u9897\u86CB\uFF0C\u86CB\u69FD ${endEggs}/${goalFinal}${full ? "\uFF08\u5DF2\u585E\u6EE1\uFF01\uFF09" : "\uFF08\u6811\u679C\u4E0D\u8DB3\uFF09"}` : "\u672A\u80FD\u4F7F\u7528\u52A0\u901F\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u653E\u5165\u767E\u53D8\u602A\u4E0E\u53EF\u751F\u86CB\u5B9D\u53EF\u68A6\uFF09"
+        msg: stalled ? `\u26A0 \u5582\u5165\u6811\u679C\u540E\u65E2\u672A\u4EA7\u86CB\u4E5F\u672A\u63A8\u8FDB\u4EA7\u86CB\u8FDB\u5EA6\uFF0C\u5DF2\u7ACB\u5373\u4E2D\u6B62\u9632\u70E7\u679C\uFF08\u5DF2\u7528 ${parts.join(" \xB7 ")}\uFF0C\u86CB\u69FD ${endEggs}/${goalFinal}\uFF09` : totalUsed > 0 ? `\u2713 \u5DF2\u7528\u679C\uFF08${parts.join(" \xB7 ")}\uFF09\uFF0C\u65B0\u4EA7 ${Math.max(eggsAdded, endEggs - startEggs)} \u9897\u86CB\uFF0C\u86CB\u69FD ${endEggs}/${goalFinal}${full ? "\uFF08\u5DF2\u585E\u6EE1\uFF01\uFF09" : "\uFF08\u6811\u679C\u4E0D\u8DB3\uFF09"}` : full ? `\u86CB\u69FD\u5DF2\u6EE1\uFF08${endEggs}/${goalFinal}\uFF09\uFF0C\u65E0\u9700\u5582\u679C` : "\u672A\u80FD\u4F7F\u7528\u52A0\u901F\u679C\uFF08\u8BF7\u786E\u8BA4\u57F9\u80B2\u5C4B\u5DF2\u653E\u5165\u767E\u53D8\u602A\u4E0E\u53EF\u751F\u86CB\u5B9D\u53EF\u68A6\uFF09"
       };
     } catch (e) {
       return { ok: false, usedTotal: 0, eggsAdded: 0, msg: e?.message || "\u4E00\u952E\u7528\u679C\u5931\u8D25" };
@@ -10310,11 +10340,11 @@
           if (D?.phase().key === "night" && !D.indoorNode(n) && D.diurnal(id) && rnd() < C.NIGHT_SLEEP) ST.inflict(m, "sleep");
           return m;
         }
-        function makeFoe(id, level) {
+        function makeFoe(id, level, deferHp = false) {
           if (ugFast) {
             rnd();
-            const m2 = { uid: "uf" + ++ugFoeSeq, id, level: Math.min(C.MAX_LEVEL, Math.max(1, level ?? 5)), xp: 0, shiny: false, foe: true, hp: 0 };
-            m2.hp = maxHp(m2);
+            const m2 = { uid: "uf" + ++ugFoeSeq, id, level: Math.min(C.MAX_LEVEL, Math.max(1, level ?? 5)), xp: 0, shiny: false, foe: true, hp: 1 };
+            if (!deferHp) m2.hp = maxHp(m2);
             return m2;
           }
           const m = G.makeMon(id, level, { shiny: false });
@@ -10374,16 +10404,16 @@
             sprite = et.sprite;
           }
           const foes = w.team.map(([id, lv, rk, sb]) => {
-            const m = makeFoe(id, lv);
+            const m = makeFoe(id, lv, ugFast);
             if (sb) Object.assign(m, { shiny: true, sb });
             if (rk) m.rank = rk;
-            if (sb || rk) m.hp = maxHp(m);
+            if (!ugFast && (sb || rk)) m.hp = maxHp(m);
             return m;
           });
           if (w.statMult > 1 || w.rank) for (const m of foes) {
             if (w.rank) m.rank = w.rank;
             if (w.statMult > 1) m.statMult = w.statMult;
-            m.hp = maxHp(m);
+            if (!ugFast) m.hp = maxHp(m);
           }
           startFight({ kind: "trainer", enemies: foes, trainer: name, sprite, edge: void 0, power: w.gymTrainer ? C.GYM_TRAINERS.damage : w.power, league: w.league, lpay: w.lpay, tower: w.tower });
           return ugFast ? [] : [{ type: "battleStart", kind: "trainer", node: w, enemy: foes[0], enemies: foes, trainer: name }];
@@ -10845,6 +10875,8 @@
           const c = Object.assign({}, m);
           delete c.hp;
           delete c.status;
+          delete c._fig;
+          delete c._who;
           if (c.ban) c.ban = c.ban.slice();
           if (c.taste) c.taste = { h: c.taste.h, n: c.taste.n, up: c.taste.up ? Object.assign({}, c.taste.up) : {}, sw: c.taste.sw ? Object.assign({}, c.taste.sw) : {} };
           return c;
@@ -12644,6 +12676,9 @@
             const a = assigned[i], b = assigned[j];
             let oldHi = a.ev.hiOpt + b.ev.hiOpt;
             let oldFl = a.ev.avgFloors + b.ev.avgFloors;
+            let baseA2 = evalTeamOnSeeds(a.ev.team, a.theme, a.ev.start, swapQuick, { acePenMap: a.usePen });
+            let baseB2 = evalTeamOnSeeds(b.ev.team, b.theme, b.ev.start, swapQuick, { acePenMap: b.usePen });
+            let oldHi2 = baseA2 && baseB2 ? baseA2.hiOpt + baseB2.hiOpt : oldHi;
             for (let sa = 0; sa < 3; sa++) {
               for (let sb = 0; sb < 3; sb++) {
                 const monA = a.ev.team[sa], monB = b.ev.team[sb];
@@ -12657,7 +12692,7 @@
                 if (!isValidUgTeam(T, tA) || !isValidUgTeam(T, tB)) continue;
                 const qA2 = evalTeamOnSeeds(tA, a.theme, a.ev.start, swapQuick, { acePenMap: a.usePen });
                 const qB2 = evalTeamOnSeeds(tB, b.theme, b.ev.start, swapQuick, { acePenMap: b.usePen });
-                if (!qA2 || !qB2 || qA2.hiOpt + qB2.hiOpt <= oldHi + 10) continue;
+                if (!qA2 || !qB2 || qA2.hiOpt + qB2.hiOpt <= oldHi2 + 10) continue;
                 const qA = evalTeamOnSeeds(tA, a.theme, a.ev.start, swapConfirm, { acePenMap: a.usePen });
                 const qB = evalTeamOnSeeds(tB, b.theme, b.ev.start, swapConfirm, { acePenMap: b.usePen });
                 if (!qA || !qB) continue;
@@ -12668,6 +12703,9 @@
                   b.ev = pickBestStartOnline(tB, b.theme, K_TRAIN, b.usePen) || qB;
                   oldHi = a.ev.hiOpt + b.ev.hiOpt;
                   oldFl = a.ev.avgFloors + b.ev.avgFloors;
+                  baseA2 = evalTeamOnSeeds(a.ev.team, a.theme, a.ev.start, swapQuick, { acePenMap: a.usePen });
+                  baseB2 = evalTeamOnSeeds(b.ev.team, b.theme, b.ev.start, swapQuick, { acePenMap: b.usePen });
+                  oldHi2 = baseA2 && baseB2 ? baseA2.hiOpt + baseB2.hiOpt : oldHi;
                 }
               }
             }
@@ -18511,11 +18549,23 @@
     const owned = (typeof G.ownedMons === "function" ? G.ownedMons() : G.S.mons || []).filter((m) => m && m.id && !m.lent);
     const r5ByType = /* @__PURE__ */ Object.create(null);
     const r5ShinyIds = /* @__PURE__ */ new Set();
+    const r5ShinyKeys = /* @__PURE__ */ new Set();
+    const r5AnyKeys = /* @__PURE__ */ new Set();
+    const canonSpeciesKey = (id) => {
+      const n = Number(id);
+      const isArc = typeof G.isArceus === "function" && G.isArceus(n) || n === 493 || n >= 49301 && n <= 49317;
+      return isArc ? "493" : String(n);
+    };
     for (const m of owned) {
       const rk = G.rankOf ? G.rankOf(m) : Number(m.rank) || 0;
       if (rk >= 5) {
         for (const tp of G.DEX[m.id]?.types || []) r5ByType[tp] = (r5ByType[tp] || 0) + 1;
-        if (m.shiny) r5ShinyIds.add(Number(m.id));
+        const sk = canonSpeciesKey(m.id);
+        r5AnyKeys.add(sk);
+        if (m.shiny) {
+          r5ShinyIds.add(Number(m.id));
+          r5ShinyKeys.add(sk);
+        }
       }
     }
     const megaTeamUids = new Set(megaBestTeam.map((m) => String(m.uid)));
@@ -18525,6 +18575,8 @@
       const rk = G.rankOf ? G.rankOf(m) : Number(m.rank) || 0;
       if (rk >= 5) continue;
       if (!includeLowLv && (Number(m.level) || 1) < 100) continue;
+      const spKey = canonSpeciesKey(m.id);
+      if (r5ShinyKeys.has(spKey) || !m.shiny && r5AnyKeys.has(spKey)) continue;
       let profile = classifyCoreProfile(T, m, r5ShinyIds);
       const inMegaNeed = megaBaseRes && megaBaseRes.winRate < 0.92 && megaTeamUids.has(String(m.uid));
       const resRole = reserveTeamRole.get(String(m.uid)) || "";
@@ -18540,8 +18592,6 @@
           profile = { track: "reserve_team", trackLabel: resRole || "\u50A8\u5907\u4E3B\u529B", tier: "T0.5", base: 84, role: `${resRole || "\u50A8\u5907\u4E3B\u529B"}\u9AD8\u9636\u57F9\u517B\u4E2D\uFF08R${rk}\u2192R${rk + 1}\uFF09` };
         }
       }
-      const isArceusSp = typeof G.isArceus === "function" && G.isArceus(m.id) || Number(m.id) === 493 || Number(m.id) >= 49301 && Number(m.id) <= 49317;
-      const spKey = isArceusSp ? "493" : String(m.id);
       const rankScore = rk * 1e3 + (m.shiny ? 200 : 0) + (Number(m.level) || 1);
       const prev = bestBySpecies.get(spKey);
       if (!prev || rankScore > prev.rankScore) {
